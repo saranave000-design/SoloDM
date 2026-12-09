@@ -1,0 +1,715 @@
+{
+  "materia": "Psicologia del pensiero",
+  "modulo": 2,
+  "titolo_modulo": "Ragionamento probabilistico, estensionale e sviluppo nel bambino",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Definizioni di probabilità",
+      "q": "Quando si applica la definizione classica di probabilità (Laplace)?",
+      "opts": [
+        "Quando gli esiti elementari sono equiprobabili",
+        "Quando l'esperimento è ripetibile nelle stesse condizioni",
+        "Quando l'evento è unico e non ripetibile",
+        "Quando si dispone di una frequenza osservata stabile"
+      ],
+      "why": "La definizione classica calcola la probabilità come casi favorevoli su casi possibili, e richiede esiti equiprobabili. La ripetibilità è il requisito della definizione frequentista. Gli eventi unici richiedono la definizione soggettiva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Definizioni di probabilità",
+      "q": "Quale definizione di probabilità richiede la legge dei grandi numeri?",
+      "opts": [
+        "Frequentista (Von Mises)",
+        "Classica (Laplace)",
+        "Soggettiva (De Finetti)",
+        "Logica (Carnap)"
+      ],
+      "why": "Nella definizione frequentista la probabilità è il limite della frequenza relativa al crescere delle prove, e si basa sulla legge dei grandi numeri. La classica si basa sull'equiprobabilità, la soggettiva sul grado di fiducia personale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Definizioni di probabilità",
+      "q": "Quale definizione si applica a un evento unico come 'il Milan vincerà lo scudetto'?",
+      "opts": [
+        "Soggettiva o neo-bayesiana",
+        "Classica, di Laplace",
+        "Frequentista, di Von Mises",
+        "Nessuna, non è quantificabile"
+      ],
+      "why": "Gli eventi unici non sono equiprobabili né ripetibili, quindi solo la definizione soggettiva di De Finetti, come grado di fiducia personale, si applica. Questo non vuol dire che non siano quantificabili: lo sono come gradi di credenza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Definizioni di probabilità",
+      "q": "Che cosa afferma la legge dei grandi numeri?",
+      "opts": [
+        "Al crescere delle prove la frequenza osservata converge alla probabilità",
+        "Un evento raro diventa più probabile dopo una lunga assenza",
+        "Campioni piccoli rispecchiano bene la popolazione da cui provengono",
+        "Le probabilità di esiti esaustivi devono sommare a 1"
+      ],
+      "why": "La legge dei grandi numeri dice che con molte prove la frequenza osservata si avvicina alla probabilità reale. Aspettarsi che un evento ritardatario diventi più probabile è la gambler's fallacy. Credere che i campioni piccoli siano rappresentativi è l'errore opposto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Probabilità giudiziaria",
+      "q": "Che tipo di probabilità si usa nel contesto giudiziario?",
+      "opts": [
+        "Soggettiva, per le soglie di prova civile e penale",
+        "Frequentista, basata su casi giudiziari simili",
+        "Classica, basata su colpevole e innocente equiprobabili",
+        "Logica, derivata dalla validità degli argomenti"
+      ],
+      "why": "La colpevolezza di un imputato è un evento passato e unico, quindi la probabilità giudiziaria è soggettiva. Le soglie di prova sono espresse come gradi di credenza: più probabile che no nel civile, oltre ogni ragionevole dubbio nel penale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Probabilità giudiziaria",
+      "q": "Quali soglie di probabilità corrispondono al grado di prova civile e penale?",
+      "opts": [
+        "Civile p > .50, penale p > .99",
+        "Civile p > .75, penale p > .95",
+        "Civile p > .50, penale p > .90",
+        "Civile p > .90, penale p > .99"
+      ],
+      "why": "Nel civile basta che un'ipotesi sia più probabile che no, cioè p > .50. Nel penale serve andare oltre ogni ragionevole dubbio, reso con p > .99."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Odds e scommesse",
+      "q": "Come si calcolano gli odds di un evento con probabilità p?",
+      "opts": [
+        "p / (1 − p)",
+        "(1 − p) / p",
+        "p × (1 − p)",
+        "1 / p"
+      ],
+      "why": "Gli odds sono il rapporto tra la probabilità che l'evento accada e quella che non accada: p diviso 1 meno p. Il reciproco della probabilità serve invece a calcolare la vincita in un gioco equo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Dutch book",
+      "q": "Che cosa mostra il Dutch book argument?",
+      "opts": [
+        "Con stime incoerenti si può subire una perdita certa nelle scommesse",
+        "Con stime coerenti si vince sempre in un sistema di scommesse",
+        "Le probabilità soggettive non possono essere misurate",
+        "Le scommesse rivelano sempre la probabilità frequentista"
+      ],
+      "why": "Se le proprie stime di probabilità non sono coerenti, per esempio non sommano a 1 su esiti esaustivi, si può costruire un sistema di scommesse che porta a una perdita sicura. Per questo è razionale avere stime coerenti. La coerenza non garantisce però di vincere."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Probabilità soggettiva",
+      "q": "Come si può quantificare una probabilità soggettiva secondo il corso?",
+      "opts": [
+        "Confrontandola con un'urna equivalente o dalle preferenze tra scommesse",
+        "Contando la frequenza con cui l'evento si è verificato in passato",
+        "Dividendo i casi favorevoli per i casi possibili",
+        "Chiedendo a più esperti e calcolando la media delle stime"
+      ],
+      "why": "Si può esprimere la credenza nel linguaggio delle urne, per esempio come pescare una pallina bianca da un'urna con 10 bianche su 100, oppure inferirla dalle preferenze tra scommesse, come in Savage. La frequenza passata e i casi favorevoli appartengono alle altre definizioni."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Probabilità condizionata",
+      "q": "Come si calcola la probabilità condizionata P(H|E)?",
+      "opts": [
+        "P(H∩E) / P(E)",
+        "P(H∩E) / P(H)",
+        "P(E|H) × P(E)",
+        "P(H) × P(E)"
+      ],
+      "why": "La probabilità di H dato E è la probabilità della congiunzione divisa per quella di E, che diventa il nuovo spazio di riferimento. P(H) × P(E) è la probabilità della congiunzione solo se gli eventi sono indipendenti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Indipendenza",
+      "q": "Quando due eventi H ed E sono indipendenti?",
+      "opts": [
+        "Quando P(H∩E) = P(H) × P(E), cioè P(H|E) = P(H)",
+        "Quando P(H∩E) = 0, cioè non possono accadere insieme",
+        "Quando P(H|E) = P(E|H) per qualsiasi valore",
+        "Quando P(H) + P(E) = 1, cioè sono complementari"
+      ],
+      "why": "Due eventi sono indipendenti se sapere che uno è accaduto non cambia la probabilità dell'altro: P(H|E) = P(H), e quindi la probabilità congiunta è il prodotto. Se P(H∩E) = 0 gli eventi sono incompatibili, non indipendenti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teorema di Bayes",
+      "q": "Nel teorema di Bayes, che cosa indica P(E|H)?",
+      "opts": [
+        "La verosimiglianza dell'evidenza data l'ipotesi",
+        "La probabilità a priori dell'ipotesi",
+        "La probabilità a posteriori dell'ipotesi",
+        "La probabilità marginale dell'evidenza"
+      ],
+      "why": "P(E|H) è la verosimiglianza: quanto è probabile osservare E se H è vera. P(H) è la probabilità a priori, P(H|E) quella a posteriori, P(E) la probabilità marginale dell'evidenza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teorema di Bayes",
+      "q": "Come si scrive il teorema di Bayes?",
+      "opts": [
+        "P(H|E) = P(E|H) × P(H) / P(E)",
+        "P(H|E) = P(H) × P(E) / P(E|H)",
+        "P(H|E) = P(E|H) / P(H)",
+        "P(H|E) = P(E|H) × P(E) / P(H)"
+      ],
+      "why": "La probabilità a posteriori è la verosimiglianza per la probabilità a priori, diviso la probabilità marginale dell'evidenza. Se P(E) non è nota si calcola come P(E|H)P(H) + P(E|¬H)P(¬H)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Peso della prova",
+      "q": "Che cos'è il peso della prova?",
+      "opts": [
+        "Il rapporto P(E|H) / P(E|¬H)",
+        "Il rapporto P(H) / P(¬H)",
+        "Il rapporto P(H|E) / P(¬H|E)",
+        "Il prodotto P(E|H) × P(H)"
+      ],
+      "why": "Il peso della prova è il rapporto tra le verosimiglianze: se è maggiore di 1 l'evidenza favorisce H, se è minore la sfavorisce, se è 1 è irrilevante. P(H)/P(¬H) sono gli odds a priori e P(H|E)/P(¬H|E) quelli a posteriori."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Peso della prova",
+      "q": "Perché il peso della prova è considerato 'oggettivo' in ambito forense?",
+      "opts": [
+        "Non dipende dalla probabilità a priori di colpevolezza",
+        "Non dipende dalla frequenza del genotipo nella popolazione",
+        "Coincide con la probabilità che l'imputato sia colpevole",
+        "Viene stimato dal giudice sulla base di tutto il processo"
+      ],
+      "why": "Il peso della prova dipende solo dalle verosimiglianze, come la rarità del genotipo, e non dalla probabilità a priori. Per questo lo scienziato forense si pronuncia sul peso della prova, mentre il giudice stima la probabilità a priori."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Problema del DNA",
+      "q": "Nel problema del DNA, perché 'origine della traccia' e 'autore del reato' vanno distinti?",
+      "opts": [
+        "Sono due ipotesi diverse: la traccia può essere lasciata da un innocente",
+        "Sono equivalenti, ma la prima è più facile da dimostrare",
+        "La seconda dipende solo dal peso della prova genetica",
+        "La prima è soggettiva, la seconda è frequentista"
+      ],
+      "why": "La coincidenza del DNA riguarda l'ipotesi che l'imputato sia l'origine della traccia, non che abbia commesso il reato: le due ipotesi sono distinte. Il peso della prova genetica sostiene solo la prima."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Problema del DNA",
+      "q": "P(E|H) = 1 e il genotipo ha frequenza 1/1000 nella popolazione. Quanto vale il peso della prova?",
+      "opts": [
+        "1000",
+        "1/1000",
+        "999",
+        "0,999"
+      ],
+      "why": "Il peso della prova è P(E|H) diviso P(E|¬H), cioè 1 diviso 1/1000, che fa 1000. L'evidenza rende la coincidenza mille volte più probabile se l'imputato è l'origine della traccia."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Problema del DNA",
+      "q": "Peso della prova 1000. Con P(H)=.10 si supera la soglia penale, con P(H)=.05 no. Cosa mostra?",
+      "opts": [
+        "Anche con prove fortissime la probabilità a priori conta",
+        "Il peso della prova cambia al variare della probabilità a priori",
+        "La soglia penale dipende dalla forza delle prove disponibili",
+        "Con prove genetiche la probabilità a priori è irrilevante"
+      ],
+      "why": "Con P(H)=.10 il rapporto a posteriori è circa 111 e P(H|E) circa .991, sopra .99; con P(H)=.05 si scende a circa .981, sotto soglia. Il peso della prova resta 1000 in entrambi i casi: cambia solo il prior."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Frequenze naturali",
+      "q": "Perché il formato a frequenze naturali facilita i problemi bayesiani?",
+      "opts": [
+        "Permette di contare casi concreti invece di applicare Bayes in astratto",
+        "Elimina la necessità di conoscere il tasso di base della popolazione",
+        "Fornisce direttamente la probabilità a posteriori nel testo",
+        "Riduce il numero di ipotesi da considerare a una sola"
+      ],
+      "why": "Con le frequenze naturali si ragiona contando, per esempio 8 bugiardi su 17 persone col naso rosso, un'operazione vicina al ragionamento estensionale. Il tasso di base resta incluso nei conteggi, semplicemente non va calcolato in modo esplicito."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Frequenze naturali",
+      "q": "Su 100 persone 10 mentono; 8 di loro hanno il naso rosso, e 9 dei 90 sinceri. Quanti col naso rosso mentono?",
+      "opts": [
+        "8 su 17",
+        "8 su 10",
+        "8 su 100",
+        "9 su 17"
+      ],
+      "why": "Le persone col naso rosso sono 8 bugiardi più 9 sinceri, cioè 17. Di queste, 8 mentono. 8 su 10 è la verosimiglianza, cioè la proporzione di bugiardi col naso rosso, non la probabilità cercata."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Frequenze naturali",
+      "q": "Cosa hanno mostrato i dati di Zhu e Gigerenzer (2006) e la replica italiana?",
+      "opts": [
+        "Bambini cinesi di 11-12 anni riescono bene, gli italiani molto meno",
+        "Bambini cinesi e italiani ottengono risultati praticamente identici",
+        "Le percentuali funzionano meglio delle frequenze in tutte le età",
+        "Gli adulti superano sempre i bambini con qualunque formato"
+      ],
+      "why": "Con le frequenze naturali i bambini cinesi di prima media arrivano al 53% di risposte corrette, con le percentuali allo 0%. I bambini italiani ottengono risultati molto inferiori, il che suggerisce un ruolo di fattori educativi e culturali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Frequenze naturali",
+      "q": "Nell'esperimento 2 con bambini italiani, com'è risultata la domanda distributiva rispetto alla standard?",
+      "opts": [
+        "Più facile della domanda standard",
+        "Più difficile della domanda standard",
+        "Ugualmente difficile della standard",
+        "Più facile solo con le percentuali"
+      ],
+      "why": "La domanda distributiva, quanti mentono e quanti no, è risultata più facile della domanda standard, quanti su quanti. L'accuratezza cresceva con l'età e c'era una tendenza, non significativa, a fare meglio con le chance. I giudizi distributivi predicevano bene quelli relativi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Base rate fallacy",
+      "q": "Che cos'è la base rate fallacy?",
+      "opts": [
+        "Trascurare la probabilità a priori dando peso solo all'evidenza",
+        "Sotto-pesare la nuova evidenza rispetto al teorema di Bayes",
+        "Aspettarsi che una sequenza casuale si compensi",
+        "Giudicare una congiunzione più probabile di un congiunto"
+      ],
+      "why": "La base rate fallacy consiste nell'ignorare il tasso di base, cioè la probabilità a priori, a favore dell'evidenza o della somiglianza con uno stereotipo. Sotto-pesare l'evidenza è il conservatism, l'errore di segno opposto."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Base rate fallacy",
+      "q": "Taxi: 85% Verdi, 15% Blu; testimone affidabile all'80% dice 'Blu'. Probabilità che sia Blu?",
+      "opts": [
+        "Circa .41",
+        "Circa .80",
+        "Circa .15",
+        "Circa .12"
+      ],
+      "why": "P(Blu|dice Blu) = .80×.15 diviso (.80×.15 + .20×.85) = .12/.29, circa .41. La risposta tipica, .80, ignora che i taxi Verdi sono la grande maggioranza. .12 è solo il numeratore."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Base rate fallacy",
+      "q": "Prevalenza 1%, sensibilità 80%, specificità 90%. Test positivo: probabilità di malattia?",
+      "opts": [
+        "Circa .075",
+        "Circa .80",
+        "Circa .90",
+        "Circa .10"
+      ],
+      "why": "P(E) = .80×.01 + .10×.99 = .008 + .099 = .107; .008/.107 è circa .075. La bassa prevalenza fa sì che i falsi positivi superino di molto i veri positivi. Rispondere .80 significa confondere la sensibilità con la probabilità a posteriori."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Base rate fallacy",
+      "q": "Sensibilità 95%, specificità 95%, prevalenza 2%. Test positivo: probabilità di malattia?",
+      "opts": [
+        "Circa .28",
+        "Circa .95",
+        "Circa .02",
+        "Circa .50"
+      ],
+      "why": "Su 1000 persone, 20 malate e 19 positive; 980 sane e 49 falsi positivi. I positivi sono 68, di cui 19 malati: 19/68 è circa .28. Lo stesso calcolo con Bayes dà lo stesso risultato."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Base rate fallacy",
+      "q": "Nel problema di Jack, perché il giudizio ignora che il campione è al 70% di avvocati?",
+      "opts": [
+        "La somiglianza della descrizione allo stereotipo domina il tasso di base",
+        "I partecipanti non conoscono la composizione del campione",
+        "La descrizione di Jack è perfettamente diagnostica",
+        "I partecipanti sotto-pesano la descrizione rispetto al prior"
+      ],
+      "why": "Pur sapendo la composizione del campione, i partecipanti giudicano in base a quanto la descrizione somiglia allo stereotipo dell'ingegnere: è la base rate fallacy legata alla rappresentatività. Sotto-pesare la descrizione sarebbe il conservatism, l'errore opposto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Conservatism",
+      "q": "In cosa il conservatism si distingue dalla base rate fallacy?",
+      "opts": [
+        "Sotto-pesa la nuova evidenza invece di ignorare il prior",
+        "Ignora il prior invece di sotto-pesare l'evidenza",
+        "Riguarda solo le sequenze casuali di eventi",
+        "Riguarda solo le congiunzioni di ipotesi"
+      ],
+      "why": "Nel conservatism si aggiorna troppo poco alla luce dei dati, restando vicini al prior; nella base rate fallacy si ignora il prior. Sono errori di segno opposto nell'uso dell'informazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Conservatism",
+      "q": "Urne A (7 blu, 3 rosse) e B (7 rosse, 3 blu): 8 blu su 12 estrazioni. Risposta media rispetto a Bayes?",
+      "opts": [
+        "Circa .70 invece di circa .97",
+        "Circa .97 invece di circa .70",
+        "Circa .50 invece di circa .67",
+        "Circa .90 invece di circa .60"
+      ],
+      "why": "La risposta corretta è circa .97 a favore dell'urna A, mentre i partecipanti rispondono in media circa .70: sotto-pesano l'evidenza. È il fenomeno del conservatism."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Gambler's e hot-hand fallacy",
+      "q": "Che cosa caratterizza la gambler's fallacy?",
+      "opts": [
+        "Aspettarsi che un evento casuale venga compensato dopo una serie",
+        "Aspettarsi che una serie casuale positiva continui",
+        "Giudicare più frequente ciò che viene in mente facilmente",
+        "Trascurare la probabilità a priori di un evento"
+      ],
+      "why": "Nella gambler's fallacy ci si aspetta compensazione, come puntare sul nero dopo molti rossi o sui numeri ritardatari al lotto. Aspettarsi che una serie continui è la hot-hand fallacy."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Gambler's e hot-hand fallacy",
+      "q": "Un tifoso crede che il giocatore che ha segnato tre tiri di fila segnerà anche il prossimo. Errore?",
+      "opts": [
+        "Hot-hand fallacy",
+        "Gambler's fallacy",
+        "Conservatism",
+        "Base rate fallacy"
+      ],
+      "why": "Aspettarsi che una serie positiva casuale continui è la hot-hand fallacy. Gilovich, Vallone e Tversky (1985) hanno mostrato che, nonostante la maggior parte dei tifosi ci creda, i dati del basket non la supportano."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Gambler's e hot-hand fallacy",
+      "q": "Al lotto un numero non esce da 100 estrazioni e Marco ci punta perché 'deve uscire'. Errore?",
+      "opts": [
+        "Gambler's fallacy",
+        "Hot-hand fallacy",
+        "Fallacia della congiunzione",
+        "Euristica della disponibilità"
+      ],
+      "why": "Le estrazioni sono indipendenti: un numero ritardatario non ha più probabilità di uscire. Aspettarsi la compensazione è la gambler's fallacy, l'opposto della hot-hand, in cui si aspetta la continuazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Monty Hall",
+      "q": "Monty Hall: scegli una porta, il conduttore ne apre una vuota. Conviene cambiare?",
+      "opts": [
+        "Sì, cambiando si vince con probabilità 2/3",
+        "No, le due porte rimaste sono a 50%",
+        "No, la porta scelta sale a 2/3",
+        "È indifferente, dipende dal conduttore"
+      ],
+      "why": "La porta scelta mantiene probabilità 1/3. Il conduttore sa dov'è il premio e apre sempre una porta vuota, quindi i 2/3 restanti si concentrano sull'altra porta chiusa. L'intuizione 50/50 tratta le due porte come equiprobabili."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Fallacia della congiunzione",
+      "q": "Quale regola viola la fallacia della congiunzione nel problema di Linda?",
+      "opts": [
+        "P(h1∧h2) non può superare P(h1)",
+        "P(h1∨h2) non può superare P(h1)",
+        "P(h1|e) non può superare P(h1)",
+        "P(h1) + P(h2) deve essere 1"
+      ],
+      "why": "La probabilità che due cose siano vere insieme non può superare quella di una sola: P(h1∧h2) ≤ P(h1). Giudicare 'impiegata e femminista' più probabile di 'impiegata' viola questa regola della congiunzione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Fallacia della congiunzione",
+      "q": "Che cosa sono le doppie fallacie della congiunzione?",
+      "opts": [
+        "La congiunzione è giudicata più probabile di entrambi i congiunti",
+        "La fallacia compare due volte nello stesso problema",
+        "Due persone commettono la stessa fallacia",
+        "La congiunzione è giudicata meno probabile di entrambi"
+      ],
+      "why": "Nelle doppie CF, come nel caso del corridore Peter, la congiunzione viene giudicata più probabile di ciascuno dei due congiunti. Questo risultato mette in difficoltà la spiegazione basata sull'averaging rule."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Fallacia della congiunzione",
+      "q": "Quale spiegazione della fallacia della congiunzione non regge alle doppie CF?",
+      "opts": [
+        "L'averaging rule, che media le probabilità dei congiunti",
+        "Il confirmation account, basato sulla conferma",
+        "L'euristica della rappresentatività",
+        "Il rumore casuale nelle stime di Costello"
+      ],
+      "why": "Se si facesse la media delle probabilità dei due congiunti, la congiunzione non potrebbe superarli entrambi. Le doppie CF mostrano proprio questo, e mettono in crisi l'averaging rule."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Fallacia della congiunzione",
+      "q": "Che cosa sostiene il confirmation account (Crupi, Fitelson e Tentori, 2008)?",
+      "opts": [
+        "La CF dipende da giudizi di conferma, non di probabilità",
+        "La CF dipende dal rumore casuale nelle stime di probabilità",
+        "La CF dipende dalla media delle probabilità dei congiunti",
+        "La CF dipende da un'interpretazione errata della parola 'e'"
+      ],
+      "why": "Secondo il confirmation account le persone giudicano quanto l'evidenza conferma il secondo congiunto, non quanto è probabile. Negli esperimenti che dissociano probabilità e conferma, la CF segue la conferma. Il rumore casuale è la spiegazione di Costello."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Fallacia della congiunzione",
+      "q": "Quanto è robusta la fallacia della congiunzione secondo il corso?",
+      "opts": [
+        "Molto: resiste a riformulazioni e scommesse, circa 50-60%",
+        "Poco: scompare se si chiarisce il significato di 'e'",
+        "Poco: compare solo con studenti senza formazione",
+        "Molto, ma solo con il problema di Linda"
+      ],
+      "why": "La CF resiste a riformulazioni linguistiche, a compiti di scommessa senza la parola probabilità e a controlli sul significato di 'e', con tassi tipici del 50-60%. Si osserva anche in medici esperti, nel caso talassemia e alcolismo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fallacia della congiunzione",
+      "q": "O. si è laureato in violino. Più probabile 'alpinista e dà lezioni di musica' o 'alpinista e ha un ombrello'?",
+      "opts": [
+        "Alpinista e ombrello, anche se si sceglie l'altra",
+        "Alpinista e lezioni di musica, perché è confermata",
+        "Sono ugualmente probabili, hanno lo stesso primo congiunto",
+        "Non si può dire senza conoscere la base rate"
+      ],
+      "why": "Avere un ombrello è molto più probabile in sé, ma la laurea in violino conferma le lezioni di musica. Le persone scelgono la congiunzione confermata: il giudizio segue la conferma e non la probabilità, come previsto dal confirmation account."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fallacia della congiunzione",
+      "q": "Medici: talassemia e alcolismo non sono supportati da soli, ma la congiunzione sì. Che fanno?",
+      "opts": [
+        "La giudicano più probabile dei singoli componenti",
+        "La giudicano meno probabile dei singoli componenti",
+        "Applicano correttamente la regola della congiunzione",
+        "Scelgono sempre la diagnosi singola più frequente"
+      ],
+      "why": "Anche i medici esperti giudicano la congiunzione più probabile delle due diagnosi singole, commettendo la fallacia della congiunzione. Il quadro clinico conferma la congiunzione, il che è coerente con il confirmation account."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica della rappresentatività",
+      "q": "Che cosa si intende per euristica della rappresentatività?",
+      "opts": [
+        "Giudicare la probabilità in base alla tipicità rispetto a un modello",
+        "Giudicare la frequenza in base alla facilità di ricordare esempi",
+        "Giudicare la probabilità enumerando i modi in cui un evento si verifica",
+        "Giudicare la probabilità a partire da un'ancora numerica iniziale"
+      ],
+      "why": "La rappresentatività porta a giudicare probabile ciò che è tipico, come Linda femminista. La facilità di ricordare esempi è la disponibilità, l'enumerazione dei modi è il ragionamento estensionale. Nel corso è descritta come intuitiva ma vaga e poco predittiva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica della disponibilità",
+      "q": "Che cos'è l'euristica della disponibilità?",
+      "opts": [
+        "Giudicare la frequenza in base alla facilità con cui vengono in mente esempi",
+        "Giudicare la probabilità in base alla somiglianza con uno stereotipo",
+        "Giudicare la probabilità in base al numero di esempi recuperati",
+        "Giudicare la frequenza in base alla probabilità a priori nota"
+      ],
+      "why": "Con la disponibilità si giudica più frequente ciò che viene in mente facilmente. Non conta quanti esempi si recuperano ma quanto è fluido il recupero, come mostra l'esperimento sull'assertività."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Euristica della disponibilità",
+      "q": "Chi ricorda 12 episodi in cui è stato assertivo si giudica meno assertivo di chi ne ricorda 6. Perché?",
+      "opts": [
+        "Conta la fatica del recupero, non il numero di esempi",
+        "Ricordare più esempi abbassa l'autostima per confronto",
+        "Chi ricorda 6 episodi sopravvaluta la propria memoria",
+        "Il numero di esempi recuperati è il fattore decisivo"
+      ],
+      "why": "Recuperare 12 episodi è faticoso, e questa difficoltà viene letta come segnale di scarsa assertività. Il risultato mostra che nell'euristica della disponibilità conta la fluidità del recupero, non il numero di esempi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Euristica della disponibilità",
+      "q": "Lista con 19 attrici famose e 20 attori: l'82% ricorda più attrici. Quale euristica?",
+      "opts": [
+        "Disponibilità",
+        "Rappresentatività",
+        "Ancoraggio",
+        "Conferma"
+      ],
+      "why": "Le attrici della lista erano più famose e quindi più facili da ricordare: la facilità del recupero porta a giudicarle più numerose. È l'euristica della disponibilità, come la sovrastima delle cause di morte spettacolari."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ragionamento estensionale",
+      "q": "Come viene definito il ragionamento estensionale?",
+      "opts": [
+        "Valutare la probabilità considerando i modi in cui un evento si verifica",
+        "Valutare la probabilità applicando il teorema di Bayes con le formule",
+        "Valutare la probabilità in base alla tipicità di un caso",
+        "Valutare la probabilità in base alla frequenza a lungo termine"
+      ],
+      "why": "Il ragionamento estensionale valuta la probabilità enumerando e confrontando le possibilità, senza calcoli precisi. È la forma più elementare e più precoce nello sviluppo. Fallisce quando le possibilità sono troppe o rappresentate male."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ragionamento estensionale",
+      "q": "A quale fenomeno del deduttivo si collegano i limiti del ragionamento estensionale?",
+      "opts": [
+        "Alle inferenze illusorie",
+        "Al belief bias",
+        "All'effetto della familiarità",
+        "Al modus ponens implicito"
+      ],
+      "why": "Il ragionamento estensionale fallisce quando le possibilità sono troppe o rappresentate in modo inadeguato, lo stesso meccanismo che produce le inferenze illusorie nella teoria dei modelli mentali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sviluppo nel bambino",
+      "q": "Che cosa sostenevano Piaget e Inhelder (1951) sui bambini piccoli?",
+      "opts": [
+        "Che non hanno intuizioni probabilistiche",
+        "Che hanno intuizioni probabilistiche già a 12 mesi",
+        "Che ragionano meglio con le percentuali",
+        "Che usano il teorema di Bayes in modo implicito"
+      ],
+      "why": "Sulla base di compiti parte-tutto, come più margherite o più fiori, Piaget e Inhelder sostenevano che i bambini piccoli non avessero intuizioni probabilistiche. Le ricerche successive hanno ridimensionato molto questa conclusione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sviluppo nel bambino",
+      "q": "Come hanno misurato Téglás e colleghi (2007) le intuizioni probabilistiche a 12-14 mesi?",
+      "opts": [
+        "Con il tempo di sguardo verso l'evento improbabile",
+        "Con la scelta tra due tazze di caramelle",
+        "Con l'estrazione di gettoni da un'urna",
+        "Con domande su quanti oggetti ci sono"
+      ],
+      "why": "Téglás e colleghi misuravano il tempo di sguardo: i bambini guardano più a lungo un evento sorprendente, cioè improbabile. La scelta tra tazze è il paradigma di Denison e Xu (2010), che non è stato replicato."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sviluppo nel bambino",
+      "q": "Cosa hanno mostrato Girotto e Gonzalez (2008) sui bambini di 5-6 anni?",
+      "opts": [
+        "Sanno aggiornare la probabilità con nuova informazione",
+        "Non distinguono ancora tra eventi probabili e improbabili",
+        "Risolvono già problemi bayesiani quantitativi",
+        "Usano il calcolo combinatorio formale"
+      ],
+      "why": "Dai 5-6 anni i bambini ragionano sulle probabilità a posteriori, cioè aggiornano con nuove informazioni, e fanno inferenze qualitative esplicite coerenti con il tasso di base. Le inferenze quantitative restano difficili fino ai 10 anni circa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sviluppo nel bambino",
+      "q": "Quali inferenze probabilistiche restano difficili fino ai 10 anni circa?",
+      "opts": [
+        "Quelle quantitative sulle differenze tra proporzioni",
+        "Quelle qualitative sulla probabilità a priori",
+        "Quelle implicite misurate con il tempo di sguardo",
+        "Quelle che richiedono di confrontare due insiemi"
+      ],
+      "why": "Le inferenze quantitative richiedono di stimare quantità esatte e maturano con la scolarizzazione formale del sistema numerico. Le intuizioni qualitative e implicite compaiono invece molto prima."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Sviluppo nel bambino",
+      "q": "Un bambino di 7 anni deve stimare le coppie di gettoni di colori diversi estratte. Come procede?",
+      "opts": [
+        "Per via estensionale approssimativa, confrontando le possibilità",
+        "Con il calcolo combinatorio formale",
+        "Con il teorema di Bayes in forma esplicita",
+        "Scegliendo a caso, non avendo intuizioni"
+      ],
+      "why": "Dai 6 anni, e pienamente dai 9, i bambini ragionano sulle combinazioni con un confronto approssimativo tra le possibilità, non con il calcolo combinatorio. Anche gli adulti, esperti compresi, procedono spesso così."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Efficacia dei vaccini",
+      "q": "Che cosa misura l'efficacia di un vaccino (VE)?",
+      "opts": [
+        "La riduzione relativa del rischio rispetto ai non vaccinati",
+        "La percentuale di vaccinati che non si ammalerà mai",
+        "Il rischio assoluto di ammalarsi per un vaccinato",
+        "La percentuale di popolazione che deve vaccinarsi"
+      ],
+      "why": "La VE è una riduzione relativa del rischio: VE 90% significa che il rischio dei vaccinati è ridotto del 90% rispetto a quello dei non vaccinati. Non indica la quota di vaccinati protetti in assoluto."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Efficacia dei vaccini",
+      "q": "Incidenza 1% nei non vaccinati e 0,1% nei vaccinati. Qual è l'efficacia del vaccino?",
+      "opts": [
+        "90%",
+        "99,9%",
+        "0,9%",
+        "10%"
+      ],
+      "why": "La riduzione relativa è (1% − 0,1%) / 1%, cioè 90%. La differenza assoluta tra i rischi è 0,9 punti percentuali, mentre 99,9% sarebbe la quota di vaccinati che non si ammala."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Efficacia dei vaccini",
+      "q": "Qual è l'errore tipico nell'interpretare la VE descritto nel lavoro di gruppo?",
+      "opts": [
+        "Leggerla come la quota di vaccinati che non si ammala (1 − ARV)",
+        "Leggerla come la quota di non vaccinati che si ammala (ARU)",
+        "Confondere la sensibilità di un test con la sua specificità",
+        "Sovrastimare la probabilità a priori di contrarre la malattia"
+      ],
+      "why": "Molti interpretano la VE come il tasso di non incidenza tra i vaccinati, cioè 1 − ARV, mentre è una riduzione relativa del rischio: (ARU − ARV)/ARU. Confondono così una misura relativa con una assoluta. Nello studio è la risposta sbagliata più scelta (32%), mentre quella corretta è scelta solo dall'8%."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Legge dei piccoli numeri",
+      "q": "Due ospedali, uno piccolo e uno grande: quale registra più giorni con oltre il 60% di maschi?",
+      "opts": [
+        "Quello piccolo, perché i campioni piccoli variano di più",
+        "Quello grande, perché ha più nascite in totale",
+        "Entrambi allo stesso modo, la probabilità è 50%",
+        "Nessuno dei due, la proporzione è sempre 50%"
+      ],
+      "why": "I campioni piccoli si discostano più facilmente dalla media della popolazione, quindi l'ospedale piccolo avrà più giorni estremi. La maggioranza risponde 'uguale', ignorando l'effetto della dimensione del campione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Probabilità condizionata",
+      "q": "In un mazzo di 52 carte, qual è P(Asso | la carta non è una figura)?",
+      "opts": [
+        "1/10",
+        "1/13",
+        "4/52",
+        "1/12"
+      ],
+      "why": "Le carte non figura sono 52 − 12 = 40, e tra queste ci sono 4 assi: 4/40 = 1/10. 1/13 è la probabilità di asso senza condizione, perché non tiene conto dell'informazione nota."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Probabilità condizionata",
+      "q": "Pizza da 8 fette: 5 con salame, 3 con funghi, e quelle con funghi hanno anche salame. P(funghi|salame)?",
+      "opts": [
+        "3/5",
+        "3/8",
+        "5/8",
+        "1"
+      ],
+      "why": "P(funghi∩salame) = 3/8, P(salame) = 5/8, quindi P(funghi|salame) = 3/5. 3/8 è la probabilità dei funghi senza condizione. 1 sarebbe P(salame|funghi), perché tutte le fette coi funghi hanno anche il salame."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Efficacia dei vaccini",
+      "q": "Che conseguenza ha leggere la VE come 1 − ARV, secondo Tentori e colleghi (2021)?",
+      "opts": [
+        "Sovrastimare il rischio che un vaccinato si ammali",
+        "Sottostimare il rischio che un vaccinato si ammali",
+        "Sovrastimare il rischio dei non vaccinati",
+        "Nessuna conseguenza sulle intenzioni di vaccinarsi"
+      ],
+      "why": "Se VE 90% viene letta come 'il 10% dei vaccinati si ammala', si sovrastima molto la probabilità che un vaccinato sviluppi la malattia, perché in realtà ARV è spesso molto più basso. Secondo lo studio questo errore può indebolire l'atteggiamento positivo verso i vaccini e l'intenzione di vaccinarsi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Efficacia dei vaccini",
+      "q": "ARU 20%, ARV 2%: VE = 90%. Quanto vale 1 − ARV, il valore con cui molti confondono la VE?",
+      "opts": [
+        "98%",
+        "90%",
+        "80%",
+        "10%"
+      ],
+      "why": "1 − ARV è la quota di vaccinati che non si ammala: 1 − 0,02 = 98%. La VE invece è (20 − 2)/20 = 90%. Leggere la VE come 1 − ARV fa pensare che il 10% dei vaccinati si ammali, quando in realtà è il 2%."
+    }
+  ]
+}

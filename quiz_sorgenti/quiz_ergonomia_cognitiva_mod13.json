@@ -1,0 +1,547 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 13,
+  "titolo_modulo": "Linguaggio scritto e fruizione di interfacce",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Stadi di elaborazione",
+      "q": "Com'è organizzata la percezione delle parole scritte?",
+      "opts": [
+        "In modo gerarchico: tratti, lettere, sillabe, parole, frasi",
+        "In modo casuale, senza livelli distinti",
+        "Partendo dalle frasi e scendendo alle lettere",
+        "Solo a livello di parole intere"
+      ],
+      "why": "La percezione delle parole scritte è costitutivamente gerarchica: tratti visivi, lettere, sillabe, parole, frasi. Almeno alcuni di questi livelli corrispondono a stadi di rappresentazione ed elaborazione cognitiva diversi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tratti visivi",
+      "q": "Cosa sono i tratti (features) nel riconoscimento delle parole?",
+      "opts": [
+        "Linee verticali, diagonali, curve",
+        "Le sillabe che compongono una parola",
+        "Le parole più frequenti di una lingua",
+        "Il significato delle parole nel testo"
+      ],
+      "why": "I tratti sono gli elementi visivi elementari che formano le lettere: linee verticali, diagonali, segmenti di curva e i loro orientamenti. La maggior parte dei modelli di riconoscimento delle parole inizia con uno stadio di elaborazione di questi tratti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tratti visivi",
+      "q": "Quali elementi delle lettere sembrano particolarmente importanti, secondo Lanthier et al. (2009)?",
+      "opts": [
+        "I vertici, che collegano i tratti",
+        "I segmenti centrali delle lettere",
+        "Lo spessore del tratto disegnato",
+        "Il colore usato per le lettere"
+      ],
+      "why": "I vertici sono più rilevanti dei segmenti, perché convogliano informazioni sulle relazioni tra i vari tratti, cioè su come sono collegati tra loro."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Lettere",
+      "q": "Cosa rende automatico il riconoscimento delle lettere?",
+      "opts": [
+        "Esposizione legata sempre alla stessa risposta",
+        "La sola esposizione ripetuta allo stimolo",
+        "Il fatto di essere fatte da pochi tratti",
+        "La loro grandezza sullo schermo"
+      ],
+      "why": "Le lettere sono riconosciute automaticamente, a differenza di stimoli fatti degli stessi tratti ma in configurazioni non familiari. L'esposizione ripetuta da sola non basta: serve che lo stimolo sia associato in modo consistente alla stessa risposta, come accade per le lettere."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Effetto di superiorità della parola",
+      "q": "Cos'è l'effetto di superiorità della parola (Reicher, 1969)?",
+      "opts": [
+        "Una lettera si riconosce meglio dentro una parola che isolata",
+        "Le parole si leggono più in fretta delle frasi",
+        "Le parole lunghe si riconoscono meglio delle corte",
+        "Le parole in maiuscolo si leggono meglio"
+      ],
+      "why": "La stessa lettera è riconosciuta più rapidamente e accuratamente se presentata in una parola (WORK) che da sola (K) o in una non-parola (OWRK). Una spiegazione è l'attivazione interattiva: il livello delle parole manda feedback al livello delle lettere."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Movimenti oculari nella lettura",
+      "q": "Quanto durano in media le fissazioni durante la lettura?",
+      "opts": [
+        "Circa 225-250 ms",
+        "Circa 50 ms",
+        "Circa 1 secondo",
+        "Circa 600 ms"
+      ],
+      "why": "Durante la lettura le fissazioni, momenti in cui gli occhi sono relativamente fermi su una parola, durano in media 225-250 ms. Sono collegate da saccadi lunghe in media 7-9 caratteri."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Movimenti oculari nella lettura",
+      "q": "Quanto è lunga in media una saccade durante la lettura?",
+      "opts": [
+        "Circa 7-9 caratteri",
+        "Circa 1-2 caratteri",
+        "Circa 20-25 caratteri",
+        "Una riga intera"
+      ],
+      "why": "La lunghezza media delle saccadi nella lettura è di circa 7-9 caratteri. Le saccadi sono i rapidi spostamenti dello sguardo tra una fissazione e l'altra."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Movimenti oculari nella lettura",
+      "q": "Cosa sono le regressioni nella lettura?",
+      "opts": [
+        "Movimenti all'indietro verso parole già fissate",
+        "Fissazioni più lunghe del normale",
+        "Salti di parole brevi e prevedibili",
+        "Ritorni a capo alla riga successiva"
+      ],
+      "why": "Le regressioni sono movimenti dello sguardo all'indietro, verso parole fissate in precedenza. In un lettore esperto costituiscono circa il 10-15% delle saccadi. Il salto di parole è lo skipping; il ritorno a capo è il return sweep."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Skipping",
+      "q": "Quali parole vengono spesso saltate durante la lettura (skipping)?",
+      "opts": [
+        "Corte, frequenti e prevedibili",
+        "Lunghe e molto rare",
+        "Nuove e tecniche",
+        "All'inizio della frase"
+      ],
+      "why": "Le parole ad altissima frequenza, corte e altamente prevedibili spesso non vengono fissate: lo sguardo le salta. Come gli articoli nella frase Il cane inseguiva il gatto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Memoria di lavoro e lettura",
+      "q": "Quante proposizioni riesce di solito a trattenere un lettore da una frase alla successiva?",
+      "opts": [
+        "Circa 4",
+        "Circa 7",
+        "Circa 2",
+        "Circa 12"
+      ],
+      "why": "Per i limiti della memoria di lavoro i lettori di solito trattengono circa 4 proposizioni dalla frase precedente alla successiva. Per esempio Turn the top switch to on contiene due proposizioni. Questo ha implicazioni importanti per la leggibilità dei testi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Unitizzazione",
+      "q": "Quali vantaggi ha l'elaborazione automatica (unitizzata) nei contesti applicativi?",
+      "opts": [
+        "È veloce, poco faticosa e resiste a stress e fatica",
+        "È lenta ma molto accurata",
+        "Richiede molta attenzione ma non sbaglia",
+        "Funziona solo con basso carico cognitivo"
+      ],
+      "why": "L'elaborazione automatica è veloce, permette di elaborare più stimoli in parallelo, richiede poco sforzo cognitivo, è efficace in contesti ad alto carico e resiste agli effetti negativi di stress e fatica."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Principio di Shannon-Fano",
+      "q": "Cosa dice il principio di Shannon-Fano per il design di codici?",
+      "opts": [
+        "Messaggi frequenti brevi, messaggi rari lunghi",
+        "Tutti i messaggi devono avere la stessa lunghezza",
+        "Messaggi frequenti lunghi, messaggi rari brevi",
+        "I messaggi devono essere sempre ridondanti"
+      ],
+      "why": "Il codice più efficiente è quello in cui la lunghezza del messaggio è proporzionale all'informazione contenuta: i messaggi ad alta probabilità devono essere corti, quelli rari più lunghi. Così si sfrutta la tendenza ad aspettarsi i segnali frequenti, che richiedono meno informazione sensoriale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Legge di Zipf",
+      "q": "Cosa descrive la legge di Zipf?",
+      "opts": [
+        "Parole frequenti corte, parole rare lunghe",
+        "Le parole lunghe si leggono più velocemente",
+        "Le lettere maiuscole si riconoscono meglio",
+        "Le frasi brevi si ricordano di meno"
+      ],
+      "why": "La legge di Zipf descrive la relazione tra frequenza e rango delle parole: poche parole sono frequentissime e corte, la maggior parte è rara e più lunga. I linguaggi naturali seguono così, più o meno, il principio di Shannon-Fano."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Warning",
+      "q": "Quali sono le quattro componenti di un buon warning?",
+      "opts": [
+        "Segnale, pericolo, istruzioni, conseguenze",
+        "Colore, suono, vibrazione e luce",
+        "Titolo, sottotitolo, immagine e firma",
+        "Salienza, sforzo, aspettativa e valore"
+      ],
+      "why": "Un warning dovrebbe contenere: una parola segnale (pericolo), una spiegazione della natura del pericolo (materiale tossico), istruzioni per minimizzare il rischio (indossare il respiratore) e le conseguenze (può causare lesioni se inalato)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "WCAG",
+      "q": "Quali sono i quattro principi POUR delle WCAG?",
+      "opts": [
+        "Percepibile, utilizzabile, comprensibile, robusto",
+        "Preciso, ordinato, utile, rapido",
+        "Pubblico, ottimizzato, universale, regolato",
+        "Personale, oggettivo, unico, ripetibile"
+      ],
+      "why": "Le Web Content Accessibility Guidelines (WCAG 2.2) del W3C si basano su quattro principi: percepibile, utilizzabile, comprensibile e robusto (POUR). I livelli di conformità sono A, AA e AAA."
+    },
+    {
+      "lvl": 1,
+      "argomento": "WCAG",
+      "q": "Chi formula le linee guida WCAG?",
+      "opts": [
+        "Il World Wide Web Consortium (W3C)",
+        "L'Agenzia per l'Italia Digitale",
+        "L'International Standards Organization",
+        "Il Nielsen Norman Group"
+      ],
+      "why": "Le WCAG sono formulate dal World Wide Web Consortium (W3C). In Italia la Legge Stanca (4/2004) e il DL 106/2018 impongono l'accessibilità a siti e app della pubblica amministrazione, con linee guida tecniche stabilite dall'AgID."
+    },
+    {
+      "lvl": 2,
+      "argomento": "LaBerge 1973",
+      "q": "Cosa mostra l'esperimento di LaBerge (1973) su lettere e pseudo-lettere?",
+      "opts": [
+        "Senza aspettativa, le lettere sono più veloci",
+        "Le pseudo-lettere sono sempre più veloci",
+        "Lettere e pseudo-lettere sono sempre uguali",
+        "Le lettere diventano lente se sono attese"
+      ],
+      "why": "Quando i partecipanti si aspettavano uno specifico pattern, lettere e pseudo-lettere avevano tempi simili. Quando non c'era un'aspettativa, le lettere familiari erano elaborate più in fretta, segno di riconoscimento automatico; la differenza si riduceva con l'esposizione alle pseudo-lettere."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Unitizzazione",
+      "q": "Perché un errore come anl invece di and è difficile da notare?",
+      "opts": [
+        "Sono lette come unità e l'errore ha tratti simili",
+        "Perché le parole corte non vengono mai lette",
+        "Perché la lettera l è più rara della d",
+        "Perché gli errori a fine parola si notano sempre"
+      ],
+      "why": "Le parole corte e molto frequenti possono essere unitizzate, cioè riconosciute come un'unica unità. Un errore è ancora più difficile da notare se mantiene tratti visivi simili: anl somiglia ad and più di ans."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Elaborazione top-down",
+      "q": "Cosa mostra l'esempio della frase Sposta la leva verso dxxxxx?",
+      "opts": [
+        "Il contesto e le aspettative guidano il riconoscimento",
+        "Le parole si riconoscono solo lettera per lettera",
+        "Le frasi brevi non richiedono contesto",
+        "I tratti visivi bastano sempre da soli"
+      ],
+      "why": "Anche con la parola finale illeggibile, il contesto della frase permette di inferire che si tratta di destra: è un esempio di elaborazione top-down, in cui aspettative e contesto modulano la percezione, accanto ai processi bottom-up da tratti a lettere a parole."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Effetto di superiorità della parola",
+      "q": "Quale spiegazione è proposta per l'effetto di superiorità della parola?",
+      "opts": [
+        "Feedback dal livello delle parole a quello delle lettere",
+        "Le parole sono elaborate prima dei tratti visivi",
+        "Le lettere isolate non vengono elaborate",
+        "La maschera cancella solo le lettere isolate"
+      ],
+      "why": "Secondo l'ipotesi dell'attivazione interattiva, l'attivazione si propaga all'indietro dal livello delle parole a quello delle lettere: la parola inizia ad attivarsi prima che il riconoscimento delle lettere sia concluso e lo sostiene."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Effetto di superiorità della frase",
+      "q": "Cosa propone l'effetto di superiorità della frase (Snell e Grainger, 2019)?",
+      "opts": [
+        "La sintassi, tramite feedback, aiuta a riconoscere le parole",
+        "Le frasi si leggono sempre una parola alla volta",
+        "Le parole isolate si riconoscono meglio",
+        "La sintassi non influenza il riconoscimento"
+      ],
+      "why": "Ci sarebbe una trasmissione in parallelo e a cascata dal livello lessicale a quello sintattico, e le rappresentazioni sintattiche, tramite feedback, aiuterebbero a riconoscere le singole parole. È analogo all'effetto di superiorità della parola, un livello più su."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Movimenti oculari nella lettura",
+      "q": "Cosa succede ai movimenti oculari quando il testo diventa più complesso?",
+      "opts": [
+        "Fissazioni più lunghe, saccadi più brevi, più regressioni",
+        "Fissazioni più brevi, saccadi più lunghe, meno regressioni",
+        "Nessun cambiamento nei movimenti oculari",
+        "Solo più skipping delle parole"
+      ],
+      "why": "All'aumentare della difficoltà lessicale, sintattica o concettuale aumenta la durata delle fissazioni, diminuisce l'ampiezza delle saccadi e aumenta la frequenza delle regressioni."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Movimenti oculari nella lettura",
+      "q": "Perché le fissazioni durano di più nella lettura di frasi che con parole isolate?",
+      "opts": [
+        "Serve tempo per integrare la parola nel contesto della frase",
+        "Perché le frasi hanno lettere più piccole",
+        "Perché nelle frasi le parole sono meno frequenti",
+        "Perché nelle frasi non ci sono saccadi"
+      ],
+      "why": "Il tempo extra serve a integrare la nuova parola nel contesto sintattico-semantico precedente. Questo processo è modulato dalla prevedibilità della parola: Il fattore mungeva la mucca è più prevedibile di Il maestro insegnava storia."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Anteprima parafoveale",
+      "q": "Perché il dibattito sull'anteprima parafoveale è importante?",
+      "opts": [
+        "Riguarda lettura seriale o in parallelo",
+        "Riguarda la grandezza ottimale dei caratteri",
+        "Riguarda il colore migliore per il testo",
+        "Riguarda le proposizioni in memoria"
+      ],
+      "why": "Il tipo di informazione che estraiamo dalle parole dopo il punto di fissazione, nella regione parafoveale, informa sul dibattito tra lettura seriale, una parola dopo l'altra, e in parallelo. Studi recenti suggeriscono che si estraggano anche informazioni sintattiche, non solo ortografiche."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Maiuscolo e minuscolo",
+      "q": "Quando conviene usare il MAIUSCOLO, secondo le slide?",
+      "opts": [
+        "Per etichette di una o due parole al massimo",
+        "Per testi lunghi e paragrafi interi",
+        "Mai, il minuscolo è sempre migliore",
+        "Solo per le parole poco frequenti"
+      ],
+      "why": "Nelle frasi il minuscolo è più efficiente perché le parole hanno forme più diverse; per parole singole invece il MAIUSCOLO facilita il riconoscimento. Si usa quindi per etichette di una o due parole al massimo, anche per aumentarne la salienza."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Abbreviazioni",
+      "q": "Quali abbreviazioni funzionano meglio?",
+      "opts": [
+        "Quelle che troncano la parola, come abbr.",
+        "Quelle che omettono lettere interne, come abrzv",
+        "Quelle formate solo da consonanti",
+        "Tutte funzionano meglio delle parole intere"
+      ],
+      "why": "Le parole intere funzionano meglio delle abbreviazioni. Tra le abbreviazioni, quelle che troncano la parola (abbr. per abbreviazione) funzionano meglio di quelle che omettono lettere (abrzv)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Crowding",
+      "q": "Come incidono spaziatura tra lettere e tra righe sulla lettura tipica?",
+      "opts": [
+        "Più spazio tra lettere danneggia, più spazio tra righe aiuta",
+        "Più spazio tra lettere aiuta, più spazio tra righe danneggia",
+        "Entrambi danneggiano la lettura",
+        "Nessuno dei due ha effetto"
+      ],
+      "why": "In generale aumentare lo spazio tra le lettere danneggia la prestazione, mentre aumentare lo spazio tra le righe la favorisce. Questo però potrebbe non valere allo stesso modo per lettori atipici: Zorzi et al. (2012) mostrano che con dislessia una spaziatura maggiore anche tra lettere migliora la lettura."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tradeoff contesto-qualità",
+      "q": "Su un piccolo schermo, che tradeoff c'è tra caratteri grandi e piccoli?",
+      "opts": [
+        "Grandi: più qualità sensoriale ma meno contesto",
+        "Grandi: più contesto ma meno qualità sensoriale",
+        "Piccoli: più qualità e più contesto",
+        "Nessun tradeoff tra le due scelte"
+      ],
+      "why": "Caratteri grandi migliorano la qualità sensoriale, cioè i processi bottom-up, ma riducono il numero di parole e quindi il contesto per i processi top-down. Caratteri piccoli danno più contesto a scapito della qualità percettiva."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ridondanza",
+      "q": "Quando conviene sacrificare l'efficienza di Shannon-Fano e aggiungere ridondanza?",
+      "opts": [
+        "Quando un messaggio importante va colto con certezza",
+        "Quando il messaggio è poco importante per l'utente",
+        "Quando bisogna essere il più veloci possibile",
+        "Mai: l'efficienza conta sempre più della sicurezza"
+      ],
+      "why": "Shannon-Fano privilegia l'efficienza, ma spesso messaggi frequenti sono anche molto importanti e devono essere colti con certezza. In quei casi si aggiunge ridondanza, per esempio testo più messaggio vocale: aumenta la sicurezza ma riduce la velocità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Comprensione",
+      "q": "Quale di questi principi per la comprensione dei testi è indicato nelle slide?",
+      "opts": [
+        "Mettere il contesto prima dell'azione",
+        "Mettere l'azione prima del contesto",
+        "Preferire le frasi al passivo",
+        "Usare molte negazioni per chiarezza"
+      ],
+      "why": "Tra i principi ci sono: informare delle conseguenze prima che il lettore agisca, mettere il contesto prima dell'azione, usare termini familiari, mettere le istruzioni in ordine logico, evitare il passivo, fare attenzione ai pronomi ed evitare le negazioni."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Stato e comando",
+      "q": "In condizioni di stress o pericolo, che tipo di messaggio conviene dare?",
+      "opts": [
+        "Un comando, come rallenta",
+        "Un'informazione di stato, come la velocità",
+        "Una domanda all'operatore",
+        "Un messaggio probabilistico"
+      ],
+      "why": "Con alto carico cognitivo, stress o pericolo conviene dare comandi (rallenta) invece di informazioni sullo stato (la tua velocità è 90 km/h). Stato e comando si possono dare insieme per ridondanza, distinguendo chiaramente le due fonti, magari con canali percettivi diversi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Istruzioni multimediali",
+      "q": "In cosa le figure sono migliori del testo verbale?",
+      "opts": [
+        "Nel trasmettere relazioni e configurazioni spaziali",
+        "Nel trasmettere informazioni astratte",
+        "Nel trasmettere verbi d'azione senza componente spaziale",
+        "Nel ridurre il carico della memoria di lavoro sempre"
+      ],
+      "why": "Figure e grafici sono migliori nel convogliare relazioni spaziali o configurazioni complesse. Il formato verbale è più potente per informazioni astratte e verbi d'azione senza forte componente spaziale, come leggi attentamente le istruzioni. Testo e figure sono complementari."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Istruzioni multimediali",
+      "q": "Cosa dice il principio di contiguità spaziale (Tindall-Ford et al., 1997)?",
+      "opts": [
+        "Testo e figura vanno integrati e posti vicini",
+        "Testo e figura vanno separati in pagine diverse",
+        "Le figure vanno sempre dopo tutto il testo",
+        "Il testo va letto prima di guardare la figura"
+      ],
+      "why": "Perché testo e figure funzionino insieme devono essere chiaramente connessi: nel caso di figure e testo scritto vale la contiguità spaziale. Nel caso di istruzioni vocali vale la contiguità temporale, per esempio un video che guida l'esame della figura."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ampiezza del testo",
+      "q": "Cosa hanno trovato Beymer et al. (2005) confrontando testi larghi e stretti?",
+      "opts": [
+        "Testi stretti: più rapidi e meno regressioni",
+        "Testi larghi: più rapidi e meno regressioni",
+        "Nessuna differenza tra le due larghezze",
+        "Testi stretti: più lenti e più regressioni"
+      ],
+      "why": "Il tempo di lettura tendeva a essere inferiore con il testo stretto (40% dello schermo). Il testo stretto richiede più ritorni a capo, ma questi sono più rapidi e precisi; con il testo largo spesso serve una fissazione correttiva. Inoltre il testo stretto produce meno regressioni."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ampiezza del testo e dislessia",
+      "q": "Come spiega Schneps il vantaggio delle righe corte per lettori con dislessia?",
+      "opts": [
+        "Attenzione ancorata a sinistra: meno da regredire",
+        "Le righe corte hanno lettere più grandi",
+        "Le righe corte eliminano del tutto le saccadi",
+        "Le righe corte migliorano la comprensione"
+      ],
+      "why": "Nei lettori tipici l'attenzione è proiettata in avanti per sfruttare la parafovea; nei lettori con dislessia, più lenta, resta ancorata a ciò che è già stato letto, a sinistra, spingendo a regredire. Con righe molto corte a sinistra della fissazione ci sono meno elementi. La comprensione non cambiava tra i supporti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tratti visivi",
+      "q": "In quale stringa è più facile trovare la lettera K?",
+      "opts": [
+        "S Q K U",
+        "N M K X",
+        "X K Y Z",
+        "H K N W"
+      ],
+      "why": "La K è fatta di linee rette e diagonali. Tra lettere curve come S, Q, U i suoi tratti la distinguono subito; tra lettere fatte di linee rette e diagonali come N, M, X condivide molti tratti ed è più difficile da trovare. Mostra l'importanza del livello dei tratti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Principio di Shannon-Fano",
+      "q": "Devi codificare lo stato di un motore: normale (frequente) e surriscaldato (raro). Quale codice segue Shannon-Fano?",
+      "opts": [
+        "N per normale, HOT per surriscaldato",
+        "NORMALE per normale, H per surriscaldato",
+        "Due codici della stessa lunghezza",
+        "Un codice numerico casuale per entrambi"
+      ],
+      "why": "Secondo Shannon-Fano i messaggi ad alta probabilità devono essere corti e quelli rari più lunghi: un'unica lettera N per il funzionamento normale e un messaggio più lungo, come HOT, per lo stato raro e problematico. È l'esempio delle slide."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Ridondanza",
+      "q": "Detti il codice fiscale al telefono dicendo A come Ancona, B come Bologna. Cosa stai sfruttando?",
+      "opts": [
+        "La ridondanza",
+        "L'unitizzazione",
+        "Lo skipping",
+        "Il crowding"
+      ],
+      "why": "Si ha ridondanza quando elementi diversi di un messaggio trasmettono la stessa informazione: la lettera e la città che inizia con quella lettera. Questo aumenta l'accuratezza, anche se rallenta: è l'esempio usato a lezione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Comprensione",
+      "q": "Quale istruzione è formulata meglio secondo le slide?",
+      "opts": [
+        "Per votare il candidato, seleziona la casella a sinistra del nome",
+        "Seleziona la casella a sinistra del nome per votare il candidato",
+        "La casella a sinistra del nome deve essere selezionata per votare",
+        "Non selezionare caselle diverse da quella a sinistra del nome"
+      ],
+      "why": "Il contesto va messo prima dell'azione: prima lo scopo (per votare il candidato), poi l'azione da compiere. Vanno evitati il passivo (deve essere selezionata) e le negazioni (non selezionare). È l'esempio riportato nelle slide."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fattori linguistici",
+      "q": "Come conviene formulare un'indicazione stradale su un navigatore?",
+      "opts": [
+        "Svolta a destra",
+        "Non girare a sinistra",
+        "Evita di non svoltare a destra",
+        "La svolta a sinistra è sconsigliata"
+      ],
+      "why": "Tra i fattori linguistici le slide indicano di evitare le negazioni: svolta a destra è più chiaro di non girare a sinistra. Le negazioni aumentano il carico in memoria di lavoro e possono portare a errori."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fattori linguistici",
+      "q": "Un'app deve segnalare un problema di connessione. Quale messaggio è più efficace?",
+      "opts": [
+        "Segnale internet assente",
+        "Una spia che si spegne quando manca la connessione",
+        "Nessun messaggio, così l'utente nota la differenza",
+        "Un'icona che scompare in un angolo"
+      ],
+      "why": "Siamo più bravi a notare la presenza di qualcosa di inatteso che l'assenza di un segnale atteso. Per questo è meglio segnalare esplicitamente l'assenza di una condizione fondamentale, per esempio con un messaggio come segnale internet assente."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Warning",
+      "q": "Come rendere più probabile che un warning su una macchina venga rilevato?",
+      "opts": [
+        "Metterlo vicino al componente o all'azione interessata",
+        "Metterlo nel manuale in fondo alla confezione",
+        "Scriverlo in caratteri piccoli per non disturbare",
+        "Formularlo in termini probabilistici"
+      ],
+      "why": "Il warning deve essere rilevato, letto e compreso. Per essere rilevato va posto in contiguità spaziale con il componente o l'azione interessata; per essere letto deve avere un formato leggibile; per essere compreso deve essere un comando, non una probabilità, eventualmente con figure."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Istruzioni multimediali",
+      "q": "Devi dare istruzioni a un operatore in una fabbrica molto rumorosa. Che modalità scegli?",
+      "opts": [
+        "Messaggi testuali e visivi",
+        "Solo messaggi vocali",
+        "Solo segnali acustici",
+        "Nessuna istruzione durante il lavoro"
+      ],
+      "why": "La modalità va scelta in base al compito e all'ambiente: in un ambiente rumoroso si preferiscono messaggi testuali. La voce è utile in condizioni di scarsa visibilità o quando lo sguardo deve andare su molti punti. Se l'ambiente è incerto, si sfrutta la ridondanza."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Ampiezza del testo",
+      "q": "Progetti un'app di lettura pensando anche a lettori con dislessia. Cosa suggeriscono gli studi?",
+      "opts": [
+        "Righe corte e maggiore spaziatura",
+        "Righe larghe quanto tutto lo schermo",
+        "Lettere molto ravvicinate",
+        "Testo tutto in maiuscolo"
+      ],
+      "why": "Schneps et al. hanno trovato che le righe corte (iPod) riducono regressioni e anomalie nei movimenti oculari in adolescenti con dislessia; Zorzi et al. (2012) che una maggiore spaziatura tra lettere, parole e righe migliora la lettura. Il maiuscolo è utile solo per etichette brevi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Memoria di lavoro e lettura",
+      "q": "Un tutorial descrive in una frase sei condizioni da ricordare nel passaggio successivo. Qual è il problema?",
+      "opts": [
+        "Supera i limiti della memoria di lavoro",
+        "La frase è troppo corta per essere capita",
+        "Il tutorial usa troppe figure",
+        "Le condizioni sono scritte in minuscolo"
+      ],
+      "why": "Il lettore trattiene circa 4 proposizioni da una frase all'altra. Superando questo limite bisogna ripresentare l'informazione, altrimenti il lettore dovrà tornare indietro a rileggere o cercare in memoria, con perdita di tempo e possibili errori."
+    }
+  ]
+}

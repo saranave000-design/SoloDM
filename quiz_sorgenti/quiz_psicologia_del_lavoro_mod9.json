@@ -1,0 +1,835 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 9,
+  "titolo_modulo": "Lo stress lavoro-correlato: processi, modelli e valutazione",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Aspetti fisiologici",
+      "q": "Chi ha descritto la risposta di attacco o fuga (fight or flight)?",
+      "opts": [
+        "Cannon",
+        "Selye",
+        "McEwen",
+        "Lazarus"
+      ],
+      "why": "Cannon (1914–1932) descrive la risposta da stress come reazione fisiologica automatica guidata da sistema nervoso simpatico ed endocrino: allerta, mobilitazione delle energie, risorse a cervello e muscoli. Selye descrive la GAS, McEwen il carico allostatico, Lazarus il modello transazionale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Aspetti fisiologici",
+      "q": "Quali sono le tre fasi della Sindrome Generale di Adattamento di Selye?",
+      "opts": [
+        "Allarme, resistenza, esaurimento",
+        "Attacco, fuga, recupero",
+        "Percezione, valutazione, coping",
+        "Primaria, secondaria, terziaria"
+      ],
+      "why": "La GAS (1936) ha tre fasi: allarme (avvio della reazione), resistenza (fronteggiamento prolungato, la fase critica) ed esaurimento (le energie finiscono). Primario, secondario e terziario sono i processi del carico allostatico."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Aspetti fisiologici",
+      "q": "Quale fase della GAS è considerata critica?",
+      "opts": [
+        "La resistenza",
+        "L'allarme",
+        "L'esaurimento",
+        "Il recupero"
+      ],
+      "why": "La resistenza è la fase critica: davanti a uno stimolo cronico, molto forte o lungo, il fronteggiamento consuma energie e prepara l'esaurimento. Compaiono affaticamento e aumento della pressione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Aspetti fisiologici",
+      "q": "Che differenza c'è tra eustress e distress?",
+      "opts": [
+        "L'eustress è adattamento senza fatica, il distress no",
+        "L'eustress è stress fisico, il distress psicologico",
+        "L'eustress viene dal lavoro, il distress dalla famiglia",
+        "Sono sinonimi usati da autori diversi"
+      ],
+      "why": "L'eustress è uno stato di ristoro in cui ci si adatta senza fatica eccessiva, spesso in situazioni volute. Il distress è uno stato di esaurimento in cui non ci si adatta, per eccesso o per assenza di richieste."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Aspetti fisiologici",
+      "q": "Che forma ha il rapporto tra stimolazione e benessere secondo Selye?",
+      "opts": [
+        "A U rovesciata",
+        "Lineare crescente",
+        "Lineare decrescente",
+        "A gradini"
+      ],
+      "why": "Il rapporto ha forma a U rovesciata: una stimolazione carente (noia, monotonia) o eccessiva produce distress, una stimolazione adeguata eustress."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Carico allostatico",
+      "q": "Che cos'è l'allostasi (McEwen)?",
+      "opts": [
+        "Adattarsi agli stressor cambiando i propri range",
+        "Mantenere i parametri del corpo sempre fissi",
+        "Reagire allo stress solo con la fuga dalla situazione",
+        "Esaurire le risorse dopo uno stress cronico"
+      ],
+      "why": "L'allostasi è l'insieme dei processi con cui l'organismo si adatta agli stressor modificando dinamicamente i normali range di funzionamento: stability through change. Il problema nasce dal riadattamento continuo, che rende dannosi i mediatori come cortisolo e adrenalina."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Carico allostatico",
+      "q": "In quale gruppo di mediatori del carico allostatico rientra la pressione sanguigna a riposo?",
+      "opts": [
+        "Secondario",
+        "Primario",
+        "Terziario",
+        "Nessuno dei tre"
+      ],
+      "why": "La pressione a riposo indica già una disregolazione del sistema cardiovascolare, quindi rientra nel secondario. Il primario riguarda l'attivazione cronica iniziale, il terziario gli esiti di salute come malattie cardiovascolari e diabete. È una domanda d'esame."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Aspetti psicologici",
+      "q": "Che cos'è lo strain?",
+      "opts": [
+        "Le conseguenze negative dello stress",
+        "Il fattore che scatena lo stress",
+        "Il processo di stress nel suo insieme",
+        "Le strategie per fronteggiare lo stress"
+      ],
+      "why": "Lo strain sono le conseguenze negative, cioè reazioni fisiologiche, psicologiche e comportamentali. Il fattore scatenante è lo stressor, il processo complessivo è lo stress, le strategie di fronteggiamento sono il coping."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Aspetti psicologici",
+      "q": "Nel modello di Lazarus, che cosa chiede l'appraisal secondario?",
+      "opts": [
+        "Ho le capacità per farvi fronte?",
+        "Lo stimolo è una minaccia per me?",
+        "Quanto durerà questa situazione?",
+        "Chi è responsabile di questa situazione?"
+      ],
+      "why": "L'appraisal primario chiede se lo stimolo è rilevante e minaccioso, il secondario se ho le capacità per farvi fronte. Se la minaccia c'è e la capacità manca, la reazione di stress è marcata."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Coping",
+      "q": "Come definiscono il coping Lazarus e Folkman (1984)?",
+      "opts": [
+        "Sforzi per gestire domande che eccedono le risorse",
+        "Reazioni fisiologiche automatiche alla minaccia",
+        "Tratti stabili che rendono immuni allo stress",
+        "Conseguenze negative di uno stress prolungato"
+      ],
+      "why": "Il coping è l'insieme degli sforzi cognitivi e comportamentali per gestire specifiche domande interne o esterne che mettono alla prova o eccedono le risorse della persona. È un processo, non un tratto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Coping",
+      "q": "Che differenza c'è tra coping centrato sul problema e sull'emozione?",
+      "opts": [
+        "Il primo agisce sulla minaccia, il secondo regola la tensione",
+        "Il primo regola la tensione, il secondo agisce sulla minaccia",
+        "Il primo è individuale, il secondo di gruppo",
+        "Sono due nomi dello stesso processo"
+      ],
+      "why": "Il problem-focused coping interviene direttamente sulla minaccia (raccogliere informazioni, decidere, agire). L'emotion-focused regola ansia e tensione con negazione, rivalutazione, pausa o sfogo, senza intervenire sulla minaccia."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello di Karasek",
+      "q": "Quali due dimensioni del lavoro considera il modello di Karasek (1979)?",
+      "opts": [
+        "Domanda e controllo",
+        "Sforzo e ricompensa",
+        "Domande e risorse",
+        "Valenza e aspettativa"
+      ],
+      "why": "Karasek incrocia domanda (ritmo, mole e complessità) e controllo (autonomia decisionale e uso delle capacità). Sforzo e ricompensa sono di Siegrist, domande e risorse del JD-R, valenza e aspettativa di Vroom."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello di Karasek",
+      "q": "Nel modello di Karasek, come si chiama un lavoro ad alta domanda e basso controllo?",
+      "opts": [
+        "Lavoro ad alto strain",
+        "Lavoro attivo",
+        "Lavoro passivo",
+        "Lavoro a basso strain"
+      ],
+      "why": "Alta domanda e basso controllo danno il lavoro ad alto strain, la situazione peggiore (autotrasportatori, rider, call center). Alta domanda e alto controllo danno il lavoro attivo, bassa e bassa il passivo, bassa e alto il basso strain."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello di Karasek",
+      "q": "Nel modello di Karasek, come si chiama un lavoro ad alta domanda e alto controllo?",
+      "opts": [
+        "Lavoro attivo",
+        "Lavoro ad alto strain",
+        "Lavoro a basso strain",
+        "Lavoro passivo"
+      ],
+      "why": "Alta domanda e alto controllo danno il lavoro attivo, situazione ottimale con motivazione e coinvolgimento (psicoterapeuta, manager)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello di Karasek",
+      "q": "Che cosa aggiunge Johnson (1989) al modello di Karasek?",
+      "opts": [
+        "Il supporto sociale come terza dimensione",
+        "L'overcommitment come fattore personale",
+        "Le risorse personali come l'ottimismo",
+        "La distinzione tra domande cognitive ed emotive"
+      ],
+      "why": "Johnson aggiunge una terza dimensione, il supporto sociale strumentale e socioemotivo di colleghi e superiore, con effetto indiretto sullo strain: il modello diventa JDCS. L'overcommitment è di Siegrist."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello ERI",
+      "q": "Da che cosa nasce lo stress secondo il modello Effort-Reward Imbalance di Siegrist?",
+      "opts": [
+        "Dallo squilibrio tra sforzo e ricompensa",
+        "Dalla combinazione di alta domanda e poco controllo",
+        "Dalla mancanza di risorse corrispondenti alle domande",
+        "Dalla valutazione di una minaccia"
+      ],
+      "why": "Per Siegrist lo stress nasce dallo squilibrio tra sforzo e ricompensa, in una logica di reciprocità sociale. La ricompensa comprende stipendio, stima, promozione e sicurezza del posto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello ERI",
+      "q": "Che cos'è l'overcommitment nel modello ERI?",
+      "opts": [
+        "Un tratto stabile di eccessivo coinvolgimento",
+        "Un contratto con troppe ore di straordinario",
+        "Un eccesso di risorse rispetto alle domande del ruolo",
+        "Una strategia di coping centrata sul problema"
+      ],
+      "why": "L'overcommitment è una caratteristica di personalità piuttosto stabile: forte bisogno di approvazione, competitività, impazienza, incapacità di staccarsi dal lavoro. Chi ne è portatore sottostima lo sforzo e sovrastima le proprie capacità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello JD-R",
+      "q": "Quali due processi attiva il modello JD-R?",
+      "opts": [
+        "Strain e motivazione",
+        "Allarme e resistenza",
+        "Sforzo e ricompensa",
+        "Appraisal e coping"
+      ],
+      "why": "Nel JD-R le domande attivano un processo di decremento della salute (strain), le risorse un processo motivazionale. Sono due processi indipendenti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello JD-R",
+      "q": "Che cos'è il job crafting?",
+      "opts": [
+        "Modificare il proprio lavoro secondo i propri valori",
+        "Progettare il lavoro dall'alto secondo il JCM",
+        "Ridurre l'impegno per ristabilire l'equità percepita",
+        "Ruotare tra mansioni diverse a ogni cambio di turno"
+      ],
+      "why": "Il job crafting è l'insieme dei comportamenti proattivi con cui il lavoratore modifica aspetti fisici, cognitivi e relazionali del proprio lavoro per allinearlo a preferenze e valori. Ha tre componenti: cercare risorse, cercare sfide, ridurre le domande."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello DISC",
+      "q": "Quali tre categorie di domande, risorse ed esiti distingue il modello DISC?",
+      "opts": [
+        "Cognitive, emotive e fisiche",
+        "Cognitive, sociali e fisiche",
+        "Emotive, sociali e organizzative",
+        "Fisiche, sociali e temporali"
+      ],
+      "why": "Il DISC distingue domande, risorse ed esiti cognitivi, emotivi e fisici. «Sociali» non è una delle categorie: è la domanda d'esame."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello DISC",
+      "q": "Che cosa significa il principio di triple match nel modello DISC?",
+      "opts": [
+        "Domanda, risorsa ed esito dello stesso tipo",
+        "Tre risorse diverse per ogni domanda lavorativa",
+        "Tre domande diverse per ogni esito di salute",
+        "Tre livelli di analisi da considerare"
+      ],
+      "why": "Il triple match si ha quando domanda, risorsa ed esito sono dello stesso tipo, per esempio tutti emotivi: qui l'attenuazione dello stress è massima. Il double match riguarda solo domanda e risorsa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Recupero",
+      "q": "Quali esperienze di recupero distinguono Sonnentag e Fritz (2007)?",
+      "opts": [
+        "Detachment, relaxation, mastery, control",
+        "Allarme, resistenza, esaurimento, recupero",
+        "Negazione, rivalutazione, pausa, sfogo",
+        "Monitoraggio, valutazione, reazione, controllo"
+      ],
+      "why": "Le quattro esperienze di recupero nelle sere libere sono detachment psicologico (non pensare al lavoro), relaxation (fare cose rilassanti), mastery (imparare cose nuove) e control (decidere come usare il tempo)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Rischi psicosociali",
+      "q": "Come definisce l'ILO (1986) i rischi psicosociali?",
+      "opts": [
+        "Aspetti del lavoro che possono peggiorare la salute",
+        "Malattie mentali diagnosticate ai lavoratori",
+        "Rischi chimici e biologici presenti nei luoghi di lavoro",
+        "Comportamenti violenti dei clienti verso il personale"
+      ],
+      "why": "I rischi psicosociali sono gli aspetti relativi a natura, contenuto del lavoro e contesto organizzativo e sociale che possono potenzialmente alterare in peggio la salute psicofisica. Potenzialmente è la parola chiave: il fattore non implica il danno."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Rischi psicosociali",
+      "q": "Che cos'è il technostress?",
+      "opts": [
+        "Lo stress di chi usa le tecnologie digitali",
+        "La paura di usare macchinari pericolosi",
+        "Lo stress da rumore di impianti tecnici",
+        "La fatica fisica nei lavori tecnici"
+      ],
+      "why": "Il technostress è lo stress degli utenti delle ICT (Tarafdar, 2007), con cinque fonti: sovraccarico, invasione della vita privata, complessità, insicurezza e incertezza. Alcuni studi lo trovano più alto nei giovani."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Differenze individuali",
+      "q": "Che cos'è l'alessitimia?",
+      "opts": [
+        "Difficoltà a riconoscere i sentimenti",
+        "Bisogno eccessivo di approvazione sul lavoro",
+        "Tendenza a vivere spesso emozioni negative",
+        "Competitività e senso di urgenza del tempo"
+      ],
+      "why": "L'alessitimia è la difficoltà a identificare i sentimenti, con pensiero orientato all'esterno e scarsa immaginazione. Chi ne è affetto resta più esposto allo stressor. La competitività e l'urgenza descrivono la personalità di tipo A, le emozioni negative frequenti l'affettività negativa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Valutazione del rischio",
+      "q": "Quale norma italiana impone di valutare anche i rischi da stress lavoro-correlato?",
+      "opts": [
+        "Il D.lgs. 81/2008, art. 28",
+        "Il Codice civile, art. 2087",
+        "La Costituzione, art. 36",
+        "Lo Statuto dei lavoratori del 1970"
+      ],
+      "why": "Il D.lgs. 81/2008, art. 28, stabilisce che la valutazione deve riguardare tutti i rischi, inclusi quelli da stress lavoro-correlato. La circolare del 2010 indica poi il percorso minimo obbligatorio."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Valutazione del rischio",
+      "q": "Chi viene valutato nella valutazione del rischio stress lavoro-correlato?",
+      "opts": [
+        "Gruppi omogenei di lavoratori",
+        "Ogni singolo lavoratore",
+        "Solo i dirigenti",
+        "Solo chi ha già sintomi"
+      ],
+      "why": "La valutazione riguarda tutti, dirigenti e preposti compresi, ma esamina gruppi omogenei di lavoratori per mansione o reparto, non singoli."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Aspetti fisiologici",
+      "q": "Quale limite ha la Sindrome Generale di Adattamento di Selye?",
+      "opts": [
+        "Non ammette pensieri o emozioni come stimolo",
+        "Non spiega la fase di esaurimento finale",
+        "Vale solo per gli stimoli di tipo psicologico",
+        "Non considera le reazioni fisiologiche del corpo"
+      ],
+      "why": "Nel modello di Selye lo stimolo iniziale è fisico e non può essere un pensiero o un'emozione: è l'aspetto che introdurranno i modelli psicologici come quello di Lazarus."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Aspetti fisiologici",
+      "q": "Quando lo stress diventa dannoso?",
+      "opts": [
+        "Se intenso, prolungato o senza recupero",
+        "Ogni volta che si presenta, anche breve",
+        "Solo se riguarda anche la vita privata",
+        "Solo se la persona ha un alto nevroticismo"
+      ],
+      "why": "Lo stress è dannoso quando la stimolazione è troppo intensa, troppo prolungata, senza recupero, lieve ma sotto la soglia di consapevolezza (effetto accumulo) o inevitabile. Uno stress breve e moderato è invece adattivo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Carico allostatico",
+      "q": "In che cosa il carico allostatico si distingue dalla GAS?",
+      "opts": [
+        "È più globale e multivariato",
+        "Ha fasi completamente diverse",
+        "Ignora gli esiti di salute",
+        "Considera un solo mediatore"
+      ],
+      "why": "Le fasi si somigliano, ma l'approccio del carico allostatico è più globale e multivariato. Gli indici compositi predicono declino cognitivo e fisico ed eventi cardiovascolari anche a distanza di anni."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Aspetti psicologici",
+      "q": "Qual è il contributo principale di Lazarus allo studio dello stress?",
+      "opts": [
+        "Introduce valutazione cognitiva e coping",
+        "Descrive la risposta fisiologica di attacco o fuga",
+        "Misura il carico allostatico con indici compositi",
+        "Introduce lo squilibrio tra sforzo e ricompensa"
+      ],
+      "why": "Lazarus introduce la valutazione cognitiva e il coping, colloca lo stress nella relazione individuo-ambiente e sottolinea le emozioni. Ne deriva una doppia variabilità: tra persone e nella stessa persona in momenti diversi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello di Karasek",
+      "q": "Che cosa afferma la buffer hypothesis del modello di Karasek?",
+      "opts": [
+        "Il controllo attenua gli effetti negativi della domanda",
+        "Alta domanda e basso controllo danno più strain",
+        "Alta domanda e alto controllo portano apprendimento",
+        "Il supporto sociale aumenta lo strain"
+      ],
+      "why": "La buffer hypothesis dice che il controllo modera la domanda, attenuandone gli effetti. La strain hypothesis prevede più conseguenze con alta domanda e basso controllo, la learning hypothesis apprendimento con alta domanda e alto controllo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello di Karasek",
+      "q": "Che cosa conclude la meta-analisi di Huth e Chung-Yan (2023) sul modello di Karasek?",
+      "opts": [
+        "Il controllo non attenua le domande",
+        "Il controllo attenua sempre le domande",
+        "Il modello è confermato in ogni studio",
+        "Il supporto sociale non ha alcun effetto"
+      ],
+      "why": "La meta-analisi bayesiana conclude che l'interazione domanda × controllo sul benessere manca: il controllo non sembra attenuare le domande. A più di 45 anni la forza del modello resta incerta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello di Karasek",
+      "q": "Quali sono i limiti del modello di Karasek?",
+      "opts": [
+        "Concetti vasti, niente differenze individuali",
+        "Troppe dimensioni difficili da misurare",
+        "Vale solo per il lavoro manuale in fabbrica",
+        "Non ha mai prodotto studi empirici solidi"
+      ],
+      "why": "I limiti indicati sono che domanda, controllo e supporto sono concetti troppo vasti e che il modello ignora le differenze individuali. Ha invece prodotto moltissimi studi, per esempio sul rischio cardiovascolare."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello ERI",
+      "q": "Quando lo squilibrio sforzo-ricompensa può essere mantenuto a lungo?",
+      "opts": [
+        "Senza alternative o con overcommitment",
+        "Solo quando lo stipendio è molto alto",
+        "Mai: la persona lo corregge sempre subito",
+        "Solo nei lavori a tempo determinato"
+      ],
+      "why": "Di solito chi è in squilibrio cerca di ristabilirlo, ma lo mantiene se non ha alternative, se è una scelta strategica (stipendio basso a inizio carriera) o se c'è overcommitment."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello ERI",
+      "q": "Che cosa mostra la meta-analisi sull'ERI e l'intenzione di lasciare il lavoro?",
+      "opts": [
+        "Basse ricompense, più rischio di abbandono",
+        "Lo squilibrio non influisce sull'abbandono",
+        "Le donne sono più sensibili alle ricompense",
+        "Gli uomini sono più sensibili allo sforzo"
+      ],
+      "why": "Basse ricompense aumentano il rischio di abbandono. Le donne sono più sensibili allo sforzo, gli uomini alle ricompense: le ultime due opzioni invertono il risultato."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello JD-R",
+      "q": "Secondo il JD-R, quando le risorse motivano di più?",
+      "opts": [
+        "Quando le domande sono alte",
+        "Quando le domande sono basse",
+        "Quando mancano le risorse personali",
+        "In modo uguale in ogni situazione"
+      ],
+      "why": "Uno degli assunti del JD-R è che le risorse motivano soprattutto quando le domande sono alte. Inoltre moderano l'impatto delle domande sullo strain."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello JD-R",
+      "q": "Nel JD-R, che cosa sono il job crafting e il self-undermining?",
+      "opts": [
+        "Spirale positiva e spirale negativa",
+        "Due tipi di domande lavorative",
+        "Due strategie di coping emotivo",
+        "Due fasi della GAS di Selye"
+      ],
+      "why": "I lavoratori motivati fanno job crafting, che aumenta le risorse e la motivazione (spirale positiva). Lo strain alimenta il self-undermining, che aumenta le domande (spirale negativa)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello JD-R",
+      "q": "Secondo il JD-R, le domande lavorative sono negative in sé?",
+      "opts": [
+        "No, lo diventano se mancano risorse",
+        "Sì, producono sempre strain",
+        "Sì, ma solo quelle fisiche",
+        "No, perché motivano sempre tutti"
+      ],
+      "why": "Le domande non sono negative in sé: diventano stressor quando mancano le risorse per affrontarle. Le risorse, anche personali come ottimismo e autoefficacia, ne moderano l'impatto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello DISC",
+      "q": "Perché nasce il modello DISC?",
+      "opts": [
+        "Perché l'effetto delle risorse spesso non si trova",
+        "Perché il JD-R ignorava del tutto le domande",
+        "Perché Karasek non considerava il controllo",
+        "Perché lo stress era studiato solo in laboratorio"
+      ],
+      "why": "Il DISC nasce dalla constatazione che l'effetto moderatore delle risorse spesso non si trova: domande e risorse agiscono a livelli diversi, quindi bisogna aumentare le risorse giuste, corrispondenti alle domande."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello DISC",
+      "q": "Che cosa hanno trovato De Jonge e Dormann (2006) sul principio di corrispondenza?",
+      "opts": [
+        "Più effetti con il triplo match",
+        "Più effetti senza corrispondenza",
+        "Effetti uguali in tutti i casi",
+        "Effetti solo in ambito fisico"
+      ],
+      "why": "Gli effetti significativi sono il 33% con triplo match, il 16,7% con doppio match e lo 0% senza corrispondenza. Il match funziona meglio in ambito cognitivo ed emotivo che fisico."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello DISC",
+      "q": "Che cosa aggiunge il DISC-R al modello DISC?",
+      "opts": [
+        "Il recupero, con il detachment",
+        "Le domande sociali",
+        "L'overcommitment",
+        "Il supporto del capo come terza dimensione"
+      ],
+      "why": "Il DISC-R aggiunge il recupero: il detachment, sensazione di essere lontani dalla situazione lavorativa, ha un effetto aggiuntivo e moderatore. Un detachment cognitivo troppo alto però può ostacolare apprendimento e creatività."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Rischi psicosociali",
+      "q": "Perché ci si concentra sui fattori di rischio psicosociale piuttosto che sulla persona?",
+      "opts": [
+        "Perché sugli stressor si interviene più facilmente",
+        "Perché la persona non conta nel processo di stress",
+        "Perché la legge vieta di valutare le persone",
+        "Perché i fattori individuali non hanno alcun peso"
+      ],
+      "why": "Ci si concentra sui fattori di rischio perché sugli stressor l'organizzazione può intervenire molto più facilmente che sulle caratteristiche individuali. Le differenze individuali contano comunque, come mostra Lazarus."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Rischi psicosociali",
+      "q": "Quali sono le due direzioni del conflitto lavoro-famiglia?",
+      "opts": [
+        "WIF e FIW",
+        "Tempo e strain",
+        "Quantitativo e qualitativo",
+        "Interno ed esterno"
+      ],
+      "why": "Il conflitto ha due direzioni: WIF, il lavoro interferisce con la famiglia, e FIW, la famiglia interferisce con il lavoro. Tempo, strain e comportamento sono le sue tre forme."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Rischi psicosociali",
+      "q": "In quali direzioni avviene l'intensificazione del lavoro?",
+      "opts": [
+        "Generale, decisionale, carriera, apprendimento",
+        "Fisica, chimica, biologica, ergonomica",
+        "Temporale, spaziale, sociale, economica",
+        "Cognitiva, emotiva, fisica, sociale"
+      ],
+      "why": "Le domande accelerano in quattro direzioni: generale (più carico, meno persone), decisionale (più decisioni), di carriera (tenere aperte le alternative) e di apprendimento (nuovi software e conoscenze)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Rischi psicosociali",
+      "q": "Quali rischi psicosociali approfondisce il corso?",
+      "opts": [
+        "Lavoro-famiglia, insicurezza, intensificazione, technostress",
+        "Rumore, vibrazioni, polveri e temperature estreme",
+        "Mobbing, burnout, workaholism ed engagement al lavoro",
+        "Turni, orari, pause e ferie dei dipendenti"
+      ],
+      "why": "Il corso approfondisce quattro rischi: conflitto lavoro-famiglia, insicurezza lavorativa, intensificazione e technostress. Rumore e polveri sono rischi fisici, burnout ed engagement sono esiti trattati nei capitoli successivi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Differenze individuali",
+      "q": "Quali caratteristiche ha la personalità di tipo A?",
+      "opts": [
+        "Ambizione, competitività e impazienza",
+        "Calma, pazienza e scarsa ambizione",
+        "Difficoltà a riconoscere le emozioni",
+        "Curiosità, creatività e apertura"
+      ],
+      "why": "La personalità di tipo A unisce ambizione, competitività, spinta al successo, impazienza, aggressività e senso di urgenza del tempo. È legata al workaholism. La difficoltà a riconoscere le emozioni è l'alessitimia."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Valutazione del rischio",
+      "q": "Quando si passa alla valutazione approfondita del rischio stress?",
+      "opts": [
+        "Se gli interventi correttivi non funzionano",
+        "Sempre, subito dopo la preliminare",
+        "Solo se un lavoratore lo chiede per iscritto",
+        "Solo nelle aziende con più di 50 dipendenti"
+      ],
+      "why": "La valutazione approfondita è eventuale: si attiva solo se gli interventi correttivi adottati dopo la preliminare risultano inefficaci. Valuta allora la percezione soggettiva con questionari, focus group e interviste."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Valutazione del rischio",
+      "q": "Quali indicatori si usano nella valutazione preliminare?",
+      "opts": [
+        "Eventi sentinella, contenuto e contesto",
+        "Questionari sulla percezione individuale",
+        "Interviste cliniche ai singoli lavoratori",
+        "Test di personalità somministrati ai dirigenti"
+      ],
+      "why": "La preliminare, obbligatoria, usa indicatori oggettivi e verificabili: eventi sentinella (infortuni, assenze, turnover), fattori di contenuto (ambiente, carico, ritmo) e di contesto (ruolo, autonomia, conflitti). I questionari soggettivi sono tipici della fase approfondita."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Valutazione del rischio",
+      "q": "Che cosa precisa l'Accordo Quadro Europeo del 2004 sullo stress?",
+      "opts": [
+        "Un'esposizione breve è sostenibile, una prolungata no",
+        "Ogni forma di stress è sempre dannosa",
+        "Tutto lo stress sul lavoro è lavoro-correlato",
+        "Tutti reagiscono allo stesso modo agli stressor"
+      ],
+      "why": "L'Accordo dice che un'esposizione breve alla tensione è sostenibile e anche positiva, una prolungata no; persone diverse reagiscono diversamente; e non tutto lo stress sul lavoro è lavoro-correlato."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il modello di Karasek",
+      "q": "Un rider ha ritmi altissimi e nessuna voce su percorsi e tempi. In quale quadrante di Karasek si trova?",
+      "opts": [
+        "Alto strain",
+        "Lavoro attivo",
+        "Basso strain",
+        "Lavoro passivo"
+      ],
+      "why": "Alta domanda e basso controllo: è il lavoro ad alto strain, la situazione peggiore. Autotrasportatori, rider e centralinisti di call center sono gli esempi degli appunti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il modello di Karasek",
+      "q": "Un artigiano ha ritmi tranquilli e decide da solo come lavorare. In quale quadrante di Karasek si trova?",
+      "opts": [
+        "Basso strain",
+        "Alto strain",
+        "Lavoro attivo",
+        "Lavoro passivo"
+      ],
+      "why": "Bassa domanda e alto controllo danno il lavoro a basso strain, come l'artigiano o il lavoro artistico."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il modello di Karasek",
+      "q": "Il sorvegliante di un parcheggio ha poche richieste e poca autonomia. In quale quadrante si trova?",
+      "opts": [
+        "Lavoro passivo",
+        "Basso strain",
+        "Alto strain",
+        "Lavoro attivo"
+      ],
+      "why": "Bassa domanda e basso controllo danno il lavoro passivo, come portiere d'albergo o sorvegliante di parcheggio. Si trova all'inizio della diagonale dell'apprendimento."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il modello ERI",
+      "q": "Un'infermiera fa molti straordinari, ma non riceve né stima né prospettive di carriera. Quale modello lo descrive meglio?",
+      "opts": [
+        "Effort-Reward Imbalance",
+        "Domanda-Controllo",
+        "DISC",
+        "Sindrome Generale di Adattamento"
+      ],
+      "why": "Sforzo alto e ricompensa bassa, intesa non solo come stipendio ma come stima, promozione e sicurezza, è lo squilibrio del modello ERI di Siegrist."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il modello ERI",
+      "q": "Un collega dice: «Se rimando qualcosa non dormo per la preoccupazione, e tutti dicono che mi sacrifico troppo». Che cosa mostra?",
+      "opts": [
+        "Overcommitment",
+        "Alessitimia",
+        "Detachment",
+        "Eustress"
+      ],
+      "why": "Sono gli item dell'overcommitment del modello ERI: incapacità di staccarsi dai doveri e coinvolgimento eccessivo. Chi ne è portatore sottostima lo sforzo e sovrastima le proprie capacità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il modello JD-R",
+      "q": "Un'impiegata chiede feedback al capo e si propone per i progetti più interessanti. Che cosa fa?",
+      "opts": [
+        "Job crafting",
+        "Self-undermining",
+        "Coping emotivo",
+        "Detachment"
+      ],
+      "why": "Cercare risorse, come il feedback, e cercare sfide, come i progetti interessanti, sono componenti del job crafting, che nel JD-R crea una spirale positiva di risorse e motivazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il modello DISC",
+      "q": "Un'operatrice di un centro antiviolenza è emotivamente provata. Secondo il DISC, quale risorsa è più efficace?",
+      "opts": [
+        "Colleghi empatici che ascoltano e sostengono",
+        "Un software che fornisce informazioni",
+        "Macchinari ergonomici",
+        "Un aumento di stipendio"
+      ],
+      "why": "Il principio di corrispondenza dice che una domanda emotiva va affrontata con una risorsa emotiva, come colleghi empatici. Così si può arrivare al triplo match con un esito emotivo, come meno esaurimento emotivo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il modello DISC",
+      "q": "Un infermiere solleva spesso pazienti. Secondo il DISC, quale risorsa corrisponde a questa domanda?",
+      "opts": [
+        "Aiuto dei colleghi e macchinari ergonomici",
+        "Colleghi che ascoltano i suoi problemi",
+        "Informazioni da un software",
+        "Corsi di gestione delle emozioni"
+      ],
+      "why": "Il sollevamento di pazienti è una domanda fisica: la risorsa corrispondente è fisica, come l'aiuto dei colleghi o macchinari ergonomici, con esiti come meno disturbi muscoloscheletrici."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Coping",
+      "q": "Davanti a una scadenza impossibile, una manager raccoglie informazioni e riorganizza il lavoro. Che coping usa?",
+      "opts": [
+        "Centrato sul problema",
+        "Centrato sull'emozione",
+        "Di negazione",
+        "Di evitamento"
+      ],
+      "why": "Raccogliere informazioni, decidere e compiere azioni produttive interviene direttamente sulla minaccia: è problem-focused coping. Negare o fare una pausa per calmarsi sarebbe emotion-focused."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Coping",
+      "q": "Dopo una discussione con il capo, un impiegato va a fare una passeggiata per calmarsi e «ci dorme sopra». Che coping usa?",
+      "opts": [
+        "Centrato sull'emozione",
+        "Centrato sul problema",
+        "Job crafting",
+        "Proattivo"
+      ],
+      "why": "Pausa, relax e «dormirci sopra» regolano ansia e tensione senza intervenire sulla minaccia: è emotion-focused coping."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Aspetti psicologici",
+      "q": "Due colleghi ricevono lo stesso compito urgente: uno è terrorizzato, l'altro tranquillo. Quale modello lo spiega?",
+      "opts": [
+        "Il modello transazionale di Lazarus",
+        "La Sindrome Generale di Adattamento",
+        "La risposta di attacco o fuga",
+        "Il carico allostatico"
+      ],
+      "why": "Secondo Lazarus lo stimolo riceve un significato personale attraverso l'appraisal primario e secondario, e questo spiega l'entità della reazione: persone diverse valutano diversamente lo stesso stimolo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Rischi psicosociali",
+      "q": "Una madre dice: «Torno a casa troppo stanca per occuparmi dei figli». Quale forma di conflitto lavoro-famiglia?",
+      "opts": [
+        "Di strain, direzione WIF",
+        "Di tempo, direzione FIW",
+        "Di comportamento, direzione WIF",
+        "Di strain, direzione FIW"
+      ],
+      "why": "La stanchezza dovuta al lavoro che pesa sulla famiglia è conflitto di strain, con il lavoro che interferisce con la famiglia (WIF). Il conflitto di tempo riguarda attività perse, quello di comportamento stili che non funzionano a casa."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Rischi psicosociali",
+      "q": "Un impiegato teme di essere sostituito da colleghi più bravi con i nuovi software. Quale fonte di technostress?",
+      "opts": [
+        "Insicurezza",
+        "Sovraccarico",
+        "Invasione della vita privata",
+        "Complessità"
+      ],
+      "why": "La paura di essere sostituiti da colleghi più competenti è la fonte insicurezza del technostress. L'incertezza riguarda invece i continui aggiornamenti, l'invasione la vita privata raggiunta dalla tecnologia."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Esiti dello stress",
+      "q": "A quale categoria appartiene la difficoltà di memorizzazione come sintomo di stress?",
+      "opts": [
+        "Psicologico cognitivo",
+        "Psicologico emotivo",
+        "Fisico",
+        "Comportamentale"
+      ],
+      "why": "Ruminazione, difficoltà di memoria e attenzione e pensiero ossessivo sono sintomi psicologici cognitivi. Ansia e rabbia sono emotivi, disturbi del sonno fisici, assenteismo comportamentale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Esiti dello stress",
+      "q": "A quale categoria appartiene l'assenteismo come esito dello stress?",
+      "opts": [
+        "Comportamentale",
+        "Fisico",
+        "Psicologico emotivo",
+        "Psicologico cognitivo"
+      ],
+      "why": "Assenteismo, abuso di sostanze, aggressività, isolamento, turnover e presentismo sono sintomi comportamentali."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Esiti dello stress",
+      "q": "A quale categoria appartengono i disturbi del sonno come sintomo di stress?",
+      "opts": [
+        "Fisico",
+        "Comportamentale",
+        "Psicologico emotivo",
+        "Psicologico cognitivo"
+      ],
+      "why": "Cefalea, disturbi del sonno, tensione muscolare, disturbi gastrointestinali e pressione alta sono sintomi fisici dello stress."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Aspetti fisiologici",
+      "q": "In un ufficio reclami i dipendenti affrontano ogni giorno clienti molto aggressivi. Quale soluzione indica il corso?",
+      "opts": [
+        "La rotazione del personale",
+        "L'aumento delle ore di lavoro",
+        "Il divieto di pause",
+        "L'isolamento dei dipendenti"
+      ],
+      "why": "Quando una stimolazione è prolungata e inevitabile diventa dannosa; nel caso dell'ufficio reclami una soluzione indicata è la rotazione del personale, che riduce l'esposizione e permette il recupero."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Valutazione del rischio",
+      "q": "Un'azienda di 4 dipendenti deve fare la valutazione approfondita del rischio stress. Che cosa può usare?",
+      "opts": [
+        "Riunioni con i lavoratori",
+        "Solo questionari standard",
+        "Solo interviste cliniche",
+        "Nulla: è esentata"
+      ],
+      "why": "Nelle imprese fino a 5 lavoratori, nella fase approfondita, bastano riunioni che coinvolgano direttamente i lavoratori al posto di questionari, focus group e interviste."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Rischi psicosociali",
+      "q": "Secondo le domande di ripasso, quali sono fattori di rischio psicosociale emergenti?",
+      "opts": [
+        "Intensificazione, technostress e conflitto di ruolo",
+        "Rumore, polveri e posture scomode al lavoro",
+        "Turni, pause e ferie dei dipendenti",
+        "Stipendio, tipo di contratto e anzianità"
+      ],
+      "why": "Nelle domande di ripasso degli appunti i fattori di rischio psicosociale emergenti sono intensificazione del lavoro, technostress e conflitto di ruolo. Rumore e polveri sono rischi fisici. Attenzione: il conflitto lavoro-famiglia è approfondito nel corso ma non compare tra gli emergenti nella risposta di ripasso, e all'esame del 15/12/2025 la domanda chiedeva quale non lo fosse."
+    }
+  ]
+}

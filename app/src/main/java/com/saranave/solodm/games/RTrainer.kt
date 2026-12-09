@@ -31,15 +31,15 @@ object GameR : Game {
 
     // ------------------------------------------------------------------ dati
 
-    private class Out(val lvl: Int, val g: Int, val code: String, val opts: List<String>, val why: String)
-    private class Fill(val lvl: Int, val mod: String, val goal: String, val code: String, val opts: List<String>, val why: String)
-    private class OLine(val t: String, val dep: List<Int>)
-    private class Ord(val lvl: Int, val mod: String, val goal: String, val lines: List<OLine>, val distr: String?)
-    private class Comp(val lvl: Int, val mod: String, val goal: String, val tok: List<String>, val distr: List<String>, val alt: List<String>, val why: String)
+    internal class Out(val lvl: Int, val g: Int, val code: String, val opts: List<String>, val why: String)
+    internal class Fill(val lvl: Int, val mod: String, val goal: String, val code: String, val opts: List<String>, val why: String)
+    internal class OLine(val t: String, val dep: List<Int>)
+    internal class Ord(val lvl: Int, val mod: String, val goal: String, val lines: List<OLine>, val distr: String?)
+    internal class Comp(val lvl: Int, val mod: String, val goal: String, val tok: List<String>, val distr: List<String>, val alt: List<String>, val why: String)
 
-    private class Teo(val lvl: Int, val mod: String, val q: String, val opts: List<String>, val why: String)
+    internal class Teo(val lvl: Int, val mod: String, val q: String, val opts: List<String>, val why: String)
 
-    private class Bank(val ctx: String, val out: List<Out>, val fill: List<Fill>, val ord: List<Ord>, val comp: List<Comp>, val teo: List<Teo>)
+    internal class Bank(val ctx: String, val out: List<Out>, val fill: List<Fill>, val ord: List<Ord>, val comp: List<Comp>, val teo: List<Teo>)
 
     @Volatile private var bank: Bank? = null
 
@@ -95,29 +95,56 @@ object GameR : Game {
 
     // ------------------------------------------------------------------ schermata
 
-    override fun build(k: Kit, data: Any, level: Int, onWin: () -> Unit): View {
-        val lvl = (level + 1).coerceIn(1, 3)
-        val b = load(k.ctx)
-        return Screen(k, b, lvl).root
+    override fun build(k: Kit, data: Any, level: Int, onWin: () -> Unit): View =
+        k.text("R ora è nei Quiz → Analisi dei dati", 14f, color = k.t.dim)
+
+    internal fun card(k: Kit, onResult: (Boolean) -> Unit, onNext: () -> Unit) = QuizCard(k, load(k.ctx), onResult, onNext)
+    internal fun examCard(k: Kit, onResult: (Boolean) -> Unit, onNext: () -> Unit) = QuizCard(k, null, onResult, onNext)
+
+    /** Identificativi di tutti gli esercizi di R, con il loro modulo (per i Quiz → Analisi dei dati). */
+    fun items(c: Context): List<Pair<String, Int>> {
+        val b = load(c)
+        fun mod(m: String) = m.filter { it.isDigit() }.toIntOrNull() ?: 1
+        val out = ArrayList<Pair<String, Int>>()
+        // "Cosa stampa?": uno per schema (la partita precisa si sceglie a caso quando compare)
+        for ((lvl, g) in b.out.map { it.lvl to it.g }.distinct()) out += "out|$lvl|$g" to (if (lvl == 1) 1 else 2)
+        b.fill.forEachIndexed { i, f -> out += "fill|$i" to mod(f.mod) }
+        b.comp.forEachIndexed { i, c2 -> out += "comp|$i" to mod(c2.mod) }
+        b.ord.forEachIndexed { i, o -> out += "order|$i" to mod(o.mod) }
+        b.teo.forEachIndexed { i, t -> out += "teo|$i" to mod(t.mod) }
+        return out
     }
 
-    private class Screen(val k: Kit, val b: Bank, val lvl: Int) {
-        val sp = Prefs.sp(k.ctx)
-        val root = k.column().apply { gravity = Gravity.START }
-        val score = k.text("", 13f, bold = true, color = k.t.dim).apply { typeface = Typeface.MONOSPACE; gravity = Gravity.START }
-        val modeBox = LinearLayout(k.ctx).apply { orientation = LinearLayout.VERTICAL }
-        val card = LinearLayout(k.ctx).apply { orientation = LinearLayout.VERTICAL }
-        var mode = (sp.getString("r_mode", "mix") ?: "mix").let { if (it == "bug") "teo" else it }
-        // zona di "No, riprova" e della soluzione: va creata PRIMA di init (lì parte già il primo esercizio)
+    /** Domanda d'esame (4 risposte, la prima è quella giusta). */
+    class ExamQ(val tag: String, val q: String, val opts: List<String>, val why: String)
+
+    /**
+     * Scheda di un esercizio: mostra una domanda, gestisce "No, riprova" / "Mostra soluzione".
+     * onResult(true/false) = esito al primo tentativo; onNext = tasto Avanti.
+     */
+    internal class QuizCard(val k: Kit, private val bank: Bank?, val onResult: (Boolean) -> Unit, val onNext: () -> Unit) {
+        val b: Bank get() = bank!!
+        val root = LinearLayout(k.ctx).apply { orientation = LinearLayout.VERTICAL }
+        val card = root
         val msg = LinearLayout(k.ctx).apply { orientation = LinearLayout.VERTICAL }
 
-        init {
-            root.addView(score, full())
-            root.addView(modeBox, full())
-            root.addView(card, full())
-            val n = b.out.map { it.lvl * 100 + it.g }.toSet().size
-            root.addView(note("\"Cosa stampa?\": ${b.out.size} partite da $n schemi. Poi: ${b.fill.size} da completare, ${b.comp.size} righe da comporre, ${b.ord.size} script da riordinare, ${b.teo.size} domande di teoria."), full())
-            drawScore(); drawModes(); next()
+        fun clear() { card.removeAllViews(); msg.removeAllViews() }
+
+        fun showR(id: String) {
+            clear()
+            val p = id.split("|")
+            when (p[0]) {
+                "out" -> playOut(p[1].toInt(), p[2].toInt())
+                "fill" -> playFill(b.fill[p[1].toInt()])
+                "comp" -> playComp(b.comp[p[1].toInt()])
+                "order" -> playOrd(b.ord[p[1].toInt()])
+                else -> playTeo(b.teo[p[1].toInt()])
+            }
+        }
+
+        fun showExam(e: ExamQ) {
+            clear()
+            mcq(e.tag, e.q, null, e.opts, e.why, null, mono = false)
         }
 
         // ---------- aiuti grafici (solo bianco e nero)
@@ -150,40 +177,8 @@ object GameR : Game {
         fun mainBtn(s: String, onClick: () -> Unit) = k.button(s, 16f, filled = true, onClick = onClick)
         fun safe(f: () -> Unit) { try { f() } catch (t: Throwable) { com.saranave.solodm.CrashGuard.record(k.ctx, "R allenamento", t) } }
 
-        // ---------- punteggio
-        fun drawScore() { score.text = "✓ ${sp.getInt("r_ok", 0)}/${sp.getInt("r_tot", 0)} · serie ${sp.getInt("r_streak", 0)}" }
-        fun mark(good: Boolean) {
-            val e = sp.edit().putInt("r_tot", sp.getInt("r_tot", 0) + 1)
-            if (good) e.putInt("r_ok", sp.getInt("r_ok", 0) + 1).putInt("r_streak", sp.getInt("r_streak", 0) + 1) else e.putInt("r_streak", 0)
-            e.apply(); drawScore()
-        }
-
-        fun drawModes() {
-            modeBox.removeAllViews()
-            for (rowModes in MODES.chunked(3)) {
-                val r = k.row()
-                for ((key, name) in rowModes) {
-                    r.addView(k.button(name, 13f, filled = key == mode) {
-                        if (mode != key) { mode = key; sp.edit().putString("r_mode", key).apply(); drawModes(); next() }
-                    }, k.lp(0, weight = 1f, margin = 3))
-                }
-                modeBox.addView(r, full())
-            }
-        }
-
-        fun next() {
-            card.removeAllViews()
-            msg.removeAllViews()
-            val m = if (mode == "mix") listOf("out", "fill", "comp", "comp", "order", "teo", "teo").random() else mode
-            when (m) {
-                "out" -> playOut(); "fill" -> playFill(); "comp" -> playComp(); "order" -> playOrd(); else -> playTeo()
-            }
-            // torna in cima al pannello
-            var p = root.parent
-            while (p != null && p !is ScrollView) p = p.parent
-            (p as? ScrollView)?.scrollTo(0, 0)
-        }
-
+        fun mark(good: Boolean) { onResult(good) }
+        fun next() { onNext() }
 
         /** Primo errore: "No, riprova" e la soluzione solo a richiesta. */
         fun retry(onSol: () -> Unit) {
@@ -237,15 +232,12 @@ object GameR : Game {
             card.addView(msg, full())
         }
 
-        fun playOut() {
-            val list = b.out.filter { it.lvl == lvl }
-            val g = list.map { it.g }.distinct().random()
-            val o = list.filter { it.g == g }.random()
+        fun playOut(lvl: Int, g: Int) {
+            val o = b.out.filter { it.lvl == lvl && it.g == g }.random()
             mcq("Cosa stampa? · " + listOf("", "Modulo 1", "Moduli 1–2", "Moduli 1–2 combinati")[lvl], "Cosa stampa la console?", o.code, o.opts, o.why, null)
         }
 
-        fun playFill() {
-            val f = draw(b.fill.filter { it.lvl == lvl }, "fill$lvl")
+        fun playFill(f: Fill) {
             val parts = f.code.split("___")
             val blank = SpannableStringBuilder(parts[0]).apply {
                 val s = length; append("    "); setSpan(UnderlineSpan(), s, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE); append(parts.getOrElse(1) { "" })
@@ -260,8 +252,7 @@ object GameR : Game {
         }
 
         // ---------- Domande di teoria (3 risposte, la prima nei dati è quella giusta)
-        fun playTeo() {
-            val t = draw(b.teo.filter { it.lvl == lvl }, "teo$lvl")
+        fun playTeo(t: Teo) {
             mcq("Teoria · ${t.mod}", t.q, null, t.opts, t.why, null, mono = false)
         }
 
@@ -273,8 +264,8 @@ object GameR : Game {
             background = GradientDrawable().apply { cornerRadius = k.dp(8f); setStroke(k.dpi(1).coerceAtLeast(1), k.t.dim, k.dp(6f), k.dp(4f)) }
         }
 
-        fun playOrd() {
-            val o = draw(b.ord.filter { it.lvl == lvl }, "ord$lvl")
+        fun playOrd(o: Ord) {
+            val lvl = o.lvl
             class It(val t: String, val dep: List<Int>, val i: Int)
             val items = o.lines.mapIndexed { i, l -> It(l.t, l.dep, i) }.toMutableList()
             val intruder = o.distr != null && lvl > 1
@@ -318,8 +309,8 @@ object GameR : Game {
         }
 
         // ---------- Componi la riga
-        fun playComp() {
-            val c = draw(b.comp.filter { it.lvl == lvl }, "comp$lvl")
+        fun playComp(c: Comp) {
+            val lvl = c.lvl
             val items = (c.tok + (if (lvl == 1) c.distr.take(1) else c.distr)).toMutableList()
             val pool = items.shuffled().toMutableList(); val ans = ArrayList<String>()
             val sols = listOf(norm(c.tok.joinToString(""))) + c.alt.map { norm(it) }

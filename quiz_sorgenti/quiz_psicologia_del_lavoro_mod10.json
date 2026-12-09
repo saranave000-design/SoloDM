@@ -1,0 +1,535 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 10,
+  "titolo_modulo": "Intervenire sullo stress e riconoscere il burnout",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Livelli e finalità degli interventi",
+      "q": "Che cosa fa la prevenzione primaria dello stress?",
+      "opts": [
+        "Riduce gli stressor",
+        "Cura chi ha già una patologia da stress",
+        "Aiuta a gestire la risposta allo stress",
+        "Accompagna il rientro dopo una lunga assenza"
+      ],
+      "why": "La prevenzione primaria riduce gli stressor, agendo sulle richieste del lavoro emerse come critiche: è il primo anello della catena di Lazarus. Gestire la risposta è secondaria, curare e accompagnare il rientro è terziaria."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Livelli e finalità degli interventi",
+      "q": "Che cosa fa la prevenzione secondaria dello stress?",
+      "opts": [
+        "Aiuta a gestire attivamente il processo di stress",
+        "Elimina le cause organizzative dello stress",
+        "Cura le patologie già conclamate",
+        "Riprogetta l'ambiente fisico di lavoro"
+      ],
+      "why": "La prevenzione secondaria preserva il benessere e gestisce attivamente il processo, agendo sulla valutazione cognitiva e sulla risposta a breve termine: stress management e recovery. Eliminare le cause e riprogettare l'ambiente è primaria."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Livelli e finalità degli interventi",
+      "q": "Che cosa fa la prevenzione terziaria dello stress?",
+      "opts": [
+        "Tratta e riabilita chi ha sintomi cronici",
+        "Riduce il carico di lavoro di tutti",
+        "Insegna tecniche di rilassamento a tutti",
+        "Coinvolge i lavoratori nelle decisioni"
+      ],
+      "why": "La prevenzione terziaria si occupa di trattamento e riabilitazione quando il sintomo è cronico o c'è una patologia, come il burnout: counseling, terapia, programmi di rientro."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Livelli e finalità degli interventi",
+      "q": "A quali livelli si possono rivolgere gli interventi sullo stress?",
+      "opts": [
+        "Individuo, gruppo, leadership, organizzazione",
+        "Solo individuo e famiglia",
+        "Solo dirigenti e preposti",
+        "Primario, secondario, terziario, quaternario"
+      ],
+      "why": "Il target degli interventi può essere individuale, il gruppo di lavoro, la leadership o l'organizzazione. Primaria, secondaria e terziaria sono le finalità, non i livelli."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Interventi concreti",
+      "q": "Quale intervento appartiene alla prevenzione secondaria?",
+      "opts": [
+        "Lo stress management",
+        "Il job redesign",
+        "Il management partecipativo",
+        "La terapia psicologica"
+      ],
+      "why": "Stress management e aumento del recovery sono interventi di prevenzione secondaria. Job redesign e management partecipativo sono primari, la terapia psicologica è terziaria."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Interventi concreti",
+      "q": "Quale intervento appartiene alla prevenzione terziaria?",
+      "opts": [
+        "I programmi per il rientro al lavoro",
+        "La flessibilizzazione dell'orario",
+        "Il team building",
+        "La mindfulness per tutti"
+      ],
+      "why": "Counseling, terapia psicologica e programmi su misura per il rientro dopo una lunga assenza sono prevenzione terziaria. Orario flessibile e team building sono primari, la mindfulness è secondaria."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il burnout",
+      "q": "Quali sono le tre dimensioni classiche del burnout secondo Maslach?",
+      "opts": [
+        "Esaurimento, depersonalizzazione, ridotta realizzazione",
+        "Allarme, resistenza ed esaurimento delle energie",
+        "Vigore, dedizione e assorbimento nel lavoro",
+        "Ansia, depressione e rabbia verso i colleghi"
+      ],
+      "why": "Le tre dimensioni classiche sono esaurimento emotivo, depersonalizzazione e ridotta realizzazione professionale. Allarme e resistenza sono fasi della GAS, vigore e dedizione dimensioni dell'engagement."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il burnout",
+      "q": "Che cos'è la depersonalizzazione nel burnout?",
+      "opts": [
+        "Distacco cinico dagli utenti, visti come oggetti",
+        "Sentirsi emotivamente svuotati dal lavoro",
+        "Giudicare negativamente i propri risultati",
+        "Perdere il senso della propria identità"
+      ],
+      "why": "La depersonalizzazione è un distacco cognitivo ed emotivo dagli utenti, percepiti in modo deumanizzato e cinico. Sentirsi svuotati è l'esaurimento emotivo, giudicare male i propri risultati la ridotta realizzazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il burnout",
+      "q": "Quale dimensione del burnout è stata modificata di più per adattarla a tutte le professioni?",
+      "opts": [
+        "La depersonalizzazione",
+        "L'esaurimento emotivo",
+        "La ridotta realizzazione",
+        "Nessuna delle tre"
+      ],
+      "why": "Nella MBI-General Survey la depersonalizzazione, legata al rapporto con gli utenti, diventa disaffezione lavorativa o cinismo, applicabile a qualsiasi lavoro. È la domanda Wooclap."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il burnout",
+      "q": "Come definisce il burnout l'ICD-11?",
+      "opts": [
+        "Esito di uno stress cronico non gestito",
+        "Una malattia mentale come la depressione",
+        "Una reazione a un trauma improvviso",
+        "Un disturbo di personalità stabile"
+      ],
+      "why": "Per l'ICD-11 (codice QD85) il burnout è una sindrome da stress cronico sul posto di lavoro non gestito con successo. È un fenomeno occupazionale, non una condizione medica."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il burnout",
+      "q": "Da quando il burnout è incluso nell'ICD-11 e come?",
+      "opts": [
+        "Dal 2019, come fenomeno occupazionale",
+        "Dal 2019, come malattia psichiatrica",
+        "Dal 2000, come disturbo d'ansia",
+        "Dal 2023, come diagnosi clinica"
+      ],
+      "why": "Dal 2019 il burnout è nell'ICD-11 come fenomeno occupazionale, nel capitolo sui fattori che influenzano lo stato di salute, non come condizione medica."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il burnout",
+      "q": "Che cosa hanno proposto Schaufeli e colleghi nel 2023 con il BAT?",
+      "opts": [
+        "I primi cut-off clinici per il burnout grave",
+        "Una nuova definizione di stress",
+        "Il primo questionario sull'engagement",
+        "La classificazione ICD-11 del burnout"
+      ],
+      "why": "Con il Burnout Assessment Tool hanno proposto per la prima volta cut-off validati clinicamente, con un modello a semaforo: verde nessun burnout, arancione a rischio, rosso burnout grave."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il burnout",
+      "q": "Quali dimensioni misura il BAT (Burnout Assessment Tool)?",
+      "opts": [
+        "Esaurimento, distanza mentale, compromissione emotiva",
+        "Esaurimento, cinismo e ridotta efficacia professionale",
+        "Vigore, dedizione e assorbimento nel proprio lavoro",
+        "Ansia, depressione e somatizzazione dei sintomi"
+      ],
+      "why": "Il BAT misura esaurimento, distanza mentale e compromissione emotiva e cognitiva. Rispetto a Maslach la ridotta efficacia professionale scompare."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Quando si sviluppa",
+      "q": "Quante aree di discrepanza persona-lavoro indicano Maslach e Leiter (2000)?",
+      "opts": [
+        "Sei",
+        "Tre",
+        "Quattro",
+        "Cinque"
+      ],
+      "why": "Le aree sono sei: carico, controllo, riconoscimenti, comunità, equità e valori, raggruppate in tre aspetti (poter svolgere il lavoro, aspetto sociale, aspetto morale)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Livelli e finalità degli interventi",
+      "q": "Perché gli interventi primari sono i più efficaci nel lungo periodo?",
+      "opts": [
+        "Agiscono sulla causa e riguardano tutti",
+        "Costano meno di tutti gli altri",
+        "Si concentrano su chi ha già sintomi",
+        "Non richiedono il coinvolgimento dei lavoratori"
+      ],
+      "why": "Gli interventi primari sono i più efficaci nel lungo periodo perché agiscono sulla causa, gli stressor, e riguardano tutti i lavoratori, non solo chi ha già sintomi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Interventi concreti",
+      "q": "Quali interventi primari toccano l'organizzazione informale?",
+      "opts": [
+        "Chiarimento del ruolo e team building",
+        "Job redesign e flessibilità dell'orario di lavoro",
+        "Stress management e corsi di mindfulness",
+        "Counseling e programmi di rientro al lavoro"
+      ],
+      "why": "Sull'organizzazione informale, area sociale e relazionale, agiscono analisi e chiarimento del ruolo, goal setting, supporto sociale, team building e gestione della diversità. Job redesign e orario flessibile toccano l'organizzazione formale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Interventi concreti",
+      "q": "Perché l'analisi e chiarimento del ruolo non va fatta dall'alto?",
+      "opts": [
+        "Perché tocca routine consolidate dei lavoratori",
+        "Perché la legge vieta di cambiare i ruoli",
+        "Perché i capi non conoscono davvero i ruoli",
+        "Perché è un intervento di prevenzione terziaria"
+      ],
+      "why": "Ridefinire i ruoli significa intervenire su routine consolidate: per questo non va calato dall'alto e il lavoratore deve partecipare alle interviste e alla ridefinizione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Interventi concreti",
+      "q": "Che cosa rende visibili gli interventi di gestione della diversità?",
+      "opts": [
+        "Le discriminazioni sottili di ogni giorno",
+        "Le differenze di stipendio tra i vari reparti",
+        "I rischi fisici presenti nell'ambiente di lavoro",
+        "Gli errori nelle procedure di sicurezza"
+      ],
+      "why": "La formazione contro gli stereotipi di genere ed età rende visibili anche le discriminazioni sottili, come l'anziano che interrompe sempre il giovane o l'uomo che interrompe sempre la donna."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il burnout",
+      "q": "Come pensava Maslach che si susseguissero le dimensioni del burnout?",
+      "opts": [
+        "Esaurimento, poi distacco, poi ridotta realizzazione",
+        "Ridotta realizzazione, poi distacco, poi esaurimento",
+        "Tutte insieme, senza un ordine",
+        "Distacco, poi esaurimento, poi cinismo"
+      ],
+      "why": "All'inizio le dimensioni erano pensate come sequenziali: l'esaurimento compare per primo, per le eccessive richieste relazionali; per proteggersi la persona si distacca dagli utenti; infine sperimenta inadeguatezza."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il burnout",
+      "q": "In che cosa il burnout si distingue dallo stress nella seconda definizione di Maslach?",
+      "opts": [
+        "Per la sua connotazione relazionale",
+        "Per la sua durata brevissima",
+        "Per l'assenza di sintomi fisici",
+        "Per il fatto di riguardare solo i manager"
+      ],
+      "why": "Nella seconda definizione il burnout è una sindrome da stress cronico tipica di chi deve instaurare relazioni intense con pazienti o utenti: si distingue dallo stress proprio per la connotazione relazionale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Quando si sviluppa",
+      "q": "Quali aree di Maslach e Leiter riguardano l'aspetto morale?",
+      "opts": [
+        "Equità e valori",
+        "Carico e controllo",
+        "Riconoscimenti e comunità",
+        "Controllo e valori"
+      ],
+      "why": "L'aspetto morale comprende equità o giustizia organizzativa e valori. Carico e controllo riguardano l'essere in grado di svolgere il lavoro, riconoscimenti e comunità l'aspetto sociale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Antecedenti ed esiti",
+      "q": "Quali tratti di personalità sono antecedenti del burnout?",
+      "opts": [
+        "Bassa stabilità emotiva, amicalità e coscienziosità",
+        "Alta stabilità emotiva e alta coscienziosità",
+        "Alta apertura e alta estroversione",
+        "Bassa apertura e alta estroversione"
+      ],
+      "why": "Tra gli antecedenti individuali ci sono bassa stabilità emotiva, bassa amicalità e bassa coscienziosità, oltre all'affettività negativa e all'assenza di risorse personali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Antecedenti ed esiti",
+      "q": "Come proteggono dal burnout le risorse personali come l'autoefficacia?",
+      "opts": [
+        "Fanno vedere più risorse e meno minacce",
+        "Riducono il numero di ore lavorate",
+        "Aumentano lo stipendio percepito",
+        "Eliminano le domande del lavoro"
+      ],
+      "why": "Chi ha alta autoefficacia vede più risorse nel contesto e si sente meno minacciato dalle richieste. Le risorse lavorative proteggono invece due volte: direttamente e riducendo le richieste."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Antecedenti ed esiti",
+      "q": "Perché gli antecedenti organizzativi del burnout sembrano pesare di più?",
+      "opts": [
+        "Forse perché gli aspetti emotivi sono poco studiati",
+        "Perché la personalità non conta nel burnout",
+        "Perché lo stabilisce esplicitamente l'ICD-11",
+        "Perché il burnout riguarda solo le aziende"
+      ],
+      "why": "Gli antecedenti organizzativi sembrano pesare di più, ma forse solo perché la letteratura ha studiato meno gli aspetti emotivi e relazionali. La personalità conta comunque tra gli antecedenti individuali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Antecedenti ed esiti",
+      "q": "Quale di questi è un esito organizzativo del burnout?",
+      "opts": [
+        "Aumento dell'assenteismo",
+        "Insonnia cronica",
+        "Abuso di alcol",
+        "Disturbi gastrointestinali"
+      ],
+      "why": "Gli esiti organizzativi sono meno soddisfazione e commitment, più intenzione di turnover, più assenteismo e calo della prestazione e della soddisfazione dei clienti. Insonnia, abusi e disturbi gastrointestinali sono esiti individuali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Antecedenti ed esiti",
+      "q": "Nel modello JD-R, che ruolo ha il burnout?",
+      "opts": [
+        "È lo strain nel processo di salute",
+        "È l'esito del processo motivazionale",
+        "È una risorsa personale del lavoratore",
+        "È una domanda lavorativa ostacolante"
+      ],
+      "why": "Nel JD-R il burnout è lo strain del processo di decremento della salute: le domande lo aumentano e le risorse lavorative e personali ne moderano la relazione con le domande."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il burnout",
+      "q": "Il burnout è il punto finale del processo?",
+      "opts": [
+        "No, può favorire depressione e abusi",
+        "Sì, dopo il burnout non c'è altro",
+        "Sì, perché è una malattia diagnosticata",
+        "No, perché si risolve sempre da solo"
+      ],
+      "why": "Il burnout non è la fine del processo: può facilitare disturbi depressivi, psicosomatici e abuso di sostanze."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il burnout",
+      "q": "A che cosa servono le soglie cliniche del BAT oltre alla diagnosi?",
+      "opts": [
+        "A spingere le aziende a intervenire",
+        "A decidere i licenziamenti",
+        "A stabilire gli stipendi",
+        "A sostituire la valutazione del rischio"
+      ],
+      "why": "Le soglie servono anche a spingere le organizzazioni a intervenire quando molti lavoratori sono in rosso. Non hanno a che fare con licenziamenti o stipendi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il burnout",
+      "q": "L'ICD-11 permette di usare il termine burnout per qualsiasi area della vita?",
+      "opts": [
+        "No, si riferisce solo al contesto lavorativo",
+        "Sì, vale anche per famiglia e studio",
+        "Sì, ma solo per lo sport agonistico",
+        "No, vale solo per i lavori di cura"
+      ],
+      "why": "La definizione dell'ICD-11 precisa che il burnout si riferisce specificamente al contesto lavorativo e non va usato per altre aree della vita. Non è però limitato ai lavori di cura."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Livelli e finalità degli interventi",
+      "q": "Un'azienda riduce il carico di lavoro di un reparto sovraccarico assumendo due persone. Che prevenzione è?",
+      "opts": [
+        "Primaria",
+        "Secondaria",
+        "Terziaria",
+        "Nessuna delle tre"
+      ],
+      "why": "Ridurre lo stressor, cioè il carico, è prevenzione primaria. Regola pratica: serve ridurre lo stressor? Primaria. Servono strumenti per gestire il processo? Secondaria. La patologia è conclamata? Terziaria."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Livelli e finalità degli interventi",
+      "q": "Un'azienda offre corsi di mindfulness e insegna a staccare dal lavoro la sera. Che prevenzione è?",
+      "opts": [
+        "Secondaria",
+        "Primaria",
+        "Terziaria",
+        "Organizzativa formale"
+      ],
+      "why": "Rilassamento, mindfulness e distacco cognitivo nel tempo libero servono ad aumentare il recovery: è prevenzione secondaria, che dà alla persona strumenti per gestire il processo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Livelli e finalità degli interventi",
+      "q": "Dopo una rapina in banca, gli impiegati partecipano a un debriefing con uno psicologo. Che prevenzione è?",
+      "opts": [
+        "Terziaria",
+        "Primaria",
+        "Secondaria",
+        "Di gruppo formale"
+      ],
+      "why": "Il counseling psicologico come il debriefing dopo eventi critici è prevenzione terziaria, rivolta a chi ha vissuto un evento con possibili sintomi forti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Livelli e finalità degli interventi",
+      "q": "Un'azienda coinvolge i dipendenti nelle decisioni sull'organizzazione dei turni. Che intervento è?",
+      "opts": [
+        "Management partecipativo, prevenzione primaria",
+        "Stress management, prevenzione secondaria",
+        "Counseling, prevenzione terziaria",
+        "Recovery, prevenzione secondaria"
+      ],
+      "why": "Coinvolgere i lavoratori nelle decisioni è management partecipativo, un intervento di prevenzione primaria sull'organizzazione formale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il burnout",
+      "q": "Un insegnante dice: «Mi sento emotivamente logorato dal mio lavoro». Quale dimensione del burnout?",
+      "opts": [
+        "Esaurimento",
+        "Cinismo",
+        "Ridotta efficacia",
+        "Distanza mentale"
+      ],
+      "why": "È l'item di esaurimento della MBI-General Survey: sentirsi emotivamente svuotati per aver consumato troppe risorse."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il burnout",
+      "q": "Un'impiegata dice: «Sono più scettica sul fatto che il mio lavoro serva a qualcosa». Quale dimensione?",
+      "opts": [
+        "Disaffezione o cinismo",
+        "Esaurimento emotivo",
+        "Ridotta efficacia",
+        "Compromissione cognitiva"
+      ],
+      "why": "È l'item di disaffezione lavorativa o cinismo della MBI-General Survey, la versione generalizzata della depersonalizzazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il burnout",
+      "q": "Un medico parla dei pazienti come «il femore della stanza 12», con freddezza. Quale dimensione?",
+      "opts": [
+        "Depersonalizzazione",
+        "Esaurimento emotivo",
+        "Ridotta realizzazione",
+        "Overcommitment"
+      ],
+      "why": "Percepire gli utenti in modo deumanizzato e cinico, come oggetti, è la depersonalizzazione, la dimensione classica di Maslach per le professioni di cura."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il burnout",
+      "q": "Un'infermiera pensa: «Non riesco più a fare niente di buono per i pazienti». Quale dimensione?",
+      "opts": [
+        "Ridotta realizzazione",
+        "Depersonalizzazione",
+        "Esaurimento emotivo",
+        "Distanza mentale"
+      ],
+      "why": "La valutazione negativa dei propri risultati e la disillusione sull'utilità del lavoro sono la ridotta realizzazione professionale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Quando si sviluppa",
+      "q": "Un dipendente lavora in un clima tossico e poco rispettoso. Quale area di Maslach e Leiter è coinvolta?",
+      "opts": [
+        "Comunità",
+        "Carico di lavoro",
+        "Controllo",
+        "Valori"
+      ],
+      "why": "Il senso di appartenenza alla comunità riguarda clima e rispetto: un clima tossico alimenta il burnout. Fa parte dell'aspetto sociale, insieme ai riconoscimenti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Quando si sviluppa",
+      "q": "Una medica vuole curare i pazienti come merita, ma l'ospedale bada solo ai costi. Quale area è in gioco?",
+      "opts": [
+        "Valori",
+        "Carico di lavoro",
+        "Riconoscimenti",
+        "Comunità"
+      ],
+      "why": "Una forte discrepanza tra i propri valori e quelli dell'organizzazione aumenta il rischio di burnout: è l'area dei valori, nell'aspetto morale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Quando si sviluppa",
+      "q": "Un tecnico non ha alcuna voce su come gestire i compiti che riceve. Quale area di Maslach e Leiter?",
+      "opts": [
+        "Controllo",
+        "Equità",
+        "Comunità",
+        "Riconoscimenti"
+      ],
+      "why": "Il controllo, cioè l'autonomia nel gestire ciò che viene assegnato, insieme al carico riguarda l'essere in grado di svolgere il lavoro."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Casi di burnout",
+      "q": "Cindy, infermiera domiciliare, ha sempre più pazienti senza nuovi fondi e non riesce a curarli come vorrebbe. Quali antecedenti?",
+      "opts": [
+        "Organizzativi e conflitto di valori",
+        "Solo individuali, legati alla personalità",
+        "Solo l'overcommitment personale",
+        "Nessuno: è un caso di engagement"
+      ],
+      "why": "Il caso di Cindy mostra antecedenti organizzativi (carico, mancanza di risorse) e un conflitto di valori: ha idee chiare sulla qualità dell'assistenza ma non i mezzi per realizzarle, e si sente intrappolata."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Casi di burnout",
+      "q": "Stan, psicologo, da empatico diventa cinico; un ispettore decide le sue sedute e guadagna meno. Quali dimensioni?",
+      "opts": [
+        "Esaurimento e depersonalizzazione",
+        "Solo ridotta realizzazione",
+        "Vigore e dedizione",
+        "Solo ansia e depressione"
+      ],
+      "why": "Stan è sfinito dal dolore dei pazienti (esaurimento) e diventa cinico (depersonalizzazione), con perdita di controllo, scarsi riconoscimenti, ingiustizia e conflitto di valori. Pensa al ritiro."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Casi di burnout",
+      "q": "Giulia, infermiera brillante che faceva molti straordinari, diventa cinica e si dimette. Quale esito organizzativo?",
+      "opts": [
+        "Turnover di una risorsa di valore",
+        "Aumento della prestazione del reparto",
+        "Aumento della soddisfazione dei pazienti",
+        "Nessun esito per l'organizzazione"
+      ],
+      "why": "Le dimissioni di Giulia sono un esito organizzativo: il turnover di una risorsa di valore. Il suo iper-coinvolgimento iniziale ricorda l'overcommitment."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il burnout",
+      "q": "Su un gruppo di lavoratori molti risultano «in rosso» al BAT. Che cosa indica?",
+      "opts": [
+        "Burnout grave",
+        "Nessun burnout",
+        "Rischio moderato",
+        "Alto engagement"
+      ],
+      "why": "Nel modello a semaforo del BAT il rosso indica burnout grave, l'arancione rischio, il verde nessun burnout. Molti lavoratori in rosso dovrebbero spingere l'organizzazione a intervenire."
+    }
+  ]
+}

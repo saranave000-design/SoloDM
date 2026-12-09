@@ -1,0 +1,487 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 13,
+  "titolo_modulo": "Età, ageism e amicizie intergenerazionali al lavoro",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Ageism",
+      "q": "Che cosa comprende l'ageism?",
+      "opts": [
+        "Stereotipi, pregiudizi e discriminazione in base all'età",
+        "Solo la discriminazione verso i lavoratori anziani",
+        "Solo i conflitti tra generazioni in famiglia",
+        "Le leggi sul pensionamento anticipato"
+      ],
+      "why": "L'ageism comprende stereotipi, pregiudizi e discriminazione verso gli altri o verso se stessi sulla base dell'età, in qualunque direzione: riguarda anche i giovani."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ageism",
+      "q": "A quale livello dell'atteggiamento corrispondono gli stereotipi nell'ageism?",
+      "opts": [
+        "Cognitivo",
+        "Affettivo",
+        "Comportamentale",
+        "Motivazionale"
+      ],
+      "why": "Gli stereotipi sono la componente cognitiva (come pensiamo ai gruppi d'età), il pregiudizio quella affettiva (come ci sentiamo), la discriminazione quella comportamentale (come agiamo)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ageism",
+      "q": "A quale livello dell'atteggiamento corrisponde la discriminazione?",
+      "opts": [
+        "Comportamentale",
+        "Cognitivo",
+        "Affettivo",
+        "Valutativo"
+      ],
+      "why": "La discriminazione è la componente comportamentale dell'ageism: come agiamo verso gli altri in base all'età. Pregiudizio e stereotipi sono le componenti affettiva e cognitiva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ageism",
+      "q": "Che cosa manca nella misura dell'ageism secondo la lezione?",
+      "opts": [
+        "Scale sulla discriminazione verso i giovani",
+        "Scale sulla discriminazione verso gli anziani",
+        "Qualsiasi misura degli stereotipi",
+        "Studi sul genere dei lavoratori"
+      ],
+      "why": "Molte scale misurano la discriminazione verso i lavoratori anziani, quasi nessuna quella verso i giovani: per questo in aula si sono scritti item su questa componente."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ageism",
+      "q": "Quale indice si usa per valutare la consistenza interna di una scala?",
+      "opts": [
+        "L'alfa di Cronbach",
+        "Il coefficiente di Gini",
+        "L'MPS di Hackman",
+        "L'odds ratio"
+      ],
+      "why": "L'indice più comune della consistenza interna, cioè quanto gli item sono omogenei e correlati, è l'alfa di Cronbach. Valori sopra 0,70–0,80 indicano una buona affidabilità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Contatto intergruppo",
+      "q": "Che cosa afferma l'ipotesi del contatto di Allport (1954)?",
+      "opts": [
+        "Il contatto positivo tra gruppi può ridurre i pregiudizi",
+        "Il contatto tra gruppi aumenta sempre i conflitti",
+        "Il pregiudizio si riduce solo con le leggi",
+        "Il contatto funziona solo tra persone della stessa età"
+      ],
+      "why": "Secondo Allport il contatto positivo e diretto tra membri di gruppi diversi può ridurre i pregiudizi e migliorare le relazioni, a quattro condizioni. Il lavoro è un contesto ideale per applicarla."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Contatto intergruppo",
+      "q": "Quali sono le quattro condizioni del contatto secondo Allport?",
+      "opts": [
+        "Pari status, obiettivi comuni, cooperazione, autorità",
+        "Stessa età, stesso genere, stessa cultura, stessa lingua",
+        "Competizione, premi, controllo e gerarchia rigida",
+        "Amicizia, intimità, durata e volontarietà"
+      ],
+      "why": "Le quattro condizioni sono status di uguaglianza, obiettivi comuni, cooperazione intergruppo e sostegno delle autorità. Amicizia e volontarietà richiamano la quinta condizione aggiunta da Pettigrew."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Contatto intergruppo",
+      "q": "Quale quinta condizione aggiunge Pettigrew (1998) all'ipotesi del contatto?",
+      "opts": [
+        "Il potenziale di amicizia",
+        "La competizione tra gruppi",
+        "Il controllo dei superiori",
+        "La somiglianza culturale"
+      ],
+      "why": "Pettigrew aggiunge il potenziale di amicizia: un contatto ripetuto, volontario, intimo e positivo, prolungato e in contesti diversi, che produce cambiamenti più profondi e duraturi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Trasferimento",
+      "q": "Quali sono i tre livelli della Taxonomy of Transfer (Meleady et al., 2019)?",
+      "opts": [
+        "Primario, secondario, terziario",
+        "Cognitivo, affettivo, comportamentale",
+        "Individuale, di gruppo, organizzativo",
+        "Breve, medio e lungo termine"
+      ],
+      "why": "Il trasferimento è primario (verso l'outgroup incontrato), secondario (verso altri outgroup collegati) e terziario (liberalizzazione cognitiva, mente più ampia e flessibile)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Trasferimento",
+      "q": "Che cos'è la semantic distance?",
+      "opts": [
+        "Quanto un membro è tipico del suo gruppo",
+        "La distanza fisica tra due sedi aziendali",
+        "La differenza d'età tra due colleghi",
+        "La differenza di lingua tra due gruppi"
+      ],
+      "why": "La semantic distance indica quanto il membro dell'outgroup è tipico rispetto agli stereotipi sul suo gruppo. Bassa distanza significa membro tipico, alta distanza membro atipico."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Amicizie intergenerazionali",
+      "q": "Quale divario d'età serve perché un'amicizia sia intergenerazionale secondo Fasbender et al. (2025)?",
+      "opts": [
+        "Almeno 10–15 anni",
+        "Almeno 2–3 anni",
+        "Almeno 30 anni",
+        "Basta essere di generazioni diverse"
+      ],
+      "why": "Le condizioni indicate sono la semantic distance e un divario d'età di almeno 10–15 anni. Anche nel campione italiano chi non aveva un collega di 10–15 anni più giovane o anziano è stato escluso."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ageism",
+      "q": "Quale stereotipo sui giovani è risultato il più familiare in aula?",
+      "opts": [
+        "Sono inesperti",
+        "Sono pigri",
+        "Sono egoisti e sleali",
+        "Imparano velocemente"
+      ],
+      "why": "L'inesperienza è lo stereotipo più familiare (4,03), ma la sua veridicità percepita è più bassa (3,44): lo conosciamo più di quanto ci crediamo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ageism",
+      "q": "Quali stereotipi sui giovani sono risultati i meno condivisi?",
+      "opts": [
+        "Quelli sul carattere, come l'egoismo",
+        "Quelli sull'inesperienza lavorativa",
+        "Quelli sulla rapidità di apprendimento",
+        "Quelli sulla richiesta di libertà"
+      ],
+      "why": "Gli stereotipi apertamente negativi sul carattere, come essere egoisti e sleali pur di fare carriera, hanno i valori più bassi di familiarità e veridicità (2,38 e 2,35)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Contatto intergruppo",
+      "q": "Le condizioni di Allport sono indispensabili per ridurre il pregiudizio?",
+      "opts": [
+        "No, facilitano ma non sono indispensabili",
+        "Sì, senza tutte e quattro non funziona",
+        "Sì, ma basta una sola delle quattro",
+        "No, perché il contatto non riduce mai il pregiudizio"
+      ],
+      "why": "La meta-analisi di Pettigrew et al. (2011) mostra che le condizioni di Allport facilitano la riduzione del pregiudizio ma non sono indispensabili."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Contatto intergruppo",
+      "q": "Qual è la forma più potente di contatto di qualità secondo Fasbender e Drury (2022)?",
+      "opts": [
+        "L'amicizia",
+        "La competizione",
+        "La formazione",
+        "La supervisione"
+      ],
+      "why": "L'amicizia è considerata la forma più potente di contatto di qualità, perché unisce ripetizione, volontarietà, intimità e durata."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Trasferimento",
+      "q": "Quale tipo di membro dell'outgroup rafforza il trasferimento terziario?",
+      "opts": [
+        "Un membro atipico, ad alta distanza semantica",
+        "Un membro tipico, a bassa distanza semantica",
+        "Un membro molto simile a sé",
+        "Un membro con cui non si interagisce"
+      ],
+      "why": "Un membro atipico (alta distanza) smentisce gli schemi e rafforza il trasferimento terziario. Un membro tipico rafforza invece il primario e il secondario, perché ciò che si impara su di lui vale per il gruppo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Trasferimento",
+      "q": "Quale tipo di membro dell'outgroup rafforza il trasferimento primario e secondario?",
+      "opts": [
+        "Un membro tipico, a bassa distanza semantica",
+        "Un membro atipico, ad alta distanza semantica",
+        "Un membro della propria stessa età",
+        "Un membro conosciuto solo online"
+      ],
+      "why": "Un membro tipico rafforza il trasferimento primario e secondario, perché ciò che imparo su di lui vale per il suo gruppo. Un membro atipico rafforza il terziario."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Amicizie intergenerazionali",
+      "q": "Attraverso quali processi passano gli effetti delle amicizie intergenerazionali?",
+      "opts": [
+        "Empatia e assunzione di prospettiva",
+        "Competizione e confronto sociale",
+        "Controllo e sanzioni del capo",
+        "Imitazione e rinforzo positivo"
+      ],
+      "why": "Secondo Fasbender et al. (2025) gli effetti passano per processi affettivi (preoccupazione empatica) e cognitivi (assunzione di prospettiva)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Amicizie intergenerazionali",
+      "q": "Che cosa caratterizza il trasferimento terziario delle amicizie intergenerazionali?",
+      "opts": [
+        "Si supera il pensiero per gruppi",
+        "Più comportamenti prosociali verso quella età",
+        "Meno pregiudizi verso altri outgroup",
+        "Più conoscenze tecniche condivise"
+      ],
+      "why": "Nel trasferimento terziario, dal gruppo all'umanità, si supera il pensiero per gruppi con una liberalizzazione affettiva e cognitiva. I comportamenti prosociali verso quell'età sono primari, meno pregiudizi verso altri outgroup secondari."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Evidenze",
+      "q": "Nel campione italiano (N = 869), quale esito è più predetto dall'amicizia intergenerazionale?",
+      "opts": [
+        "L'identità comune del gruppo di lavoro",
+        "La risoluzione dei problemi",
+        "Il valore personale della diversità",
+        "La compassione sul luogo di lavoro"
+      ],
+      "why": "L'effetto più forte è sull'identità comune del gruppo di lavoro (β = 0,27), poi performance adattiva (0,11), compassione (0,10), valore della diversità (0,06) e problem solving (0,05)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Evidenze",
+      "q": "Che cosa mostra il campione tedesco (N = 171) sulle amicizie intergenerazionali?",
+      "opts": [
+        "Predicono fortemente una mentalità egualitaria",
+        "Non hanno alcun effetto sugli atteggiamenti",
+        "Aumentano gli stereotipi sui giovani",
+        "Riducono la performance adattiva"
+      ],
+      "why": "Le amicizie intergenerazionali predicono fortemente un egalitarian mindset (β = 0,61) e la tipicità dell'amico modera l'effetto: è un esempio di trasferimento terziario."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Evidenze",
+      "q": "Nel campione italiano, la tipicità del collega modifica gli effetti dell'amicizia?",
+      "opts": [
+        "No, solo tendenze non significative",
+        "Sì, li annulla del tutto",
+        "Sì, li raddoppia",
+        "Sì, ma solo per i colleghi più giovani"
+      ],
+      "why": "Nel modello moderato la tipicità del collega non modifica in modo significativo gli effetti: ci sono solo tendenze, con p tra .06 e .08."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Ageism",
+      "q": "Un giovane dice: «Rispetto ai colleghi anziani ci si aspetta più spesso che lavori nel weekend». Che cosa misura l'item?",
+      "opts": [
+        "La componente discriminatoria dell'ageism",
+        "La componente affettiva dell'ageism",
+        "Uno stereotipo sugli anziani",
+        "La soddisfazione lavorativa"
+      ],
+      "why": "È uno degli item scritti in aula per misurare la componente comportamentale, cioè la discriminazione verso i lavoratori giovani."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Ageism",
+      "q": "Un collega pensa: «I giovani sono tutti presuntuosi». Quale componente dell'ageism esprime?",
+      "opts": [
+        "Stereotipo, componente cognitiva",
+        "Pregiudizio, componente affettiva",
+        "Discriminazione, componente comportamentale",
+        "Nessuna, è un'osservazione neutra"
+      ],
+      "why": "Un'idea generalizzata su come sono i membri di un gruppo d'età è uno stereotipo, la componente cognitiva. Sarebbe pregiudizio un sentimento, discriminazione un'azione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Ageism",
+      "q": "Una manager scarta un candidato solo perché ha 58 anni. Quale componente dell'ageism?",
+      "opts": [
+        "Discriminazione",
+        "Stereotipo",
+        "Pregiudizio",
+        "Semantic distance"
+      ],
+      "why": "Agire verso qualcuno in base all'età, come scartarlo, è discriminazione, la componente comportamentale dell'ageism."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Contatto intergruppo",
+      "q": "Nella task force di DolciTirol i due responsabili sono co-responsabili allo stesso livello. Quale condizione di Allport?",
+      "opts": [
+        "Pari status",
+        "Obiettivi comuni",
+        "Cooperazione intergruppo",
+        "Sostegno delle autorità"
+      ],
+      "why": "Due responsabili con lo stesso livello gerarchico e co-responsabilità soddisfano la prima condizione, lo status di uguaglianza."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Contatto intergruppo",
+      "q": "A DolciTirol è il CEO a promuovere e legittimare la collaborazione tra le sedi. Quale condizione di Allport?",
+      "opts": [
+        "Sostegno delle autorità",
+        "Pari status",
+        "Obiettivi comuni",
+        "Potenziale di amicizia"
+      ],
+      "why": "Il CEO che nomina la task force e legittima la collaborazione soddisfa la quarta condizione, il sostegno delle autorità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Contatto intergruppo",
+      "q": "A DolciTirol gli indicatori di successo della strategia natalizia sono condivisi. Quale condizione?",
+      "opts": [
+        "Obiettivi comuni",
+        "Cooperazione intergruppo",
+        "Pari status",
+        "Sostegno delle autorità"
+      ],
+      "why": "Una strategia comune con indicatori di successo condivisi soddisfa la seconda condizione, gli obiettivi comuni. Lo scambio di competenze che richiede di lavorare insieme è invece la cooperazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Contatto intergruppo",
+      "q": "A DolciTirol produzione e marketing devono scambiarsi competenze lavorando insieme. Quale condizione?",
+      "opts": [
+        "Cooperazione intergruppo",
+        "Obiettivi comuni",
+        "Pari status",
+        "Potenziale di amicizia"
+      ],
+      "why": "Lo scambio di competenze tra reparti che richiede di lavorare insieme è la terza condizione, la cooperazione intergruppo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Trasferimento",
+      "q": "Alessandra (62 anni) fatica con la tecnologia e preferisce cavarsela da sola. Per Marina, che trasferimento favorisce?",
+      "opts": [
+        "Primario e secondario",
+        "Solo terziario",
+        "Nessun trasferimento",
+        "Solo secondario"
+      ],
+      "why": "Alessandra è tipica rispetto allo stereotipo sugli anziani (bassa distanza semantica): per Marina favorisce il trasferimento primario e secondario."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Trasferimento",
+      "q": "Marina (33 anni) impara lentamente, non fa ferie e sceglie sempre la presenza. Per Alessandra, che trasferimento favorisce?",
+      "opts": [
+        "Terziario",
+        "Primario",
+        "Secondario",
+        "Nessun trasferimento"
+      ],
+      "why": "Marina è atipica rispetto agli stereotipi sui giovani (veloci, che vogliono libertà e benefit): alta distanza semantica, che favorisce il trasferimento terziario."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Trasferimento",
+      "q": "Dopo l'amicizia con un collega anziano, un giovane diventa più solidale anche verso le persone con disabilità. Che trasferimento?",
+      "opts": [
+        "Secondario",
+        "Primario",
+        "Terziario",
+        "Nessuno"
+      ],
+      "why": "Quando gli atteggiamenti positivi si estendono ad altri outgroup non coinvolti, come le persone con disabilità, il trasferimento è secondario, dal gruppo al gruppo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Amicizie intergenerazionali",
+      "q": "L'item «provo dolore per il disagio delle persone nel mio luogo di lavoro» misura una componente:",
+      "opts": [
+        "Affettiva, la compassione",
+        "Cognitiva, il problem solving",
+        "Comportamentale, la performance",
+        "Cognitiva, il valore della diversità"
+      ],
+      "why": "Nell'esercizio la compassione è la componente affettiva. Problem solving riflessivo e valore della diversità sono cognitive, la performance adattiva è un esito misurato sul lavoro."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Amicizie intergenerazionali",
+      "q": "A quale scala dell'esercizio appartiene l'item «adatto volentieri il mio comportamento per lavorare bene con gli altri»?",
+      "opts": [
+        "Performance adattiva",
+        "Compassione sul luogo di lavoro",
+        "Valore personale della diversità",
+        "Risoluzione dei problemi"
+      ],
+      "why": "L'item fa parte della scala di performance adattiva, insieme a «cerco di capire i punti di vista delle persone con cui collaboro». Nel campione italiano l'amicizia intergenerazionale la predice con β = 0,11."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ageism",
+      "q": "A quale livello dell'atteggiamento corrisponde il pregiudizio nell'ageism?",
+      "opts": [
+        "Affettivo",
+        "Cognitivo",
+        "Comportamentale",
+        "Normativo"
+      ],
+      "why": "Il pregiudizio è la componente affettiva dell'ageism: come ci sentiamo verso un gruppo di età. Gli stereotipi sono cognitivi, la discriminazione comportamentale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ageism",
+      "q": "Quale valore dell'alfa di Cronbach indica una buona affidabilità di una scala?",
+      "opts": [
+        "Sopra 0,70–0,80",
+        "Sotto 0,30",
+        "Esattamente 0,50",
+        "Qualsiasi valore negativo"
+      ],
+      "why": "Valori dell'alfa di Cronbach superiori a 0,70–0,80 indicano una buona consistenza interna, cioè item omogenei e correlati tra loro."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Trasferimento",
+      "q": "Che cosa si intende per trasferimento primario nella Taxonomy of Transfer?",
+      "opts": [
+        "Migliora l'atteggiamento verso chi si incontra",
+        "Si generalizzano ad altri outgroup collegati",
+        "La mente diventa più ampia e flessibile",
+        "Si riducono i conflitti con il proprio gruppo"
+      ],
+      "why": "Il trasferimento primario è il miglioramento degli atteggiamenti verso l'outgroup incontrato. Generalizzare ad altri outgroup è il secondario, la mente più ampia il terziario."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Contatto intergruppo",
+      "q": "Perché il lavoro è un contesto ideale per applicare l'ipotesi del contatto?",
+      "opts": [
+        "Si interagisce in modo regolare e naturale",
+        "Ci sono sempre gruppi della stessa età",
+        "Non esistono differenze di status",
+        "Le persone non hanno pregiudizi"
+      ],
+      "why": "Al lavoro persone di gruppi diversi interagiscono regolarmente e in modo naturale, e l'organizzazione può favorire molte delle quattro condizioni di Allport."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ageism",
+      "q": "Che cosa mostra un'indagine italiana (N = 987) sugli stereotipi verso gli anziani?",
+      "opts": [
+        "Il più veridico è la minore capacità tecnologica",
+        "Il più veridico è la scarsa fedeltà all'azienda",
+        "Gli anziani sono visti come più veloci",
+        "Nessuno stereotipo è ritenuto veritiero"
+      ],
+      "why": "Sugli anziani lo stereotipo con familiarità e veridicità più alte è la minore capacità di adattarsi alla tecnologia (3,75; 3,78); seguono il non volere direttive dai giovani e una maggiore fedeltà all'organizzazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Amicizie intergenerazionali",
+      "q": "L'item «la diversità è una risorsa strategica» misura una componente:",
+      "opts": [
+        "Cognitiva, il valore della diversità",
+        "Affettiva, la compassione",
+        "Comportamentale, la performance",
+        "Affettiva, l'empatia"
+      ],
+      "why": "Nell'esercizio il valore della diversità, come il problem solving riflessivo, è una componente cognitiva. La compassione è affettiva, la performance adattiva è un esito."
+    }
+  ]
+}

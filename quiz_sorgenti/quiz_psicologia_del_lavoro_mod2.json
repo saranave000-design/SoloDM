@@ -1,0 +1,655 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 2,
+  "titolo_modulo": "Nuovi scenari per il lavoro",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "I megatrend",
+      "q": "Che cosa sono i megatrend?",
+      "opts": [
+        "Processi socioeconomici duraturi con influenza su larga scala",
+        "Tendenze di mercato che durano una o due stagioni",
+        "Mode culturali diffuse soprattutto tra i giovani",
+        "Innovazioni tecnologiche introdotte da una singola azienda"
+      ],
+      "why": "I megatrend sono processi socioeconomici e strutturali che hanno influenza su larga scala e sono più duraturi di semplici tendenze o mode. Proprio la durata e la scala li distinguono dalle mode e dalle tendenze di mercato. Non coincidono con una singola innovazione, anche se le nuove tecnologie sono uno dei megatrend."
+    },
+    {
+      "lvl": 1,
+      "argomento": "I megatrend",
+      "q": "Quale di questi NON è un megatrend secondo le slide?",
+      "opts": [
+        "La gig economy",
+        "La globalizzazione",
+        "Le nuove tecnologie",
+        "Il cambiamento demografico"
+      ],
+      "why": "Le slide indicano quattro megatrend: cambiamento demografico e forza lavoro multigenerazionale, cambiamenti climatici e scarsità di risorse, globalizzazione e nuove tecnologie. La gig economy non è un megatrend ma una conseguenza dei megatrend tecnologici: è una domanda Wooclap ricorrente."
+    },
+    {
+      "lvl": 1,
+      "argomento": "I megatrend",
+      "q": "Quali sono i quattro megatrend indicati nelle slide?",
+      "opts": [
+        "Demografia, clima e risorse, globalizzazione, nuove tecnologie",
+        "Demografia, gig economy, globalizzazione, lavoro da remoto",
+        "Clima, polarizzazione, big data, delocalizzazione",
+        "Globalizzazione, lean production, automazione, welfare"
+      ],
+      "why": "I quattro megatrend sono il cambiamento demografico con la forza lavoro multigenerazionale, i cambiamenti climatici e la scarsità di risorse, la globalizzazione e le nuove tecnologie. Gig economy, lavoro da remoto, polarizzazione e delocalizzazione sono effetti o aspetti di questi processi, non megatrend a sé."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Demografia",
+      "q": "Secondo Peng e Chan (2019), chi rischia di più di morire per un incidente sul lavoro?",
+      "opts": [
+        "I lavoratori anziani (50–55 anni)",
+        "I lavoratori più giovani (sotto i 25 anni)",
+        "I lavoratori di mezza età (35–45 anni)",
+        "Il rischio è uguale in tutte le età"
+      ],
+      "why": "Gli incidenti gravi o mortali sono il doppio tra i lavoratori anziani (50–55 anni) rispetto ai giovani. I giovani hanno invece un po' più di incidenti non mortali, il che spiega il distrattore. L'effetto è più forte in manifattura e costruzioni, quindi l'invecchiamento è anche un tema di salute e sicurezza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Demografia",
+      "q": "Che cosa indica l'indice di dipendenza (POADR) citato nel capitolo?",
+      "opts": [
+        "Da 4 lavoratori per pensionato oggi a meno di 2 nel 2060",
+        "Da 2 lavoratori per pensionato oggi a 4 nel 2060",
+        "La quota di over 50 nella forza lavoro nel 2050",
+        "Il numero di giovani che dipendono dai genitori"
+      ],
+      "why": "Secondo Sarchielli e Fraccaroli (2015) oggi ci sono 4 potenziali lavoratori per ogni pensionato e nel 2060 saranno poco meno di 2. La seconda opzione inverte la tendenza. La quota di over 50 nel 2050 (31,2%) è un altro dato, delle Nazioni Unite."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Demografia",
+      "q": "Quale coorte generazionale comprende i nati tra il 1965 e il 1979?",
+      "opts": [
+        "Generazione X",
+        "Baby boomers",
+        "Millennials",
+        "Tradizionalisti"
+      ],
+      "why": "Le coorti del capitolo sono: Tradizionalisti fino al 1944, Baby boomers 1945–64, Generazione X 1965–79, Millennials o Generazione Y 1980–95, Next generation dal 1996. I nati tra il 1965 e il 1979 sono quindi la Generazione X."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Globalizzazione",
+      "q": "Che cos'è l'offshoring?",
+      "opts": [
+        "Il trasferimento di lavoro verso paesi in via di sviluppo",
+        "Il ritorno della produzione nel paese d'origine",
+        "L'assunzione di lavoratori stranieri in patria",
+        "Il lavoro a chiamata gestito da piattaforme online"
+      ],
+      "why": "L'offshoring, o delocalizzazione, è il trasferimento di lavoro da paesi sviluppati a paesi in via di sviluppo. Il movimento inverso, cioè il ritorno della produzione, si chiama re-shoring. Il lavoro a chiamata su piattaforma è la gig economy."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Globalizzazione",
+      "q": "Come si chiama il ritorno nel paese d'origine di attività prima delocalizzate?",
+      "opts": [
+        "Re-shoring",
+        "Offshoring",
+        "Outsourcing",
+        "Downsizing"
+      ],
+      "why": "Il re-shoring è il movimento inverso dell'offshoring: le attività tornano nel paese d'origine. L'offshoring è invece la delocalizzazione verso paesi in via di sviluppo. Downsizing indica la riduzione del personale, un concetto che compare nel capitolo sulla motivazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Globalizzazione",
+      "q": "Che cosa misura il Multidimensional Job Insecurity Questionnaire (Chirumbolo et al., 2020)?",
+      "opts": [
+        "Il timore di perdere il posto e di vederlo peggiorare",
+        "Solo il timore di perdere il proprio posto di lavoro",
+        "La fiducia dei lavoratori verso la propria direzione",
+        "La soddisfazione per lo stipendio ricevuto"
+      ],
+      "why": "Gli item del questionario mostrano che l'insicurezza non riguarda solo la perdita del posto (insicurezza quantitativa) ma anche il peggioramento delle sue caratteristiche, come ruolo meno importante o stipendio che non cresce (qualitativa). Limitarla al solo timore di disoccupazione è quindi riduttivo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Nuove tecnologie",
+      "q": "Che cosa caratterizza l'Industria 4.0?",
+      "opts": [
+        "Una produzione del tutto automatizzata e interconnessa",
+        "L'introduzione dell'elettricità e della catena di montaggio",
+        "L'arrivo dei primi computer e dell'automazione",
+        "L'uso del vapore nella produzione industriale"
+      ],
+      "why": "La IV rivoluzione industriale (dal 2010, sistemi cyber-fisici) è una produzione industriale del tutto automatizzata e interconnessa: IoT, intelligenza artificiale, robotica, cloud e big data. Vapore (1760), elettricità e catena di montaggio (1870) e computer e automazione (1970) sono le tre rivoluzioni precedenti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Nuove tecnologie",
+      "q": "Quali sono le 5 V dei big data?",
+      "opts": [
+        "Volume, Velocità, Varietà, Validità, Valore",
+        "Volume, Velocità, Visibilità, Variabilità, Valore",
+        "Volume, Varietà, Veridicità, Vicinanza, Valore",
+        "Velocità, Varietà, Validità, Vantaggio, Visione"
+      ],
+      "why": "Le 5 V sono Volume (moltissimi dati), Velocità (flusso continuo), Varietà (molte fonti), Validità (precisione delle tracce) e Valore (utilità applicativa). Le altre opzioni mescolano termini plausibili ma non presenti nella definizione usata nel corso."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Nuove tecnologie",
+      "q": "Come sono definiti i big data nel capitolo?",
+      "opts": [
+        "Masse enormi di dati per prevedere relazioni tra variabili",
+        "Archivi digitali che sostituiscono la carta in azienda",
+        "Dati raccolti con questionari su campioni molto ampi",
+        "Informazioni personali vendute a fini pubblicitari"
+      ],
+      "why": "I big data sono l'utilizzo di masse di dati enormi per prevedere la relazione tra variabili con importanti ricadute economiche o applicative. Non sono semplici archivi digitali né grandi campioni da questionario, e la definizione non riguarda la vendita dei dati."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Nuove tecnologie",
+      "q": "Secondo Youyou et al. (2015), si può stimare la personalità dai like di Facebook?",
+      "opts": [
+        "Sì, a volte con più accuratezza del giudizio umano",
+        "No, i like non hanno legami con la personalità",
+        "Sì, ma solo per il tratto dell'estroversione",
+        "Solo se l'utente ha meno di cinquanta like"
+      ],
+      "why": "Nello studio l'algoritmo raggiunge l'accuratezza di un collega con pochi like, di un amico con qualche decina e di un familiare o del partner con alcune centinaia. I suoi giudizi predicono esiti di vita reali quanto o più delle autovalutazioni. Il risultato riguarda il profilo Big Five, non un solo tratto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Nuove tecnologie",
+      "q": "Nello studio di Oostrom et al. (2023), che cosa succede quando a selezionare è un algoritmo?",
+      "opts": [
+        "I candidati percepiscono meno equità, qualunque sia l'esito",
+        "I candidati percepiscono più equità, perché non c'è bias umano",
+        "I candidati sono indifferenti a chi prende la decisione",
+        "Solo i candidati scartati percepiscono meno equità"
+      ],
+      "why": "Indipendentemente dall'esito, positivo o negativo, quando decideva l'algoritmo i candidati percepivano meno equità e trovavano organizzazione e posto meno attraenti. L'idea che l'algoritmo sembri più equo perché neutro è proprio il distrattore. L'effetto non riguarda solo gli scartati."
+    },
+    {
+      "lvl": 1,
+      "argomento": "La struttura occupazionale",
+      "q": "In che cosa consiste la polarizzazione dei lavori?",
+      "opts": [
+        "Calano i lavori di media qualifica, crescono gli estremi",
+        "Crescono i lavori di media qualifica, calano gli estremi",
+        "Calano tutti i lavori manuali, crescono quelli intellettuali",
+        "Crescono solo i lavori altamente qualificati e creativi"
+      ],
+      "why": "I lavori a media qualificazione, come gli impiegati amministrativi, sono i più a rischio di sostituzione. Quelli poco qualificati (badanti, pulizie, rider) e quelli molto qualificati (tecnici, medici, manager) sono difficili da automatizzare e crescono. Il risultato è un mercato a clessidra."
+    },
+    {
+      "lvl": 1,
+      "argomento": "La struttura occupazionale",
+      "q": "Quali lavori sono più a rischio di sostituzione tecnologica?",
+      "opts": [
+        "Quelli a media qualificazione, come gli impiegati amministrativi",
+        "Quelli poco qualificati, come badanti e addetti alle pulizie",
+        "Quelli altamente qualificati, come medici e manager",
+        "Quelli di aiuto alla persona, come educatori e infermieri"
+      ],
+      "why": "Sono i lavori a media qualificazione a rischiare di più sostituzione e demansionamento. Gli appunti riportano una risposta confusa, ma le slide sono chiare. I poco qualificati hanno compiti facili ma difficili da automatizzare, gli altamente qualificati compiti complessi e creativi. I lavori di aiuto alla persona sono indicati come ambiti di resistenza alla tecnologia."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Gig economy",
+      "q": "Come viene definita la gig economy?",
+      "opts": [
+        "Lavoro a chiamata gestito da piattaforme online con algoritmi",
+        "Lavoro dipendente a tempo indeterminato in grandi aziende",
+        "Lavoro trasferito all'estero per ridurre i costi",
+        "Lavoro svolto da robot al posto delle persone"
+      ],
+      "why": "La gig economy è lavoro a chiamata o occasionale, gestito da piattaforme online con l'ausilio di algoritmi. Comprende sia prestazioni intellettuali web-based sia lavori fisici a chiamata tramite app. Il trasferimento all'estero è l'offshoring."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Gig economy",
+      "q": "Quale funzione dell'Algorithmic Management raccoglie dati su pause, carico e posture?",
+      "opts": [
+        "Il monitoraggio",
+        "Il goal setting",
+        "La gestione delle prestazioni",
+        "La pianificazione"
+      ],
+      "why": "Il monitoraggio raccoglie dati su pause, carico e posture ed è di tipo descrittivo. Il goal setting organizza il lavoro e fissa obiettivi (prescrittivo). La gestione delle prestazioni valuta e dà feedback (predittivo). La pianificazione programma orari e compensi (prescrittivo)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Gig economy",
+      "q": "Quante sono, secondo Bergamante et al. (2022), le persone che lavorano nella gig economy in Italia?",
+      "opts": [
+        "Quasi 600.000",
+        "Circa 60.000",
+        "Circa 2 milioni",
+        "Quasi 6 milioni"
+      ],
+      "why": "In Italia i gig worker sono quasi 600.000. Per il 48,1% è il lavoro principale, due terzi lavorano in un luogo fisico come i rider, sono pagati a cottimo e valutati da un algoritmo. Le altre cifre non corrispondono al dato riportato."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Impatto sui lavoratori",
+      "q": "Secondo Ranjit et al. (2026), qual è il rischio centrale dell'esposizione all'IA?",
+      "opts": [
+        "La demoralizzazione di massa",
+        "La disoccupazione di massa",
+        "La fine del lavoro manuale",
+        "La perdita della privacy"
+      ],
+      "why": "La frase delle slide aggiornate è che il rischio centrale non è la disoccupazione di massa, ma la demoralizzazione di massa. Da qui la domanda giusta: cosa è desiderabile automatizzare, per chi e a quali condizioni. La disoccupazione di massa è proprio l'idea che la frase ridimensiona."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Impatto sui lavoratori",
+      "q": "Qual è la competenza più importante oggi secondo il Future of Jobs Report 2025?",
+      "opts": [
+        "Il pensiero analitico",
+        "L'alfabetizzazione tecnologica",
+        "La programmazione informatica",
+        "La conoscenza delle lingue"
+      ],
+      "why": "Al primo posto c'è il pensiero analitico, seguito da resilienza, flessibilità e agilità, e da leadership e influenza sociale. L'alfabetizzazione tecnologica è sesta. Sette competenze su dieci non sono tecniche, e programmazione e lingue non sono nell'elenco."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Globalizzazione",
+      "q": "Come vanno valutati gli effetti della globalizzazione sul lavoro?",
+      "opts": [
+        "Contrastanti: sia positivi sia negativi",
+        "Prevalentemente positivi per tutti i lavoratori",
+        "Prevalentemente negativi per i paesi sviluppati",
+        "Neutri, perché riguardano solo chi esporta"
+      ],
+      "why": "Il punto da ricordare è che gli effetti sono contrastanti. Da un lato più qualità di vita, ricchezza, innovazione e mobilità; dall'altro più disuguaglianze, intensificazione del lavoro, contratti poco protetti e job insecurity. La globalizzazione riguarda anche chi non esporta, per esempio chi compete con filiali straniere."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Globalizzazione",
+      "q": "Secondo la meta-analisi di Cheng e Chan (2008), con quale criterio la job insecurity ha la relazione più forte?",
+      "opts": [
+        "La fiducia (trust)",
+        "La performance",
+        "Il job involvement",
+        "La salute fisica"
+      ],
+      "why": "La relazione più forte è con la fiducia (−.49), seguita da soddisfazione (−.43) e commitment (−.35). Performance (−.21), salute fisica (−.23) e job involvement (−.20) sono legate più debolmente. Chi si sente insicuro si fida meno, è meno soddisfatto e pensa di più ad andarsene."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Globalizzazione",
+      "q": "Perché il capitolo parla di esigenza di un nuovo contratto psicologico?",
+      "opts": [
+        "Perché la job insecurity riduce fiducia, soddisfazione e commitment",
+        "Perché i contratti di lavoro scritti sono diventati più lunghi",
+        "Perché la gig economy ha eliminato i contratti di lavoro",
+        "Perché le tecnologie impongono nuove norme sulla privacy"
+      ],
+      "why": "La job insecurity legata alla globalizzazione ha un costo psicologico: meno fiducia, soddisfazione, commitment e salute, più intenzione di andarsene. Questo mette in crisi le aspettative reciproche tra lavoratore e organizzazione, cioè il contratto psicologico. Non si tratta di contratti scritti o norme sulla privacy."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Nuove tecnologie",
+      "q": "Per capire gli effetti di una tecnologia sui lavoratori, che cosa serve secondo il capitolo?",
+      "opts": [
+        "Una visione sistemica di tecnologia e caratteristiche dei lavoratori",
+        "Un'analisi delle sole caratteristiche tecniche della tecnologia",
+        "Un'analisi dei soli atteggiamenti dei lavoratori verso l'innovazione",
+        "Una valutazione dei soli costi e benefici economici"
+      ],
+      "why": "Serve una visione sistemica che analizzi insieme le caratteristiche della tecnologia e quelle oggettive e soggettive dei lavoratori, per ottimizzarne l'interazione. È l'eredità del modello sociotecnico del Tavistock. Guardare solo alla tecnologia o solo ai lavoratori perde l'interazione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Nuove tecnologie",
+      "q": "Che cosa mostra l'esempio della svolta a sinistra di Levy e Murnane (2004)?",
+      "opts": [
+        "Che alcuni compiti hanno troppi fattori per ridursi a regole",
+        "Che la guida autonoma è già più sicura di quella umana",
+        "Che i compiti di guida sono i più facili da automatizzare",
+        "Che le regole del traffico vanno semplificate per i robot"
+      ],
+      "why": "Una svolta a sinistra nel traffico coinvolge così tanti fattori che è difficile scoprire l'insieme di regole capace di replicare un guidatore. È il limite dell'automazione, e il motivo per cui le persone contano ancora. Le altre opzioni sostengono il contrario o non c'entrano."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Nuove tecnologie",
+      "q": "Che relazione c'è tra densità di robot di un paese e tasso di disoccupazione?",
+      "opts": [
+        "Nessuna correlazione tra le due cose",
+        "Positiva: più robot, più disoccupazione",
+        "Negativa: più robot, meno disoccupazione",
+        "Dipende solo dall'età media dei lavoratori"
+      ],
+      "why": "La densità di robot non è correlata con la disoccupazione: la Corea del Sud ha la densità più alta e una disoccupazione bassa, l'Italia il contrario. Dunque non vale né l'idea che i robot creino disoccupazione né quella che la riducano sempre."
+    },
+    {
+      "lvl": 2,
+      "argomento": "La struttura occupazionale",
+      "q": "Quali innovazioni tendono ad aumentare l'occupazione?",
+      "opts": [
+        "Le innovazioni di prodotto e le tecnologie abilitanti",
+        "Le innovazioni di processo e le tecnologie sostitutive",
+        "Le tecnologie sostitutive e la robotica avanzata",
+        "Le innovazioni di processo e l'automazione dei compiti"
+      ],
+      "why": "Secondo la tabella delle slide aumentano l'occupazione le innovazioni di prodotto e le tecnologie abilitanti. La riducono le innovazioni di processo e le tecnologie sostitutive. Le altre opzioni mettono insieme proprio i fattori che riducono i posti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "La struttura occupazionale",
+      "q": "Perché Frey e Osborne (47%) e Arntz et al. (9%) danno stime così diverse dei lavori a rischio?",
+      "opts": [
+        "Usano unità di analisi diverse: occupazioni contro compiti",
+        "Studiano periodi storici molto distanti tra loro",
+        "Uno studia l'industria, l'altro solo i servizi",
+        "Uno usa questionari, l'altro interviste qualitative"
+      ],
+      "why": "Frey e Osborne analizzano le occupazioni intere, Arntz et al. i singoli compiti. Poiché quasi ogni lavoro contiene compiti non automatizzabili, guardando ai compiti la quota a rischio scende al 9%. È un esempio di come la scelta metodologica cambi la risposta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "La struttura occupazionale",
+      "q": "Che cosa mostrano i dati di Moretti sulle città con molti laureati?",
+      "opts": [
+        "Guadagnano di più anche i diplomati che ci lavorano",
+        "Guadagnano di più solo i laureati, gli altri meno",
+        "Gli stipendi sono uguali in tutte le città",
+        "I diplomati trovano lavoro solo nelle città piccole"
+      ],
+      "why": "Nelle città ad alta concentrazione di laureati, come Washington o Boston, guadagnano di più anche i diplomati, circa 60–67 mila dollari contro 29 mila nelle città con pochi laureati. L'innovazione ha effetti a cascata su tutto il mercato del lavoro locale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Gig economy",
+      "q": "Quale affermazione sulla gig economy NON è vera?",
+      "opts": [
+        "Riduce i rischi psicosociali per i lavoratori",
+        "Offre flessibilità e orientamento al cliente",
+        "Comprende anche lavori fisici a chiamata via app",
+        "Include prestazioni intellettuali web-based"
+      ],
+      "why": "Tra i pro ci sono flessibilità e orientamento al cliente, e la gig economy comprende sia prestazioni web-based sia lavori fisici a chiamata. Tra i contro ci sono notevoli rischi psicosociali e di sicurezza: dire che li riduce è l'opzione sbagliata del quiz Wooclap."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Gig economy",
+      "q": "Perché si parla di neo-taylorismo digitale a proposito dell'Algorithmic Management?",
+      "opts": [
+        "Svolge funzioni che erano del caporeparto di Taylor",
+        "Restituisce ai lavoratori l'autonomia perduta",
+        "Elimina la misurazione dei tempi di lavoro",
+        "Sostituisce del tutto i lavoratori poco qualificati"
+      ],
+      "why": "L'algoritmo monitora, fissa obiettivi e tempi, valuta le prestazioni e pianifica orari e compensi: funzioni che un tempo erano del caporeparto di Taylor. Le conseguenze sono perdita di autonomia, sovraccarico, spersonalizzazione e scarsa trasparenza, quindi l'opposto di più autonomia."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Gig economy",
+      "q": "Quali conseguenze dell'Algorithmic Management interessano lo psicologo del lavoro?",
+      "opts": [
+        "Meno autonomia, più carico, rapporti impersonali, poca trasparenza",
+        "Più autonomia, meno carico, rapporti più personali, trasparenza",
+        "Maggiore sicurezza, salari più alti e contratti più stabili",
+        "Meno controllo sulle pause e più libertà di scelta negli orari"
+      ],
+      "why": "Le conseguenze indicate sono perdita di autonomia, aumento del sovraccarico, spersonalizzazione dei rapporti e scarsa trasparenza. Le altre opzioni descrivono l'opposto: l'algoritmo controlla pause e tempi e non garantisce né sicurezza né stabilità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Cosa cambia in concreto",
+      "q": "In che senso le tecnologie di ultima generazione cambiano il modo di lavorare?",
+      "opts": [
+        "Cresce la quota di attività cognitive rispetto a quelle fisiche",
+        "Cresce la quota di attività fisiche rispetto a quelle cognitive",
+        "Le attività diventano uguali in tutti i settori",
+        "Diminuiscono i compiti significativi a favore di quelli routinari"
+      ],
+      "why": "Le nuove tecnologie aumentano la quota di attività cognitive rispetto a quelle fisiche o manuali, con grandi differenze tra settori. Eliminano i compiti routinari per lasciare più tempo a quelli significativi, quindi l'ultima opzione inverte l'effetto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Cosa cambia in concreto",
+      "q": "Quale problema pone il lavoro a distanza secondo il capitolo?",
+      "opts": [
+        "L'equilibrio tra autonomia e controllo",
+        "La necessità di orari rigidi e fissi",
+        "L'aumento degli spostamenti casa-lavoro",
+        "La scomparsa dei meeting online"
+      ],
+      "why": "Il lavoro da remoto rende labili i confini di tempo e luogo e pone il problema dell'equilibrio tra autonomia e controllo, richiedendo nuove forme di collaborazione. Gli spostamenti si riducono e i meeting online sono aumentati molto, perdendo però il contatto personale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Impatto sui lavoratori",
+      "q": "A quali condizioni le nuove tecnologie migliorano il benessere?",
+      "opts": [
+        "Se supportano il lavoro, sono controllabili e i vantaggi condivisi",
+        "Se sostituiscono il lavoratore nei compiti più complessi e lunghi",
+        "Se aumentano i ritmi e il numero di compiti svolti ogni giorno",
+        "Se sono introdotte rapidamente senza coinvolgere i lavoratori"
+      ],
+      "why": "Le tecnologie migliorano il benessere se supportano il lavoro, sono controllabili dal lavoratore, permettono adattamenti e prevedono condivisione dei vantaggi e protezione dei lavoratori. Ritmi più veloci e multitasking sono invece tra i contro, insieme a technostress e iperconnettività."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Impatto sui lavoratori",
+      "q": "Quale di questi è un effetto negativo delle tecnologie sul benessere?",
+      "opts": [
+        "Iperconnettività e technostress",
+        "Minor carico fisico",
+        "Miglior equilibrio lavoro-famiglia",
+        "Maggiore sicurezza"
+      ],
+      "why": "Tra i contro ci sono ritmi più veloci, multitasking e technostress, iperconnettività, isolamento sociale e sensazione di essere controllati. Minor carico fisico, miglior equilibrio lavoro-famiglia e più sicurezza sono invece i pro elencati nella stessa tabella."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Impatto sui lavoratori",
+      "q": "Da che cosa dipende la resistenza dei lavoratori alle nuove tecnologie?",
+      "opts": [
+        "Da fattori individuali, organizzativi e sociali insieme",
+        "Soltanto dall'età anagrafica del singolo lavoratore",
+        "Soltanto dal costo economico della nuova tecnologia",
+        "Soltanto dalle competenze digitali del lavoratore"
+      ],
+      "why": "Le resistenze nascono dalla combinazione di fattori individuali (cognitivi, emotivi, di personalità) e organizzativi o sociali. Le competenze digitali contano, ma sono solo uno dei fattori. L'età o il costo da soli non spiegano la resistenza."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Impatto sui lavoratori",
+      "q": "Quali fattori facilitano l'apprendimento delle nuove competenze richieste dalla tecnologia?",
+      "opts": [
+        "Motivazione, coscienziosità, apertura e un contesto formativo",
+        "Età giovane, titolo di studio alto e contratto stabile",
+        "Solo un buon corso di formazione tecnica obbligatorio",
+        "Solo le competenze digitali già possedute dal lavoratore"
+      ],
+      "why": "Facilitano l'apprendimento motivazione personale, coscienziosità, apertura mentale e auto-riflessività, insieme a un contesto che incentivi la formazione continua. L'HR può agire sia sul piano individuale sia di gruppo, con un ambiente di supporto. Un singolo corso o le competenze pregresse da sole non bastano."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Nuove tecnologie",
+      "q": "Che cosa propone Carlo Torniai sull'uso dell'IA nella selezione?",
+      "opts": [
+        "Usarla come sparring partner per scoprire i propri bias",
+        "Affidarle del tutto la decisione finale sui candidati",
+        "Vietarla perché i candidati la percepiscono come iniqua",
+        "Usarla solo per scartare i curriculum incompleti"
+      ],
+      "why": "L'idea è fare prima la propria classifica dei CV e poi confrontarla con quella dell'IA, per scoprire i propri bias e sviste senza delegare la decisione. Questo risponde al problema di equità percepita emerso da Oostrom et al., senza rinunciare allo strumento."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Clima e scarsità di risorse",
+      "q": "Su quali piani il cambiamento climatico entra nel mondo del lavoro?",
+      "opts": [
+        "Vita quotidiana, pressioni sulle aziende, mercati verdi",
+        "Solo come costo energetico in più per le imprese",
+        "Solo come rischio per la salute di chi lavora fuori",
+        "Solo come opportunità per nuove professioni verdi"
+      ],
+      "why": "Il clima entra nel lavoro su tre piani: effetti estremi o cumulativi sulla vita quotidiana, pressioni normative sulle organizzazioni (efficienza energetica, emissioni) e nuove opportunità nei mercati verdi. Ridurlo a un solo aspetto, costo, rischio o opportunità, è parziale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Globalizzazione",
+      "q": "Un'azienda di Rovereto chiude lo stabilimento e sposta la produzione in Romania. Di che cosa si tratta?",
+      "opts": [
+        "Offshoring",
+        "Re-shoring",
+        "Gig economy",
+        "Polarizzazione"
+      ],
+      "why": "Trasferire produzione e lavoro da un paese sviluppato a uno con costi minori è offshoring, cioè delocalizzazione. Il re-shoring è il ritorno in patria. La polarizzazione riguarda la struttura dei lavori per livello di qualifica."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Globalizzazione",
+      "q": "Un lavoratore dice: «Temo che il mio ruolo diventi sempre meno importante». Che tipo di insicurezza esprime?",
+      "opts": [
+        "Insicurezza qualitativa",
+        "Insicurezza quantitativa",
+        "Technostress",
+        "Conflitto di ruolo"
+      ],
+      "why": "Il timore che il ruolo perda importanza riguarda il peggioramento delle caratteristiche del lavoro, cioè l'insicurezza qualitativa. Quella quantitativa riguarda la perdita del posto, come «ho il timore di diventare disoccupato». Technostress e conflitto di ruolo sono altri costrutti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Nuove tecnologie",
+      "q": "Un fast-food mostra sul display prodotti veloci quando la fila al drive-in è lunga. Che esempio è?",
+      "opts": [
+        "Big data usati per fare nudging",
+        "Algorithmic management dei dipendenti",
+        "Polarizzazione dei compiti",
+        "Offshoring dei servizi"
+      ],
+      "why": "Le telecamere sulle corsie raccolgono dati e il display orienta la scelta del cliente verso prodotti rapidi quando la fila è lunga: è un uso dei big data per fare nudging. Non riguarda la gestione dei dipendenti tramite algoritmo, che è l'algorithmic management."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Nuove tecnologie",
+      "q": "Google Maps distingue un'auto ferma in coda da una persona ferma a bordo strada. Quale V dei big data è?",
+      "opts": [
+        "Validità",
+        "Volume",
+        "Velocità",
+        "Valore"
+      ],
+      "why": "La validità riguarda la precisione delle tracce lasciate, cioè saper interpretare correttamente un segnale. Il volume è la quantità di segnali, la velocità l'elaborazione quasi in tempo reale, il valore l'utilità finale, come il percorso più veloce."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Nuove tecnologie",
+      "q": "Google Maps usa posizione, velocità, orario, rete stradale e segnalazioni. Quale V dei big data è?",
+      "opts": [
+        "Varietà",
+        "Validità",
+        "Volume",
+        "Velocità"
+      ],
+      "why": "La varietà indica che i dati provengono da molte fonti e tipi diversi. Il volume è il numero enorme di dispositivi che inviano segnali, la velocità il flusso continuo, la validità la precisione delle tracce."
+    },
+    {
+      "lvl": 3,
+      "argomento": "La struttura occupazionale",
+      "q": "Due impiegati amministrativi: uno inserisce dati, l'altro gestisce clienti e imprevisti. Chi rischia di più?",
+      "opts": [
+        "Chi inserisce dati, perché i suoi compiti sono standardizzati",
+        "Chi gestisce i clienti, perché il suo ruolo è più costoso",
+        "Entrambi allo stesso modo, perché la categoria è la stessa",
+        "Nessuno dei due, perché gli impiegati sono in crescita"
+      ],
+      "why": "È l'esempio delle slide per mostrare l'analisi per compiti di Arntz et al.: a parità di categoria, il rischio dipende dai compiti svolti. Inserimento dati e operazioni standardizzate sono automatizzabili, gestire clienti, imprevisti e colleghi no. Gli impiegati amministrativi sono tra i lavori in calo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "La struttura occupazionale",
+      "q": "Secondo il Future of Jobs Report 2025, quale di questi lavori è tra quelli in maggiore crescita?",
+      "opts": [
+        "Infermieri e addetti all'assistenza",
+        "Cassieri e bigliettai dei trasporti",
+        "Addetti all'inserimento dati",
+        "Assistenti amministrativi e segretari"
+      ],
+      "why": "Tra i lavori in maggiore crescita entro il 2030 ci sono infermieri e addetti all'assistenza, insieme ad agricoltori, addetti alle consegne e sviluppatori. Cassieri, addetti all'inserimento dati e assistenti amministrativi sono invece tra quelli in maggiore calo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "La struttura occupazionale",
+      "q": "Una badante, un medico e un'impiegata contabile: chi ha il lavoro più a rischio secondo la polarizzazione?",
+      "opts": [
+        "L'impiegata contabile",
+        "La badante",
+        "Il medico",
+        "Tutti e tre allo stesso modo"
+      ],
+      "why": "La contabile svolge un lavoro a media qualificazione, il più esposto a sostituzione. La badante ha compiti facili ma difficili da automatizzare, il medico compiti complessi: entrambi i lavori sono in crescita. È la logica del mercato a clessidra."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Gig economy",
+      "q": "L'app di un rider gli assegna percorsi e tempi di consegna. Quale funzione dell'Algorithmic Management è?",
+      "opts": [
+        "Goal setting",
+        "Monitoraggio",
+        "Gestione delle prestazioni",
+        "Pianificazione"
+      ],
+      "why": "Organizzare il lavoro e fissare obiettivi, come percorsi e tempi del rider, è la funzione di goal setting, di tipo prescrittivo. Il monitoraggio raccoglie dati, la gestione delle prestazioni valuta e dà feedback, la pianificazione programma orari e compensi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Gig economy",
+      "q": "L'app stabilisce gli orari e il compenso del rider in base a traffico, clienti e difficoltà. Quale funzione è?",
+      "opts": [
+        "Pianificazione",
+        "Goal setting",
+        "Monitoraggio",
+        "Gestione delle prestazioni"
+      ],
+      "why": "Programmare orari e compensi in base a traffico, clienti e difficoltà è la pianificazione, di tipo prescrittivo. Il goal setting fissa obiettivi e percorsi, il monitoraggio raccoglie dati su pause e carico, la gestione delle prestazioni valuta e dà feedback."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Gig economy",
+      "q": "L'app dà al rider un punteggio sulle consegne e gli suggerisce un corso. Quale funzione è?",
+      "opts": [
+        "Gestione delle prestazioni",
+        "Monitoraggio dei dati",
+        "Pianificazione dei turni",
+        "Goal setting e percorsi"
+      ],
+      "why": "Valutare, dare feedback e ricavare fabbisogni formativi è la gestione delle prestazioni, di tipo predittivo. Il monitoraggio si limita a raccogliere dati (descrittivo), mentre pianificazione e goal setting organizzano il lavoro (prescrittivi)."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Impatto sui lavoratori",
+      "q": "Un'azienda introduce un software che i dipendenti trovano inutile, difficile e faticoso. Cosa aspettarsi?",
+      "opts": [
+        "Una resistenza maggiore alla tecnologia",
+        "Una resistenza minore, grazie alla novità",
+        "Un aumento immediato del benessere",
+        "Nessun effetto se il software è gratuito"
+      ],
+      "why": "La resistenza è maggiore se la tecnologia è percepita come poco utile e poco facile da usare, se sembra richiedere più impegno e se suscita paura. È minore con apertura mentale, atteggiamenti positivi verso l'innovazione e buone competenze digitali."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Demografia",
+      "q": "Un'azienda edile ha molti operai tra 50 e 55 anni. Su cosa dovrebbe porre attenzione secondo Peng e Chan?",
+      "opts": [
+        "Sul rischio maggiore di incidenti gravi o mortali",
+        "Sul rischio maggiore di piccoli incidenti non gravi",
+        "Sulla minore produttività rispetto ai giovani",
+        "Sulla minore motivazione dovuta alla generazione"
+      ],
+      "why": "I lavoratori anziani hanno il doppio di incidenti gravi o mortali rispetto ai giovani, e l'effetto è più forte in manifattura e costruzioni. Sono i giovani ad avere più incidenti non mortali. Il capitolo non parla di produttività minore, e la motivazione cambia più con l'età che con la generazione."
+    }
+  ]
+}

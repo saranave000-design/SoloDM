@@ -1,0 +1,763 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 3,
+  "titolo_modulo": "Lavorare oggi: contesti, persone, domande e risorse",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Contesti e persone",
+      "q": "In Italia, quale tipo di impresa rappresenta il 94,8% delle imprese?",
+      "opts": [
+        "Le microimprese con meno di 10 addetti",
+        "Le piccole e medie imprese da 10 a 249 addetti",
+        "Le grandi imprese con almeno 250 addetti",
+        "Le imprese pubbliche e le cooperative sociali"
+      ],
+      "why": "Secondo i dati ISTAT le microimprese con meno di 10 addetti sono circa 4 milioni, il 94,8% delle imprese, e impiegano il 43,2% della forza lavoro. Le PMI sono circa 214.000 e le grandi imprese poco più di 4.000. Il tessuto produttivo italiano è quindi fatto soprattutto di imprese piccolissime."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Lean production",
+      "q": "Da dove nasce la lean production e come ribalta la logica di Taylor?",
+      "opts": [
+        "Nasce in Giappone e parte dal cliente risalendo alla produzione",
+        "Nasce negli USA e spinge grandi volumi verso il cliente",
+        "Nasce in Germania e punta su magazzini molto grandi",
+        "Nasce in Italia e si basa sui gruppi autonomi Olivetti"
+      ],
+      "why": "La produzione snella nasce in Giappone. Taylor produceva grandi volumi a monte e li spingeva verso il cliente; la lean production parte invece dal cliente e risale fino alla produzione, con valore definito dal cliente, just-in-time, riduzione dei difetti e automazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Lean production",
+      "q": "Quale caratteristica descrive meglio gli attuali contesti organizzativi?",
+      "opts": [
+        "Un'ottica ispirata al miglioramento continuo",
+        "Una gerarchia rigida con molti livelli",
+        "Compiti separati con confini netti",
+        "Produzione di grandi volumi a magazzino"
+      ],
+      "why": "I principi lean hanno portato meno livelli gerarchici, confini sfocati con condivisione di compiti, teamwork, più autonomia e miglioramento continuo, che è la risposta corretta al Wooclap. Gerarchia rigida, confini netti e grandi volumi a magazzino sono tratti tayloristi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Contesti e persone",
+      "q": "Secondo Lippens et al. (2023), a parità di CV chi ha meno probabilità di essere ricontattato?",
+      "opts": [
+        "Il candidato con disabilità",
+        "Il candidato anziano",
+        "Il candidato di minoranza etnica",
+        "La candidata donna"
+      ],
+      "why": "Nei test per corrispondenza il candidato con disabilità ha circa il 41% di probabilità in meno, l'anziano il 37%, chi ha minore attrattività il 31% e chi è di minoranza etnica il 29%. Le donne hanno invece circa il 4% in più. Il gruppo più penalizzato non è quello che di solito ci si aspetta."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Contesti e persone",
+      "q": "Da che cosa è causato il vuoto demografico?",
+      "opts": [
+        "Dal calo di natalità e mortalità e da una vita più lunga",
+        "Dall'emigrazione dei giovani verso altri paesi",
+        "Dall'aumento delle nascite e della mortalità infantile",
+        "Dal pensionamento anticipato dei lavoratori anziani"
+      ],
+      "why": "Il vuoto demografico nasce dal calo dei tassi di natalità e mortalità e dall'innalzamento della speranza di vita. L'emigrazione e i pensionamenti anticipati non sono indicati come causa. La terza opzione descrive l'esatto contrario della tendenza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Le sfide",
+      "q": "Quali sono le quattro sfide da affrontare indicate dalle slide?",
+      "opts": [
+        "Flessibilità, diversità, sicurezza e qualità, rappresentanza",
+        "Automazione, gig economy, offshoring, polarizzazione",
+        "Selezione, formazione, valutazione, carriera",
+        "Stress, burnout, mobbing, workaholism"
+      ],
+      "why": "Le quattro sfide sono la flessibilità contrattuale, la gestione della diversità, la sicurezza e qualità del lavoro e la rappresentanza sindacale. Automazione e gig economy sono temi del capitolo 2, selezione e formazione sono temi HR, stress e burnout arrivano nella parte di Vignoli."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Flessibilità",
+      "q": "Che cosa ha contribuito ad aumentare la deregolamentazione del lavoro?",
+      "opts": [
+        "La flessibilità contrattuale",
+        "La sindacalizzazione dei giovani",
+        "La stabilità del posto di lavoro",
+        "La protezione dei contratti atipici"
+      ],
+      "why": "La deregolamentazione del mercato del lavoro ha aumentato la flessibilità contrattuale. Al contrario la sindacalizzazione cala proprio tra giovani e precari, e la stabilità del posto e la protezione dei contratti atipici sono diminuite."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Gestione della diversità",
+      "q": "Come definisce Roosevelt (2001) il Diversity Management?",
+      "opts": [
+        "Un processo per un ambiente che funzioni per tutti",
+        "Una quota obbligatoria di assunzioni per le minoranze",
+        "Un corso di formazione contro gli stereotipi",
+        "Una politica per ridurre i conflitti tra generazioni"
+      ],
+      "why": "Il Diversity Management è un complessivo processo di gestione per lo sviluppo di un ambiente che funzioni per tutti i dipendenti. Non coincide con quote obbligatorie, con un singolo corso o con la sola gestione dei conflitti tra generazioni, che sono al massimo strumenti o aspetti parziali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Gestione della diversità",
+      "q": "Che cosa sono gli unconscious bias?",
+      "opts": [
+        "Scorciatoie di giudizio basate su stereotipi inconsapevoli",
+        "Discriminazioni volute e dichiarate dal datore di lavoro",
+        "Errori di calcolo nelle buste paga dei lavoratori",
+        "Preferenze personali consapevoli per certi colleghi"
+      ],
+      "why": "Gli unconscious bias sono scorciatoie di giudizio basate su stereotipi inconsapevoli, che possono distorcere selezione, valutazione e carriera (Bertrand e Mullainathan, 2004). La parola chiave è inconsapevoli: discriminazioni volute o preferenze consapevoli sono un'altra cosa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sicurezza e qualità del lavoro",
+      "q": "Quando un lavoro si può definire dignitoso?",
+      "opts": [
+        "Quando è coerente con valori e capacità e dà sostentamento e legami",
+        "Quando garantisce uno stipendio alto e un contratto stabile",
+        "Quando prevede poche ore e nessuna responsabilità",
+        "Quando è svolto in una grande impresa con sindacato"
+      ],
+      "why": "Un lavoro è dignitoso quanto più è significativo: coerente con valori, interessi e capacità, capace di garantire sostentamento, connessioni sociali e autodeterminazione. Stipendio alto o contratto stabile da soli non bastano, e la dimensione dell'impresa non è un criterio."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Rappresentanza sindacale",
+      "q": "Quale di queste è una funzione del sindacato secondo il capitolo?",
+      "opts": [
+        "Bilanciare il potere nella contrattazione",
+        "Selezionare il personale per le aziende associate",
+        "Decidere gli obiettivi di produzione dell'impresa",
+        "Fissare per legge i salari minimi nazionali"
+      ],
+      "why": "Il sindacato ha tre funzioni: bilanciare le disuguaglianze di potere nella contrattazione, dare voce alle preoccupazioni dei lavoratori e regolare il conflitto sociale durante ristrutturazioni e chiusure. Selezione, obiettivi di produzione e leggi sui salari non sono funzioni sindacali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Richieste lavorative",
+      "q": "Come definiscono le richieste lavorative Demerouti et al. (2001)?",
+      "opts": [
+        "Aspetti del lavoro che chiedono sforzo e hanno costi psicofisici",
+        "Aspetti del lavoro che aiutano a raggiungere gli obiettivi",
+        "Caratteristiche personali che aiutano a controllare l'ambiente",
+        "Compensi e benefit offerti in cambio della prestazione"
+      ],
+      "why": "Le richieste sono aspetti fisici, sociali o organizzativi del lavoro che richiedono uno sforzo fisico o mentale sostenuto e sono associati a costi fisiologici e psicologici. Aiutare a raggiungere gli obiettivi è una funzione delle risorse lavorative. Le caratteristiche che aiutano a controllare l'ambiente sono le risorse personali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Richieste lavorative",
+      "q": "«Situazioni potenzialmente stressanti con elementi sia ostacolanti sia sfidanti». Di cosa si parla?",
+      "opts": [
+        "Di richieste lavorative",
+        "Di risorse lavorative",
+        "Di richieste cognitive",
+        "Di risorse personali"
+      ],
+      "why": "È la domanda Wooclap: secondo Lazarus (1999) le situazioni potenzialmente stressanti contengono elementi minacciosi e sfidanti, e da qui nasce la distinzione tra richieste sfidanti e ostacolanti. Le richieste cognitive sono solo un tipo di richiesta. Le risorse aiutano invece a fronteggiare le richieste."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Richieste lavorative",
+      "q": "Quale di queste è una richiesta sfidante (challenge)?",
+      "opts": [
+        "La pressione temporale",
+        "Il conflitto di ruolo",
+        "Il conflitto lavoro-famiglia",
+        "L'ambiguità di ruolo"
+      ],
+      "why": "Sono richieste sfidanti pressione temporale, scadenze urgenti, carico di lavoro e carico cognitivo, vissute come occasioni di crescita. Ambiguità e conflitto di ruolo, conflitti interpersonali, conflitto lavoro-famiglia e turni sono richieste ostacolanti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Richieste lavorative",
+      "q": "Quale di queste è una richiesta ostacolante (hindrance)?",
+      "opts": [
+        "L'ambiguità di ruolo",
+        "Il carico cognitivo",
+        "Le scadenze urgenti",
+        "Il carico di lavoro"
+      ],
+      "why": "L'ambiguità di ruolo è un ostacolo alla crescita e agli obiettivi, quindi una richiesta ostacolante. Carico cognitivo, scadenze urgenti e carico di lavoro sono invece richieste sfidanti, con connotazione positiva perché vissute come occasioni di padronanza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Richieste lavorative",
+      "q": "Chi ha aggiunto le richieste minacciose (threat) alla distinzione sfidanti-ostacolanti?",
+      "opts": [
+        "Marzocchi et al. (2024)",
+        "LePine et al. (2005)",
+        "Demerouti et al. (2001)",
+        "Hülsheger e Schewe (2011)"
+      ],
+      "why": "Marzocchi et al. (2024) aggiungono le richieste minacciose, come aggressioni, domande emotive e difficoltà con i clienti, in una meta-analisi sulla sanità europea. LePine et al. confermano la distinzione sfidanti-ostacolanti, Demerouti et al. definiscono richieste e risorse, Hülsheger e Schewe studiano surface e deep acting."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tipi di richieste",
+      "q": "Da quali due fattori derivano le domande sociali?",
+      "opts": [
+        "La dimensione cooperativa e i lavori di servizio",
+        "Il carico di lavoro e la pressione temporale",
+        "Le display rules e il surface acting",
+        "La digitalizzazione e il lavoro da remoto"
+      ],
+      "why": "Le domande sociali hanno due origini: la dimensione cooperativa (teamwork) e i lavori di servizio, dove il lavoratore rappresenta l'azienda ma il cliente lo vorrebbe dalla sua parte. Carico e pressione sono domande quantitative, le display rules riguardano le domande emotive."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tipi di richieste",
+      "q": "Quale di queste può essere considerata una domanda lavorativa?",
+      "opts": [
+        "Il carico fisico e mentale",
+        "Il supporto dei colleghi",
+        "La chiarezza di ruolo",
+        "Le opportunità di carriera"
+      ],
+      "why": "Il carico fisico e mentale richiede sforzo e ha costi, quindi è una domanda. Supporto dei colleghi, chiarezza di ruolo e opportunità di carriera sono risorse lavorative, rispettivamente di livello sociale, di organizzazione del lavoro e organizzativo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Display rules",
+      "q": "In che cosa consiste il surface acting?",
+      "opts": [
+        "Modificare solo l'espressione esterna dell'emozione",
+        "Cercare di provare davvero l'emozione richiesta",
+        "Esprimere liberamente le emozioni che si provano",
+        "Evitare ogni contatto emotivo con i clienti"
+      ],
+      "why": "Nel surface acting si recita in superficie, cambiando solo l'espressione esterna. Nel deep acting si cerca di provare davvero l'emozione richiesta, per esempio mettendosi nei panni del cliente. Le display rules chiedono proprio di non esprimere liberamente le emozioni."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Risorse lavorative",
+      "q": "Qual è l'assunto di base della Teoria della Conservazione delle Risorse (Hobfoll)?",
+      "opts": [
+        "Le persone cercano di acquisire, conservare e proteggere le risorse",
+        "Le persone tendono a spendere le risorse appena le ottengono",
+        "Le risorse contano solo se sono di tipo economico",
+        "Guadagnare una risorsa pesa più che perderla"
+      ],
+      "why": "Per la COR le persone cercano di acquisire, conservare e proteggere le proprie risorse per mantenere o accrescere il benessere. Le risorse non sono solo economiche: includono oggetti, caratteristiche personali, condizioni ed energie. Inoltre vale il contrario dell'ultima opzione: le perdite pesano di più."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Risorse lavorative",
+      "q": "Nella teoria COR, che cosa afferma la supremazia psicologica delle perdite?",
+      "opts": [
+        "Perdere una risorsa pesa più che guadagnarne una equivalente",
+        "Guadagnare una risorsa pesa più che perderne una",
+        "Chi ha poche risorse tende a perderne sempre di più",
+        "Senza risorse la persona diventa difensiva e aggressiva"
+      ],
+      "why": "La supremazia delle perdite dice che perdere una risorsa pesa più che guadagnarne una equivalente. Chi ha poche risorse e ne perde sempre di più descrive la spirale di perdita. La modalità difensiva e aggressiva quando le risorse sono esaurite è il principio della disperazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Risorse lavorative",
+      "q": "Quale di queste è una funzione delle risorse lavorative secondo Demerouti et al. (2001)?",
+      "opts": [
+        "Stimolare crescita e sviluppo personale",
+        "Richiedere uno sforzo mentale sostenuto",
+        "Aumentare i costi fisiologici del lavoro",
+        "Imporre regole sulle emozioni da mostrare"
+      ],
+      "why": "Le risorse lavorative favoriscono il raggiungimento degli obiettivi, riducono le richieste e i loro costi e stimolano crescita e sviluppo personale. Sforzo sostenuto e costi fisiologici definiscono invece le richieste, e le regole sulle emozioni sono le display rules, una domanda emotiva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Risorse personali",
+      "q": "Che cosa sono le risorse personali?",
+      "opts": [
+        "Aspetti del Sé legati alla capacità di controllare l'ambiente",
+        "Risorse dell'ambiente di lavoro come il supporto dei colleghi",
+        "Comportamenti personali osservabili durante il lavoro",
+        "Beni materiali posseduti dal lavoratore"
+      ],
+      "why": "Le risorse personali sono caratteristiche psicologiche, come capitale psicologico e proattività, o aspetti del Sé, associati alla resilienza, che si riferiscono alla capacità di controllare e influenzare con successo il proprio ambiente. Il supporto dei colleghi è una risorsa lavorativa, non personale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Risorse personali",
+      "q": "Quali sono le componenti del capitale psicologico (Luthans et al., 2007)?",
+      "opts": [
+        "Autoefficacia, ottimismo, speranza, resilienza",
+        "Autostima, estroversione, ottimismo, proattività",
+        "Competenza, autonomia, relazione, speranza",
+        "Resilienza, coscienziosità, empatia, fiducia"
+      ],
+      "why": "Il capitale psicologico ha quattro componenti: autoefficacia, ottimismo, speranza e resilienza. Competenza, autonomia e relazione sono i bisogni della SDT, estroversione e coscienziosità sono tratti dei Big Five."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Risorse personali",
+      "q": "Come definisce la proattività Crant (2000)?",
+      "opts": [
+        "Prendere l'iniziativa e rimettere in discussione lo status quo",
+        "Adattarsi rapidamente alle richieste del proprio capo",
+        "Accettare contratti flessibili per avere più occasioni",
+        "Pianificare con cura ogni attività prima di agire"
+      ],
+      "why": "La proattività è prendere l'iniziativa per migliorare le circostanze attuali o crearne di nuove, rimettendo in discussione lo status quo anziché adattarsi passivamente. Adattarsi alle richieste del capo è il contrario. Attenzione: la proattività non ha nulla a che fare con la flessibilità contrattuale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Risorse personali",
+      "q": "Che cosa riguarda il concetto di employability?",
+      "opts": [
+        "La fase di ingresso e lo sviluppo di carriera",
+        "Solo la permanenza nell'attuale posto di lavoro",
+        "Solo la fase di pensionamento del lavoratore",
+        "La capacità di gestire le emozioni dei clienti"
+      ],
+      "why": "L'occupabilità è l'abilità e la probabilità di trovare un lavoro e di mantenerlo o trovarne uno migliore: riguarda quindi la fase di ingresso e lo sviluppo di carriera. Non si limita al posto attuale e non c'entra con la gestione delle emozioni."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Risorse personali",
+      "q": "Quali sono le 4 C dell'adattabilità di carriera?",
+      "opts": [
+        "Concern, control, curiosity, confidence",
+        "Commitment, control, creativity, competence",
+        "Concern, coping, cooperation, confidence",
+        "Curiosity, competence, challenge, commitment"
+      ],
+      "why": "Le quattro dimensioni sono concern (interesse per il futuro), control (responsabilità del proprio sviluppo), curiosity (esplorazione dei Sé possibili) e confidence (autoefficacia). Le altre opzioni mescolano termini plausibili ma non appartenenti al modello."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Flessibilità",
+      "q": "Che cosa mostrano le meta-analisi sulla flessibilità temporale e contrattuale?",
+      "opts": [
+        "La temporale aiuta, la contrattuale aumenta il distress",
+        "Entrambe migliorano il benessere dei lavoratori",
+        "Entrambe aumentano il distress psicologico",
+        "La contrattuale aiuta, la temporale aumenta l'assenteismo"
+      ],
+      "why": "La flessibilità temporale (Baltes et al., 1999) è associata a meno assenteismo e più produttività. Quella contrattuale (Virtanen et al., 2005) aumenta del 25% il rischio di distress. Quando la flessibilità è una scelta del lavoratore fa bene, quando è un rischio scaricato su di lui fa male."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Flessibilità",
+      "q": "In che senso la flessibilità divide i lavoratori in insider e outsider?",
+      "opts": [
+        "Insider con competenze pregiate, outsider vulnerabili",
+        "Insider che lavorano in sede, outsider da remoto",
+        "Insider con contratto sindacale, outsider senza",
+        "Insider giovani, outsider anziani vicini alla pensione"
+      ],
+      "why": "Il libro sottolinea l'ambivalenza della flessibilità: gli insider hanno competenze pregiate e carriera, gli outsider sono vulnerabili e meno pagati. La distinzione non riguarda il luogo di lavoro, il sindacato o l'età."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Gestione della diversità",
+      "q": "Un'azienda con molta diversità interna ha automaticamente prestazioni migliori?",
+      "opts": [
+        "No, dipende dalle condizioni e le prove sono miste",
+        "Sì, la diversità migliora sempre la performance",
+        "No, la diversità peggiora sempre la performance",
+        "Sì, ma solo se riguarda l'età dei lavoratori"
+      ],
+      "why": "La risposta onesta è dipende: le prove sono miste. La diversità di età non ha relazione con la team performance, quella culturale aumenta il conflitto ma anche la soddisfazione nei gruppi piccoli, e Roberson e Park trovano una relazione a U. Funziona con strategia, pratiche HR, clima cooperativo e leadership partecipativa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Gestione della diversità",
+      "q": "Che cosa hanno trovato Roberson e Park (2006) sulla diversità tra i leader e il profitto?",
+      "opts": [
+        "Una relazione non lineare a U",
+        "Una relazione lineare positiva",
+        "Una relazione lineare negativa",
+        "Nessuna relazione di alcun tipo"
+      ],
+      "why": "Su 100 aziende non c'è una relazione lineare con il profitto, ma una relazione non lineare a U significativa: la diversità tra i leader rende solo quando supera una certa soglia."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Gestione della diversità",
+      "q": "Secondo Bell et al. (2011), quale tipo di diversità ha un effetto positivo sulla performance?",
+      "opts": [
+        "Quelle di professionalità",
+        "Quelle di età anagrafica",
+        "Quelle di genere",
+        "Quelle etniche e culturali"
+      ],
+      "why": "Nella meta-analisi di Bell et al. l'effetto è positivo per le differenze di compito e professionalità, nullo per l'età e piccolo e negativo per genere ed etnia."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Gestione della diversità",
+      "q": "Quali sono le cause principali del gender gap salariale?",
+      "opts": [
+        "Segmentazione, aspettative, poca negoziazione, stereotipi",
+        "Minore istruzione e minori competenze delle donne",
+        "Preferenza delle donne per il lavoro part-time",
+        "Leggi che fissano stipendi diversi per genere"
+      ],
+      "why": "Le quattro cause sono la segmentazione del mercato, le self-confirming expectations (aspettandosi discriminazione si scelgono carriere meno ambiziose), la minore negoziazione dello stipendio e stereotipi e discriminazione. Le altre opzioni non sono indicate dal capitolo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Gestione della diversità",
+      "q": "Che cosa mostra lo studio di De Pater, Judge e Scott (2014) sulle star di Hollywood?",
+      "opts": [
+        "Le attrici toccano il massimo molto prima degli attori",
+        "Attori e attrici raggiungono il massimo alla stessa età",
+        "Le attrici guadagnano più degli attori dopo i 50 anni",
+        "I compensi crollano allo stesso modo per entrambi"
+      ],
+      "why": "Gli attori raggiungono il guadagno massimo a 51,2 anni, le attrici a 34,5. Dopo quell'età i compensi delle donne crollano, quelli degli uomini restano stabili. È un esempio del gender gap legato all'età."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sicurezza e qualità del lavoro",
+      "q": "Che cosa ha trovato Allan et al. (2018) sul meaningful work?",
+      "opts": [
+        "Forti legami con engagement, commitment e soddisfazione",
+        "Nessun legame con atteggiamenti e comportamenti",
+        "Un legame forte solo con la performance",
+        "Un effetto positivo sull'assenteismo"
+      ],
+      "why": "La significatività del lavoro correla molto con engagement (.74), commitment (.75) e soddisfazione (.74), meno con performance e OCB (.33), e negativamente con il withdrawal (−.49). Una sorpresa: passando per l'engagement aumenta il turnover, forse perché chi è engaged cerca altrove occasioni ancora più significative."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sicurezza e qualità del lavoro",
+      "q": "Quale messaggio contraddittorio manda il lavoro di oggi secondo il libro?",
+      "opts": [
+        "Chiede più impegno ma offre meno stabilità e sicurezza",
+        "Chiede meno impegno ma offre più stabilità",
+        "Offre più autonomia ma meno occasioni di crescita",
+        "Offre più sicurezza ma meno significato"
+      ],
+      "why": "Il lavoro di oggi chiede più coinvolgimento e impegno, ma offre meno stabilità e meno sicurezza economica. Per questo l'insicurezza lavorativa si aggiunge ai rischi psicosociali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Richieste lavorative",
+      "q": "Che cosa mostra la meta-analisi di LePine et al. (2005) su richieste sfidanti e ostacolanti?",
+      "opts": [
+        "Strain da entrambe, motivazione solo dalle sfidanti",
+        "Solo le ostacolanti aumentano lo strain",
+        "Entrambe aumentano motivazione e performance",
+        "Le sfidanti riducono lo strain, le ostacolanti no"
+      ],
+      "why": "Entrambi i tipi di richieste aumentano lo strain, ma solo le sfidanti aumentano anche motivazione e performance, mentre le ostacolanti le riducono. Le sfidanti quindi motivano anche se affaticano."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Richieste lavorative",
+      "q": "Nel modello di Marzocchi et al. (2024), che effetto hanno le richieste minacciose?",
+      "opts": [
+        "Aumentano lo strain e riducono la motivazione",
+        "Aumentano sia lo strain sia la motivazione",
+        "Riducono lo strain e aumentano la motivazione",
+        "Non hanno effetti nel tempo"
+      ],
+      "why": "Nel modello a due tempi le richieste minacciose aumentano lo strain e riducono la motivazione. Le risorse fanno l'opposto: aumentano la motivazione e riducono lo strain. Aumentare sia strain sia motivazione è il profilo delle richieste sfidanti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Display rules",
+      "q": "Che cosa mostra la meta-analisi di Hülsheger e Schewe (2011) su surface e deep acting?",
+      "opts": [
+        "Il surface acting logora; il deep acting soddisfa i clienti",
+        "Il deep acting logora più del surface acting",
+        "Entrambi riducono l'esaurimento emotivo",
+        "Il surface acting migliora la soddisfazione dei clienti"
+      ],
+      "why": "Il surface acting è legato a esaurimento emotivo, cinismo e sintomi psicosomatici e riduce la soddisfazione lavorativa, senza soddisfare i clienti. Il deep acting non ha costi rilevanti e migliora la soddisfazione dei clienti (.37)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tipi di richieste",
+      "q": "Che cosa implica l'aumento delle domande cognitive nei lavori più qualificati?",
+      "opts": [
+        "Servono diagnosi, ipotesi creative e decisioni incerte",
+        "Servono più forza fisica e resistenza alla fatica",
+        "Servono soprattutto ritmi più veloci e ripetitivi",
+        "Servono meno competenze grazie all'automazione"
+      ],
+      "why": "Nei lavori dei knowledge workers crescono le domande cognitive: diagnosi, formulazione di ipotesi anche creative e presa di decisione in contesti incerti. Forza fisica e ritmi ripetitivi sono altri tipi di richiesta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Risorse lavorative",
+      "q": "Ricevere supporto al lavoro è sempre positivo per chi lo riceve?",
+      "opts": [
+        "No, se non richiesto può far sentire incompetenti",
+        "Sì, il supporto è sempre e comunque una risorsa",
+        "Sì, ma solo se arriva dal proprio supervisore",
+        "No, il supporto aumenta sempre lo stress di chi lo riceve"
+      ],
+      "why": "La maggioranza dell'aula ha risposto falso, ed è corretto: il supporto non richiesto o mal dato può far sentire incompetenti. Non è però vero che il supporto faccia sempre male: Shirom et al. trovano che l'alto supporto dei colleghi riduce il rischio di mortalità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Risorse lavorative",
+      "q": "Secondo Shirom et al. (2011), che effetto ha l'alto controllo sul rischio di mortalità?",
+      "opts": [
+        "Lo riduce negli uomini e lo aumenta nelle donne",
+        "Lo riduce allo stesso modo in uomini e donne",
+        "Lo aumenta allo stesso modo in uomini e donne",
+        "Non ha effetti: conta solo il carico di lavoro"
+      ],
+      "why": "Seguendo 820 lavoratori per vent'anni, l'alto controllo riduceva il rischio di mortalità negli uomini ma lo aumentava nelle donne. Il supporto dei colleghi riduceva il rischio. Le risorse quindi non vanno idealizzate."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Risorse lavorative",
+      "q": "In quali condizioni l'autonomia funziona davvero da risorsa?",
+      "opts": [
+        "Se la persona ha le risorse personali per gestirla",
+        "Sempre, a prescindere dalla persona",
+        "Solo nei lavori manuali e ripetitivi",
+        "Solo se è accompagnata da un aumento di stipendio"
+      ],
+      "why": "L'autonomia funziona da risorsa solo se la persona ha le risorse personali per gestirla. È uno dei punti che mostrano che le risorse non vanno idealizzate, insieme al supporto mal dato e agli effetti diversi del controllo nei due generi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Risorse personali",
+      "q": "Che differenza c'è tra mediazione e moderazione?",
+      "opts": [
+        "Mediazione: perché X influenza Y; moderazione: quando o per chi",
+        "Mediazione: quando X influenza Y; moderazione: perché",
+        "Mediazione e moderazione sono sinonimi",
+        "Mediazione riguarda le risorse, moderazione le richieste"
+      ],
+      "why": "La mediazione (X → M → Y) chiede perché o attraverso quale meccanismo X influenza Y. La moderazione (W modifica X → Y) chiede quando o per chi X influenza Y. La seconda opzione inverte le definizioni."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Risorse personali",
+      "q": "In che modi agiscono le risorse personali secondo il capitolo?",
+      "opts": [
+        "Moderazione, mediazione e influenza sulla percezione",
+        "Solo riducendo direttamente le richieste lavorative",
+        "Solo aumentando lo stipendio percepito",
+        "Solo sostituendo le risorse dell'ambiente di lavoro"
+      ],
+      "why": "Le risorse personali funzionano in tre modi: moderano l'effetto delle richieste e delle risorse, fanno da mediatori quando un buon contesto le genera, e influenzano il modo in cui la persona percepisce le caratteristiche del lavoro. Non agiscono solo in un modo né sostituiscono le risorse lavorative."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Risorse personali",
+      "q": "Che differenza c'è tra employability e adaptability?",
+      "opts": [
+        "Trovare e tenere un lavoro vs gestire attivamente il ruolo",
+        "Gestire attivamente il ruolo vs trovare e tenere un lavoro",
+        "Sono sinonimi della flessibilità contrattuale",
+        "La prima riguarda i giovani, la seconda solo gli anziani"
+      ],
+      "why": "L'employability è l'abilità e la probabilità di trovare un lavoro e mantenerlo o trovarne uno migliore. L'adaptability è una strategia di coping attivo per gestire compiti, transizioni e difficoltà del ruolo, con le 4 C. Nessuna delle due coincide con la flessibilità contrattuale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Risorse personali",
+      "q": "Quali effetti positivi ha l'adaptability come risorsa di autoregolazione della carriera?",
+      "opts": [
+        "Pianificazione migliore, più coinvolgimento e soddisfazione",
+        "Minori richieste di lavoro e meno responsabilità nel ruolo",
+        "Stipendi più alti e contratti più stabili nel tempo",
+        "Meno bisogno di formazione e di aggiornamento continuo"
+      ],
+      "why": "L'adattabilità porta a una migliore pianificazione della carriera, a più coinvolgimento personale e a più soddisfazione per il lavoro e per la vita. Non riduce le richieste né garantisce stipendio o contratto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Risorse personali",
+      "q": "Secondo Blustein (2006), quali sono le tre funzioni del lavoro?",
+      "opts": [
+        "Sostentamento, connessione sociale, autodeterminazione",
+        "Reddito, carriera e prestigio sociale della professione",
+        "Sicurezza, appartenenza e autorealizzazione personale",
+        "Produttività, efficienza e qualità del servizio"
+      ],
+      "why": "Blustein individua tre funzioni del lavoro: mezzo di sostentamento e potere, strumento di connessione sociale e via di autodeterminazione. Sicurezza, appartenenza e autorealizzazione richiamano invece la piramide di Maslow."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Richieste lavorative",
+      "q": "Un operatore di call center riceve ogni giorno telefonate di clienti aggressivi. Di cosa si tratta?",
+      "opts": [
+        "Di una richiesta lavorativa di tipo minaccioso",
+        "Di una risorsa lavorativa di tipo organizzativo",
+        "Di una richiesta lavorativa di tipo sfidante",
+        "Di una risorsa personale da sviluppare"
+      ],
+      "why": "Le aggressioni e le difficoltà di interazione con i clienti sono richieste minacciose, secondo Marzocchi et al. (2024). Non sono una risorsa, e non sono sfidanti perché non vengono vissute come occasioni di crescita."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Richieste lavorative",
+      "q": "Una studentessa ha molto da studiare per l'esame e lo vive come occasione per imparare. Che richiesta è?",
+      "opts": [
+        "Una richiesta sfidante",
+        "Una richiesta ostacolante",
+        "Una richiesta minacciosa",
+        "Una risorsa personale"
+      ],
+      "why": "Nell'esercizio in aula il carico di studio è stato indicato come richiesta sfidante: è vissuto come occasione di crescita e padronanza. Pendolarismo, piattaforme e tempo davanti ai dispositivi erano invece richieste ostacolanti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Richieste lavorative",
+      "q": "Un'infermiera non sa con chiarezza cosa ci si aspetta da lei e riceve ordini contrastanti. Che richiesta è?",
+      "opts": [
+        "Una richiesta ostacolante",
+        "Una richiesta sfidante",
+        "Una richiesta minacciosa",
+        "Una richiesta fisica"
+      ],
+      "why": "Ambiguità e conflitto di ruolo sono richieste ostacolanti: vissute come ostacoli agli obiettivi, aumentano lo strain e riducono motivazione e performance. Non sono minacciose, che riguardano aggressioni e difficoltà con i clienti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tipi di richieste",
+      "q": "Un operaio lavora in un ambiente rumoroso, con posture scomode e carichi pesanti. Che tipo di richieste?",
+      "opts": [
+        "Richieste fisiche",
+        "Richieste cognitive",
+        "Richieste sociali",
+        "Richieste emotive"
+      ],
+      "why": "Rumori, odori, posture scomode, sostanze pericolose e carichi pesanti sono richieste fisiche. Influiscono sugli stati psicologici, ma non sono l'oggetto principale della psicologia."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Display rules",
+      "q": "Una cassiera sorride ai clienti anche quando è arrabbiata, senza cambiare ciò che prova. Che strategia usa?",
+      "opts": [
+        "Surface acting",
+        "Deep acting",
+        "Job crafting",
+        "Coping proattivo"
+      ],
+      "why": "Modificare solo l'espressione esterna senza cambiare l'emozione provata è surface acting, che si associa a esaurimento emotivo e cinismo. Nel deep acting cercherebbe di provare davvero l'emozione, per esempio mettendosi nei panni del cliente."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Display rules",
+      "q": "Un assistente di volo prova a mettersi nei panni del passeggero arrabbiato per sentirsi davvero comprensivo. Che strategia è?",
+      "opts": [
+        "Deep acting",
+        "Surface acting",
+        "Display rule",
+        "Emotion suppression"
+      ],
+      "why": "Cercare di provare davvero l'emozione richiesta è deep acting, che non ha costi rilevanti e migliora la soddisfazione dei clienti. La display rule è la regola da rispettare, non la strategia per farlo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Risorse lavorative",
+      "q": "Un lavoratore ha un buon rapporto con capo e colleghi e un clima positivo. A che livello sono queste risorse?",
+      "opts": [
+        "Interpersonale e sociale",
+        "Organizzativo",
+        "Organizzazione del lavoro",
+        "Compito"
+      ],
+      "why": "Il supporto di supervisore e colleghi e il clima positivo sono risorse di livello interpersonale e sociale. Carriera e sicurezza del posto sono di livello organizzativo, chiarezza di ruolo e partecipazione alle decisioni di organizzazione del lavoro, autonomia e feedback del compito."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Risorse lavorative",
+      "q": "Un'impiegata può scegliere metodi e tempi del suo lavoro e riceve feedback. A che livello sono queste risorse?",
+      "opts": [
+        "Compito",
+        "Interpersonale e sociale",
+        "Organizzativo",
+        "Personale"
+      ],
+      "why": "Autonomia e controllo, feedback, varietà di competenze, significatività e identità del compito sono risorse del livello compito. Le risorse personali sono invece caratteristiche della persona, non del lavoro."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Risorse lavorative",
+      "q": "Un lavoro noioso, ripetitivo e con poco significato: su quale risorsa conviene agire?",
+      "opts": [
+        "Varietà di compiti",
+        "Supporto dei colleghi",
+        "Chiarezza del ruolo",
+        "Carico più adeguato"
+      ],
+      "why": "Nella tabella stressor-risorse delle slide, a poche occasioni di mettersi alla prova, lavoro noioso e poco significato corrisponde la varietà di compiti e di competenze. Il supporto risponde all'isolamento, la chiarezza di ruolo all'ambiguità, il carico adeguato alle richieste eccessive."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Risorse lavorative",
+      "q": "Un dipendente soffre di ambiguità di ruolo e scarso riconoscimento. Su quale risorsa agire?",
+      "opts": [
+        "Chiarezza del ruolo e feedback",
+        "Varietà dei compiti",
+        "Controllo su metodi e tempi",
+        "Contatti sociali"
+      ],
+      "why": "Ad ambiguità di ruolo, scarso riconoscimento e micromanaging la tabella delle slide associa chiarezza del ruolo, feedback e identità del compito. Il controllo su metodi e tempi risponde alla poca autonomia, i contatti sociali all'isolamento."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Risorse personali",
+      "q": "Il carico aumenta l'esaurimento perché porta a rimuginare la sera sul lavoro. Che relazione è?",
+      "opts": [
+        "Una mediazione",
+        "Una moderazione",
+        "Una correlazione spuria",
+        "Un effetto diretto"
+      ],
+      "why": "Il rimuginio serale spiega perché il carico porta all'esaurimento: è il meccanismo intermedio, quindi una mediazione. Se invece il sostegno del capo cambiasse la forza del legame, sarebbe una moderazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Risorse personali",
+      "q": "Con molto carico l'esaurimento è alto se il capo sostiene poco, moderato se sostiene molto. Che relazione è?",
+      "opts": [
+        "Una moderazione",
+        "Una mediazione",
+        "Una spirale di perdita",
+        "Un effetto di supremazia"
+      ],
+      "why": "Il sostegno del responsabile cambia quando o per chi il carico produce esaurimento: è una moderazione. La mediazione spiegherebbe perché, con un meccanismo intermedio. Spirale e supremazia delle perdite sono principi della teoria COR."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Risorse personali",
+      "q": "Una nuova assunta chiede feedback, rinegozia i compiti con il capo e si crea una rete. Che risorsa usa?",
+      "opts": [
+        "La proattività",
+        "La flessibilità contrattuale",
+        "Il surface acting",
+        "L'employability percepita"
+      ],
+      "why": "Ricerca di informazioni e feedback, negoziazione del ruolo, costruzione di reti e sviluppo delle competenze carenti sono le manifestazioni della proattività secondo Crant. La flessibilità contrattuale non ha nulla a che fare con la proattività."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Risorse lavorative",
+      "q": "Un lavoratore già esausto investe le poche energie rimaste per recuperare e ne perde ancora. Che principio COR è?",
+      "opts": [
+        "La spirale di perdita",
+        "La supremazia delle perdite",
+        "La disperazione",
+        "Il guadagno di risorse"
+      ],
+      "why": "Per proteggersi o recuperare bisogna investire altre risorse, e chi ne ha poche rischia di perderne sempre di più: è la spirale di perdita. La disperazione arriva quando le risorse sono esaurite e la persona diventa difensiva o aggressiva."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Risorse personali",
+      "q": "Un neolaureato pensa al suo futuro, esplora possibili percorsi e si sente capace di riuscire. Che risorsa mostra?",
+      "opts": [
+        "L'adattabilità di carriera",
+        "L'employability percepita",
+        "Il capitale umano",
+        "La proattività"
+      ],
+      "why": "Interesse per il futuro (concern), esplorazione dei Sé possibili (curiosity) e fiducia in sé (confidence) sono tre delle 4 C dell'adattabilità di carriera. L'employability riguarda invece la probabilità di trovare e mantenere un lavoro."
+    }
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 14,
+  "titolo_modulo": "La sicurezza sul lavoro: dall'errore umano al clima di sicurezza",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Numeri e approcci",
+      "q": "Come si distinguono gli infortuni in occasione di lavoro da quelli in itinere?",
+      "opts": [
+        "Durante l'attività o durante il tragitto",
+        "Gravi contro lievi e senza prognosi",
+        "Dei dipendenti contro quelli degli autonomi",
+        "In fabbrica contro quelli avvenuti in ufficio"
+      ],
+      "why": "Gli infortuni in occasione di lavoro avvengono durante l'attività, quelli in itinere negli spostamenti casa-lavoro o tra sedi. I primi tendono a calare, i secondi crescono: i luoghi di lavoro diventano più sicuri, gli spostamenti no."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Numeri e approcci",
+      "q": "Quale di questi NON è un approccio della psicologia alla sicurezza?",
+      "opts": [
+        "L'approccio direttivo",
+        "L'approccio ingegneristico-ergonomico",
+        "L'approccio motivazionale",
+        "L'approccio della cultura della sicurezza"
+      ],
+      "why": "Gli approcci individualistici sono ingegneristico-ergonomico, gestione delle risorse umane e motivazionale; quelli organizzativi riguardano cultura e clima di sicurezza. L'approccio direttivo non è tra questi: è una domanda Pandoracampus."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Che cos'è un incidente",
+      "q": "Che cos'è un near miss?",
+      "opts": [
+        "Un evento potenzialmente grave ma evitato",
+        "Un incidente con danni gravi alle persone",
+        "Un incidente con piccoli danni alle cose",
+        "Un errore commesso deliberatamente"
+      ],
+      "why": "Il near miss o quasi evento è un evento che avrebbe potuto avere conseguenze gravi ma non si è concretizzato in un incidente. Gli accidents causano danni a cose o persone, gli incidents danni minori."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Che cos'è un incidente",
+      "q": "Che cosa mostra la piramide di Heinrich, Petersen e Ross (1980)?",
+      "opts": [
+        "Per ogni infortunio grave ci sono molti eventi senza danni",
+        "Gli infortuni gravi sono più frequenti di quelli lievi",
+        "Tutti gli incidenti hanno la stessa gravità",
+        "I near miss sono rarissimi"
+      ],
+      "why": "Per ogni infortunio grave ci sono 10 infortuni minori, 30 incidenti con danni alle cose e 600 eventi senza danni visibili. La base della piramide, i near miss, è la fonte più ricca per prevenire."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Propensione agli incidenti",
+      "q": "Quanto spiega la personalità della variabilità nei comportamenti di sicurezza?",
+      "opts": [
+        "Circa il 13%",
+        "Circa il 50%",
+        "Circa l'80%",
+        "Nulla, non ha alcun ruolo"
+      ],
+      "why": "Nella meta-analisi di Beus et al. (2015) la personalità spiega solo il 13%: il grosso della varianza sta nel contesto. È importante comunicarlo alle aziende, che potrebbero pensare di risolvere la sicurezza solo selezionando certi profili."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Propensione agli incidenti",
+      "q": "Quali tratti si associano a comportamenti sicuri secondo Beus et al. (2015)?",
+      "opts": [
+        "Coscienziosità e amicalità",
+        "Nevroticismo ed estroversione",
+        "Apertura ed estroversione",
+        "Nevroticismo e apertura"
+      ],
+      "why": "Coscienziosità e amicalità si associano a comportamenti sicuri; nevroticismo ed estroversione sono debolmente legati a comportamenti non sicuri."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Secondo Reason, quali sono gli errori senza intenzione?",
+      "opts": [
+        "Slips e lapses",
+        "Mistakes e violazioni",
+        "Solo le violazioni",
+        "Solo i mistakes"
+      ],
+      "why": "Slips (sviste) e lapses (dimenticanze) sono fallimenti di esecuzione non intenzionali. Mistakes e violazioni sono intenzionali: nei mistakes è sbagliata l'intenzione, nelle violazioni c'è una scelta deliberata."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Come sono definiti i lapses nella tassonomia di Reason?",
+      "opts": [
+        "Dimenticanze e omissioni",
+        "Azioni diverse da quelle volute",
+        "Scelte deliberate contro le norme",
+        "Piani sbagliati eseguiti bene"
+      ],
+      "why": "I lapses sono errori di memorizzazione o recupero, cioè dimenticanze e omissioni, come annunciare un allegato e non metterlo. Le azioni diverse da quelle volute sono slips, le scelte deliberate violazioni, i piani sbagliati mistakes."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Che cosa sono i mistakes nella tassonomia di Reason?",
+      "opts": [
+        "Un'intenzione errata che guida un'azione coerente",
+        "Un'intenzione giusta con un'azione sbagliata",
+        "Una dimenticanza durante un compito",
+        "Una violazione deliberata delle regole"
+      ],
+      "why": "Nei mistakes l'intenzione è errata ma l'azione è coerente con essa: è un fallimento di pianificazione, giudizio o inferenza. Possono essere rule-based o knowledge-based."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Che cosa sono le violazioni nella tassonomia di Reason?",
+      "opts": [
+        "Scelte deliberate contrarie alle norme",
+        "Errori di memoria su compiti di routine",
+        "Azioni non congruenti con l'intenzione",
+        "Errori dovuti a conoscenze scarse"
+      ],
+      "why": "Le violazioni sono la scelta deliberata di un comportamento non conforme alle norme, con un forte legame con il contesto. Possono essere di routine o eccezionali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Che cosa si intende per razionalità riluttante?",
+      "opts": [
+        "Evitare lo sforzo di elaborare a lungo",
+        "Le troppe informazioni da elaborare",
+        "Gli errori dovuti alle euristiche",
+        "Il rifiuto di seguire le regole di sicurezza"
+      ],
+      "why": "La razionalità riluttante è la tendenza a evitare lo sforzo di elaborare informazioni complesse per lunghi periodi. Le troppe informazioni sono la razionalità limitata, gli errori da euristiche la razionalità imperfetta."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sicurezza come prodotto organizzativo",
+      "q": "Che cosa sono le condizioni latenti nello Swiss Cheese Model?",
+      "opts": [
+        "Decisioni manageriali lontane e silenti",
+        "Errori immediati degli operatori di prima linea",
+        "Incidenti avvenuti ma non denunciati",
+        "Rischi naturali imprevedibili e improvvisi"
+      ],
+      "why": "Le condizioni latenti sono decisioni manageriali, normative e organizzative lontane nel tempo e nello spazio, silenti a lungo, che emergono combinandosi con altri fattori. Gli errori immediati degli operatori sono errori attivi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sicurezza come prodotto organizzativo",
+      "q": "Secondo Perrow (1984), dove gli incidenti sono inevitabili?",
+      "opts": [
+        "Nei sistemi complessi e connessi",
+        "Nei lavori manuali semplici e ripetitivi",
+        "Nelle piccole aziende a conduzione familiare",
+        "Negli uffici amministrativi delle aziende"
+      ],
+      "why": "Per Perrow nei sistemi con interazioni complesse e connessioni strette gli incidenti sono inevitabili; per migliorare la sicurezza bisogna ridurre opacità e complessità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Clima di sicurezza",
+      "q": "Che cos'è il clima di sicurezza?",
+      "opts": [
+        "Percezioni condivise sulle priorità di sicurezza",
+        "La temperatura e l'aria nei luoghi di lavoro",
+        "Il numero di incidenti registrati in un anno",
+        "Le regole scritte nel manuale di sicurezza"
+      ],
+      "why": "Il clima di sicurezza è l'insieme delle percezioni condivise su come l'organizzazione considera la sicurezza: indica le priorità reali e guida i comportamenti. È una proprietà emergente del gruppo, non la somma delle percezioni individuali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Prestazione sicura",
+      "q": "Che cos'è la safety participation?",
+      "opts": [
+        "Comportamenti come segnalare rischi e proporre",
+        "Il rispetto delle procedure e l'uso delle protezioni",
+        "La partecipazione obbligatoria ai corsi di sicurezza",
+        "Il numero di infortuni evitati in un anno"
+      ],
+      "why": "La safety participation comprende comportamenti che migliorano la sicurezza, come segnalare rischi o proporre cambiamenti. Il rispetto di norme e protezioni è la safety compliance."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Prestazione sicura",
+      "q": "Che cosa sono le non-technical skills (Flin et al., 2008)?",
+      "opts": [
+        "Abilità cognitive e sociali oltre a quelle tecniche",
+        "Competenze tecniche specifiche di ogni mestiere",
+        "Abilità fisiche come forza e resistenza alla fatica",
+        "Conoscenze delle leggi sulla sicurezza"
+      ],
+      "why": "Le non-technical skills sono abilità cognitive, sociali e risorse personali che completano le abilità tecniche: consapevolezza situazionale, decision-making, teamwork, comunicazione, leadership e gestione di stress e fatica."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Numeri e approcci",
+      "q": "Come è cambiato lo sguardo della psicologia sugli incidenti?",
+      "opts": [
+        "Dalla ricerca del colpevole allo studio del sistema",
+        "Dallo studio del sistema alla ricerca del colpevole",
+        "Dalla prevenzione alla sola punizione",
+        "Dall'organizzazione alla sola personalità"
+      ],
+      "why": "La disciplina si è spostata dalla ricerca del colpevole, l'ultimo anello della catena, allo studio del sistema, per capire perché l'incidente è avvenuto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Che cos'è un incidente",
+      "q": "Quali sono le due caratteristiche di un incidente secondo Prati e Pietrantoni (2013)?",
+      "opts": [
+        "Imprevedibilità e indesiderabilità",
+        "Prevedibilità e gravità",
+        "Intenzionalità e frequenza",
+        "Ripetizione e durata"
+      ],
+      "why": "Un incidente è imprevedibile (con un margine di incertezza di cui si può calcolare la probabilità) e indesiderabile, con gravità variabile: accidents, incidents, near misses."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Come si proteggono le persone da slips, lapses e mistakes, in gran parte inevitabili?",
+      "opts": [
+        "Con la progettazione e i promemoria",
+        "Con sanzioni severe per chi sbaglia",
+        "Selezionando solo persone coscienziose",
+        "Con più ore di lavoro e controllo"
+      ],
+      "why": "Slips, lapses e mistakes sono in gran parte inevitabili, quindi la protezione va delegata a progettisti ed ergonomi: segnali distinguibili, avvisi a semaforo, promemoria come quello di Gmail per gli allegati."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Come si affrontano le violazioni?",
+      "opts": [
+        "Con formazione e consapevolezza del rischio",
+        "Con la sola riprogettazione ergonomica dei posti",
+        "Con promemoria automatici sullo schermo",
+        "Non si possono affrontare in alcun modo"
+      ],
+      "why": "Le violazioni sono scelte deliberate, quindi si affrontano con formazione sugli esiti negativi, cambiamento degli atteggiamenti e consapevolezza del rischio, non con i soli accorgimenti ergonomici."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Quale affermazione descrive meglio i rule-based mistakes?",
+      "opts": [
+        "Errori dovuti a una regola «se… allora» applicata male",
+        "Errori dovuti a un problema nuovo e poche conoscenze",
+        "Errori di memoria durante un compito di routine",
+        "Violazioni per risparmiare tempo"
+      ],
+      "why": "I rule-based mistakes nascono dall'applicazione inadeguata di regole «se… allora», come «se suona l'allarme è un'esercitazione». I knowledge-based riguardano problemi nuovi e conoscenze insufficienti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Quale fattore è un predittore importante di slips e lapses?",
+      "opts": [
+        "Il sovraccarico",
+        "L'estroversione",
+        "L'anzianità di servizio",
+        "Lo stipendio"
+      ],
+      "why": "Slips e lapses nascono da cadute di attenzione e automatismi interrotti, e il sovraccarico è un predittore importante, come nello scontro aereo di Washington del 2025 con un controllore «sopraffatto»."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sicurezza come prodotto organizzativo",
+      "q": "Secondo Turner (1978), da che cosa nascono gli incidenti?",
+      "opts": [
+        "Da miopia e sordità organizzativa",
+        "Solo dall'errore del singolo operatore",
+        "Da eventi naturali imprevedibili",
+        "Dalla personalità dei manager"
+      ],
+      "why": "Per Turner gli incidenti nascono da miopia e sordità organizzativa, cioè dall'incompatibilità tra le assunzioni culturali dell'organizzazione e la realtà. Anche rispettare le regole dipende dalle norme implicite del gruppo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sicurezza come prodotto organizzativo",
+      "q": "Nello Swiss Cheese Model, quando avviene un incidente?",
+      "opts": [
+        "Quando i buchi delle difese si allineano",
+        "Quando un solo strato di difesa cede",
+        "Quando l'operatore viola una regola",
+        "Quando mancano del tutto le difese"
+      ],
+      "why": "Ogni organizzazione ha difese a strati con buchi che si spostano; l'incidente avviene quando i buchi si allineano e la traiettoria li attraversa tutti, per l'interazione tra errori attivi e condizioni latenti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sicurezza come prodotto organizzativo",
+      "q": "Perché i near miss sono preziosi per la sicurezza?",
+      "opts": [
+        "Mostrano come le difese possono allinearsi",
+        "Dimostrano che il sistema è già sicuro",
+        "Permettono di individuare il colpevole",
+        "Non hanno alcuna utilità pratica"
+      ],
+      "why": "I near miss funzionano come vaccini: mobilitano le difese contro eventi più gravi, mostrano come le difese possono allinearsi, sono frequenti e quindi analizzabili e contrastano l'oblio organizzativo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sicurezza come prodotto organizzativo",
+      "q": "Perché i lavoratori temporanei e atipici sono più a rischio?",
+      "opts": [
+        "Conoscono meno le norme di sicurezza",
+        "Sono meno coscienziosi per natura",
+        "Lavorano sempre nei turni di notte",
+        "Non hanno diritto alle protezioni"
+      ],
+      "why": "I lavoratori temporanei e atipici hanno meno conoscenze, si conformano meno alle norme e partecipano meno alla costruzione della sicurezza: la cultura locale può normalizzare comportamenti insicuri a loro danno."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Clima di sicurezza",
+      "q": "Quale elemento NON è un indicatore del clima di sicurezza?",
+      "opts": [
+        "La pericolosità delle apparecchiature",
+        "Le priorità reali date alla sicurezza",
+        "La libertà di segnalare problemi",
+        "Le regole tacite tra capi e colleghi"
+      ],
+      "why": "Il clima riguarda le percezioni condivise su come l'organizzazione considera la sicurezza: priorità, libertà di segnalare, regole tacite. La pericolosità delle apparecchiature è un fattore tecnico, non un indicatore del clima."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Clima di sicurezza",
+      "q": "Quale stile di leadership favorisce di più un clima di sicurezza positivo?",
+      "opts": [
+        "Lo stile trasformazionale",
+        "Lo stile correttivo",
+        "Lo stile passivo",
+        "Lo stile autoritario"
+      ],
+      "why": "Lo stile trasformazionale, con apertura, comunicazione intensa e valorizzazione dei contributi, favorisce la partecipazione sulla sicurezza. Il correttivo cerca errori e colpevoli, il passivo interviene solo quando i problemi sono gravi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Clima di sicurezza",
+      "q": "Su quali due livelli si costruisce il clima di sicurezza?",
+      "opts": [
+        "Organizzativo formale e di gruppo",
+        "Individuale e familiare",
+        "Nazionale e internazionale",
+        "Tecnico ed ergonomico"
+      ],
+      "why": "Il livello organizzativo formale comprende politiche, procedure e regole esplicite; il livello di gruppo pratiche concrete e regole tacite condivise tra membri e supervisori."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Prestazione sicura",
+      "q": "Perché si misura la prestazione sicura invece dei soli incidenti?",
+      "opts": [
+        "L'assenza di incidenti non prova che ci sia sicurezza",
+        "Gli incidenti sono troppo frequenti da contare",
+        "La legge vieta di contare gli incidenti",
+        "La prestazione sicura riguarda solo i manager"
+      ],
+      "why": "Un incidente indica che la sicurezza manca, ma non vale il contrario: l'assenza di incidenti non dimostra che la sicurezza ci sia. Per questo si misurano compliance e participation."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Prestazione sicura",
+      "q": "Nel modello di Christian et al. (2009), quale antecedente individuale ha un ruolo importante?",
+      "opts": [
+        "La coscienziosità",
+        "L'estroversione",
+        "L'apertura",
+        "L'amicalità"
+      ],
+      "why": "Tra i fattori personali del modello integrativo ci sono coscienziosità, nevroticismo, locus of control e atteggiamenti; la coscienziosità ha un ruolo importante come antecedente distale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Prestazione sicura",
+      "q": "Che cosa mostra la meta-analisi di Nahrgang et al. applicando il JD-R alla sicurezza?",
+      "opts": [
+        "Le risorse riducono gli incidenti",
+        "Le domande aumentano la compliance",
+        "Le risorse aumentano i comportamenti rischiosi",
+        "Domande e risorse non contano nulla"
+      ],
+      "why": "Le domande (rischi, richieste fisiche, complessità) aumentano il burnout ed esiti negativi; le risorse (conoscenza, autonomia, supporto, leadership, clima) aumentano engagement e compliance e riducono incidenti e comportamenti insicuri."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Prestazione sicura",
+      "q": "Quali sono i tre passaggi del management dell'errore?",
+      "opts": [
+        "Prevenzione, rilevamento rapido, gestione",
+        "Punizione, formazione, controllo",
+        "Analisi, sanzione, archiviazione",
+        "Selezione, addestramento, valutazione"
+      ],
+      "why": "Il management dell'errore prevede prevenzione, rilevamento rapido e gestione degli errori, in linea con il passaggio dalla cultura della colpa allo studio del sistema."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Un turista nel Regno Unito attraversa guardando dal lato sbagliato. Che errore è secondo Reason?",
+      "opts": [
+        "Slip",
+        "Lapse",
+        "Mistake",
+        "Violazione"
+      ],
+      "why": "L'intenzione è corretta (attraversare in sicurezza) ma l'azione non è congruente, per un automatismo: è uno slip, una svista tipica dei compiti di routine."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Un impiegato scrive «in allegato il file» e invia la mail senza allegato. Che errore è?",
+      "opts": [
+        "Lapse",
+        "Slip",
+        "Mistake",
+        "Violazione"
+      ],
+      "why": "È un errore di memorizzazione o recupero, cioè un'omissione: un lapse. Per questo Gmail ha introdotto un promemoria automatico, un esempio di protezione affidata alla progettazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Sente l'allarme e pensa «è la solita esercitazione», così non evacua. Che errore è?",
+      "opts": [
+        "Mistake rule-based",
+        "Slip",
+        "Lapse",
+        "Violazione eccezionale"
+      ],
+      "why": "È un'intenzione errata guidata da una regola «se… allora» applicata male: un mistake rule-based. L'azione è coerente con l'intenzione, ma l'intenzione è sbagliata."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Un team davanti a un problema mai visto segue la sicurezza eccessiva del leader e sbaglia. Che errore è?",
+      "opts": [
+        "Mistake knowledge-based",
+        "Mistake rule-based",
+        "Slip",
+        "Lapse"
+      ],
+      "why": "Problema nuovo, conoscenze insufficienti ed eccessiva fiducia in sé, spesso con un leader molto forte, sono il quadro dei mistakes knowledge-based."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Un operaio non usa ogni giorno i guanti protettivi per fare prima. Che errore è?",
+      "opts": [
+        "Violazione di routine",
+        "Violazione eccezionale",
+        "Slip",
+        "Mistake"
+      ],
+      "why": "È una scelta deliberata di non rispettare una norma, diventata abitudine per risparmiare tempo: una violazione di routine. Sarebbe eccezionale se avvenisse solo in circostanze particolari."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tassonomia dell'errore",
+      "q": "Un operaio vuole prendere il mouse ma afferra il telefono accanto. Che errore è?",
+      "opts": [
+        "Slip",
+        "Lapse",
+        "Mistake",
+        "Violazione"
+      ],
+      "why": "Intenzione corretta ma azione non congruente: è uno slip, come l'esempio delle slide di prendere il telefono invece del mouse."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tassonomia dell'errore",
+      "q": "In un esame una definizione descrive un piano sbagliato eseguito alla perfezione. Che errore è?",
+      "opts": [
+        "Mistake",
+        "Slip",
+        "Lapse",
+        "Violazione"
+      ],
+      "why": "Un'intenzione o un piano errati eseguiti in modo coerente sono un mistake, un fallimento di pianificazione o giudizio. Era la risposta a una domanda dell'esame del 15/12/2025."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Sicurezza come prodotto organizzativo",
+      "q": "Un'operatrice sbaglia un dosaggio; si scopre che il reparto era a corto di personale da anni per tagli decisi in passato. Come si leggono?",
+      "opts": [
+        "Errore attivo e condizione latente",
+        "Due errori attivi",
+        "Due condizioni latenti",
+        "Una violazione e un near miss"
+      ],
+      "why": "L'errore dell'operatrice è attivo, immediato e visibile; la carenza di personale decisa anni prima è una condizione latente. Nello Swiss Cheese Model l'incidente nasce dalla loro interazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Che cos'è un incidente",
+      "q": "Un carico cade da una gru in una zona vuota pochi secondi dopo il passaggio di un operaio. Che evento è?",
+      "opts": [
+        "Un near miss",
+        "Un accident",
+        "Un incident",
+        "Una violazione"
+      ],
+      "why": "Un evento con conseguenze potenzialmente gravi che non si è concretizzato in un danno è un near miss, alla base della piramide di Heinrich e prezioso per la prevenzione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Clima di sicurezza",
+      "q": "Un capo dice: «Aspetto che le cose vadano male prima di decidere». Che stile di leadership di sicurezza è?",
+      "opts": [
+        "Passivo",
+        "Correttivo",
+        "Trasformazionale",
+        "Consultivo"
+      ],
+      "why": "È un item di Kelloway et al. (2006) sulla leadership passiva, che non interviene finché i problemi non diventano gravi e non offre soluzioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Clima di sicurezza",
+      "q": "Un capo controlla continuamente e cerca subito il colpevole di ogni errore. Che stile è?",
+      "opts": [
+        "Correttivo",
+        "Trasformazionale",
+        "Passivo",
+        "Laissez-faire"
+      ],
+      "why": "Controllo e monitoraggio, ricerca di errori e colpevoli e comunicazione top-down caratterizzano lo stile correttivo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Clima di sicurezza",
+      "q": "Un capo esprime soddisfazione quando si lavora in modo sicuro e ascolta le preoccupazioni. Che stile è?",
+      "opts": [
+        "Trasformazionale",
+        "Correttivo",
+        "Passivo",
+        "Direttivo"
+      ],
+      "why": "Apertura, comunicazione intensa e valorizzazione dei contributi, come lodare il lavoro sicuro e ascoltare le preoccupazioni, sono lo stile trasformazionale, il più favorevole al clima di sicurezza."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Prestazione sicura",
+      "q": "Un'infermiera segnala un rischio e propone una nuova procedura di controllo. Che comportamento è?",
+      "opts": [
+        "Safety participation",
+        "Safety compliance",
+        "Violazione",
+        "Near miss"
+      ],
+      "why": "Segnalare rischi e proporre cambiamenti sono comportamenti di safety participation. Usare le protezioni e seguire le procedure sarebbe safety compliance."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Prestazione sicura",
+      "q": "Un operaio indossa sempre casco e imbracatura e segue le procedure. Che comportamento è?",
+      "opts": [
+        "Safety compliance",
+        "Safety participation",
+        "Consapevolezza situazionale",
+        "Leadership di sicurezza"
+      ],
+      "why": "Rispettare norme e procedure e usare le protezioni è safety compliance, la prima componente della prestazione sicura."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Prestazione sicura",
+      "q": "Un pilota monitora di continuo strumenti e meteo per cogliere ogni cambiamento. Quale non-technical skill usa?",
+      "opts": [
+        "Consapevolezza situazionale",
+        "Decision-making",
+        "Comunicazione",
+        "Gestione di stress e fatica"
+      ],
+      "why": "Monitorare costantemente l'ambiente e coglierne i cambiamenti è la consapevolezza situazionale. Il decision-making è scegliere in un ciclo di monitoraggio e valutazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Propensione agli incidenti",
+      "q": "Un'azienda vuole ridurre gli incidenti assumendo solo persone coscienziose. Che cosa le si dovrebbe dire?",
+      "opts": [
+        "Che la personalità spiega poco",
+        "Che è la soluzione migliore",
+        "Che la coscienziosità aumenta i rischi",
+        "Che la personalità spiega tutto"
+      ],
+      "why": "La personalità spiega solo il 13% della variabilità; il grosso sta nel contesto. Selezionare certi profili non basta: servono clima, leadership e risorse."
+    }
+  ]
+}

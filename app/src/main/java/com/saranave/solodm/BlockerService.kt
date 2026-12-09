@@ -206,7 +206,9 @@ class BlockerService : AccessibilityService() {
                 }
                 // controllo rapido: dopo un cambio di schermata (e per 1,5 s) a ogni evento, al massimo ogni 30 ms;
                 // sempre, se home o Esplora possono ricomparire con un "indietro"
-                if ((structural || now - lastStructuralAt < 800 || now - launchAt < 2500) && now - lastQuickAt >= QUICK_THROTTLE_MS) {
+                val watching = now < watchFreeUntil
+                val throttle = if (watching) 30L else QUICK_THROTTLE_MS
+                if ((structural || watching || now - lastStructuralAt < 800 || now - launchAt < 2500) && now - lastQuickAt >= throttle) {
                     lastQuickAt = now
                     quickCheck()
                 }
@@ -336,9 +338,12 @@ class BlockerService : AccessibilityService() {
         val (w, h) = screenSize()
         captureExecutor.execute {
             val root = fetchRoot()
+            val t0 = SystemClock.uptimeMillis()
             val snap = if (root != null && root.packageName?.toString() == IgUi.PKG && !Prefs.isPaused(this)) {
                 try { Snapshot.capture(root, w, h) } catch (_: Exception) { null }
             } else null
+            lastCaptureMs = SystemClock.uptimeMillis() - t0
+            if (snap != null) { captureCount++; captureTotalMs += lastCaptureMs }
             handler.post {
                 captureInFlight = false
                 try {
@@ -449,6 +454,7 @@ class BlockerService : AccessibilityService() {
                 val line = "schermata=$screen origine=${viewer?.origin ?: lastBase} scheda=${snap.selectedTab() ?: "-"}" +
                     " maschere=${desired.keys.sorted()}" + (if (holding) " (tengo le precedenti)" else "") +
                     (if (action.isNotEmpty()) " AZIONE=$action" else "") +
+                    " · lettura ${lastCaptureMs} ms (media ${if (captureCount > 0) captureTotalMs / captureCount else 0} ms su $captureCount)" +
                     "\n   id: ${snap.signature()}"
                 if (line != lastDiagLine) {
                     lastDiagLine = line
@@ -840,6 +846,11 @@ class BlockerService : AccessibilityService() {
 
     private var coverHoldUntil = 0L
     private var uncoverHoldUntil = 0L
+    private var watchFreeUntil = 0L
+    // misura della pesantezza: quanto costa leggere la pagina di Instagram
+    @Volatile private var lastCaptureMs = 0L
+    @Volatile private var captureCount = 0
+    @Volatile private var captureTotalMs = 0L
 
     private fun onGuardTouch(key: String, action: Int) {
         val tab = key.removePrefix("guard_")
@@ -851,9 +862,11 @@ class BlockerService : AccessibilityService() {
                     IgUi.TAB_FEED -> { uncoverHoldUntil = 0L; coverHoldUntil = now + TAP_HOLD_MS; coverFeedFromMemory("tocco casetta"); scheduleEvalLater(TAP_HOLD_MS + 50) }
                     IgUi.TAB_SEARCH -> { uncoverHoldUntil = 0L; coverHoldUntil = now + TAP_HOLD_MS; coverExploreFromMemory("tocco lente"); scheduleEvalLater(TAP_HOLD_MS + 50) }
                     else -> {
-                        coverHoldUntil = 0L; uncoverHoldUntil = now + TAP_HOLD_MS
-                        scheduleEvalLater(TAP_HOLD_MS + 50)
-                        if (KEY in masks.visibleKeys()) { masks.hideKeys(listOf(KEY)); diag("tocco ${if (tab == IgUi.TAB_DIRECT) "messaggi" else "profilo"}: maschera tolta") }
+                        // messaggi / profilo: la maschera resta finché la nuova pagina non è davvero sullo schermo;
+                        // per 1,5 s il controllo rapido guarda spesso, così la toglie appena compare
+                        coverHoldUntil = 0L; uncoverHoldUntil = 0L
+                        watchFreeUntil = now + 1500
+                        scheduleEvalLater(150)
                     }
                 }
             }

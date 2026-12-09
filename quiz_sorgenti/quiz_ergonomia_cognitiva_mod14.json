@@ -1,0 +1,511 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 14,
+  "titolo_modulo": "Eye tracking e valutazione delle interfacce",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Cos'è l'eye tracking",
+      "q": "Cosa misura l'eye tracking?",
+      "opts": [
+        "Dove si guarda e in che sequenza",
+        "Solo la dimensione della pupilla",
+        "Solo il numero di battiti di ciglia",
+        "La distanza tra occhio e schermo"
+      ],
+      "why": "L'eye tracking misura dove una persona sta guardando in ogni momento e la sequenza dei movimenti oculari tra i diversi punti del display. In HCI serve a capire l'elaborazione dell'informazione visiva e i fattori che influenzano l'usabilità, come fonte di dati oggettiva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Funzionamento",
+      "q": "Quale metodo usa la maggior parte degli eye tracker commerciali?",
+      "opts": [
+        "Riflesso corneale e centro della pupilla",
+        "Elettrodi sulla pelle attorno all'occhio",
+        "Lenti a contatto con una bobina metallica",
+        "Misura della temperatura dell'occhio"
+      ],
+      "why": "Gli eye tracker moderni usano il metodo riflesso corneale e centro della pupilla, con una telecamera a infrarossi vicino al monitor e un software di analisi dell'immagine. Elettrodi e lenti con bobina erano metodi storici, molto più invasivi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Funzionamento",
+      "q": "Perché gli eye tracker usano luce infrarossa?",
+      "opts": [
+        "Per creare riflessi tracciabili senza abbagliare l'utente",
+        "Per riscaldare l'occhio e misurarne la temperatura",
+        "Per rendere lo schermo più leggibile",
+        "Per misurare la distanza dallo schermo"
+      ],
+      "why": "La luce infrarossa di un LED nella telecamera viene diretta nell'occhio per creare riflessi forti nelle caratteristiche da tracciare; si usa l'infrarosso per non abbagliare l'utente con luce visibile. La pupilla appare come un disco luminoso (bright pupil) e il riflesso corneale come un piccolo luccichio."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Funzionamento",
+      "q": "Come si calcola il punto in cui cade lo sguardo?",
+      "opts": [
+        "Dal vettore tra pupilla e riflesso corneale",
+        "Dalla sola dimensione della pupilla",
+        "Dal numero di battiti di ciglia",
+        "Dalla sola posizione della testa"
+      ],
+      "why": "Il software individua il centro della pupilla e la posizione del riflesso corneale, misura il vettore tra i due punti e con calcoli trigonometrici stabilisce il punto in cui cade lo sguardo (point of regard)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Calibrazione",
+      "q": "Come avviene la calibrazione di un eye tracker?",
+      "opts": [
+        "Il partecipante fissa punti in varie posizioni dello schermo",
+        "Il partecipante legge un testo ad alta voce",
+        "Il partecipante muove il mouse sui bordi",
+        "Il partecipante chiude gli occhi per un minuto"
+      ],
+      "why": "Vengono presentati punti, uno alla volta, in varie posizioni dello schermo e il partecipante li fissa. Quando l'occhio fissa un punto per un certo tempo, circa 1 s, il sistema registra la relazione pupilla-riflesso corrispondente a quelle coordinate. Di solito si usano griglie di 9-13 punti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ipotesi occhio-mente",
+      "q": "Cosa afferma l'ipotesi eye-mind di Just e Carpenter (1976)?",
+      "opts": [
+        "Ciò che si guarda indica ciò a cui si sta pensando",
+        "I movimenti oculari sono casuali",
+        "L'attenzione è sempre separata dallo sguardo",
+        "Si pensa solo a ciò che non si guarda"
+      ],
+      "why": "Secondo l'ipotesi eye-mind ciò che una persona guarda rappresenta la cima dell'iceberg dei suoi processi cognitivi: i movimenti oculari offrono una traccia dinamica dell'orientamento dell'attenzione rispetto allo stimolo visivo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Misure",
+      "q": "Quali sono le tre principali fonti di informazione dell'eye tracking?",
+      "opts": [
+        "Fissazioni, saccadi e scanpath",
+        "Pupille, palpebre e ciglia",
+        "Salienza, sforzo e valore",
+        "Tempi, errori e questionari"
+      ],
+      "why": "Le tre principali fonti di informazione sono le fissazioni, cioè i momenti in cui gli occhi sono relativamente fermi; le saccadi, cioè i rapidi spostamenti; e gli scanpath, sequenze complete saccade-fissazione-saccade."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Fissazioni",
+      "q": "Cosa riflettono principalmente le fissazioni?",
+      "opts": [
+        "Operazioni di codifica (encoding) dell'informazione",
+        "Spostamenti rapidi senza elaborazione",
+        "Movimenti della testa del partecipante",
+        "Errori di calibrazione dello strumento"
+      ],
+      "why": "Le fissazioni sono momenti in cui gli occhi sono relativamente fermi su un elemento e riflettono soprattutto operazioni di codifica. Si misurano numero e durata delle fissazioni; si assume che la durata sia proporzionale al tempo di elaborazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Saccadi",
+      "q": "Cosa succede all'input visivo durante una saccade?",
+      "opts": [
+        "È ridotto a zero o quasi: non c'è codifica",
+        "È al massimo della sua acuità",
+        "È elaborato in parallelo con la fovea",
+        "Viene registrato e ricordato meglio"
+      ],
+      "why": "Le saccadi sono spostamenti rapidi che portano un nuovo elemento nella fovea. Durante una saccade non c'è codifica: l'elaborazione visiva è soppressa per evitare immagini sfocate. Per questo le saccadi da sole non dicono nulla sulla complessità di un oggetto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Scanpath",
+      "q": "In un compito di ricerca visiva, com'è uno scanpath ottimale?",
+      "opts": [
+        "Una linea retta verso il bersaglio",
+        "Un percorso lungo su tutto lo schermo",
+        "Molte fissazioni lunghe sul bersaglio",
+        "Un percorso circolare attorno al target"
+      ],
+      "why": "Secondo Goldberg e Kotval (1999), in un compito di ricerca lo scanpath ottimale è una linea retta verso il bersaglio, con una fissazione relativamente breve sul target. Percorsi più lunghi indicano una ricerca meno efficiente."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Gaze",
+      "q": "Cos'è il gaze (o dwell) nelle metriche di eye tracking?",
+      "opts": [
+        "Somma delle fissazioni in un'area",
+        "Numero di saccadi all'indietro",
+        "Lunghezza di uno scanpath",
+        "Dimensione media della pupilla"
+      ],
+      "why": "Il gaze, chiamato anche dwell o fixation cluster, è di solito la somma di tutte le durate delle fissazioni entro un'area definita. Serve a confrontare come l'attenzione si distribuisce tra i target e anche come misura di anticipazione nella situation awareness."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Eye tracking come input",
+      "q": "Cos'è il problema del Midas Touch nell'uso dello sguardo come input?",
+      "opts": [
+        "Qualsiasi cosa si guardi rischia di attivare l'interfaccia",
+        "Lo sguardo è troppo lento per controllare il cursore",
+        "L'eye tracker non vede chi porta gli occhiali",
+        "Le fissazioni durano troppo poco"
+      ],
+      "why": "Usando gli occhi come dispositivo di input, molti movimenti oculari sono involontari e l'intenzione è difficile da interpretare: non si può guardare nulla senza attivare subito una parte dell'interfaccia. Una soluzione è combinare lo sguardo con altri input, come comandi vocali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Groen e Noyes",
+      "q": "Qual è la tesi principale dell'articolo di Groen e Noyes (2010)?",
+      "opts": [
+        "Il legame tra movimenti oculari e prestazione non è così diretto",
+        "L'eye tracking è sempre il miglior metodo di usabilità",
+        "I movimenti oculari predicono sempre la prestazione",
+        "L'eye tracking non misura l'attenzione in nessun caso"
+      ],
+      "why": "Groen e Noyes mostrano che modifiche accurate al design delle interfacce cambiano i movimenti oculari ma non sempre migliorano la prestazione nel compito. Quindi bisogna essere cauti nell'usare l'eye tracking come strumento di usabilità e affiancarlo ad altre analisi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Funzionamento",
+      "q": "Perché è critico tracciare sia il centro della pupilla sia il riflesso corneale?",
+      "opts": [
+        "Per separare i movimenti degli occhi da quelli della testa",
+        "Per misurare la dimensione della pupilla",
+        "Per ridurre il costo dello strumento",
+        "Per evitare di dover calibrare lo strumento"
+      ],
+      "why": "Il punto dello sguardo si può stimare in modo approssimativo anche con il solo riflesso corneale, ma tracciando entrambe le caratteristiche si possono dissociare i movimenti oculari dai movimenti della testa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ipotesi occhio-mente",
+      "q": "Quale fenomeno mette in discussione un legame troppo stretto tra sguardo e attenzione?",
+      "opts": [
+        "L'attenzione covert (paradigma di Posner)",
+        "L'effetto di superiorità della parola",
+        "La legge di Hick-Hyman sui bit",
+        "Il principio di collocazione dei controlli"
+      ],
+      "why": "Studi come quelli con il paradigma di Posner mostrano che l'attenzione può essere spostata senza muovere gli occhi (attenzione covert). Alcuni sostengono che questo accada nei compiti semplici ma non in quelli complessi, come leggere o percepire una scena."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Fissazioni",
+      "q": "In un compito di codifica, cosa può indicare un numero alto di fissazioni su un'area?",
+      "opts": [
+        "Più interesse o più difficoltà",
+        "Sempre e solo che l'area è inutile",
+        "Che l'area non è mai stata vista",
+        "Che l'utente sbatte le palpebre"
+      ],
+      "why": "Nei compiti di codifica, come navigare una pagina web, più fissazioni su un'area possono indicare più interesse, per esempio per una foto, oppure che il target è complesso e difficile da codificare. In un compito di ricerca invece più fissazioni indicano spesso incertezza nel riconoscere il target."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Fissazioni",
+      "q": "Cosa indica in genere una durata di fissazione più lunga?",
+      "opts": [
+        "Difficoltà di estrazione, o più coinvolgimento",
+        "Che l'elemento è molto significativo e chiaro",
+        "Che l'utente sta cercando altrove",
+        "Che lo strumento non è calibrato"
+      ],
+      "why": "Una fissazione più lunga indica difficoltà nell'estrarre informazione, oppure che l'oggetto è più coinvolgente. È ampiamente accettato che rappresentazioni associate a fissazioni lunghe siano meno significative per l'utente di quelle con fissazioni brevi (Goldberg e Kotval, 1999)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Saccadi",
+      "q": "Se durante le saccadi non c'è codifica, perché sono comunque utili?",
+      "opts": [
+        "Le regressioni indicano difficoltà di codifica",
+        "Misurano la complessità dell'oggetto guardato",
+        "Misurano la salienza degli elementi fissati",
+        "Non sono utili in nessun modo"
+      ],
+      "why": "Le saccadi non dicono nulla sulla complessità o salienza di un oggetto, ma le regressioni, cioè saccadi che tornano su elementi già codificati, sono una misura di difficoltà di elaborazione. Anche cambi bruschi di direzione possono indicare che il layout non corrisponde alle aspettative."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Metriche delle fissazioni",
+      "q": "Cosa indica un tempo breve prima della prima fissazione su un oggetto?",
+      "opts": [
+        "Che l'oggetto attira bene l'attenzione",
+        "Che l'oggetto è difficile da codificare",
+        "Che l'oggetto è poco significativo",
+        "Che la ricerca è poco efficiente"
+      ],
+      "why": "Secondo la tabella di Poole e Ball, tempi più brevi alla prima fissazione su un oggetto o un'area indicano che l'oggetto ha migliori proprietà di cattura dell'attenzione (Byrne et al., 1999)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Metriche delle fissazioni",
+      "q": "Cosa indica una densità spaziale delle fissazioni concentrata in un'area piccola?",
+      "opts": [
+        "Una ricerca focalizzata ed efficiente",
+        "Una ricerca diffusa e inefficiente",
+        "Una scarsa visibilità del target",
+        "Un errore di calibrazione"
+      ],
+      "why": "Fissazioni concentrate in un'area piccola indicano una ricerca focalizzata ed efficiente; fissazioni distribuite uniformemente riflettono una ricerca diffusa e inefficiente (Cowen et al., 2002)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Metriche delle fissazioni",
+      "q": "Perché, con aree di solo testo, si dividono le fissazioni per il numero di parole?",
+      "opts": [
+        "Per distinguere più parole da leggere da maggiore difficoltà",
+        "Per calcolare la velocità di lettura in parole al minuto",
+        "Per correggere gli errori di calibrazione",
+        "Per stimare la dimensione della pupilla"
+      ],
+      "why": "Un'area con più testo riceve più fissazioni semplicemente perché ci sono più parole da leggere. Dividendo per il numero di parole si separa questo effetto da un conteggio più alto dovuto alla maggiore difficoltà di riconoscimento (Poole et al., 2004)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Pupilla e ammiccamento",
+      "q": "Perché dimensione della pupilla e frequenza di ammiccamento sono usate poco?",
+      "opts": [
+        "Dipendono da molti fattori, come la luce ambientale",
+        "Non hanno alcun legame con il carico cognitivo",
+        "Sono impossibili da misurare con gli eye tracker",
+        "Indicano solo la stanchezza degli occhi"
+      ],
+      "why": "Pupille più grandi e meno ammiccamenti possono indicare più carico cognitivo, e più ammiccamenti affaticamento. Ma queste misure dipendono anche da molti altri fattori, come la luce ambientale, quindi sono facilmente contaminate e usate meno spesso."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Aspetti tecnici",
+      "q": "Quale soglia minima per una fissazione raccomandano Poole e Ball?",
+      "opts": [
+        "Almeno 100 ms",
+        "Almeno 10 ms",
+        "Almeno 1 secondo",
+        "Almeno 500 ms"
+      ],
+      "why": "L'interpretazione dei processi cognitivi può cambiare molto in base al tempo minimo impostato per rilevare una fissazione: si consiglia una soglia inferiore di almeno 100 ms (Inhoff e Radach, 1998). Manca ancora uno standard condiviso, e questo rende difficile confrontare gli studi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Aspetti tecnici",
+      "q": "Quale frequenza di campionamento è adeguata per studi di usabilità e quale per la lettura?",
+      "opts": [
+        "60 Hz per l'usabilità, circa 500 Hz per la lettura",
+        "500 Hz per l'usabilità, 60 Hz per la lettura",
+        "10 Hz per entrambi",
+        "1000 Hz per entrambi"
+      ],
+      "why": "Una frequenza di 60 Hz è sufficiente per gli studi di usabilità, ma inadeguata per la ricerca sulla lettura, che richiede circa 500 Hz o più, dati i movimenti brevi e rapidi coinvolti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Aspetti tecnici",
+      "q": "Perché le aree di interesse devono essere abbastanza grandi?",
+      "opts": [
+        "Gli eye tracker sono precisi solo entro circa 1 grado",
+        "Perché le aree piccole non sono mai guardate",
+        "Perché le saccadi sono troppo lunghe",
+        "Per ridurre il numero di dati raccolti"
+      ],
+      "why": "Anche i migliori eye tracker sono precisi solo entro circa un grado rispetto al punto reale dello sguardo, e l'attenzione può spostarsi fino a un grado senza muovere gli occhi. Le AOI vanno quindi definite abbastanza grandi da catturare tutti i movimenti rilevanti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Disegno degli studi",
+      "q": "Perché Poole e Ball consigliano un disegno entro i soggetti negli studi di eye tracking?",
+      "opts": [
+        "Ci sono grandi differenze individuali nei movimenti oculari",
+        "Perché richiede meno strumenti",
+        "Perché elimina la necessità di calibrare",
+        "Perché ogni partecipante vede una sola condizione"
+      ],
+      "why": "I movimenti oculari variano molto tra persone che svolgono lo stesso compito, quindi è prudente confrontare le condizioni nello stesso partecipante. Si consigliano anche compiti ben definiti, l'eliminazione di distrattori visivi e l'analisi automatica dei dati."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Groen e Noyes",
+      "q": "Cosa hanno trovato Hegarty et al. (2010) con le mappe meteorologiche?",
+      "opts": [
+        "Lo sguardo era guidato più dalla conoscenza che dal display",
+        "Lo sguardo era guidato solo dalla salienza del display",
+        "La salienza migliorava sempre la prestazione",
+        "La formazione non aveva alcun effetto"
+      ],
+      "why": "I partecipanti dovevano dedurre la direzione del vento. La salienza delle informazioni rilevanti aiutava solo dopo la formazione in meteorologia, e i movimenti oculari erano guidati soprattutto dalla conoscenza acquisita più che dalle caratteristiche del display."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Groen e Noyes",
+      "q": "Cosa mostrano gli esperimenti di Groen e Noyes sui problemi di economia?",
+      "opts": [
+        "Il display cambiava lo sguardo ma non la prestazione",
+        "Il display cambiava la prestazione ma non lo sguardo",
+        "Né lo sguardo né la prestazione cambiavano",
+        "Entrambi miglioravano molto con il display"
+      ],
+      "why": "Evidenziare gli elementi più rilevanti modificava i pattern di movimenti oculari, ma non aveva effetti sull'accuratezza nella soluzione dei problemi. Questo indica una dissociazione tra movimenti oculari e prestazione, forse dovuta alla natura adattiva della cognizione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Groen e Noyes",
+      "q": "Cosa insegna la differenza di lettura tra culture citata da Groen e Noyes?",
+      "opts": [
+        "Le preferenze di scansione dipendono dalla cultura di lettura",
+        "Tutti leggono sempre da sinistra a destra",
+        "L'alto a sinistra è universalmente il primo punto guardato",
+        "La cultura non influenza i movimenti oculari"
+      ],
+      "why": "Goldberg et al. (2002) trovarono che si leggeva prima l'alto a sinistra, suggerendo di mettere lì le informazioni importanti. Ma lettori abituati a scrivere da destra a sinistra, come gli israeliani, mostrano la preferenza opposta: le raccomandazioni non sono universali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Usabilità secondo Shackel",
+      "q": "Quali concetti integra la definizione di usabilità di Shackel riportata da Groen e Noyes?",
+      "opts": [
+        "Utilità, usabilità e gradevolezza, bilanciate con i costi",
+        "Efficacia, efficienza e soddisfazione soltanto",
+        "Salienza, sforzo, aspettativa e valore",
+        "Percepibile, utilizzabile, comprensibile e robusto"
+      ],
+      "why": "Il paradigma di Shackel distingue utility (fa ciò che serve?), usability (gli utenti riescono a usarlo?) e likeability (lo sentono adatto?), da bilanciare con i costi per arrivare all'accettabilità. Efficacia, efficienza e soddisfazione sono le dimensioni ISO 9241."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fissazioni",
+      "q": "Gli utenti fissano a lungo un'icona prima di selezionarla. Cosa suggerisce?",
+      "opts": [
+        "Che l'icona è poco significativa e va riprogettata",
+        "Che l'icona è molto chiara e ben fatta",
+        "Che l'icona non è mai stata vista",
+        "Che lo strumento è stato calibrato male"
+      ],
+      "why": "È l'esempio di Poole e Ball: in un compito di ricerca, uno sguardo più lungo del previsto sull'icona prima della selezione indica che manca di significatività e probabilmente va riprogettata."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Metriche delle fissazioni",
+      "q": "Dopo aver fissato il target, l'utente continua a guardare altri elementi. Cosa indicano queste fissazioni post-target?",
+      "opts": [
+        "Che il target manca di significatività o visibilità",
+        "Che il target è molto efficace",
+        "Che la ricerca è stata ottimale",
+        "Che il target ha buona cattura attentiva"
+      ],
+      "why": "Un numero elevato di fissazioni fuori dal target dopo averlo già fissato (repeat o post-target fixations) indica che il target manca di significatività o visibilità: l'utente non lo ha riconosciuto come quello giusto."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Metriche delle fissazioni",
+      "q": "Solo il 10% dei partecipanti fissa un pulsante importante per il compito. Cosa conviene fare?",
+      "opts": [
+        "Evidenziarlo o spostarlo",
+        "Lasciarlo dov'è, conta solo chi lo trova",
+        "Renderlo più piccolo",
+        "Eliminare il compito"
+      ],
+      "why": "Se una bassa percentuale di partecipanti fissa un'area importante per il compito, quell'area potrebbe dover essere evidenziata o spostata (Albert, 2002). Si collega al modello SEEV: salienza e posizione determinano se un'AOI viene guardata."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Saccadi",
+      "q": "Durante la navigazione, una saccade cambia direzione di oltre 90 gradi rispetto alla precedente. Cosa può indicare?",
+      "opts": [
+        "Cambio di obiettivo o layout inatteso",
+        "Una lettura fluida e senza problemi",
+        "Un errore dello strumento di misura",
+        "Una fissazione breve sul target"
+      ],
+      "why": "Una saccade che cambia direzione di più di 90 gradi rispetto alla precedente mostra un rapido cambio di direzione: può significare che gli obiettivi dell'utente sono cambiati o che il layout non corrisponde alle sue aspettative (Cowen et al., 2002)."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Scanpath",
+      "q": "Due versioni di un sito: con la A lo scanpath per trovare un link è lungo e va avanti e indietro. Cosa concludi?",
+      "opts": [
+        "La A ha una ricerca meno efficiente, forse per il layout",
+        "La A è più efficiente perché esplora di più",
+        "Lo scanpath non dice nulla sull'efficienza",
+        "La A ha un target più saliente"
+      ],
+      "why": "Uno scanpath più lungo e che va avanti e indietro tra aree indica una ricerca meno efficiente e incertezza, forse dovuta a un layout non ottimale. La matrice di transizione può rivelare queste oscillazioni anche quando la copertura spaziale è simile."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Groen e Noyes",
+      "q": "Con un nuovo design gli utenti guardano di più l'elemento chiave, ma non sono più accurati. Cosa suggerisce Groen e Noyes?",
+      "opts": [
+        "Non scegliere il design solo dallo sguardo",
+        "Il nuovo design è sicuramente migliore",
+        "Il vecchio design è sicuramente migliore",
+        "L'eye tracker ha sicuramente sbagliato"
+      ],
+      "why": "È proprio la dissociazione descritta da Groen e Noyes: modificare il display cambia i movimenti oculari, ma questo da solo non basta a migliorare la prestazione. La scelta tra due design deve basarsi anche su altre analisi, come accuratezza e tempi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Aspetti tecnici",
+      "q": "Vuoi studiare con l'eye tracking come si legge un testo sullo schermo. Quale strumento ti serve?",
+      "opts": [
+        "Un eye tracker con campionamento di circa 500 Hz o più",
+        "Un eye tracker a 60 Hz è sempre sufficiente",
+        "Una semplice webcam a 30 Hz",
+        "Nessun eye tracker, basta un questionario"
+      ],
+      "why": "Per la ricerca sulla lettura servono frequenze di campionamento di circa 500 Hz o più, perché saccadi e fissazioni nella lettura sono brevi e precise. 60 Hz bastano per gli studi di usabilità, ma non per la lettura."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Aspetti tecnici",
+      "q": "Prepari uno studio con l'eye tracker. Quale accorgimento è consigliato?",
+      "opts": [
+        "Eliminare distrattori visivi e ricalibrare a intervalli",
+        "Lasciare animazioni colorate per rendere il compito vivace",
+        "Calibrare una sola volta all'inizio della giornata",
+        "Analizzare i dati a mano per più precisione"
+      ],
+      "why": "Poole e Ball consigliano di eliminare distrazioni visive come oggetti colorati o in movimento, di ripetere la calibrazione a intervalli regolari, di dare compiti ben definiti e di analizzare i dati in modo automatico per risparmiare tempo ed evitare errori manuali."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Aspetti tecnici",
+      "q": "Un partecipante porta occhiali bifocali. Cosa può succedere durante lo studio?",
+      "opts": [
+        "L'eye tracker può avere difficoltà a seguirlo",
+        "Nessun problema: gli occhiali non contano",
+        "La calibrazione diventa più precisa",
+        "Le fissazioni durano automaticamente di più"
+      ],
+      "why": "Gli eye tracker sono strumenti sensibili e possono avere difficoltà con occhiali o lenti che interrompono il normale percorso del riflesso, come lenti a contatto rigide, occhiali bifocali e trifocali, o con pupille molto grandi e palpebre che coprono parte della pupilla."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Eye tracking come input",
+      "q": "Una persona con disabilità motoria vuole usare il computer con lo sguardo. Come si riduce il problema del Midas Touch?",
+      "opts": [
+        "Combinando lo sguardo con altri input, come comandi vocali",
+        "Usando fissazioni più brevi per selezionare",
+        "Togliendo la calibrazione",
+        "Aumentando il numero di icone sullo schermo"
+      ],
+      "why": "Lo sguardo come input è molto utile per chi non può usare mani, mouse o tastiera, ma molti movimenti oculari sono involontari. Combinare lo sguardo con altri input, come la voce, aiuta a chiarire le intenzioni, e viceversa."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Usi innovativi",
+      "q": "Un sistema mostra un aiuto quando l'utente fa troppe regressioni mentre legge. Su cosa si basa?",
+      "opts": [
+        "Le regressioni indicano confusione nella lettura",
+        "Le regressioni indicano lettura fluida",
+        "Le regressioni indicano bassa luminosità",
+        "Le regressioni indicano stanchezza degli occhi"
+      ],
+      "why": "Poole e Ball citano sistemi che fanno comparire un aiuto contestuale quando l'utente sembra confuso, cioè compie troppe regressioni durante la lettura (Sibert et al., 2000). Le regressioni sono infatti una misura di difficoltà di elaborazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Collegamenti con il corso",
+      "q": "Con l'eye tracking misuri quanto tempo serve agli utenti per trovare un menu. A quale concetto del corso si collega?",
+      "opts": [
+        "L'area di interesse (AOI) e il modello SEEV",
+        "La legge di Hick-Hyman sui bit",
+        "L'effetto SNARC",
+        "La compatibilità tra piani ortogonali"
+      ],
+      "why": "Le AOI si legano direttamente alla misura dei movimenti oculari: dove si guarda, quanto a lungo si fissa l'AOI rilevante e quanto tempo serve per individuarla. Il modello SEEV spiega da cosa dipende se un'AOI viene guardata."
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 12,
+  "titolo_modulo": "Il mobbing (workplace bullying)",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Definizione",
+      "q": "Come si definisce il mobbing (workplace bullying)?",
+      "opts": [
+        "Comportamenti ostili ripetuti e prolungati",
+        "Un singolo litigio acceso tra due colleghi d'ufficio",
+        "Una critica occasionale del capo a un dipendente",
+        "Un conflitto tra pari sulle scelte di lavoro"
+      ],
+      "why": "Il mobbing è una serie di comportamenti ostili verso un lavoratore, da parte del superiore o dei colleghi, reiterati frequentemente e per un periodo relativamente lungo. Un singolo litigio o un conflitto tra pari non bastano."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Definizione",
+      "q": "Qual è il riferimento di frequenza e durata del mobbing in letteratura?",
+      "opts": [
+        "Episodi settimanali per circa 6 mesi",
+        "Un episodio al mese per un anno",
+        "Episodi quotidiani per una settimana",
+        "Un episodio grave in tutta la carriera"
+      ],
+      "why": "Il riferimento è di episodi settimanali per circa 6 mesi. Contano sistematicità e durata, anche se per la Cassazione un singolo atto con effetti duraturi può rilevare."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Definizione",
+      "q": "Chi è il co-mobber?",
+      "opts": [
+        "Lo spettatore che diventa complice",
+        "La vittima del mobbing",
+        "Il superiore che dà l'avvio",
+        "Il medico che fa la diagnosi"
+      ],
+      "why": "Gli attori sono tre: il mobbizzato (vittima), il mobber (chi agisce) e il co-mobber o side-mobber, cioè gli spettatori che diventano complici partecipando o restando indifferenti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Definizione",
+      "q": "Quale processo psicologico è alla base del mobbing?",
+      "opts": [
+        "La stigmatizzazione",
+        "La socializzazione",
+        "L'identificazione",
+        "La sublimazione"
+      ],
+      "why": "Alla base c'è un processo di stigmatizzazione, che genera conflitti e poi l'isolamento della vittima: si parte da atti poco malevoli, quasi scherzi, e si arriva per escalation ad atti più pesanti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tipologie",
+      "q": "Che cos'è il mobbing orizzontale?",
+      "opts": [
+        "Quello in cui i mobber sono i colleghi",
+        "Quello in cui il mobber è un superiore",
+        "Quello pianificato dall'organizzazione",
+        "Quello che avviene solo online"
+      ],
+      "why": "Nel mobbing orizzontale gli autori sono i colleghi, che non vogliono integrare il lavoratore o vogliono espellerlo. Nel verticale il mobber è un superiore, nello strategico è l'organizzazione a pianificare l'allontanamento."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tipologie",
+      "q": "Che cos'è il mobbing strategico?",
+      "opts": [
+        "Atti per espellere qualcuno sapendo già come sostituirlo",
+        "Atti dei colleghi per non integrare un nuovo arrivato",
+        "Atti di un capo spinto da antipatia personale",
+        "Atti di un gruppo di clienti contro un dipendente"
+      ],
+      "why": "Nel mobbing strategico è l'organizzazione a pianificare l'allontanamento, sapendo già con chi sostituire la persona. Riguarda anche dirigenti con contratti a termine."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Elementi di base",
+      "q": "Secondo Leymann (1990), quante aree colpiscono gli atti negativi del mobbing?",
+      "opts": [
+        "Cinque",
+        "Tre",
+        "Due",
+        "Sette"
+      ],
+      "why": "Le aree sono cinque: reputazione, possibilità di comunicare, relazioni sociali, qualità dell'occupazione, salute e benessere."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Elementi di base",
+      "q": "Che cos'è il cyberbullying sul lavoro?",
+      "opts": [
+        "Atti di mobbing tramite mezzi elettronici",
+        "Attacchi informatici ai server aziendali",
+        "Uso eccessivo dello smartphone in ufficio",
+        "Controllo digitale delle prestazioni"
+      ],
+      "why": "Molti atti di mobbing oggi passano dai mezzi elettronici: il cyberbullying favorisce diffusione della responsabilità e disimpegno morale e insegue la vittima anche nella vita privata."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Escalation",
+      "q": "Quali fasi ha l'escalation del mobbing secondo Krishna et al. (2023)?",
+      "opts": [
+        "Dall'incontro alla reazione, fino al ritiro",
+        "Allarme, resistenza ed esaurimento delle forze",
+        "Conflitto, mediazione, accordo, riconciliazione",
+        "Scelta, pianificazione, esecuzione, valutazione"
+      ],
+      "why": "L'escalation passa per incontro, valutazione, reazione, futilità, impotenza e ritiro: un ciclo di tentativi falliti che ricorda l'impotenza appresa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Elementi di base",
+      "q": "Chi è colpito più spesso dal mobbing?",
+      "opts": [
+        "Le donne",
+        "Gli uomini",
+        "I dirigenti",
+        "I lavoratori autonomi"
+      ],
+      "why": "Le donne sono colpite più spesso e riportano effetti più marcati sul benessere. Anche i dati della Clinica Devoto mostrano una prevalenza femminile."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Definizione giuridica",
+      "q": "Secondo la Cassazione, che cosa caratterizza giuridicamente il mobbing?",
+      "opts": [
+        "Condotta ostile sistematica, protratta e lesiva",
+        "Un singolo rimprovero ingiusto da parte del capo",
+        "Uno stipendio più basso rispetto ai colleghi",
+        "Un trasferimento richiesto dal lavoratore"
+      ],
+      "why": "Per la Cassazione il mobbing si configura con una condotta sistematica e protratta di comportamenti ostili che diventano prevaricazione o persecuzione, con mortificazione, emarginazione e lesione dell'equilibrio psicofisico."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Definizione",
+      "q": "Quali caratteristiche distinguono il mobbing da un normale conflitto?",
+      "opts": [
+        "Esclusione, ripetizione e asimmetria",
+        "Intensità emotiva e durata breve",
+        "Presenza di testimoni e di un sindacato",
+        "Conflitto su obiettivi di lavoro condivisi"
+      ],
+      "why": "Il mobbing si distingue per azioni di esclusione che intaccano le attività lavorative, un'interazione conflittuale anomala ripetuta nel tempo e un'asimmetria di posizione, con la vittima di solito in posizione inferiore."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Elementi di base",
+      "q": "Perché l'asimmetria di potere è importante nel mobbing?",
+      "opts": [
+        "Perché l'inferiorità accentua l'impotenza della vittima",
+        "Perché solo i capi possono fare mobbing",
+        "Perché rende i conflitti più brevi",
+        "Perché riguarda solo la differenza di stipendio"
+      ],
+      "why": "I conflitti tra pari si affrontano senza conseguenze gravi, mentre nel mobbing l'inferiorità fisica, sociale o psicologica accentua l'impotenza. Il mobber sta di solito più in alto, ma esiste anche il mobbing orizzontale tra colleghi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Elementi di base",
+      "q": "Quanto conta la percezione della vittima nel definire il mobbing?",
+      "opts": [
+        "Molto: conta riconoscersi come bersaglio",
+        "Per nulla: contano solo i fatti oggettivi",
+        "Solo se la vittima ha già sintomi clinici",
+        "Solo se ci sono testimoni dei fatti"
+      ],
+      "why": "I comportamenti sono oggettivamente negativi, ma conta molto la percezione: un conflitto diventa mobbing quando la ripetizione porta a riconoscersi come bersaglio, anche se alcuni fatti restano insindacabili."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Escalation",
+      "q": "Che cosa succede nella fase di futilità dell'escalation?",
+      "opts": [
+        "I tentativi di reazione falliscono",
+        "La vittima decide se restare o andarsene",
+        "La vittima si ritira e diventa invisibile",
+        "Iniziano i primi atti ostili e sottili"
+      ],
+      "why": "Nella fase di futilità i tentativi di reazione falliscono e le risposte dei superiori possono peggiorare la situazione, con più vittimizzazione e senso di tradimento. La decisione di restare o andarsene è la valutazione, il ritiro è l'ultima fase."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Escalation",
+      "q": "A quale fenomeno psicologico somiglia l'escalation del mobbing?",
+      "opts": [
+        "All'impotenza appresa",
+        "All'effetto Hawthorne",
+        "Al groupthink",
+        "All'effetto di spiazzamento"
+      ],
+      "why": "La sequenza ricorda l'impotenza appresa: le aspettative di controllo, alte all'inizio, si spengono a ogni fallimento fino alla perdita di motivazione e al ritiro."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Antecedenti",
+      "q": "Quale stile di leadership favorisce il mobbing orizzontale?",
+      "opts": [
+        "Il laissez-faire",
+        "Il trasformazionale",
+        "Il democratico",
+        "Il consultivo"
+      ],
+      "why": "La leadership laissez-faire non dà regole chiare e favorisce il mobbing orizzontale, insieme agli stressor del ruolo come alto carico e ambiguità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Antecedenti",
+      "q": "Che cosa mostra lo studio panel svizzero sul legame tra mobbing e personalità?",
+      "opts": [
+        "Il mobbing subito aumenta il nevroticismo",
+        "La personalità non cambia mai con il mobbing",
+        "Gli estroversi sono più spesso vittime",
+        "Il mobbing aumenta la coscienziosità"
+      ],
+      "why": "In 4 anni su 2.469 persone il bullismo subito si associa a più nevroticismo, meno estroversione e, con il passaggio a vittima, meno coscienziosità. È il mobbing a cambiare la personalità, non solo il contrario."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Antecedenti",
+      "q": "Come legge il mobbing il Comprehensive Theoretical Model (Van den Brande et al., 2016)?",
+      "opts": [
+        "Come strain dovuto agli stressor",
+        "Come tratto di personalità del mobber",
+        "Come conflitto tra culture diverse",
+        "Come effetto della sola leadership"
+      ],
+      "why": "Il modello legge il bullying come esito di strain di stressor come conflitto e ambiguità di ruolo, carico e insicurezza, moderato da coping e risorse personali, sociali e ambientali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Antecedenti",
+      "q": "Che cosa trovano Blomberg, Rosander ed Einarsen (2024) sul mobbing?",
+      "opts": [
+        "L'ambiguità di ruolo crea un clima ostile",
+        "Il bullismo riduce l'ambiguità di ruolo",
+        "Il clima ostile non ha alcun effetto",
+        "La leadership di supporto aumenta il bullismo"
+      ],
+      "why": "Longitudinalmente l'ambiguità di ruolo genera un clima ostile, che aumenta l'esposizione al bullismo; una leadership di supporto attenua questo passaggio."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Esiti",
+      "q": "Che cosa mostra la meta-analisi di Nielsen et al. sul mobbing e il PTSD?",
+      "opts": [
+        "Il 57% delle vittime supera la soglia dei sintomi",
+        "Nessuna vittima sviluppa sintomi post-traumatici",
+        "Il mobbing causa sicuramente il PTSD",
+        "I sintomi riguardano solo il bullismo scolastico"
+      ],
+      "why": "Il 57% delle vittime supera la soglia clinica dei sintomi post-traumatici, con una correlazione di .42. Gli studi però sono trasversali e non si può ancora dire che il bullismo causi il PTSD."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Esiti",
+      "q": "Che cosa mostra lo studio diario di Balducci, Conway e Vignoli (2024)?",
+      "opts": [
+        "Più bullismo, più fobia, più sintomi PTSD",
+        "Il bullismo riduce la fobia del luogo di lavoro",
+        "I sintomi PTSD precedono sempre il bullismo",
+        "Non ci sono differenze tra le settimane"
+      ],
+      "why": "Nelle settimane con più comportamenti di bullismo aumenta la fobia del luogo di lavoro, che porta a più sintomi post-traumatici. Genere femminile ed eventi traumatici precedenti agiscono tra le persone."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Esiti",
+      "q": "Dai dati della Clinica Devoto, da che cosa dipendono di più i sintomi del mobbing?",
+      "opts": [
+        "Dalla frequenza delle azioni negative",
+        "Dalla durata complessiva del mobbing",
+        "Dall'età anagrafica della vittima",
+        "Dal tipo di contratto di lavoro"
+      ],
+      "why": "Nei casi della Clinica del Lavoro di Milano i sintomi dipendono più dal numero e dalla frequenza delle azioni negative che dalla durata. Il 61,1% usa psicofarmaci."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Diffusione",
+      "q": "Perché le stime della diffusione del mobbing vanno dall'1,6% al 37%?",
+      "opts": [
+        "Dipendono dal metodo di misura usato",
+        "Dipendono solo dal paese studiato",
+        "Perché il mobbing è in rapido aumento",
+        "Perché alcuni studi sono falsificati"
+      ],
+      "why": "Le differenze dipendono dal metodo: chiedere se si è stati mobbizzati, contare i comportamenti negativi o fornire una definizione danno numeri molto diversi. Mancano anche una definizione condivisa e raccolte sistematiche."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Diffusione",
+      "q": "In quali settori il mobbing è più diffuso in Europa e in Italia?",
+      "opts": [
+        "Sanità e protezione",
+        "Agricoltura e pesca",
+        "Informatica e finanza",
+        "Commercio al dettaglio"
+      ],
+      "why": "In UE i valori più alti sono in sanità e protezione (vigili del fuoco, polizia, guardie carcerarie); in Italia la review di Colaprico et al. stima il 6,7%, fino al 17% in sanità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Esiti",
+      "q": "Quali sono le conseguenze lavorative del mobbing?",
+      "opts": [
+        "Clima peggiore, meno efficacia e fiducia",
+        "Più coesione del gruppo di lavoro",
+        "Più produttività per paura delle sanzioni",
+        "Nessuna conseguenza per l'organizzazione"
+      ],
+      "why": "Le conseguenze lavorative sono relazioni che peggiorano fino alla disoccupazione, clima sfavorevole con sottogruppi e coalizioni, cali di efficacia ed efficienza, meno commitment e fiducia organizzativa."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Elementi di base",
+      "q": "Una dipendente viene spostata in una stanza isolata e i colleghi ricevono l'ordine di evitarla. Quale area colpisce?",
+      "opts": [
+        "Possibilità di comunicare",
+        "Reputazione",
+        "Qualità dell'occupazione",
+        "Salute e benessere"
+      ],
+      "why": "Trasferimenti di postazione e ordine ai colleghi di evitare la persona colpiscono la possibilità di comunicare, una delle cinque aree di Leymann."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Elementi di base",
+      "q": "A un impiegato vengono dati solo compiti futili e attrezzature scadenti. Quale area colpisce il mobbing?",
+      "opts": [
+        "Qualità dell'occupazione",
+        "Reputazione",
+        "Relazioni sociali",
+        "Possibilità di comunicare"
+      ],
+      "why": "Compiti futili, demansionamento e attrezzature scadenti colpiscono la qualità dell'occupazione e delle mansioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Elementi di base",
+      "q": "In ufficio si diffondono calunnie su una collega e se ne esaltano i difetti. Quale area colpisce?",
+      "opts": [
+        "Reputazione",
+        "Relazioni sociali",
+        "Qualità dell'occupazione",
+        "Salute e benessere"
+      ],
+      "why": "Calunnie, esaltazione dei difetti, giudizi volutamente sbagliati e rimproveri colpiscono la reputazione della vittima."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Elementi di base",
+      "q": "Un lavoratore riceve minacce di violenza. Quale area di Leymann colpisce?",
+      "opts": [
+        "Salute e benessere",
+        "Reputazione",
+        "Possibilità di comunicare",
+        "Qualità dell'occupazione"
+      ],
+      "why": "Minacce di violenza e molestie sessuali colpiscono la salute e il benessere della vittima."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tipologie",
+      "q": "Il capo di reparto, per antipatia, isola una sua dipendente per farla dimettere. Che tipo di mobbing è?",
+      "opts": [
+        "Verticale",
+        "Orizzontale",
+        "Strategico",
+        "Cyberbullying"
+      ],
+      "why": "Quando il mobber è un superiore che spinge il subordinato ad andarsene il mobbing è verticale. Sarebbe strategico se fosse l'organizzazione a pianificarlo sapendo già come sostituirla."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tipologie",
+      "q": "I colleghi escludono sistematicamente un nuovo assunto da pranzi, chat e informazioni. Che tipo di mobbing?",
+      "opts": [
+        "Orizzontale",
+        "Verticale",
+        "Strategico",
+        "Gerarchico"
+      ],
+      "why": "Quando gli autori sono i colleghi che non vogliono integrare il lavoratore il mobbing è orizzontale. È la risposta corretta alla domanda Wooclap sulle tipologie."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tipologie",
+      "q": "Durante una ristrutturazione l'azienda isola un dirigente per sostituirlo con un candidato già scelto. Che tipo?",
+      "opts": [
+        "Strategico",
+        "Orizzontale",
+        "Verticale spontaneo",
+        "Cyberbullying"
+      ],
+      "why": "L'organizzazione pianifica l'allontanamento sapendo già con chi sostituire la persona: è mobbing strategico. I dati Devoto mostrano che spesso inizia durante ristrutturazioni o cambi di superiore."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Misura",
+      "q": "In un questionario: «Le sono state nascoste informazioni importanti». Quale dimensione del mobbing?",
+      "opts": [
+        "Bullismo legato al lavoro",
+        "Bullismo personale",
+        "Isolamento sociale",
+        "Molestia sessuale"
+      ],
+      "why": "Nascondere informazioni e criticare costantemente il lavoro sono item di bullismo legato al lavoro. Dicerie e voce alzata sono bullismo personale, essere ignorati ed esclusi isolamento sociale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Misura",
+      "q": "In un questionario: «Sono state diffuse dicerie su di lei». Quale dimensione?",
+      "opts": [
+        "Bullismo personale",
+        "Bullismo legato al lavoro",
+        "Isolamento sociale",
+        "Controllo esasperato"
+      ],
+      "why": "Diffondere dicerie e alzare la voce sono item di bullismo personale, una delle tre dimensioni misurate dai questionari."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Escalation",
+      "q": "Una vittima chiede scusa al capo e lavora di più sperando che tutto finisca. In quale fase dell'escalation è?",
+      "opts": [
+        "Reazione",
+        "Incontro",
+        "Impotenza",
+        "Ritiro"
+      ],
+      "why": "Nella fase di reazione la vittima cerca di ripristinare la propria libertà: affronta o ignora il mobber, migliora la prestazione, chiede scusa o aiuto. All'inizio si aspetta di poter controllare gli esiti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Escalation",
+      "q": "Una vittima resta al suo posto ma silenziosa, invisibile e distante da tutti. In quale fase è?",
+      "opts": [
+        "Ritiro",
+        "Valutazione",
+        "Reazione",
+        "Futilità"
+      ],
+      "why": "Nel ritiro la vittima si allontana temporaneamente o per sempre, oppure resta in modo silenzioso e invisibile, isolata. È l'ultima fase dell'escalation."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Escalation",
+      "q": "Una vittima capisce che ogni sforzo è inutile, perde motivazione e si sente tradita. In quale fase è?",
+      "opts": [
+        "Impotenza",
+        "Reazione",
+        "Incontro",
+        "Valutazione"
+      ],
+      "why": "Nella fase di impotenza la vittima capisce che i suoi sforzi sono inutili: perde motivazione, la prestazione cala e si sente abbandonata e tradita dall'organizzazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Caso",
+      "q": "Nel video in aula un dipendente riceve compiti sempre meno importanti, è controllato in modo esasperato e i colleghi assecondano. Cosa sono questi elementi?",
+      "opts": [
+        "Antecedenti del mobbing",
+        "Esiti del mobbing",
+        "Strategie di coping",
+        "Fattori protettivi"
+      ],
+      "why": "Nell'analisi del caso carico di lavoro, compiti sostituiti con altri meno importanti, svuotamento delle mansioni, controllo esasperato e co-mobber sono antecedenti. Stress, ansia, conflitti e apatia sono gli esiti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Definizione giuridica",
+      "q": "Per la Cassazione, rientra nel mobbing escludere sistematicamente un lavoratore da informazioni e formazione?",
+      "opts": [
+        "Sì, è tra le condotte elencate",
+        "No, è una normale scelta organizzativa",
+        "Solo se avviene una sola volta",
+        "No, conta solo la violenza fisica"
+      ],
+      "why": "La Relazione della Cassazione n. 142/2008 include tra le condotte l'esclusione sistematica da informazioni e formazione, insieme a calunnie, svuotamento delle mansioni e controllo esasperato. Contano sistematicità e durata."
+    }
+  ]
+}

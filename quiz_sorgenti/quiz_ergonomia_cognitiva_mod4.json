@@ -1,0 +1,559 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 4,
+  "titolo_modulo": "Compatibilità stimolo-risposta",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Principio generale",
+      "q": "Cosa afferma il principio di compatibilità stimolo-risposta?",
+      "opts": [
+        "Le risposte sono migliori se somigliano agli stimoli sul display",
+        "Le risposte sono migliori con meno alternative",
+        "Le risposte sono migliori con target grandi e vicini",
+        "Le risposte sono migliori se lo stimolo è atteso"
+      ],
+      "why": "Le risposte sono più rapide e accurate quando le caratteristiche degli stimoli sul display (posizione, direzione, forma, colore) sono compatibili con quelle delle risposte richieste ai controlli. Meno alternative è Hick-Hyman, target grandi e vicini è Fitts, stimolo atteso è il principio dell'aspettativa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Compatibilità spaziale propriamente detta",
+      "q": "Cosa caratterizza la compatibilità spaziale propriamente detta?",
+      "opts": [
+        "Si risponde proprio alla posizione dello stimolo",
+        "La posizione dello stimolo va ignorata",
+        "Lo stimolo ha solo un significato spaziale",
+        "Stimoli e risposte stanno su piani diversi"
+      ],
+      "why": "Nella compatibilità propriamente detta la caratteristica rilevante dello stimolo è spaziale: si sceglie la risposta proprio in base alla posizione o direzione dello stimolo. Nell'effetto Simon invece la posizione è irrilevante e andrebbe ignorata. Il significato spaziale riguarda la compatibilità concettuale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Effetto Simon",
+      "q": "Cos'è l'effetto Simon?",
+      "opts": [
+        "Il rallentamento quando una posizione irrilevante è incompatibile",
+        "Il compito in cui si risponde al colore dello stimolo",
+        "Il vantaggio dei numeri piccoli con il tasto sinistro",
+        "La preferenza per la rotazione oraria verso destra"
+      ],
+      "why": "L'effetto Simon è il rallentamento, e il calo di accuratezza, che si osserva quando la posizione dello stimolo, che è irrilevante per il compito, non corrisponde alla posizione della risposta. Il compito in cui lo si misura si chiama compito Simon: effetto e compito non vanno confusi. Il vantaggio dei numeri piccoli a sinistra è l'effetto SNARC."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Pratica e incompatibilità",
+      "q": "Cosa succede all'incompatibilità spaziale dopo molti giorni di pratica?",
+      "opts": [
+        "Si riduce ma resta un piccolo rallentamento",
+        "Scompare del tutto dopo pochi giorni",
+        "Aumenta perché l'operatore si stanca",
+        "Si inverte e diventa un vantaggio"
+      ],
+      "why": "Anche dopo ore e giorni di pratica, la condizione incompatibile resta un po' più lenta di quella compatibile: il divario si riduce ma non si annulla. Il motivo è che nella vita abbiamo fatto tantissima pratica a rispondere dallo stesso lato dello stimolo, che è il mapping naturale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Principio di collocazione",
+      "q": "Cosa prevede il principio di collocazione?",
+      "opts": [
+        "Mettere il controllo vicino a ciò che controlla",
+        "Mettere tutti i controlli su una sola riga",
+        "Mettere i controlli nei bordi dello schermo",
+        "Mettere i controlli lontani dagli stimoli"
+      ],
+      "why": "Il principio di collocazione dice che la compatibilità è massima quando il dispositivo di controllo è collocato immediatamente vicino alla parte del display che deve controllare. Il touch screen è l'esempio estremo: si agisce direttamente dove sta l'oggetto. I bordi dello schermo riguardano invece la legge di Fitts."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Codifica relativa",
+      "q": "Quale posizione degli stimoli conta per la compatibilità spaziale?",
+      "opts": [
+        "Quella relativa, rispetto agli altri stimoli e alla cornice",
+        "Quella assoluta, rispetto al corpo dell'osservatore",
+        "Quella assoluta, misurata in pixel sullo schermo",
+        "Nessuna: conta solo il colore dello stimolo"
+      ],
+      "why": "Non conta la posizione assoluta ma quella relativa: uno stimolo è codificato come a sinistra se è più a sinistra dell'altra posizione possibile, anche se entrambe sono a destra del corpo. Conta anche la cornice di riferimento in cui lo stimolo compare, come lo schermo o un volto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Codifica della risposta",
+      "q": "In base a cosa viene codificata spazialmente una risposta?",
+      "opts": [
+        "In base alla posizione del goal dell'azione, cioè il tasto",
+        "In base alla mano che esegue il movimento",
+        "In base alla posizione della mano nello spazio",
+        "In base al dito più forte dell'operatore"
+      ],
+      "why": "Gli esperimenti a mani incrociate, e con bastoncini che lasciano le mani ai lati, mostrano che conta la posizione del goal finale dell'azione, cioè dell'oggetto su cui si agisce. Non conta quale effettore viene usato né dove si trova. Persino rispondendo con il mento l'effetto c'è, se il goal è a sinistra o a destra."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Cornice di riferimento",
+      "q": "Cos'è il face context effect?",
+      "opts": [
+        "Un effetto Simon con un volto come cornice di riferimento",
+        "La preferenza per i volti nei bambini appena nati",
+        "Il richiamo dell'attenzione da parte dei volti",
+        "Un effetto di compatibilità tra numeri e volti"
+      ],
+      "why": "Il face context effect è un effetto Simon che avviene nel contesto di un volto: la posizione dello stimolo viene codificata rispetto al volto, per esempio come occhio destro o sinistro, anche se il volto è ruotato e lo stimolo è in alto o in basso sullo schermo. Il volto funge da cornice di riferimento saliente."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Piani ortogonali",
+      "q": "Con stimoli sullo schermo frontale e tasti sul piano orizzontale, quale corrispondenza si osserva?",
+      "opts": [
+        "Alto con tasto lontano, basso con tasto vicino",
+        "Alto con tasto vicino, basso con tasto lontano",
+        "Nessuna corrispondenza tra i due piani",
+        "Alto con tasto sinistro, basso con tasto destro"
+      ],
+      "why": "Il piano trasversale della tastiera viene visto come una traslazione del piano frontale dello schermo: il tasto lontano corrisponde all'alto e quello vicino al basso. L'effetto è forte, simile a quello con stimoli e risposte sullo stesso asse sinistra-destra. Alto-destra è invece la corrispondenza tra assi ortogonali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Assi ortogonali",
+      "q": "Con stimoli in alto o in basso e risposte a sinistra o a destra, quale corrispondenza si osserva in media?",
+      "opts": [
+        "Alto con destra, basso con sinistra, effetto piccolo",
+        "Alto con sinistra, basso con destra, effetto forte",
+        "Alto con destra, basso con sinistra, effetto forte",
+        "Nessuna corrispondenza in nessuna persona"
+      ],
+      "why": "Tra assi ortogonali c'è una compatibilità blanda: in media lo stimolo in alto richiama la risposta a destra e quello in basso la risposta a sinistra. L'effetto è minuscolo, non presente in tutti e in qualcuno è addirittura opposto, ma nella media della popolazione va in questa direzione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Compatibilità concettuale",
+      "q": "Cosa si intende per compatibilità spaziale concettuale?",
+      "opts": [
+        "Compatibilità tra risposte spaziali e il significato dello stimolo",
+        "Compatibilità tra la posizione fisica di stimoli e risposte",
+        "Compatibilità tra due stimoli sullo stesso display",
+        "Compatibilità tra il colore e la forma degli stimoli"
+      ],
+      "why": "Nella compatibilità concettuale lo stimolo non ha caratteristiche fisicamente spaziali, ma il suo significato richiama un aspetto spaziale: per esempio la luminosità o la grandezza di un numero. La compatibilità fisica riguarda invece la posizione reale di stimoli e risposte."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Effetto SNARC",
+      "q": "Cosa mostra l'effetto SNARC?",
+      "opts": [
+        "Numeri piccoli più veloci a sinistra, grandi a destra",
+        "Numeri pari più veloci a sinistra, dispari a destra",
+        "Numeri grandi più veloci con il tasto più vicino",
+        "Numeri al centro più lenti di quelli ai lati"
+      ],
+      "why": "SNARC sta per Spatial Numerical Association of Response Codes: anche giudicando la parità, si risponde più in fretta ai numeri relativamente piccoli con il tasto sinistro e a quelli relativamente grandi con il tasto destro. Per pari e dispari l'associazione è opposta: pari a destra, dispari a sinistra."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Spiegazioni dello SNARC",
+      "q": "Cosa propone il polarity account?",
+      "opts": [
+        "Che si abbinano più facilmente i poli di default delle dimensioni",
+        "Che le grandezze siano rappresentate su una linea mentale",
+        "Che la mano dominante determini la compatibilità",
+        "Che la posizione assoluta sia l'unica codificata"
+      ],
+      "why": "Secondo il polarity account ogni dimensione ha due poli, uno dei quali è il default (alto per l'altezza, grande per la grandezza, destra per sinistra-destra nella nostra cultura). Si è più rapidi quando il polo di default dello stimolo va con il polo di default della risposta. La linea numerica mentale è la spiegazione alternativa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Controlli rotatori",
+      "q": "Cosa dice il principio clockwise to right?",
+      "opts": [
+        "Rotazione oraria porta l'indicatore a destra in un display orizzontale",
+        "Rotazione oraria porta l'indicatore verso valori più bassi",
+        "Rotazione oraria porta l'indicatore verso la parte del controllo vicina",
+        "Rotazione oraria porta l'indicatore a sinistra"
+      ],
+      "why": "Il principio clockwise to right dice che le persone si aspettano che girare il controllo in senso orario sposti l'indicatore verso destra in un display orizzontale. Nel display verticale l'equivalente è clockwise to up. La parte del controllo vicina al display riguarda invece il principio di Warrick."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Controlli rotatori",
+      "q": "Cosa dice il principio di Warrick, detto anche di prossimità?",
+      "opts": [
+        "L'indicatore segue la parte del controllo più vicina al display",
+        "L'indicatore va sempre verso destra con rotazione oraria",
+        "L'indicatore va verso valori più alti con rotazione oraria",
+        "L'indicatore segue la metà del controllo dal lato della scala"
+      ],
+      "why": "Secondo Warrick le persone si aspettano che l'indicatore si muova nella stessa direzione della parte del controllo rotatorio più vicina al display. Se il controllo è sotto il display, la parte vicina è quella in alto. Gli altri principi sono clockwise to right, clockwise to increase e scala-lato."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Controlli rotatori",
+      "q": "Cosa dice il principio clockwise to increase?",
+      "opts": [
+        "Rotazione oraria porta a valori più alti sulla scala",
+        "Rotazione oraria porta sempre l'indicatore in alto",
+        "Rotazione oraria porta l'indicatore verso destra",
+        "Rotazione oraria aumenta la luminosità dello schermo"
+      ],
+      "why": "Il principio clockwise to increase vale quando c'è una scala graduata: le persone si aspettano che la rotazione oraria corrisponda a un aumento del valore. Se la scala è capovolta, con i valori alti in basso, la rotazione oraria dovrebbe portare l'indicatore verso il basso, cioè verso valori più alti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Controlli rotatori",
+      "q": "Cosa dice il principio scala-lato, o di similarità spaziale?",
+      "opts": [
+        "L'indicatore segue la metà del controllo dal lato della scala",
+        "L'indicatore segue la parte del controllo più vicina al display",
+        "L'indicatore va verso valori più alti con rotazione oraria",
+        "L'indicatore va dove punta la freccia sul controllo"
+      ],
+      "why": "Secondo il principio scala-lato l'indicatore dovrebbe muoversi nella stessa direzione della metà del controllo che corrisponde alla metà del display in cui c'è la scala. Se la scala è a destra, si guarda la metà destra della manopola: in rotazione oraria scende, quindi l'indicatore dovrebbe scendere."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Effetto Simon accessorio",
+      "q": "Cos'è l'effetto Simon accessorio?",
+      "opts": [
+        "Un Simon causato da un elemento irrilevante vicino al target",
+        "Un effetto Simon che compare solo con i volti",
+        "Un effetto Simon che scompare con la pratica",
+        "Un effetto Simon tra piani ortogonali"
+      ],
+      "why": "Nell'effetto Simon accessorio il target è al centro, ma accanto compare un elemento irrilevante, l'accessorio, a sinistra o a destra. La configurazione viene codificata nella sua interezza come a sinistra o a destra e produce un effetto di compatibilità, più piccolo del Simon standard, anche con un solo pixel di cui le persone non sono consapevoli."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Compatibilità propriamente detta e Simon",
+      "q": "Che differenza c'è tra compatibilità propriamente detta ed effetto Simon?",
+      "opts": [
+        "Nella prima la posizione è rilevante, nel Simon è irrilevante",
+        "Nella prima la posizione è irrilevante, nel Simon è rilevante",
+        "La prima riguarda il colore, il Simon la forma",
+        "La prima scompare con la pratica, il Simon no"
+      ],
+      "why": "Nella compatibilità propriamente detta bisogna rispondere proprio alla posizione dello stimolo. Nell'effetto Simon si risponde a un'altra caratteristica, come il colore, e la posizione andrebbe ignorata, ma interferisce lo stesso. In entrambi i casi l'effetto si riduce con la pratica ma non scompare."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Direzione del movimento",
+      "q": "Uno stimolo appare al centro e poi si muove verso destra. Può esserci un effetto Simon?",
+      "opts": [
+        "Sì, la direzione del movimento viene codificata",
+        "No, perché lo stimolo parte dal centro",
+        "No, perché si risponde solo al colore",
+        "Sì, ma solo se si risponde con un joystick"
+      ],
+      "why": "La compatibilità riguarda sia la posizione sia la direzione del movimento. Se lo stimolo si muove verso destra, la direzione viene codificata e interferisce quando la risposta richiesta è a sinistra, anche se all'inizio lo stimolo era al centro. Vale anche per la direzione del movimento del controllo, ma non solo per il joystick."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Codifica della risposta",
+      "q": "A mani incrociate, la mano sinistra preme il tasto destro per uno stimolo a sinistra. È compatibile?",
+      "opts": [
+        "No: conta il tasto, che è a destra",
+        "Sì: conta la mano, che è la sinistra",
+        "Sì: conta la posizione iniziale della mano",
+        "Non si può dire senza conoscere il colore"
+      ],
+      "why": "Gli esperimenti a mani incrociate mostrano che la risposta è codificata in base alla posizione del goal dell'azione, cioè del tasto, non dell'effettore. Il tasto è a destra e lo stimolo a sinistra, quindi la situazione è incompatibile e più lenta. Lo stesso vale usando bastoncini che lasciano le mani ai lati."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Piani e assi ortogonali",
+      "q": "Che differenza c'è tra compatibilità tra piani ortogonali e tra assi ortogonali?",
+      "opts": [
+        "La prima è forte, la seconda è blanda e non in tutti",
+        "La prima è blanda, la seconda è forte",
+        "Sono entrambe forti come il Simon standard",
+        "Sono entrambe assenti nella maggior parte delle persone"
+      ],
+      "why": "Tra piani ortogonali (schermo frontale e tastiera orizzontale) la corrispondenza alto-lontano e basso-vicino è forte, quasi come il Simon standard. Tra assi ortogonali (verticale e orizzontale) la corrispondenza alto-destra e basso-sinistra è minuscola, assente in molte persone e a volte opposta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Spiegazioni dello SNARC",
+      "q": "Cosa distingue la spiegazione della linea numerica mentale dal polarity account?",
+      "opts": [
+        "La prima parla di rappresentazione spaziale delle grandezze",
+        "La prima parla di poli di default delle dimensioni",
+        "La prima vale solo per i lettori da destra a sinistra",
+        "La prima nega l'esistenza dell'effetto SNARC"
+      ],
+      "why": "La linea numerica mentale propone che rappresentiamo le grandezze in modo spaziale, su una linea che va da sinistra (piccolo) a destra (grande). Il polarity account propone invece che lo SNARC nasca dall'abbinamento dei poli di default delle dimensioni di stimolo e risposta. Entrambe accettano che l'effetto esista."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Spiegazioni dello SNARC",
+      "q": "Come spiega il polarity account lo SNARC inverso nei lettori da destra a sinistra?",
+      "opts": [
+        "Per loro il polo di default è la sinistra",
+        "Per loro i numeri piccoli sono il default",
+        "Per loro non esiste una dimensione sinistra-destra",
+        "Per loro la linea numerica è verticale"
+      ],
+      "why": "Nei lettori da destra a sinistra si è trovato uno SNARC inverso: numeri grandi più veloci a sinistra. Secondo il polarity account non rappresentano le grandezze in modo diverso: semplicemente, per la direzione di scrittura, il loro default sulla dimensione orizzontale è la sinistra. Quindi grande (default) va con sinistra (default)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Polarity account",
+      "q": "Come spiega il polarity account la corrispondenza alto-destra tra assi ortogonali?",
+      "opts": [
+        "Alto e destra sono entrambi poli di default",
+        "Alto e destra sono entrambi poli non default",
+        "La destra è più vicina alla mano dominante",
+        "L'alto è sempre codificato come lontano"
+      ],
+      "why": "Per il polarity account si abbinano i default tra loro e i non default tra loro. Alto è il default dell'altezza, destra il default della dimensione orizzontale nella nostra cultura: quindi alto va con destra e basso con sinistra. La mano dominante è un'ipotesi più legata al corpo, non a questa spiegazione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Preferenze naturali e culturali",
+      "q": "Cosa mostra il caso degli interruttori negli Stati Uniti e nel Regno Unito (1958)?",
+      "opts": [
+        "Che la cultura può creare preferenze di compatibilità opposte",
+        "Che le preferenze di compatibilità sono innate e universali",
+        "Che gli interruttori non producono effetti di compatibilità",
+        "Che la compatibilità dipende dalla mano dominante"
+      ],
+      "why": "Negli Stati Uniti l'esperienza ha associato su ad acceso e giù a spento; nel Regno Unito, dove gli elettricisti usavano il mapping opposto, l'associazione era invertita. Quindi alcune preferenze nascono dall'esperienza in una certa cultura, non dalla natura. Altre invece, come rispondere dal lato dello stimolo, sono naturali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modello mentale",
+      "q": "Secondo Norman, qual è una delle principali fonti di errore nell'uso degli artefatti?",
+      "opts": [
+        "Avere un modello mentale sbagliato del sistema",
+        "Avere un modello mentale non esatto nei dettagli",
+        "Avere troppe alternative di risposta",
+        "Avere controlli troppo grandi"
+      ],
+      "why": "Una delle principali fonti di errore è un modello mentale sbagliato, cioè che porta a previsioni errate. Un modello può non corrispondere esattamente al funzionamento reale ed essere comunque corretto ed efficiente, se permette previsioni accurate: come il modello di come il freno ferma l'auto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modello mentale",
+      "q": "Che modello mentale sta dietro al principio di Warrick?",
+      "opts": [
+        "Un collegamento meccanico tipo ruota dentata e cremagliera",
+        "La manopola come se avesse sopra l'indicatore",
+        "Una scala graduata disegnata sulla manopola",
+        "Un collegamento elettrico invisibile tra i due"
+      ],
+      "why": "Il modello dietro Warrick è un collegamento meccanico: la manopola è come una ruota dentata che sposta una cremagliera a cui è attaccato l'indicatore. Dietro clockwise to right c'è invece l'idea che la parte alta della manopola corrisponda alla parte alta del display, come se l'indicatore fosse sopra la manopola."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Studi di Hoffman",
+      "q": "Cosa ha trovato Hoffman confrontando studenti di psicologia e di ingegneria?",
+      "opts": [
+        "Psicologia preferiva clockwise to right, ingegneria Warrick",
+        "Psicologia preferiva Warrick, ingegneria clockwise to right",
+        "Entrambi preferivano clockwise to increase",
+        "Nessuna differenza tra i due gruppi"
+      ],
+      "why": "Hoffman trovò risultati opposti: gli studenti di psicologia seguivano soprattutto clockwise to right, quelli di ingegneria il principio di Warrick. Questo mostra che i principi non sono universali e che l'esperienza con i dispositivi forma modelli mentali diversi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Principi in conflitto",
+      "q": "Perché i principi dei controlli rotatori vengono paragonati ai principi della Gestalt?",
+      "opts": [
+        "Possono essere concordi o in conflitto e uno può prevalere",
+        "Valgono solo per la percezione dei colori",
+        "Sono innati e uguali in tutte le persone",
+        "Descrivono come raggruppare le voci di un menu"
+      ],
+      "why": "Come i principi gestaltici di raggruppamento, i principi display-controllo possono andare d'accordo o essere in antagonismo, e quale vince dipende da molti fattori e dal modello mentale dell'operatore. Per questo la scelta migliore è progettare configurazioni in cui tutti i principi siano concordi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Compatibilità ed efficienza",
+      "q": "Che effetto ha un'alta compatibilità S-R sulle pendenze delle funzioni di Hick-Hyman e SATO?",
+      "opts": [
+        "Riduce la pendenza di Hick-Hyman e aumenta quella SATO",
+        "Aumenta la pendenza di Hick-Hyman e riduce quella SATO",
+        "Riduce entrambe le pendenze",
+        "Non modifica nessuna delle due"
+      ],
+      "why": "Più compatibilità vuol dire selezione della risposta più efficiente: nella funzione di Hick-Hyman ogni bit costa meno tempo, quindi la pendenza diminuisce. Nelle funzioni SATO un aumento della pendenza indica efficienza, perché lì gli assi rappresentano altre grandezze (accuratezza in funzione del tempo)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Principio di collocazione",
+      "q": "Se il principio di collocazione non si può applicare, cosa si può fare?",
+      "opts": [
+        "Disporre i controlli come sono disposti gli stimoli",
+        "Rinunciare alla compatibilità e usare etichette",
+        "Disporre i controlli in un ordine casuale",
+        "Rendere i controlli tutti uguali e centrali"
+      ],
+      "why": "Poiché conta come le persone rappresentano le posizioni, si può indurre compatibilità anche a distanza: disporre i controlli con la stessa configurazione spaziale degli stimoli, così che ciascuno richiami il suo. Le linee di collegamento sono un'ultima soluzione, perché richiedono di seguirle con lo sguardo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Effetto Simon accessorio",
+      "q": "Cosa implica l'effetto Simon accessorio per chi progetta interfacce?",
+      "opts": [
+        "Anche elementi irrilevanti possono creare incompatibilità",
+        "Gli elementi irrilevanti vengono sempre ignorati",
+        "Basta mettere il target al centro per evitare effetti",
+        "Solo gli elementi consapevoli influenzano la risposta"
+      ],
+      "why": "L'effetto Simon accessorio mostra che anche elementi irrilevanti, come una spia che si accende accanto al target, hanno una posizione che viene codificata e può interferire con la risposta, perfino se la persona non se ne accorge. Mettere il target al centro non basta se attorno compaiono elementi laterali."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Effetto Simon",
+      "q": "Regola: cerchio rosso tasto sinistro, verde tasto destro. Compare un cerchio verde a sinistra. Che situazione è?",
+      "opts": [
+        "Incompatibile, quindi un po' più lenta",
+        "Compatibile, quindi più veloce",
+        "Neutra, perché la posizione è irrilevante",
+        "Compatibilità propriamente detta"
+      ],
+      "why": "Il verde richiede il tasto destro, ma lo stimolo compare a sinistra: la posizione, anche se irrilevante, richiama la risposta sinistra. È un caso di effetto Simon incompatibile, con un piccolo rallentamento. Non è compatibilità propriamente detta, perché si risponde al colore e non alla posizione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Codifica relativa",
+      "q": "Due posizioni possibili, entrambe a destra del centro. Rosso va col tasto sinistro e appare nella posizione più a destra. Che situazione è?",
+      "opts": [
+        "Incompatibile, perché lo stimolo è codificato come a destra",
+        "Compatibile, perché entrambe sono a destra del corpo",
+        "Neutra, perché le posizioni sono entrambe a destra",
+        "Compatibile, perché il rosso richiede il tasto sinistro"
+      ],
+      "why": "La posizione è codificata in modo relativo: tra le due posizioni possibili, quella più a destra è rappresentata come destra, anche se entrambe sono a destra del corpo. Lo stimolo codificato a destra richiede il tasto sinistro, quindi la situazione è incompatibile."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Incidente aereo",
+      "q": "Nell'incidente aereo del 1989 citato a lezione, cosa causò lo spegnimento del motore sbagliato?",
+      "opts": [
+        "Indicatore del motore sinistro in fiamme posto a destra",
+        "Troppi pulsanti tra cui scegliere in cabina",
+        "Allarme inatteso suonato troppo tardi",
+        "Pulsanti troppo piccoli e lontani dai piloti"
+      ],
+      "why": "L'indicatore di motore in fiamme si trovava nella parte destra della cabina, ma il motore in fiamme era quello sinistro. L'incompatibilità spaziale, in una situazione di urgenza in cui si risponde in modo quasi istintivo, portò a spegnere il motore funzionante. Mostra che anche piccole incompatibilità possono avere conseguenze gravi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Principio di collocazione",
+      "q": "Un fornello ha le manopole subito accanto a ciascun fuoco. Come lo valuti?",
+      "opts": [
+        "Ottimo per compatibilità, pessimo per altri aspetti ergonomici",
+        "Pessimo per compatibilità, ottimo per sicurezza",
+        "Ottimo sia per compatibilità sia per sicurezza",
+        "Pessimo perché viola il principio di collocazione"
+      ],
+      "why": "È l'esempio della lezione: le manopole vicine ai fuochi rispettano perfettamente il principio di collocazione, quindi compatibilità massima. Però obbligano a passare la mano sopra i fuochi accesi e creano problemi con le pentole: dal punto di vista di altri fattori ergonomici è una pessima soluzione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Piani ortogonali",
+      "q": "Tre spie in colonna (A in alto, C in basso) su un pannello frontale; i pulsanti vanno su un piano orizzontale. Come li disponi?",
+      "opts": [
+        "A più lontano dall'operatore, C più vicino",
+        "A più vicino all'operatore, C più lontano",
+        "In fila da sinistra a destra, A a sinistra",
+        "In ordine casuale, con etichette"
+      ],
+      "why": "Il piano orizzontale viene visto come una traslazione di quello frontale: lontano corrisponde ad alto, vicino a basso. Quindi il pulsante della spia A va messo più lontano, quello della C più vicino, B in mezzo. Inclinare il piano dei pulsanti oltre i 90 gradi rafforza ancora la corrispondenza."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Piani ortogonali",
+      "q": "Come puoi rafforzare la corrispondenza tra spie frontali e pulsanti su un piano orizzontale?",
+      "opts": [
+        "Inclinare il piano dei pulsanti con un angolo oltre 90 gradi",
+        "Ridurre l'angolo tra i piani sotto 90 gradi",
+        "Mettere i pulsanti tutti alla stessa distanza",
+        "Colorare i pulsanti con colori diversi dalle spie"
+      ],
+      "why": "Con i piani a 90 gradi i pulsanti sono alla stessa altezza e differiscono solo per distanza. Aumentando l'angolo, il pulsante lontano diventa anche fisicamente più alto e richiama con più forza la spia in alto. L'ideale, a 180 gradi, sarebbe avere tutto sullo stesso piano frontale, come in alcuni bancomat."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Assi ortogonali",
+      "q": "Tre spie in orizzontale (A a sinistra, C a destra) e pulsanti per forza in colonna. Come li assegni?",
+      "opts": [
+        "A al pulsante in basso, C a quello in alto",
+        "A al pulsante in alto, C a quello in basso",
+        "A al pulsante centrale, C a quello in alto",
+        "Qualsiasi assegnazione è equivalente"
+      ],
+      "why": "Tra assi ortogonali la corrispondenza media è basso-sinistra e alto-destra: quindi la spia di sinistra va col pulsante in basso e quella di destra col pulsante in alto. L'effetto è blando, per questo conviene rafforzarlo disponendo i pulsanti in diagonale, con quello basso un po' a sinistra e quello alto un po' a destra."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Effetto SNARC",
+      "q": "In un compito pari/dispari, i dispari vanno col tasto sinistro. Compare il 9. Cosa prevede l'effetto SNARC?",
+      "opts": [
+        "Risposta un po' più lenta che per l'1",
+        "Risposta più veloce che per l'1",
+        "Nessuna differenza rispetto all'1",
+        "Risposta più veloce perché 9 è dispari"
+      ],
+      "why": "Il 9 è relativamente grande e richiama il lato destro, ma va risposto con il tasto sinistro: c'è incompatibilità concettuale e la risposta è un po' più lenta. L'1 è piccolo, richiama la sinistra ed è quindi più veloce con lo stesso tasto. Entrambi sono dispari, quindi la parità non spiega la differenza."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Compatibilità concettuale",
+      "q": "In uno slider di luminosità, spostare verso l'alto aumenta la luce. Che tipo di compatibilità sfrutta?",
+      "opts": [
+        "Concettuale: su è associato a di più",
+        "Fisica propriamente detta",
+        "Effetto Simon accessorio",
+        "Compatibilità tra piani ortogonali"
+      ],
+      "why": "La luminosità non è alta o bassa in senso fisico, ma su e di più sono associati concettualmente: è una compatibilità concettuale. Spesso la si rafforza con una barra che diventa più chiara salendo. Non c'è alcuna posizione fisica dello stimolo da far corrispondere a quella del controllo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Controlli rotatori",
+      "q": "Manopola sopra un display orizzontale. Girando in senso orario, cosa prevede il principio di Warrick?",
+      "opts": [
+        "L'indicatore va a sinistra",
+        "L'indicatore va a destra",
+        "L'indicatore va verso l'alto",
+        "L'indicatore resta fermo"
+      ],
+      "why": "Se la manopola è sopra il display, la sua parte più vicina al display è quella in basso. Girando in senso orario la parte bassa si muove verso sinistra, quindi per Warrick l'indicatore dovrebbe andare a sinistra. Qui Warrick è in conflitto con clockwise to right, che prevede destra: non è una buona configurazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Controlli rotatori",
+      "q": "Manopola sotto un display orizzontale. Girando in senso orario, cosa prevedono clockwise to right e Warrick?",
+      "opts": [
+        "Entrambi prevedono che l'indicatore vada a destra",
+        "Clockwise to right destra, Warrick sinistra",
+        "Clockwise to right sinistra, Warrick destra",
+        "Entrambi prevedono che vada a sinistra"
+      ],
+      "why": "Con la manopola sotto il display, la parte più vicina è quella in alto, che in rotazione oraria si muove verso destra: Warrick prevede destra. Anche clockwise to right prevede destra. I due principi sono concordi, quindi è una buona soluzione progettuale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Controlli rotatori",
+      "q": "Display verticale con scala dove i valori alti sono in basso. Per clockwise to increase, dove va l'indicatore in rotazione oraria?",
+      "opts": [
+        "Verso il basso, cioè verso valori più alti",
+        "Verso l'alto, come per clockwise to up",
+        "Verso destra, come per clockwise to right",
+        "Verso la parte del controllo vicina al display"
+      ],
+      "why": "Il principio clockwise to increase dice che la rotazione oraria deve aumentare il valore sulla scala. Se la scala ha i valori alti in basso, l'indicatore deve scendere. In questo caso clockwise to increase entra in conflitto con clockwise to up."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Compatibilità per orientare le scelte",
+      "q": "Nello studio di Treccani sui mi piace, cosa succedeva mettendo il pulsante mi piace dallo stesso lato dell'oggetto?",
+      "opts": [
+        "Più mi piace, mantenuti anche dopo una settimana",
+        "Più non mi piace, per una reazione di rifiuto",
+        "Nessun cambiamento nei giudizi espressi",
+        "Più mi piace, ma spariti già il giorno dopo"
+      ],
+      "why": "Con oggetti neutri, mettere il pulsante mi piace dalla stessa parte dell'oggetto, cioè spazialmente compatibile, aumentava la quota di mi piace sui grandi numeri. Una settimana dopo, con le risposte al centro, le persone tendevano a mantenere i giudizi dati. La compatibilità può quindi orientare le risposte quando si è indecisi."
+    }
+  ]
+}

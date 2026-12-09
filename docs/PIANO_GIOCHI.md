@@ -278,3 +278,12 @@ Rimandati: buco per la bollina notifiche e per la bollina dei messaggi, tua stor
 - Leggerezza: ogni domanda di accessibilità la esegue Instagram stesso → controllo rapido ogni 120 ms (era 30), solo per 0,8 s dopo un cambio, meno ID cercati; lettura completa a pagina ferma ogni 1,2 s.
 - 🔇: Solo DM prende l'audio focus (AUDIOFOCUS_GAIN, uso media) → Instagram smette di suonare; rilasciato all'uscita. Nessun cambio del volume di sistema.
 - Giochi: partite salvate per ogni gioco e livello (memoria + file in `partite/`, salvataggio 0,6 s dopo ogni tocco); si riparte da zero solo con ↻ Nuova o a partita finita.
+
+## 2.0 (09/12/2026) — Quiz d'esame e due menù
+- Pannello della maschera con due menù: 🧩 Giochi (giochi matematici, senza R) e 📚 Quiz. 🔇 sta nella riga del menù.
+- Quiz: Psicologia del lavoro (14 cap., 762), Ergonomia cognitiva (14, 592), Psicologia del pensiero (5, 366), Metodologia qualitativa (4, 343), Analisi dei dati = tutto R (teoria + Cosa stampa?, Completa, Componi, Riordina) diviso nei moduli 1–7. Sorgenti in `quiz_sorgenti/`, asset generato con `tools/build_quiz.py`.
+- Niente livelli: tutto mescolato. Scelta di uno, più o tutti i capitoli (lista a spunta).
+- Niente ripetizioni: una domanda torna solo dopo aver visto tutte le altre dei capitoli scelti. Errori: tornano dopo 10 risposte, finché non sono giuste. Stato in `files/quiz/<materia>.json` (anche la domanda in corso).
+- Flash: messaggi/profilo non tolgono più la maschera al tocco; controllo rapido ogni 30 ms per 1,5 s dopo il tocco, la toglie appena compare chat o profilo. (Tocco "vero" non fatto: Sara ha detto che il clic funziona.)
+- Diagnosi: ogni riga di schermata riporta il tempo di lettura della pagina e la media.
+- Niente collegamento a Claude (scelta di Sara).

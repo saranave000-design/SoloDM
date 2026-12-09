@@ -1,0 +1,679 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 7,
+  "titolo_modulo": "Perché lavorare? Il legame psicologico e le teorie di contenuto della motivazione",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Il ruolo del lavoro",
+      "q": "Che cosa chiede la lottery question?",
+      "opts": [
+        "Se si continuerebbe a lavorare dopo una grossa vincita",
+        "Quanto si spenderebbe ogni mese in giochi d'azzardo",
+        "Quale lavoro si sceglierebbe senza vincoli economici",
+        "Quanto si dovrebbe guadagnare per essere felici"
+      ],
+      "why": "La lottery question chiede se si continuerebbe a lavorare vincendo alla lotteria una somma sufficiente per vivere senza problemi economici. La maggior parte risponde sì: lavorare significa qualcosa di più del guadagno."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il ruolo del lavoro",
+      "q": "Secondo Posch et al. (2025), con quale scenario più persone continuerebbero a lavorare come prima?",
+      "opts": [
+        "Con il reddito di base",
+        "Con la vincita alla lotteria",
+        "In entrambi gli scenari allo stesso modo",
+        "In nessuno dei due scenari"
+      ],
+      "why": "Con il reddito di base continuerebbe a lavorare il 94,1% contro l'83,4% della lotteria, e molte più persone continuerebbero come prima (61,7% contro 39,8%), mentre meno smetterebbero (5,9% contro 16,6%)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il ruolo del lavoro",
+      "q": "Che cosa intende Rozzi (1997) per lavoro apparente?",
+      "opts": [
+        "Un'occupazione nominale che non crea valore",
+        "Un lavoro svolto in nero senza contratto",
+        "Un lavoro che sembra facile ma è faticoso",
+        "Un lavoro a chiamata gestito da un'app"
+      ],
+      "why": "Il lavoro apparente è un'occupazione nominale, con stipendio, orario e regole, che però non genera valore aggiunto, né ricchezza né utilità collettiva: ha un potenziale distruttivo. Il lavoro a chiamata via app è la gig economy."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il ruolo del lavoro",
+      "q": "Secondo Eurostat, quando un lavoratore è a rischio povertà?",
+      "opts": [
+        "Se guadagna meno del 60% della mediana",
+        "Se lavora meno di 20 ore alla settimana",
+        "Se ha un contratto a tempo determinato",
+        "Se guadagna meno del salario minimo europeo"
+      ],
+      "why": "È a rischio povertà chi ha lavorato almeno 7 mesi in un anno ma ha un reddito disponibile equivalente inferiore al 60% della mediana nazionale. In Italia i lavoratori poveri sono in aumento."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il legame psicologico",
+      "q": "Su quali tre livelli si struttura il legame psicologico con il lavoro?",
+      "opts": [
+        "Job, work e organizzazione",
+        "Persona, gruppo e società",
+        "Compito, stipendio e carriera",
+        "Bisogni, valori e obiettivi"
+      ],
+      "why": "Il legame riguarda il job (il compito, l'attività svolta), il work (il lavorare in generale e i suoi significati sociali) e l'organizzazione (l'appartenenza). Le altre opzioni non sono i livelli indicati."
+    },
+    {
+      "lvl": 1,
+      "argomento": "La motivazione al lavoro",
+      "q": "Quali sono le tre componenti della motivazione al lavoro (Kanfer et al., 2008)?",
+      "opts": [
+        "Direzione, intensità e persistenza",
+        "Bisogni, valori e aspettative",
+        "Scelta, pianificazione e valutazione",
+        "Competenza, autonomia e relazione"
+      ],
+      "why": "La motivazione è l'insieme di forze che determinano direzione (scelta), intensità (investimento) e persistenza (azione) dell'azione lavorativa. Competenza, autonomia e relazione sono i bisogni della SDT."
+    },
+    {
+      "lvl": 1,
+      "argomento": "La motivazione al lavoro",
+      "q": "La motivazione è direttamente osservabile?",
+      "opts": [
+        "No, si inferisce da antecedenti e conseguenze",
+        "Sì, coincide con la prestazione osservata",
+        "Sì, si misura con le ore di lavoro",
+        "No, perché è un tratto stabile e innato"
+      ],
+      "why": "La motivazione non è direttamente osservabile, a differenza della prestazione: si inferisce da antecedenti e conseguenze, e lo sforzo ne è un indicatore approssimativo. Non è neppure un tratto stabile, perché è dinamica."
+    },
+    {
+      "lvl": 1,
+      "argomento": "La motivazione al lavoro",
+      "q": "Nella componente intensità, che differenza c'è tra potenziale motivazionale e motivazione attivata?",
+      "opts": [
+        "Quanto si potrebbe dare e quanto si dà davvero",
+        "Quanto si dà al lavoro e quanto nella vita privata",
+        "Quanto motiva lo stipendio e quanto il compito",
+        "Quanto si è motivati da giovani e da anziani"
+      ],
+      "why": "L'intensità riguarda quante energie usare: la differenza tra potenziale motivazionale (quanto si potrebbe dare) e motivazione attivata (quanto si dà davvero in quel momento)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teorie di contenuto e di processo",
+      "q": "Che cosa chiedono le teorie di contenuto della motivazione?",
+      "opts": [
+        "Quali bisogni vanno soddisfatti per essere motivati",
+        "Come nasce e si mantiene la motivazione nel tempo",
+        "Quali obiettivi fissare per migliorare la prestazione",
+        "Come confrontare il proprio impegno con gli altri"
+      ],
+      "why": "Le teorie di contenuto, o dei bisogni, chiedono quali bisogni vanno soddisfatti: Maslow, Herzberg, McGregor, valutazione cognitiva e SDT. Come nasce e si mantiene la motivazione è la domanda delle teorie di processo, come goal setting ed equità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teorie di contenuto e di processo",
+      "q": "Che differenza c'è tra motivazione intrinseca ed estrinseca?",
+      "opts": [
+        "L'intrinseca nasce dall'attività, l'estrinseca da premi",
+        "L'intrinseca viene dai premi, l'estrinseca dall'attività",
+        "L'intrinseca riguarda i giovani, l'estrinseca gli anziani",
+        "L'intrinseca è un tratto, l'estrinseca uno stato"
+      ],
+      "why": "Nella motivazione intrinseca benefici e soddisfazione vengono dall'attività in sé; l'estrinseca ha una componente strumentale e mira a risultati esterni come premi o evitamento di punizioni. La seconda opzione inverte le definizioni."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Maslow",
+      "q": "Quale affermazione sulla gerarchia dei bisogni di Maslow è corretta?",
+      "opts": [
+        "Ha avuto scarse conferme empiriche",
+        "Ha avuto forti conferme in molti studi",
+        "Non si può mai usare come riferimento",
+        "È stata costruita su dati sperimentali"
+      ],
+      "why": "Il modello è nato a tavolino e ha avuto scarse conferme empiriche: è la domanda d'esame. Resta però un utile modello euristico, quindi non è vero che non si possa mai usare."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Maslow",
+      "q": "Qual è l'ordine dei bisogni nella piramide di Maslow, dal basso?",
+      "opts": [
+        "Fisiologici, sicurezza, appartenenza, stima, autorealizzazione",
+        "Sicurezza, fisiologici, stima, appartenenza, autorealizzazione",
+        "Fisiologici, appartenenza, sicurezza, autorealizzazione, stima",
+        "Appartenenza, fisiologici, sicurezza, stima, autorealizzazione"
+      ],
+      "why": "Dal basso: fisiologici, sicurezza, appartenenza, stima e riconoscimento, autorealizzazione. I primi due sono bisogni primari, gli altri secondari. Solo saturati i bisogni inferiori ci si dedica a quelli superiori."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Herzberg",
+      "q": "Nella teoria di Herzberg, che cosa fanno i fattori igienici?",
+      "opts": [
+        "Se assenti demotivano, se presenti non motivano",
+        "Se presenti motivano e danno soddisfazione",
+        "Se assenti non hanno alcun effetto",
+        "Se presenti riducono la motivazione intrinseca"
+      ],
+      "why": "I fattori igienici, estrinseci, sono condizione necessaria ma non sufficiente: se assenti demotivano, se presenti non motivano. Sono i fattori motivanti, intrinseci, a generare motivazione e soddisfazione quando presenti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Herzberg",
+      "q": "Quale di questi è un fattore motivante secondo Herzberg?",
+      "opts": [
+        "Il riconoscimento dei risultati",
+        "Il livello retributivo",
+        "L'ambiente fisico",
+        "Le relazioni con i colleghi"
+      ],
+      "why": "Sono fattori motivanti raggiungimento di risultati significativi, riconoscimento dei risultati, contenuti del lavoro, responsabilità e promozione. Retribuzione, ambiente fisico e relazioni sono fattori igienici."
+    },
+    {
+      "lvl": 1,
+      "argomento": "McGregor",
+      "q": "Che cosa descrive la Teoria X di McGregor?",
+      "opts": [
+        "Un management che vede i dipendenti come pigri",
+        "Dipendenti attivi che si prendono responsabilità",
+        "Un bisogno di crescita personale molto forte",
+        "Un contratto psicologico basato sulla fiducia"
+      ],
+      "why": "La Teoria X descrive le assunzioni di un management che vede i dipendenti poco ambiziosi e pigri, da gestire con controllo stretto, regole ferree e premi e punizioni. Dipendenti attivi e responsabili sono la Teoria Y."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Valutazione cognitiva",
+      "q": "Su quali due percezioni si regge la motivazione intrinseca nella teoria della valutazione cognitiva?",
+      "opts": [
+        "Autonomia e competenza",
+        "Competenza e relazione",
+        "Autonomia e relazione",
+        "Sicurezza e appartenenza"
+      ],
+      "why": "La motivazione intrinseca si regge sulla percezione di autonomia (perceived locus of causality) e di competenza (perceived competence). La relazione si aggiunge come terzo bisogno nella SDT; sicurezza e appartenenza sono livelli di Maslow."
+    },
+    {
+      "lvl": 1,
+      "argomento": "SDT",
+      "q": "Quale di questi NON è un bisogno alla base della SDT?",
+      "opts": [
+        "Soddisfacimento",
+        "Autonomia",
+        "Competenza",
+        "Relazione"
+      ],
+      "why": "I bisogni della SDT sono autonomia, competenza e relazione. Il soddisfacimento non è un bisogno della SDT: è la domanda d'esame."
+    },
+    {
+      "lvl": 1,
+      "argomento": "SDT",
+      "q": "A quale regolazione della SDT si riferisce «vengono interiorizzati obiettivi e scopi esterni»?",
+      "opts": [
+        "Introiettata",
+        "Esterna",
+        "Identificata",
+        "Integrata"
+      ],
+      "why": "La regolazione introiettata è l'interiorizzazione di obiettivi e scopi esterni, con ego involvement e senso di colpa. L'esterna nasce da una volontà esterna, l'identificata risponde a valori della persona, l'integrata è coerente con l'identità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Job Characteristics Model",
+      "q": "Nel Job Characteristics Model, quale stato psicologico è associato al feedback?",
+      "opts": [
+        "Sperimentare l'apprendimento dai risultati",
+        "Sperimentare la responsabilità degli esiti",
+        "Sperimentare il significato del lavoro",
+        "Sperimentare l'appartenenza al gruppo"
+      ],
+      "why": "Il feedback attiva l'apprendimento dai risultati effettivamente conseguiti. L'autonomia attiva la responsabilità degli esiti, varietà, identità e significatività il significato del lavoro. È una domanda d'esame."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Job Characteristics Model",
+      "q": "Nel Job Characteristics Model, quale stato psicologico è associato all'autonomia?",
+      "opts": [
+        "La responsabilità degli esiti",
+        "L'apprendimento dai risultati",
+        "Il significato del lavoro",
+        "La sicurezza del posto"
+      ],
+      "why": "L'autonomia dà la sensazione di responsabilità dei risultati, associata a elevata qualità della prestazione. Il feedback dà l'apprendimento dai risultati, varietà, identità e significatività il significato del lavoro."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Job Characteristics Model",
+      "q": "Come si calcola il punteggio di potenziale motivante (MPS)?",
+      "opts": [
+        "(Varietà + identità + significatività)/3 × autonomia × feedback",
+        "Varietà × identità × significatività × autonomia × feedback",
+        "(Autonomia + feedback)/2 × varietà",
+        "Somma semplice delle cinque caratteristiche"
+      ],
+      "why": "MPS = (varietà + identità + significatività)/3 × autonomia × feedback. Autonomia e feedback moltiplicano, quindi se sono a zero il potenziale motivante è nullo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Job Characteristics Model",
+      "q": "Che cos'è il job enrichment?",
+      "opts": [
+        "Più responsabilità e decisioni nel ruolo",
+        "Più attività diverse nello stesso turno",
+        "Rotazione tra attività a ogni cambio turno",
+        "Lavoro in gruppi del tutto autogestiti"
+      ],
+      "why": "Il job enrichment è un arricchimento verticale: più responsabilità e decisioni, quindi più autonomia. Più attività nello stesso turno è job enlargement (orizzontale), la rotazione a ogni turno è job rotation."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello SMART",
+      "q": "Che cosa considera il modello SMART di Parker e Knight (2024)?",
+      "opts": [
+        "16 caratteristiche del lavoro in cinque fattori",
+        "Le cinque caratteristiche classiche del JCM",
+        "Solo gli esiti motivazionali del lavoro",
+        "Solo l'autonomia divisa in tre tipi"
+      ],
+      "why": "SMART considera 16 caratteristiche, rilevanti per motivazione, stress, apprendimento ed esiti relazionali, raggruppate in cinque fattori di ordine superiore: Stimulating, Mastery, Autonomous, Relational, Tolerable."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il ruolo del lavoro",
+      "q": "Che cosa emerge dal sondaggio su cosa gratifica di più del lavoro?",
+      "opts": [
+        "Due terzi delle risposte non riguardano i soldi",
+        "Lo stipendio è indicato da quasi tutti",
+        "I complimenti dei superiori sono al primo posto",
+        "Le responsabilità non interessano a nessuno"
+      ],
+      "why": "Lo stipendio è la prima risposta (32,7%), ma il 29,3% indica il contatto con le persone, il 28,5% le responsabilità e il 9,5% i complimenti dei superiori. Due terzi delle risposte non riguardano i soldi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Motivazione ed età",
+      "q": "Che cosa mostra Schröder (2023) sulle generazioni e la motivazione al lavoro?",
+      "opts": [
+        "Contano età e periodo storico, non la generazione",
+        "I giovani della generazione Z sono meno motivati",
+        "La motivazione dipende dall'anno di nascita",
+        "I Boomer sono più motivati di tutte le altre"
+      ],
+      "why": "Su 584.217 persone in 113 paesi, l'importanza del lavoro sale e poi scende con l'età e cala per tutti nel tempo: sono questi effetti a far sembrare i giovani meno attaccati. L'anno di nascita spiega appena la motivazione una volta controllati età e periodo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Motivazione ed età",
+      "q": "Come cambiano i contenuti della motivazione con l'età?",
+      "opts": [
+        "Cambiano: crescita, poi significato, poi generatività",
+        "Cambiano: generatività da giovani, crescita da anziani",
+        "Restano identici per tutta la vita lavorativa",
+        "Da giovani conta solo lo stipendio, poi nulla"
+      ],
+      "why": "Con l'età la motivazione non cala in modo lineare ma cambia contenuto: da giovani prevalgono carriera, responsabilità e nuove conoscenze, con la maturità significato e relazioni, in età avanzata le motivazioni generative come insegnare ai più giovani."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Maslow",
+      "q": "Che cosa hanno trovato Tay e Diener (2011) con i dati di 123 paesi?",
+      "opts": [
+        "Una debole tendenza a seguire un certo ordine",
+        "Una forte conferma della gerarchia rigida di Maslow",
+        "Nessun legame tra bisogni e benessere",
+        "Un ordine dei bisogni diverso in ogni paese"
+      ],
+      "why": "Con i dati Gallup di 123 paesi emerge una tendenza debole a soddisfare i bisogni in un certo ordine, indipendentemente dalle condizioni del paese. È una conferma solo parziale, come quella di Hall (1968)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Herzberg",
+      "q": "Come si collegano i fattori di Herzberg ai bisogni di Maslow?",
+      "opts": [
+        "Igienici ai bisogni bassi, motivanti a stima e autorealizzazione",
+        "Igienici all'autorealizzazione, motivanti ai fisiologici",
+        "Entrambi ai soli bisogni fisiologici",
+        "Nessun collegamento tra le due teorie"
+      ],
+      "why": "I fattori igienici corrispondono ai bisogni bassi di Maslow (fisiologici, sicurezza e in parte appartenenza), quelli motivanti ai bisogni alti (stima, autorealizzazione). Herzberg è uno sviluppo di Maslow applicato al lavoro."
+    },
+    {
+      "lvl": 2,
+      "argomento": "McGregor",
+      "q": "Quali politiche di gestione corrispondono alla Teoria Y di McGregor?",
+      "opts": [
+        "Job enrichment, autonomia e responsabilità decentrate",
+        "Controllo stretto, regole ferree, premi e punizioni",
+        "Riduzione del personale e taglio dei costi",
+        "Paghe differenziate e cronometraggio dei tempi"
+      ],
+      "why": "La Teoria Y suggerisce un ambiente che dia iniziativa e autodirezione, con responsabilità decentrate, job enrichment e autonomia. Controllo stretto e premi e punizioni sono politiche di motivazione estrinseca della Teoria X."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Valutazione cognitiva",
+      "q": "Che cos'è l'effetto di spiazzamento nella teoria della valutazione cognitiva?",
+      "opts": [
+        "Denaro e scadenze riducono la motivazione intrinseca",
+        "I premi aumentano sempre la motivazione intrinseca",
+        "La motivazione intrinseca sostituisce quella estrinseca",
+        "Le lodi verbali riducono molto la motivazione"
+      ],
+      "why": "Denaro, scadenze, sorveglianza e valutazione tendono a ridurre la motivazione intrinseca, perché mettono in discussione autonomia e competenza percepite. Lodi e riconoscimenti verbali, però, non hanno effetto; i rimproveri sì."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Valutazione cognitiva",
+      "q": "Quale critica muovono Latham e Pinder (2005) alla teoria della valutazione cognitiva?",
+      "opts": [
+        "Scarsa validità ecologica",
+        "Ignora la motivazione intrinseca",
+        "Si basa su studi di gemelli",
+        "Trascura lo stipendio"
+      ],
+      "why": "La critica è la scarsa validità ecologica: nel lavoro reale motivazione intrinseca ed estrinseca convivono e le organizzazioni offrono entrambe. La teoria è anzi centrata proprio sulla motivazione intrinseca."
+    },
+    {
+      "lvl": 2,
+      "argomento": "SDT",
+      "q": "Quali regolazioni della SDT sono considerate autonome pur essendo estrinseche?",
+      "opts": [
+        "Identificata e integrata",
+        "Esterna e introiettata",
+        "Introiettata e identificata",
+        "Esterna e integrata"
+      ],
+      "why": "Lungo il continuum la regolazione esterna e introiettata sono estrinseche controllate, l'identificata e l'integrata sono estrinseche autonome. Poi c'è la motivazione intrinseca, all'estremo autonomo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "SDT",
+      "q": "Quali esiti sono associati alla soddisfazione dei tre bisogni della SDT?",
+      "opts": [
+        "Più impegno, meno stress e burnout",
+        "Più stress ma anche più produttività",
+        "Meno creatività ma più obbedienza",
+        "Più assenteismo e più turnover"
+      ],
+      "why": "Soddisfare autonomia, competenza e relazione è associato a impegno, atteggiamenti positivi, produttività, creatività, proattività e benessere, e a meno assenteismo, stress, burnout e devianza."
+    },
+    {
+      "lvl": 2,
+      "argomento": "SDT",
+      "q": "Che cosa mostra la meta-analisi di Cerasoli, Nicklin e Ford (2014)?",
+      "opts": [
+        "L'intrinseca predice la qualità, gli incentivi la quantità",
+        "Gli incentivi azzerano la motivazione intrinseca",
+        "L'intrinseca predice la quantità, gli incentivi la qualità",
+        "La motivazione intrinseca non predice la prestazione"
+      ],
+      "why": "La motivazione intrinseca è un predittore medio-forte della prestazione anche quando ci sono incentivi: predice soprattutto la qualità, gli incentivi la quantità. Non sono antagonisti e vanno considerati insieme."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Job Characteristics Model",
+      "q": "Quali caratteristiche del lavoro attivano lo stato di significato nel JCM?",
+      "opts": [
+        "Varietà, identità e significatività",
+        "Autonomia e feedback",
+        "Solo la significatività del compito",
+        "Supporto sociale e interdipendenza"
+      ],
+      "why": "Varietà delle competenze, identità e significatività del compito attivano il significato del lavoro. L'autonomia attiva la responsabilità, il feedback l'apprendimento. Supporto sociale e interdipendenza sono aggiunte del WDQ."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Job Characteristics Model",
+      "q": "Quali sono i moderatori nel Job Characteristics Model?",
+      "opts": [
+        "Abilità, bisogno di crescita, contesto",
+        "Età, genere e titolo di studio",
+        "Stipendio, orario e tipo di contratto",
+        "Personalità, intelligenza e autostima"
+      ],
+      "why": "I moderatori del JCM sono abilità e competenze possedute, bisogno di crescita personale e professionale (GNS) e soddisfazione per il contesto. Le altre opzioni non sono indicate come moderatori."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Job Characteristics Model",
+      "q": "Che differenza c'è tra job enlargement e job rotation?",
+      "opts": [
+        "Più attività nel turno vs cambio a ogni turno",
+        "Più responsabilità contro più attività",
+        "Lavoro di gruppo contro lavoro individuale",
+        "Sono due nomi dello stesso intervento"
+      ],
+      "why": "Il job enlargement aggiunge attività diverse nello stesso turno (allargamento orizzontale). La job rotation fa ruotare tra attività a ogni cambio turno, prevenendo anche la fatica fisica. Più responsabilità è job enrichment."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Job Characteristics Model",
+      "q": "In che modo il Work Design Questionnaire (WDQ) aggiorna il JCM?",
+      "opts": [
+        "Divide l'autonomia e aggiunge aspetti sociali",
+        "Riduce le caratteristiche da cinque a tre",
+        "Elimina il feedback dal modello",
+        "Considera solo le caratteristiche fisiche del lavoro"
+      ],
+      "why": "Il WDQ di Morgeson e Humphrey (2006) divide l'autonomia in pianificazione, decisioni e metodi, e aggiunge caratteristiche della conoscenza, sociali (supporto, interdipendenza, feedback dagli altri) e del contesto (ergonomia, condizioni)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello SMART",
+      "q": "Quali limiti del JCM supera il modello SMART?",
+      "opts": [
+        "Poche caratteristiche, solo motivazionali",
+        "Troppe caratteristiche e troppo complesse",
+        "Nessun riferimento all'autonomia",
+        "Uso di soli dati qualitativi"
+      ],
+      "why": "Parker e Knight indicano tre limiti del JCM: considera solo 5 caratteristiche, ognuna unidimensionale, e solo esiti motivazionali. SMART ne considera 16, multidimensionali, rilevanti anche per stress, apprendimento e relazioni."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello SMART",
+      "q": "Nel modello SMART, che cosa indica il fattore Tolerable?",
+      "opts": [
+        "Poche richieste quantitative onerose",
+        "Alta complessità mentale dei compiti",
+        "Alta autonomia su tempi e metodi",
+        "Supporto e impatto positivo sugli altri"
+      ],
+      "why": "Tolerable indica poche richieste onerose: basso sovraccarico, basso conflitto di ruolo e lavoro-privato. Alta complessità è Stimulating, autonomia è Autonomous, supporto e impatto sugli altri è Relational."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il legame psicologico",
+      "q": "Un'infermiera dice: «Sono orgogliosa di essere infermiera». A quale livello del legame si riferisce?",
+      "opts": [
+        "Work",
+        "Job",
+        "Organizzazione",
+        "Gruppo"
+      ],
+      "why": "L'orgoglio di appartenere a una categoria professionale riguarda il lavorare in generale e i suoi significati sociali: livello work. Il job riguarda il compito, l'organizzazione l'appartenenza all'azienda."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il legame psicologico",
+      "q": "Un dipendente dice: «Quando parlo dell'azienda dico noi, non loro». Che cosa esprime?",
+      "opts": [
+        "Identificazione organizzativa",
+        "Passione per il compito",
+        "Motivazione estrinseca",
+        "Regolazione introiettata"
+      ],
+      "why": "«Quando parlo dell'organizzazione dico noi e non loro» è un item della scala di identificazione organizzativa di Bergami e Bagozzi (2000): legame a livello di organizzazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Herzberg",
+      "q": "Un ufficio sporco demotiva, ma pulirlo non basta a motivare. Quale teoria lo spiega?",
+      "opts": [
+        "La teoria bifattoriale di Herzberg",
+        "La gerarchia dei bisogni di Maslow",
+        "La Teoria X e Y di McGregor",
+        "La teoria della valutazione cognitiva"
+      ],
+      "why": "È l'esempio dei fattori igienici di Herzberg: l'ambiente fisico, se inadeguato, demotiva; se adeguato, non motiva. Servono i fattori motivanti, come riconoscimento e responsabilità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Herzberg",
+      "q": "Un'azienda aumenta lo stipendio a tutti ma la motivazione non cresce. Che cosa direbbe Herzberg?",
+      "opts": [
+        "È un fattore igienico: non basta a motivare",
+        "Lo stipendio è il principale fattore motivante",
+        "Serve un aumento più alto per motivare",
+        "La motivazione dipende solo dalla personalità"
+      ],
+      "why": "Il livello retributivo è un fattore igienico: la sua assenza demotiva, ma la presenza non motiva. Per motivare servono fattori come riconoscimento, contenuto del lavoro e responsabilità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "McGregor",
+      "q": "Un manager controlla ogni minuto i dipendenti, convinto che altrimenti non lavorerebbero. Che teoria applica?",
+      "opts": [
+        "La Teoria X",
+        "La Teoria Y",
+        "La teoria bifattoriale",
+        "La SDT"
+      ],
+      "why": "Vedere i dipendenti come pigri e indifferenti, da gestire con controllo stretto e premi e punizioni, è la Teoria X. La Teoria Y li vede attivi e responsabili se ne hanno l'opportunità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "SDT",
+      "q": "Un impiegato dice: «Faccio il mio lavoro perché così evito problemi». Quale regolazione?",
+      "opts": [
+        "Esterna",
+        "Introiettata",
+        "Identificata",
+        "Integrata"
+      ],
+      "why": "Agire per evitare problemi nasce da una volontà esterna: regolazione esterna, estrinseca e controllata. L'introiettata sarebbe agire per sentirsi bene con sé o per l'approvazione del superiore."
+    },
+    {
+      "lvl": 3,
+      "argomento": "SDT",
+      "q": "Una dipendente dice: «Lavoro sodo perché voglio che il mio capo pensi che valgo». Quale regolazione?",
+      "opts": [
+        "Introiettata",
+        "Esterna",
+        "Identificata",
+        "Intrinseca"
+      ],
+      "why": "Agire per ego involvement, cioè per apparire di valore agli occhi del superiore, è regolazione introiettata, ancora controllata. L'identificata risponderebbe a valori personali."
+    },
+    {
+      "lvl": 3,
+      "argomento": "SDT",
+      "q": "Uno studente dice: «Vado all'università perché è importante per le mie prospettive di carriera». Quale regolazione?",
+      "opts": [
+        "Identificata",
+        "Introiettata",
+        "Esterna",
+        "Intrinseca"
+      ],
+      "why": "Agire perché qualcosa è importante per sé è regolazione identificata, estrinseca ma autonoma. In aula è sempre la motivazione più alta, insieme a quella intrinseca to know."
+    },
+    {
+      "lvl": 3,
+      "argomento": "SDT",
+      "q": "Un insegnante dice: «Insegno perché risponde a valori che fanno parte di chi sono». Quale regolazione?",
+      "opts": [
+        "Integrata",
+        "Identificata",
+        "Introiettata",
+        "Esterna"
+      ],
+      "why": "Quando il comportamento è coerente con l'identità della persona la regolazione è integrata, la forma più autonoma di motivazione estrinseca. L'identificata riguarda il valore attribuito, non ancora l'identità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "SDT",
+      "q": "Una programmatrice dice: «Faccio questo lavoro perché lo trovo stimolante in sé». Che motivazione è?",
+      "opts": [
+        "Intrinseca",
+        "Integrata",
+        "Identificata",
+        "Introiettata"
+      ],
+      "why": "Quando l'attività è interessante e stimolante in sé la motivazione è intrinseca: volontà propria, all'estremo autonomo del continuum della SDT."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Valutazione cognitiva",
+      "q": "A un bambino che ama disegnare si inizia a pagare ogni disegno, e smette di divertirsi. Quale teoria lo spiega?",
+      "opts": [
+        "La teoria della valutazione cognitiva",
+        "La teoria bifattoriale di Herzberg",
+        "La gerarchia dei bisogni di Maslow",
+        "La Teoria Y di McGregor"
+      ],
+      "why": "È l'effetto di spiazzamento: un incentivo tangibile esterno mette in discussione l'autonomia percepita e può ridurre la motivazione intrinseca. È il cuore della teoria della valutazione cognitiva di Deci e Ryan."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Job Characteristics Model",
+      "q": "In una fabbrica gli operai cambiano postazione a ogni turno per non stancarsi. Che intervento è?",
+      "opts": [
+        "Job rotation",
+        "Job enlargement",
+        "Job enrichment",
+        "Self-managing team"
+      ],
+      "why": "Ruotare tra attività a ogni cambio turno è job rotation: aumenta la varietà e previene la fatica fisica. Il job enlargement aggiunge attività nello stesso turno, il job enrichment responsabilità e decisioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Job Characteristics Model",
+      "q": "A un impiegato si affida anche la decisione su come organizzare il lavoro del reparto. Che intervento è?",
+      "opts": [
+        "Job enrichment",
+        "Job enlargement",
+        "Job rotation",
+        "Job analysis"
+      ],
+      "why": "Dare più responsabilità e potere decisionale è un arricchimento verticale, il job enrichment, che aumenta l'autonomia. Aggiungere attività dello stesso livello sarebbe job enlargement."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Job Characteristics Model",
+      "q": "Un lavoro ha varietà, identità e significatività alte, ma autonomia zero. Quanto vale l'MPS?",
+      "opts": [
+        "Zero",
+        "Molto alto",
+        "Medio",
+        "Uguale alla media delle cinque"
+      ],
+      "why": "Nella formula MPS = (varietà + identità + significatività)/3 × autonomia × feedback, autonomia e feedback moltiplicano: se l'autonomia è zero, l'MPS è zero, per quanto alte siano le altre caratteristiche."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il modello SMART",
+      "q": "Un lavoro offre feedback dal capo e dai colleghi e grande chiarezza di ruolo. Quale fattore SMART è alto?",
+      "opts": [
+        "Mastery",
+        "Stimulating",
+        "Relational",
+        "Autonomous"
+      ],
+      "why": "Mastery significa capire i propri compiti e quanto bene vengono svolti: feedback dal lavoro e dagli altri e chiarezza di ruolo. Stimulating riguarda complessità e varietà, Relational supporto e impatto sugli altri."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Job Characteristics Model",
+      "q": "Nel Job Characteristics Model, a quale esito è associata soprattutto l'autonomia?",
+      "opts": [
+        "Elevata qualità della prestazione",
+        "Elevata motivazione intrinseca",
+        "Basso assenteismo e turnover",
+        "Maggiore varietà delle competenze"
+      ],
+      "why": "Nel JCM l'autonomia attiva la responsabilità degli esiti, associata a elevata qualità della prestazione. Il significato del lavoro porta a elevata motivazione intrinseca, il feedback a soddisfazione e basso assenteismo e turnover. La varietà è una caratteristica del lavoro, non un esito. Era una domanda dell'esame del 15/12/2025."
+    }
+  ]
+}

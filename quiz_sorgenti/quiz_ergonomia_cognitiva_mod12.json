@@ -1,0 +1,487 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 12,
+  "titolo_modulo": "Elaborazione in parallelo e attenzione divisa",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Fasi dell'elaborazione visiva",
+      "q": "Quali due fasi si distinguono nell'elaborazione visiva di display con molti elementi?",
+      "opts": [
+        "Fase preattentiva e fase selettiva",
+        "Fase sensoriale e fase motoria",
+        "Fase di ricerca e fase di memoria",
+        "Fase seriale e fase esaustiva"
+      ],
+      "why": "Si distinguono una fase preattentiva, che organizza automaticamente il display in oggetti e gruppi di oggetti, e una fase di attenzione selettiva focalizzata su oggetti specifici per un'elaborazione ulteriore. La prima è globale, la seconda locale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Principi gestaltici",
+      "q": "Quali principi di raggruppamento operano nella fase preattentiva?",
+      "opts": [
+        "Prossimità, similarità, destino comune e altri",
+        "Salienza, sforzo, aspettativa e valore",
+        "Efficacia, efficienza e soddisfazione",
+        "Collocazione, codifica relativa e cornice"
+      ],
+      "why": "Nella fase preattentiva agiscono i principi gestaltici di prossimità, similarità, destino comune, chiusura o completamento e buona continuazione, che fanno raggruppare gli elementi. Salienza, sforzo, aspettativa e valore sono i fattori del modello SEEV."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Proprietà emergenti",
+      "q": "Cos'è una proprietà emergente?",
+      "opts": [
+        "Una proprietà globale non visibile negli elementi isolati",
+        "Una caratteristica saliente di un singolo elemento",
+        "Un elemento che appare all'improvviso sul display",
+        "Un distrattore che emerge vicino al target"
+      ],
+      "why": "Una proprietà emergente è una proprietà globale di un insieme di stimoli, che non si nota considerando i singoli elementi isolati. Nasce dall'elaborazione globale, preattentiva: per esempio la forma di un poligono o una fila di lancette tutte verticali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Prossimità spaziale",
+      "q": "Su quale principio si basano gli head-up display (HUD)?",
+      "opts": [
+        "La prossimità spaziale favorisce l'elaborazione in parallelo",
+        "La distanza tra elementi favorisce l'attenzione divisa",
+        "Gli elementi lontani si notano di più",
+        "Il colore conta più della posizione"
+      ],
+      "why": "La prossimità spaziale tra due fonti di informazione ne favorisce l'elaborazione in parallelo: è il principio degli HUD, che sovrappongono le informazioni al campo visivo esterno, così il pilota le vede insieme al mondo reale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Eriksen flanker task",
+      "q": "Cosa mostra il compito flanker di Eriksen?",
+      "opts": [
+        "Il fallimento dell'attenzione focalizzata con distrattori vicini",
+        "Il vantaggio dei menu ampi e poco profondi",
+        "La compatibilità tra stimoli in alto e tasti lontani",
+        "Il rallentamento con più alternative di risposta"
+      ],
+      "why": "È una delle illustrazioni più famose del fallimento dell'attenzione focalizzata in condizioni di alta prossimità spaziale: anche se si deve rispondere solo alla lettera centrale, i distrattori ai lati vengono elaborati e influenzano la risposta."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Redundancy gain",
+      "q": "Cosa succede nel compito flanker con una stringa come R R R?",
+      "opts": [
+        "Un guadagno dalla ridondanza, anche rispetto al target isolato",
+        "Il massimo dell'interferenza, per conflitto di risposta",
+        "Una lentezza dovuta alla sola competizione percettiva",
+        "Nessun effetto rispetto al target isolato"
+      ],
+      "why": "Quando i distrattori sono uguali al target si ha un redundancy gain: le risposte sono addirittura più veloci che con il target presentato da solo. Con distrattori associati all'altra risposta, come L R L, c'è invece conflitto di risposta e massima interferenza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Effetto Stroop",
+      "q": "Nel compito Stroop classico, cosa deve fare il partecipante?",
+      "opts": [
+        "Dire il colore dell'inchiostro, ignorando la parola",
+        "Leggere la parola, ignorando il colore",
+        "Contare quante parole sono colorate",
+        "Indicare la posizione della parola"
+      ],
+      "why": "Nella formulazione tradizionale si deve riportare il colore con cui è scritta la parola. Quando la parola indica un colore diverso da quello dell'inchiostro, l'incongruenza, anche se la parola è irrilevante, genera un conflitto di risposta con effetti notevoli."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teoria degli object file",
+      "q": "Cosa propone la teoria degli object file di Kahneman e Treisman (1984)?",
+      "opts": [
+        "Parallela dentro un oggetto, seriale tra oggetti",
+        "Tutte le caratteristiche elaborate in serie",
+        "Tutti gli oggetti elaborati in parallelo",
+        "Gli oggetti familiari elaborati per ultimi"
+      ],
+      "why": "Secondo la teoria degli object file l'elaborazione visuo-percettiva avviene in parallelo tra le caratteristiche dello stesso oggetto, e in modo seriale quando si tratta di oggetti diversi. Ha applicazioni nei display che codificano più informazioni in un unico oggetto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Cos'è un oggetto",
+      "q": "Quali caratteristiche fanno percepire un insieme di parti come un oggetto?",
+      "opts": [
+        "Contorni che le connettono, movimento rigido, familiarità",
+        "Colori diversi, distanze grandi, movimento casuale",
+        "Numero di parti, peso, dimensione totale",
+        "Salienza, sforzo, aspettativa"
+      ],
+      "why": "Un insieme viene percepito come oggetto quanto più ha contorni o connessioni che circondano le parti, rigidità di movimento delle parti rispetto al resto della scena e familiarità. Non sono criteri tutto o niente, ma dimensioni continue."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Simbologia conformazionale",
+      "q": "Cos'è la simbologia conformazionale?",
+      "opts": [
+        "Elementi del display allineati agli oggetti reali corrispondenti",
+        "Simboli che cambiano colore in base al valore",
+        "Elementi del display posti lontano dal campo visivo",
+        "Simboli uguali per tutti i tipi di velivolo"
+      ],
+      "why": "Un display è conformazionale quando la posizione degli oggetti dell'interfaccia corrisponde alla posizione degli oggetti reali corrispondenti, come la pista disegnata dall'HUD allineata a quella vera. È una forma di realtà aumentata."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Principio di compatibilità-prossimità",
+      "q": "Cosa dice il principio di compatibilità-prossimità (PCP)?",
+      "opts": [
+        "Prossimità: aiuta la divisa, ostacola la focalizzata",
+        "La prossimità aiuta sempre la prestazione",
+        "La prossimità ostacola sempre la prestazione",
+        "La prossimità conta solo nei doppi compiti"
+      ],
+      "why": "Quando serve attenzione divisa, cioè alta prossimità di compito, la prestazione migliora aumentando la prossimità spaziale o basata su oggetti. Quando serve attenzione focalizzata, bassa prossimità di compito, la prestazione peggiora con più prossimità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Principio di compatibilità-prossimità",
+      "q": "Cosa si intende per alta prossimità di compito?",
+      "opts": [
+        "Più elementi richiedono attenzione insieme per lo stesso compito",
+        "Un solo elemento va considerato, gli altri filtrati",
+        "Gli elementi del display sono molto vicini tra loro",
+        "Il compito va eseguito molto in fretta"
+      ],
+      "why": "Alta prossimità di compito significa che più elementi richiedono attenzione insieme, quindi attenzione divisa. Bassa prossimità di compito significa che un solo elemento va considerato e gli altri filtrati, quindi attenzione focalizzata. La vicinanza fisica è invece la prossimità di display."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Attenzione divisa",
+      "q": "Quali due tipi di compito richiedono attenzione divisa?",
+      "opts": [
+        "Compiti di integrazione e doppi compiti",
+        "Compiti di ricerca e compiti di vigilanza",
+        "Compiti semplici e compiti di scelta",
+        "Compiti di lettura e compiti di scrittura"
+      ],
+      "why": "I compiti di integrazione richiedono di dividere l'attenzione tra più elementi che concorrono allo stesso compito e vanno integrati. Nei doppi compiti ogni elemento ha uno scopo e una risposta diversi. Il PCP riguarda i compiti di integrazione, non i doppi compiti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Caratteristiche omogenee ed eterogenee",
+      "q": "Quali sono esempi di caratteristiche omogenee?",
+      "opts": [
+        "Posizioni x e y, o base e altezza di un rettangolo",
+        "Dimensione, luminosità e forma di un oggetto",
+        "Colore del testo e colore dello sfondo",
+        "Suono e immagine dello stesso messaggio"
+      ],
+      "why": "Le caratteristiche omogenee sono elaborate dallo stesso canale percettivo, per esempio la distanza spaziale: posizioni x e y, ampiezza e altezza di un rettangolo. Dimensione, luminosità e forma sono eterogenee, elaborate da canali relativamente indipendenti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Proprietà emergenti",
+      "q": "Nel pannello di indicatori dell'aereo, perché è meglio che tutte le posizioni normali siano a ore 12?",
+      "opts": [
+        "Le lancette formano una fila: l'anomalia si nota",
+        "Gli indicatori diventano più piccoli e leggibili",
+        "Si riduce il numero di indicatori da guardare",
+        "Si evita del tutto il bisogno di guardarli"
+      ],
+      "why": "Se la posizione operativa standard è la stessa per tutti gli indicatori, le lancette formano una serie di linee verticali: una proprietà emergente colta con l'elaborazione globale. Un indicatore fuori norma rompe la fila e si nota subito, senza leggere ogni indicatore."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Fase preattentiva",
+      "q": "Quali condizioni servono perché la fase preattentiva riduca il carico dell'operatore?",
+      "opts": [
+        "Principi gestaltici e corrispondenza col sistema",
+        "Usare colori diversi per ogni singolo elemento",
+        "Mettere tutti gli elementi su una sola riga",
+        "Aumentare la distanza tra tutti gli elementi"
+      ],
+      "why": "Servono due condizioni: rispettare i principi gestaltici, e fare in modo che l'organizzazione percettiva sia compatibile con il sistema fisico rappresentato e con la rappresentazione mentale dell'utente. Banbury et al. (1997) hanno visto che un pannello non corrispondente alla disposizione dei motori quadruplica il tempo per trovare errori."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Prossimità spaziale",
+      "q": "Qual è un potenziale problema degli HUD?",
+      "opts": [
+        "L'affollamento visivo può nascondere eventi inattesi",
+        "Obbligano a spostare la testa per vedere i dati",
+        "Riducono l'elaborazione in parallelo",
+        "Rendono più lenta la lettura degli strumenti"
+      ],
+      "why": "Mettendo le informazioni vicino al mondo esterno, gli HUD favoriscono l'elaborazione in parallelo, ma creano affollamento visivo che può rendere difficile notare eventi inattesi, come un altro aereo che attraversa la pista."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Eriksen flanker task",
+      "q": "Perché L R L produce più interferenza di N R S nel compito flanker?",
+      "opts": [
+        "Si aggiunge un conflitto di risposta",
+        "Perché le lettere L sono più salienti",
+        "Perché N e S sono più lontane dal target",
+        "Perché ci sono più distrattori in tutto"
+      ],
+      "why": "Con N R S i distrattori sono irrilevanti ma creano comunque competizione percettiva, rallentando il riconoscimento. Con L R L i distrattori sono associati alla risposta opposta: si aggiunge un conflitto di risposta e l'interferenza è ancora maggiore."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Mori e Hayashi",
+      "q": "Cosa mostrano i movimenti oculari nello studio di Mori e Hayashi (1995)?",
+      "opts": [
+        "L'interferenza cresce quanto più il distrattore è vicino al punto guardato",
+        "I partecipanti guardavano spesso fuori dalla finestra target",
+        "I distrattori dinamici non avevano alcun effetto",
+        "La sovrapposizione migliorava sempre la prestazione"
+      ],
+      "why": "Gli sguardi restavano dentro la finestra target, quindi l'interferenza non dipendeva dal guardare altrove. E l'interferenza aumentava, con prestazione peggiore, quanto più il distrattore era vicino al punto in cui i partecipanti stavano guardando."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Mori e Hayashi",
+      "q": "Con distrattori statici, cosa peggiorava la prestazione nello studio di Mori e Hayashi?",
+      "opts": [
+        "Numero di finestre e sovrapposizione al target",
+        "Solo il colore del testo dei distrattori",
+        "Solo la velocità di scorrimento del testo",
+        "Nessuna variabile influiva sulla prestazione"
+      ],
+      "why": "Con distrattori statici i risultati sono chiari: numero di finestre e sovrapposizione alla finestra target aumentano l'affollamento visivo e peggiorano la ricerca. Con distrattori dinamici le cose si complicano: il numero non conta, probabilmente perché una sola finestra in scorrimento satura già le risorse."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Prossimità spaziale",
+      "q": "Fino a che distanza si possono avvicinare elementi utili senza competizione percettiva rilevante?",
+      "opts": [
+        "Fino a circa 1 grado di angolo visivo",
+        "Fino a circa 20 gradi di angolo visivo",
+        "Fino a circa 10 centimetri sullo schermo",
+        "Non si possono avvicinare senza costi"
+      ],
+      "why": "La funzione non lineare suggerisce che gli elementi utili si possono avvicinare fino a circa 1 grado di angolo visivo senza una competizione percettiva significativa. Sotto quella soglia i costi per l'attenzione focalizzata aumentano."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Prossimità in profondità",
+      "q": "Come si può usare la profondità per ridurre l'interferenza tra elementi sovrapposti?",
+      "opts": [
+        "Mostrarli a profondità diverse sull'asse z",
+        "Mostrarli tutti sullo stesso piano",
+        "Renderli dello stesso colore",
+        "Collegarli con una linea"
+      ],
+      "why": "Elementi sovrapposti in 2D creano difficoltà, ma separandoli in profondità diventa più facile focalizzarsi su uno e filtrare l'altro. Per esempio sui radar i velivoli in aria e gli oggetti a terra sono mostrati a profondità diverse."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Prossimità basata su oggetti",
+      "q": "Cosa insegna l'effetto Stroop sulla prossimità basata su oggetti?",
+      "opts": [
+        "Un attributo dello stesso oggetto è difficile da ignorare",
+        "Gli attributi di un oggetto si ignorano facilmente",
+        "Contano solo gli aspetti spaziali",
+        "Il colore non interferisce mai con la lettura"
+      ],
+      "why": "Lo Stroop mostra che oltre agli aspetti spaziali conta l'appartenenza allo stesso oggetto: se un elemento B da ignorare è percepito come parte dello stesso oggetto di A, l'elaborazione di A è danneggiata più che se B appartenesse a un oggetto diverso."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Prossimità basata su oggetti",
+      "q": "Cosa ha mostrato Duncan (1984) con quadrati e linee sovrapposti?",
+      "opts": [
+        "Giudicare due attributi dello stesso oggetto è più facile",
+        "Giudicare attributi di oggetti diversi è più facile",
+        "Le linee sono più facili da giudicare dei quadrati",
+        "La sovrapposizione impedisce qualsiasi giudizio"
+      ],
+      "why": "I partecipanti giudicavano due attributi alla volta: andavano meglio quando entrambi appartenevano allo stesso oggetto, come grandezza del quadrato e posizione del buco, rispetto ad attributi di oggetti diversi. La prossimità basata su oggetti aiuta l'attenzione divisa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Simbologia conformazionale",
+      "q": "Perché la simbologia conformazionale migliora l'elaborazione in parallelo?",
+      "opts": [
+        "Display e realtà sovrapposti diventano un unico oggetto",
+        "Il display viene mostrato lontano dalla realtà",
+        "Riduce le informazioni mostrate a una sola",
+        "Usa colori diversi da quelli reali"
+      ],
+      "why": "Quando la pista dell'HUD è allineata a quella vera e si muove con essa, il sistema attentivo le tratta come un unico oggetto (principio del destino comune). Così l'elaborazione in parallelo di display e mondo reale migliora e l'affollamento visivo si riduce."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Display di oggetti",
+      "q": "Nel display del reattore con 8 raggi uniti in un poligono, cosa indica una forma simmetrica?",
+      "opts": [
+        "Che tutto il sistema è in stato normale",
+        "Che c'è un'anomalia in un parametro",
+        "Che il reattore è spento",
+        "Che i parametri sono illeggibili"
+      ],
+      "why": "Gli 8 parametri di sicurezza sono le lunghezze di 8 raggi collegati in un poligono. Quando il poligono è simmetrico, tutto è normale; una configurazione asimmetrica mette in risalto il problema. La forma è una proprietà emergente, e l'attenzione visiva è molto sensibile alla simmetria."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Display di oggetti",
+      "q": "Nel display del respiratore, cosa rappresenta l'area del rettangolo?",
+      "opts": [
+        "L'ossigeno totale scambiato",
+        "La frequenza di respirazione",
+        "La profondità del respiro",
+        "La pressione del respiratore"
+      ],
+      "why": "La larghezza rappresenta la frequenza di respirazione e l'altezza la profondità del respiro. L'area, base per altezza, corrisponde quindi all'ossigeno totale scambiato, un parametro clinico cruciale, leggibile senza calcoli. La forma indica lo stile di respirazione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Caratteristiche omogenee ed eterogenee",
+      "q": "Quando conviene usare caratteristiche omogenee?",
+      "opts": [
+        "Per confronti o calcoli tra due valori da integrare",
+        "Per mostrare molte informazioni senza affollare",
+        "Quando si devono filtrare facilmente i dati",
+        "Quando i valori non sono mai confrontati"
+      ],
+      "why": "Le caratteristiche omogenee sono difficili da filtrare ma ideali quando lo scopo è comparativo o aritmetico: per esempio velocità attuale e desiderata come altezza di due barre collegate, o frequenza e profondità del respiro come lati di un rettangolo. Le eterogenee servono invece a ridurre l'affollamento."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modi di manipolare la prossimità",
+      "q": "Quali sono modi per aumentare la prossimità tra due elementi di un display?",
+      "opts": [
+        "Vicinanza spaziale, stesso colore, linee di connessione",
+        "Distanza maggiore, colori diversi, contorni separati",
+        "Profondità diversa, forme diverse, testi diversi",
+        "Lampeggio, suono e vibrazione"
+      ],
+      "why": "La prossimità si può aumentare con la vicinanza spaziale, con lo stesso colore (per esempio due velivoli alla stessa quota), con linee di connessione (due velivoli a rischio di collisione), con l'affiancamento dei margini o rendendo gli elementi parte dello stesso oggetto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modi di manipolare la prossimità",
+      "q": "Perché ridurre la distanza tra due elementi da 20 a 2 gradi può aiutare senza grandi costi?",
+      "opts": [
+        "Aiuta l'attenzione divisa senza scendere sotto 1 grado",
+        "Perché la distanza non influisce sull'attenzione",
+        "Perché danneggia solo l'attenzione divisa",
+        "Perché sotto 20 gradi non si muovono gli occhi"
+      ],
+      "why": "I costi per l'attenzione focalizzata compaiono soprattutto sotto circa 1 grado, mentre il costo per l'attenzione divisa cresce in modo abbastanza monotono con la distanza. Passare da 20 a 2 gradi aiuta quindi l'integrazione senza danneggiare in proporzione la focalizzazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Principio di compatibilità-prossimità",
+      "q": "Un pilota deve confrontare velocità attuale e desiderata per calcolare l'errore. Come le rappresenti?",
+      "opts": [
+        "Come altezze di due barre vicine e collegate",
+        "In due display lontani con forme diverse",
+        "Una con il colore e l'altra con un suono",
+        "In due pagine diverse dell'interfaccia"
+      ],
+      "why": "È un compito di integrazione con alta prossimità di compito: conviene aumentare la prossimità e usare caratteristiche omogenee, come l'altezza di due barre collegate, che facilitano confronti e calcoli. È l'esempio riportato nelle slide."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Principio di compatibilità-prossimità",
+      "q": "Un operatore deve leggere un solo indicatore ignorando gli altri. Come conviene disporlo?",
+      "opts": [
+        "Separato dagli altri, con forma diversa",
+        "Sovrapposto agli altri indicatori",
+        "Collegato agli altri con delle linee",
+        "Dello stesso colore degli altri"
+      ],
+      "why": "È un compito con bassa prossimità di compito, che richiede attenzione focalizzata: secondo il PCP la prestazione peggiora se aumenta la prossimità spaziale o basata su oggetti. Conviene quindi separare l'indicatore dagli altri."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Eriksen flanker task",
+      "q": "Nel compito flanker devi rispondere alla lettera centrale. Quale stringa è la più lenta?",
+      "opts": [
+        "R L R",
+        "L L L",
+        "L isolata",
+        "N L S"
+      ],
+      "why": "In R L R i distrattori sono associati alla risposta opposta a quella richiesta dal target L: alla competizione percettiva si aggiunge il conflitto di risposta, con la massima interferenza. L L L produce invece un guadagno dalla ridondanza; N L S solo competizione percettiva."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Eriksen flanker task",
+      "q": "Come puoi ridurre l'interferenza dei distrattori vicini a un target in un'interfaccia?",
+      "opts": [
+        "Con cue spaziali che dirigano l'attenzione sul target",
+        "Avvicinando ancora di più i distrattori",
+        "Rendendo i distrattori uguali al target opposto",
+        "Togliendo ogni segnale sul target"
+      ],
+      "why": "Secondo le slide, i fenomeni di interferenza tipo flanker si possono ridurre usando cue spaziali che dirigano l'attenzione sul target, oltre ad allontanare i distrattori oltre circa 1 grado di angolo visivo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Display di oggetti",
+      "q": "Il rettangolo del paziente è stretto e molto alto. Cosa indica sul suo respiro?",
+      "opts": [
+        "Respiri lenti e profondi",
+        "Respiri brevi, frequenti e ansimanti",
+        "Assenza di respirazione",
+        "Ossigeno scambiato nullo"
+      ],
+      "why": "La larghezza rappresenta la frequenza, l'altezza la profondità. Un rettangolo stretto e alto indica pochi respiri ma profondi, cioè respiri lenti e profondi. Un rettangolo largo e basso indicherebbe respiri frequenti e superficiali, ansimanti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fase preattentiva",
+      "q": "Nel pannello dei motori, le colonne seguono il tipo di sensore e non la posizione dei motori. Che problema crea?",
+      "opts": [
+        "L'organizzazione non corrisponde al sistema fisico: controlli più lenti",
+        "Nessuno, perché i principi gestaltici sono rispettati",
+        "Le lancette diventano più leggibili",
+        "Si riduce l'affollamento visivo"
+      ],
+      "why": "L'organizzazione percettiva deve essere compatibile con il sistema fisico e con il modello mentale dell'utente. Banbury et al. (1997) hanno misurato che un pannello del genere quadruplica il tempo necessario per controllare errori di lettura rispetto a uno con colonne motore sinistro e motore destro."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modi di manipolare la prossimità",
+      "q": "Un controllore di volo deve capire subito che due velivoli sono alla stessa quota. Quale soluzione è suggerita?",
+      "opts": [
+        "Dare ai due velivoli lo stesso colore",
+        "Mostrarli a profondità diverse",
+        "Allontanarli sul display",
+        "Mostrare la quota solo in una tabella"
+      ],
+      "why": "La prossimità di colore raggruppa oggetti con lo stesso colore: due velivoli alla stessa quota con lo stesso colore vengono percepiti insieme. Le slide notano che questo non danneggia molto la focalizzazione su uno di essi e aiuta la ricerca se il colore è distintivo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modi di manipolare la prossimità",
+      "q": "Due velivoli sono a rischio collisione e vuoi che il controllore li consideri insieme. Cosa fai?",
+      "opts": [
+        "Li colleghi con una linea, anche sottile",
+        "Li coloro in due modi molto diversi",
+        "Li sposti in due finestre separate",
+        "Ne nascondi uno temporaneamente"
+      ],
+      "why": "Una semplice linea di connessione fa collegare cognitivamente due elementi separati, come nell'esempio dei velivoli a rischio collisione. Per non aumentare l'affollamento si può ridurre il contrasto della linea o usarla sottile o tratteggiata, purché resti visibile."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Display di oggetti",
+      "q": "In una mappa, i nomi delle vie sono scritti lungo le vie stesse. Che tecnica è?",
+      "opts": [
+        "Rendere il testo parte dell'oggetto",
+        "Usare una legenda separata dalla mappa",
+        "Usare un colore diverso per ogni nome",
+        "Mettere i nomi a profondità diverse"
+      ],
+      "why": "Per associare un'etichetta all'oggetto che identifica si possono usare prossimità spaziale, frecce o colori. Nella mappa vista a lezione il testo è reso parte dell'oggetto stesso: i nomi seguono le vie, così l'associazione è immediata."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Grafici e proprietà emergenti",
+      "q": "Vuoi far vedere a colpo d'occhio un'interazione tra due fattori in un grafico. Cosa usi?",
+      "opts": [
+        "Linee che collegano i punti (pendenza)",
+        "Barre separate, senza collegamenti",
+        "Una semplice tabella di numeri",
+        "Un grafico a torta per ogni fattore"
+      ],
+      "why": "La pendenza delle linee è una proprietà emergente: collegando i punti, linee non parallele rivelano subito un'interazione. Le proprietà emergenti vanno legate a dimensioni da integrare. Il grafico giusto dipende da cosa si vuole estrarre."
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 9,
+  "titolo_modulo": "Metodo sperimentale e verifica delle ipotesi (MacKenzie, cap. 6)",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Variabili",
+      "q": "In un esperimento, cos'è la variabile indipendente?",
+      "opts": [
+        "Quella che lo sperimentatore manipola",
+        "Quella che lo sperimentatore misura",
+        "Quella che confonde i risultati",
+        "Quella che descrive i partecipanti"
+      ],
+      "why": "La variabile indipendente è quella manipolata dallo sperimentatore, per esempio la versione dell'app; i suoi valori sono i livelli o condizioni. La variabile dipendente è quella misurata, per esempio il tempo o il punteggio a un questionario. Le variabili che alterano i risultati sono le confondenti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Variabili",
+      "q": "In un esperimento, cos'è la variabile dipendente?",
+      "opts": [
+        "La risposta misurata, come tempo o errori",
+        "La condizione assegnata ai partecipanti",
+        "Una variabile estranea non controllata",
+        "Il numero di partecipanti del campione"
+      ],
+      "why": "La variabile dipendente è ciò che si misura per vedere se la manipolazione ha avuto effetto: tempo di completamento, tasso di errore, punteggio a un questionario e così via. La condizione assegnata è un livello della variabile indipendente."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Disegni sperimentali",
+      "q": "Cos'è un disegno tra i soggetti (between subjects)?",
+      "opts": [
+        "Ogni partecipante prova una sola condizione",
+        "Ogni partecipante prova tutte le condizioni",
+        "Le condizioni sono provate da esperti",
+        "Le condizioni cambiano a ogni prova"
+      ],
+      "why": "Nel disegno tra i soggetti gruppi diversi di partecipanti sono assegnati a condizioni diverse: ognuno prova una sola condizione. Nel disegno entro i soggetti (within) ogni partecipante prova tutte le condizioni."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Disegni sperimentali",
+      "q": "Cos'è un disegno entro i soggetti (within subjects)?",
+      "opts": [
+        "Ogni partecipante prova tutte le condizioni",
+        "Ogni partecipante prova una sola condizione",
+        "Si confrontano due gruppi indipendenti",
+        "Si misura un solo partecipante"
+      ],
+      "why": "Nel disegno entro i soggetti ogni partecipante viene testato su tutti i livelli del fattore. Secondo MacKenzie è il disegno più comune in HCI. Il suo problema principale sono gli effetti dell'ordine e della sequenza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Minacce alla validità interna",
+      "q": "Cos'è una variabile confondente?",
+      "opts": [
+        "Una variabile non voluta che varia con le condizioni",
+        "La variabile manipolata dallo sperimentatore",
+        "La variabile misurata dallo sperimentatore",
+        "La variabile che descrive il gruppo di controllo"
+      ],
+      "why": "Una variabile confondente è una variabile diversa da quella manipolata che varia insieme alle condizioni e può spiegare le differenze osservate. È la principale minaccia alla validità interna: si conclude che l'effetto è dovuto alla manipolazione quando invece è dovuto ad altro."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Minacce nei disegni tra i soggetti",
+      "q": "Qual è la minaccia tipica dei disegni tra i soggetti?",
+      "opts": [
+        "Gruppi non equivalenti su variabili critiche",
+        "Effetti dell'ordine e della sequenza",
+        "Troppe ripetizioni per ogni partecipante",
+        "Assenza di una variabile dipendente"
+      ],
+      "why": "Nei disegni tra i soggetti la minaccia specifica è che i gruppi non siano equivalenti su variabili critiche, per esempio età o esperienza. Gli effetti dell'ordine riguardano invece i disegni entro i soggetti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Minacce nei disegni entro i soggetti",
+      "q": "Qual è la minaccia tipica dei disegni entro i soggetti?",
+      "opts": [
+        "Gli effetti dell'ordine e della sequenza",
+        "La non equivalenza tra i gruppi",
+        "La mancanza di una variabile indipendente",
+        "L'impossibilità di fare test statistici"
+      ],
+      "why": "Se ogni partecipante prova tutte le condizioni, l'ordine conta: per esempio la condizione provata per seconda può essere avvantaggiata dalla pratica o svantaggiata dalla stanchezza. La soluzione è il controbilanciamento."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Bilanciamento",
+      "q": "Come si affronta il problema dei gruppi non equivalenti nei disegni tra i soggetti?",
+      "opts": [
+        "Con il bilanciamento (es. assegnazione casuale)",
+        "Con il controbilanciamento dell'ordine",
+        "Facendo provare tutte le condizioni a tutti",
+        "Aumentando il numero di prove per persona"
+      ],
+      "why": "La soluzione è il bilanciamento: per alcune variabili si usano costanza e pareggiamento (per esempio gruppi con la stessa età media e lo stesso numero di maschi e femmine); per tutte quelle che non si conoscono o non si possono misurare si usa l'assegnazione casuale. Il controbilanciamento serve invece ai disegni entro i soggetti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Controbilanciamento",
+      "q": "Per quale tipo di disegno si usa il controbilanciamento?",
+      "opts": [
+        "Per i disegni entro i soggetti",
+        "Per i disegni tra i soggetti",
+        "Per entrambi allo stesso modo",
+        "Solo per gli studi osservazionali"
+      ],
+      "why": "Il controbilanciamento serve a contrastare gli effetti dell'ordine, che esistono solo quando lo stesso partecipante prova più condizioni, cioè nei disegni entro i soggetti. Nei disegni tra i soggetti ognuno prova una condizione una volta sola, quindi il problema non si pone. La docente avverte che all'esame questa domanda viene spesso sbagliata."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ipotesi nulla",
+      "q": "Cosa afferma l'ipotesi nulla in un confronto tra due metodi?",
+      "opts": [
+        "Che non c'è differenza tra le medie dei due metodi",
+        "Che il metodo A è più veloce del metodo B",
+        "Che il metodo B è più veloce del metodo A",
+        "Che la differenza osservata è certamente reale"
+      ],
+      "why": "L'ipotesi nulla è l'assunzione di nessuna differenza, per esempio nessuna differenza nel tempo medio di completamento tra metodo A e metodo B. Il test statistico valuta se i dati permettono di rifiutarla; di solito il ricercatore cerca di rifiutarla."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Valore p",
+      "q": "Cosa indica il valore p in un'ANOVA?",
+      "opts": [
+        "La probabilità di ottenere quei dati se l'ipotesi nulla è vera",
+        "La probabilità che l'ipotesi alternativa sia vera",
+        "La grandezza della differenza tra le medie",
+        "Il numero di gradi di libertà del test"
+      ],
+      "why": "Il valore p è la probabilità di ottenere i dati osservati se l'ipotesi nulla fosse vera. Un p basso indica che è improbabile che la differenza sia dovuta al caso. La grandezza della differenza è l'effect size, un'altra cosa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Valore p",
+      "q": "Quale soglia si usa per convenzione per dichiarare un risultato significativo?",
+      "opts": [
+        "p minore di .05",
+        "p maggiore di .05",
+        "p minore di .50",
+        "F maggiore di .05"
+      ],
+      "why": "Per convenzione nella ricerca sperimentale un risultato è statisticamente significativo se p è minore di .05, cioè se c'è una probabilità di 1 su 20 o meno di ottenere quei dati con l'ipotesi nulla vera. Questa soglia è chiamata anche alfa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Errori statistici",
+      "q": "Cos'è un errore di I tipo?",
+      "opts": [
+        "Rifiutare l'ipotesi nulla quando è vera: un falso positivo",
+        "Non rifiutare l'ipotesi nulla quando è falsa",
+        "Sbagliare il calcolo dei gradi di libertà",
+        "Usare un test parametrico su dati non adatti"
+      ],
+      "why": "L'errore di I tipo è un falso positivo: si rifiuta l'ipotesi nulla quando in realtà è vera. La sua probabilità è alfa. L'errore di II tipo è il falso negativo: non rifiutare un'ipotesi nulla falsa, con probabilità beta. In medicina: dire che un paziente ha una malattia che non ha."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Test statistici",
+      "q": "Qual è la procedura parametrica più usata secondo MacKenzie?",
+      "opts": [
+        "L'analisi della varianza (ANOVA)",
+        "Il test chi quadrato",
+        "La correlazione di Pearson",
+        "Il test di Wilcoxon"
+      ],
+      "why": "MacKenzie spiega che i test per la verifica delle ipotesi sono parametrici o non parametrici, e che l'analisi della varianza (ANOVA), o test F, è la procedura parametrica più usata. La maggior parte degli articoli HCI con esperimenti riporta risultati di ANOVA."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Disegno fattoriale",
+      "q": "Cos'è un esperimento fattoriale?",
+      "opts": [
+        "Un esperimento con più di una variabile indipendente",
+        "Un esperimento con una sola variabile dipendente",
+        "Un esperimento con un solo partecipante",
+        "Un esperimento senza gruppo di controllo"
+      ],
+      "why": "Un esperimento fattoriale ha più di una variabile indipendente, di solito due o tre, chiamate anche fattori. I suoi risultati vanno analizzati con un'ANOVA. Un disegno con due fattori si chiama a due vie (two-way)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Effect size",
+      "q": "Cos'è l'effect size in un confronto tra condizioni?",
+      "opts": [
+        "La grandezza della differenza tra le medie",
+        "La probabilità di un falso positivo",
+        "Il rapporto tra due varianze",
+        "Il numero di condizioni sperimentali"
+      ],
+      "why": "L'effect size è la grandezza della differenza tra le medie, riportata in HCI come differenza assoluta o relativa, per esempio il metodo A è stato del 20,1% più veloce. Di solito è non standardizzato; gli statistici preferiscono misure standardizzate come la d di Cohen. Il rapporto tra varianze è F."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Disegni sperimentali",
+      "q": "Perché un disegno entro i soggetti richiede in genere meno partecipanti?",
+      "opts": [
+        "C'è meno variabilità e il test è più sensibile",
+        "Perché non servono test statistici",
+        "Perché non ci sono effetti dell'ordine",
+        "Perché ogni persona prova una sola condizione"
+      ],
+      "why": "Nel disegno entro i soggetti si confronta ogni persona con se stessa: la variabilità tra persone diverse incide meno e il test statistico è più sensibile. Per questo servono meno partecipanti. In cambio bisogna controllare gli effetti dell'ordine."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Bilanciamento",
+      "q": "Perché l'assegnazione casuale è la soluzione principale per i gruppi non equivalenti?",
+      "opts": [
+        "Si applica anche alle variabili che non conosciamo",
+        "Garantisce gruppi identici in ogni caso",
+        "Elimina la necessità di test statistici",
+        "Permette di controllare l'ordine delle prove"
+      ],
+      "why": "Costanza e pareggiamento funzionano solo per variabili note e misurabili, come età e genere. La maggior parte delle variabili critiche non la conosciamo, quindi si assegnano i partecipanti a caso: le differenze residue sono casuali e vengono valutate dal test statistico."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Controbilanciamento",
+      "q": "Che differenza c'è tra controbilanciamento entro il soggetto ed entro il gruppo?",
+      "opts": [
+        "Entro il soggetto ogni persona fa AB e BA; entro il gruppo metà AB e metà BA",
+        "Entro il soggetto metà AB e metà BA; entro il gruppo ognuno fa AB e BA",
+        "Il primo è per disegni within, il secondo per disegni between",
+        "Sono due nomi della stessa procedura"
+      ],
+      "why": "Il controbilanciamento entro il soggetto annulla l'effetto dell'ordine per ciascuna persona, presentando le condizioni più volte, per esempio A-B-B-A, ma allunga l'esperimento. Quello entro il gruppo fa provare a ciascuno ogni condizione una volta, ma con ordini diversi nel campione. Entrambi servono ai disegni entro i soggetti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Controbilanciamento",
+      "q": "Come si verifica, secondo MacKenzie, che il controbilanciamento abbia funzionato?",
+      "opts": [
+        "Testando l'effetto gruppo: deve risultare non significativo",
+        "Controllando che l'effetto gruppo sia significativo",
+        "Verificando che tutti abbiano gli stessi tempi",
+        "Ripetendo l'esperimento con altri partecipanti"
+      ],
+      "why": "Si tratta il gruppo d'ordine (per esempio AB contro BA) come fattore tra i soggetti e si testa l'effetto gruppo nell'ANOVA. Se non è significativo, il controbilanciamento ha funzionato e l'eventuale apprendimento si è bilanciato."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Minacce alla validità interna",
+      "q": "Cosa insegna il test A/B sulle homepage di Microsoft citato a lezione?",
+      "opts": [
+        "Cambiare più cose insieme introduce variabili confondenti",
+        "I design moderni aumentano sempre i download",
+        "I test A/B non vanno mai usati online",
+        "Gli utenti preferiscono le pagine più semplici"
+      ],
+      "why": "La nuova homepage, più moderna, produsse il 64% di download in meno. Ma la versione vecchia mostrava anche l'offerta di prova gratuita, assente nella nuova. Non si poteva quindi attribuire l'effetto al design: era una variabile confondente. Cambiare più elementi tra le versioni rende impossibile capire cosa ha causato l'effetto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Minacce alla validità interna",
+      "q": "Perché presentare un'app come la nuova versione migliorata è un rischio?",
+      "opts": [
+        "Crea aspettative, come un effetto placebo",
+        "Rende il compito più difficile da eseguire",
+        "Aumenta gli effetti dell'ordine delle prove",
+        "Riduce la variabilità tra i partecipanti"
+      ],
+      "why": "L'aspettativa del soggetto è una minaccia comune a tutti i disegni: chi sa di usare la nuova versione si aspetta che sia migliore, può dare punteggi più alti e impegnarsi di più, come in un effetto placebo. Le istruzioni devono essere neutre e il partecipante non deve capire l'ipotesi della ricerca."
+    },
+    {
+      "lvl": 2,
+      "argomento": "ANOVA",
+      "q": "Su cosa si basa l'ANOVA per stabilire se un fattore ha un effetto?",
+      "opts": [
+        "Sul rapporto tra varianza dovuta al fattore e varianza residua",
+        "Sulla sola differenza tra le medie",
+        "Sul numero di partecipanti per gruppo",
+        "Sulla correlazione tra due variabili dipendenti"
+      ],
+      "why": "L'ANOVA scompone la varianza delle osservazioni in parti attribuibili ai fattori e ai partecipanti. Se la varianza tra i livelli del fattore è grande rispetto alla varianza restante, si conclude che il fattore ha avuto un effetto. La statistica F è proprio il rapporto tra queste varianze."
+    },
+    {
+      "lvl": 2,
+      "argomento": "ANOVA",
+      "q": "Perché due esperimenti con le stesse medie (4,5 s e 5,5 s) possono dare risultati opposti?",
+      "opts": [
+        "Perché la variabilità delle osservazioni è diversa",
+        "Perché il numero di condizioni è diverso",
+        "Perché le medie sono state calcolate male",
+        "Perché solo uno usa una variabile dipendente"
+      ],
+      "why": "Nell'esempio di MacKenzie le medie sono identiche, ma in un caso le deviazioni standard sono piccole (circa 0,7) e la differenza è significativa, nell'altro sono grandi (circa 2,3) e non lo è. Con grande variabilità la differenza tra le medie può essere dovuta al caso."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Risultati non significativi",
+      "q": "Cosa significa un risultato dell'ANOVA non significativo?",
+      "opts": [
+        "Le prove non bastano a rifiutare l'ipotesi nulla",
+        "È dimostrato che non c'è alcuna differenza",
+        "È dimostrato che c'è una differenza piccola",
+        "L'esperimento è stato condotto male"
+      ],
+      "why": "Un'ANOVA non significativa non dimostra che l'ipotesi nulla sia vera: indica solo che le prove sono insufficienti per rifiutarla, quindi l'ipotesi nulla resta sostenibile. Spesso questi test hanno bassa potenza, e con più partecipanti l'esito poteva cambiare."
+    },
+    {
+      "lvl": 2,
+      "argomento": "t-test e ANOVA",
+      "q": "Quando si può usare un t-test al posto dell'ANOVA?",
+      "opts": [
+        "Con una sola variabile indipendente a due livelli",
+        "Con una variabile indipendente a quattro livelli",
+        "Con due variabili indipendenti",
+        "Mai: l'ANOVA è sempre obbligatoria"
+      ],
+      "why": "Il t-test confronta solo due livelli. Con una sola variabile indipendente a due livelli si può usare il t-test o l'ANOVA, con risultati equivalenti. Con più di due livelli, o con più fattori, l'ANOVA è obbligatoria."
+    },
+    {
+      "lvl": 2,
+      "argomento": "t-test e ANOVA",
+      "q": "Quale t-test si usa per un disegno entro i soggetti?",
+      "opts": [
+        "Il t-test per misure ripetute",
+        "Il t-test per gruppi indipendenti",
+        "Il t-test a un solo campione",
+        "Nessuno: serve sempre l'ANOVA"
+      ],
+      "why": "Per i disegni entro i soggetti si usa il t-test per misure ripetute, detto anche per coppie appaiate, perché gli stessi partecipanti forniscono entrambe le misure. Per i disegni tra i soggetti si usa il t-test per gruppi indipendenti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "ANOVA a due vie",
+      "q": "Quali effetti verifica un'ANOVA a due vie?",
+      "opts": [
+        "Due effetti principali e l'interazione tra i fattori",
+        "Solo l'effetto principale del primo fattore",
+        "Solo l'interazione tra i due fattori",
+        "Due effetti principali, senza interazione"
+      ],
+      "why": "In un disegno a due fattori l'ANOVA verifica l'effetto principale di ciascun fattore sulla variabile dipendente e l'effetto di interazione. Un'interazione significativa indica che i fattori, combinati, influenzano la variabile dipendente in modo non spiegato dai soli effetti principali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Errori statistici",
+      "q": "Cos'è un errore di II tipo?",
+      "opts": [
+        "Non rifiutare l'ipotesi nulla quando è falsa",
+        "Rifiutare l'ipotesi nulla quando è vera",
+        "Dichiarare significativo un p di .03",
+        "Usare un t-test con tre condizioni"
+      ],
+      "why": "L'errore di II tipo è un falso negativo: il test non riesce a rifiutare un'ipotesi nulla che in realtà è falsa. La sua probabilità è beta. Nell'esempio medico, dire che un paziente non ha una malattia che invece ha."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Esercizio A vs B",
+      "q": "Confronti due app per biglietti del treno misurando punteggio al questionario e tempo d'acquisto. Quante variabili dipendenti hai?",
+      "opts": [
+        "Due",
+        "Una",
+        "Tre",
+        "Quattro"
+      ],
+      "why": "È l'esercizio del corso: le variabili dipendenti sono ciò che misuri, cioè il punteggio al questionario e il tempo per acquistare il biglietto Rovereto-Trento. Sono quindi due. La variabile indipendente, una sola, è la versione dell'app (A o B)."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Esercizio A vs B",
+      "q": "Prepari il file dei dati di un esperimento tra i soggetti con 16 persone. Come lo organizzi?",
+      "opts": [
+        "Una riga per partecipante: ID, app assegnata, punteggio, tempo",
+        "Una riga per app con la media dei partecipanti",
+        "Una colonna per partecipante e una riga per misura",
+        "Un foglio separato per ogni partecipante"
+      ],
+      "why": "Ogni riga rappresenta un partecipante: la prima colonna è l'ID, la seconda l'app assegnata (A o B), poi una colonna per ciascuna variabile dipendente, punteggio al questionario e tempo. Anche MacKenzie spiega che i programmi di ANOVA lavorano su una matrice con una riga per partecipante."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Controbilanciamento",
+      "q": "In un disegno entro i soggetti con app A e B e 16 partecipanti, come controbilanci entro il gruppo?",
+      "opts": [
+        "8 persone provano A poi B, 8 provano B poi A",
+        "Tutte provano prima A e poi B",
+        "8 provano solo A, 8 provano solo B",
+        "Ognuno prova A, B, B, A"
+      ],
+      "why": "Nel controbilanciamento entro il gruppo ciascuno prova ogni condizione una volta, ma metà del campione segue l'ordine AB e metà BA, così gli effetti dell'ordine si bilanciano. Ognuno che prova A-B-B-A è controbilanciamento entro il soggetto. Provare solo A o solo B sarebbe un disegno tra i soggetti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Bilanciamento",
+      "q": "In un disegno tra i soggetti, il gruppo A ha età media 22 anni e il gruppo B 45. Qual è il rischio?",
+      "opts": [
+        "Che le differenze dipendano dall'età e non dall'app",
+        "Che si creino effetti dell'ordine",
+        "Che il test statistico non si possa calcolare",
+        "Nessun rischio, l'età non conta"
+      ],
+      "why": "I gruppi non sono equivalenti su una variabile probabilmente critica come l'età: le differenze nella variabile dipendente potrebbero dipendere da questa e non dalla versione dell'app. Bisogna bilanciare, per esempio pareggiando l'età media o con l'assegnazione casuale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Valore p",
+      "q": "Un'ANOVA dà p = .0121 per la differenza tra due metodi. Cosa concludi?",
+      "opts": [
+        "È significativa: p sotto la soglia di .05",
+        "Non è significativa perché p è maggiore di 0",
+        "L'ipotesi nulla è sicuramente vera",
+        "Il metodo B è più veloce del 12%"
+      ],
+      "why": "Con p = .0121 c'è una probabilità inferiore al 2% di ottenere quei dati se l'ipotesi nulla fosse vera, sotto la soglia di .05: la differenza è significativa. È l'esempio di MacKenzie. Il valore p non indica la grandezza dell'effetto."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Valore p",
+      "q": "Un'ANOVA dà F(1,9) = 0,626 e p = .4491. Come riporti il risultato?",
+      "opts": [
+        "Non significativo (ns): F è minore di 1",
+        "Significativo, perché p è minore di .5",
+        "Significativo, con p < .05",
+        "Non si può riportare un risultato così"
+      ],
+      "why": "Con p di circa .45 c'è circa il 45% di probabilità che la differenza sia dovuta al caso: il risultato non è significativo. MacKenzie spiega che se F è minore di 1 l'effetto non può essere significativo e si scrive ns al posto di p. Anche i risultati non significativi vanno riportati."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Riportare i risultati",
+      "q": "Secondo MacKenzie, come si riporta un p = .0121 in un articolo?",
+      "opts": [
+        "p < .05",
+        "p = 0,0121%",
+        "p > .05",
+        "p = 1,21"
+      ],
+      "why": "MacKenzie spiega che in HCI di solito non si cita il p esatto, ma lo si confronta con la soglia più conservativa superata, tra .05, .01, .005 e così via. Con p = .0121 si scrive quindi p < .05. Le norme APA invece raccomandano il p esatto con due o tre decimali."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Gradi di libertà",
+      "q": "In un disegno entro i soggetti con 4 condizioni e 16 partecipanti, quali sono i gradi di libertà dell'effetto?",
+      "opts": [
+        "F(3,45)",
+        "F(4,16)",
+        "F(3,15)",
+        "F(15,45)"
+      ],
+      "why": "Con n condizioni e m partecipanti, i gradi di libertà sono n - 1 per la condizione e (n - 1)(m - 1) per l'interazione condizione per soggetto. Quindi 4 - 1 = 3 e 3 x 15 = 45: F(3,45), come nell'esempio di MacKenzie."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Gradi di libertà",
+      "q": "In un disegno tra i soggetti con 2 gruppi (mancini e destrimani) e 16 partecipanti, quali sono i gradi di libertà?",
+      "opts": [
+        "1 per il fattore e 14 per il residuo",
+        "1 per il fattore e 15 per il residuo",
+        "2 per il fattore e 16 per il residuo",
+        "1 per il fattore e 9 per il residuo"
+      ],
+      "why": "Per un fattore tra i soggetti con n livelli e m partecipanti i gradi di libertà sono n - 1 per il fattore e m - n per il residuo: 2 - 1 = 1 e 16 - 2 = 14. È l'esempio di MacKenzie sulla lateralità, risultato non significativo (p = .0722)."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Disegno fattoriale",
+      "q": "Confronti 3 dispositivi (mouse, trackball, stilo) su 2 compiti, tutti provati da ogni partecipante. Che disegno è?",
+      "opts": [
+        "Un disegno 3 x 2 entro i soggetti",
+        "Un disegno 3 x 2 tra i soggetti",
+        "Un disegno a un fattore con 6 livelli tra i soggetti",
+        "Un disegno misto 2 x 2"
+      ],
+      "why": "Due fattori, dispositivo con 3 livelli e compito con 2 livelli, ed entrambi provati da tutti: è un disegno fattoriale 3 x 2 entro i soggetti, l'esempio di MacKenzie. Si analizza con un'ANOVA a due vie, che verifica due effetti principali e l'interazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Disegno fattoriale",
+      "q": "Vuoi confrontare quattro interfacce (A, B, C, D) sui tempi. Quale test devi usare?",
+      "opts": [
+        "Un'ANOVA, perché i livelli sono più di due",
+        "Un t-test per gruppi indipendenti",
+        "Un t-test per coppie appaiate",
+        "Nessun test, bastano le medie"
+      ],
+      "why": "Con una sola variabile indipendente ma più di due livelli, il t-test non basta perché confronta solo due livelli: l'ANOVA è obbligatoria. Con più di due condizioni, per capire quali differiscono si usa spesso un test post hoc, come Scheffé."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Minacce alla validità interna",
+      "q": "Nella nuova versione dell'app hai cambiato colori, menu e testi. Gli utenti sono più veloci. Cosa puoi concludere?",
+      "opts": [
+        "Non sai quale cambiamento ha causato il miglioramento",
+        "Il miglioramento è dovuto ai nuovi colori",
+        "Il miglioramento è dovuto ai nuovi menu",
+        "Il miglioramento è sicuramente casuale"
+      ],
+      "why": "Se tra le due versioni cambi più di un elemento, ciascuno è una possibile variabile confondente rispetto agli altri: non puoi attribuire l'effetto a uno specifico cambiamento. La docente cita tesi in cui si attribuiva un effetto a una modifica quando ne erano state fatte molte altre."
+    }
+  ]
+}

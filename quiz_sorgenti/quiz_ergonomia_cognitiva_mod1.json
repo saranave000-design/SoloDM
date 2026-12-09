@@ -1,0 +1,535 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 1,
+  "titolo_modulo": "Introduzione: cos'è l'ergonomia cognitiva",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Human factors & ergonomics",
+      "q": "Dall'intersezione di quali tre ambiti nasce la human factors & ergonomics?",
+      "opts": [
+        "Psicologia, design e ingegneria",
+        "Psicologia, medicina e informatica",
+        "Design, sociologia e ingegneria",
+        "Psicologia, economia e design"
+      ],
+      "why": "Nelle slide l'HF&E è disegnata come l'area di sovrapposizione di tre cerchi: psicologia, design ed engineering. L'ingegneria comprende anche l'informatica, che quindi non è un ambito a sé. Medicina, sociologia ed economia non fanno parte del modello. Le sotto-aree, come l'engineering psychology, nascono dalle sovrapposizioni a due a due di questi tre ambiti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Human factors & ergonomics",
+      "q": "Come vengono usati nel corso i termini human factors ed ergonomics?",
+      "opts": [
+        "Come sinonimi, diffusi in contesti geografici diversi",
+        "Come due discipline con oggetti di studio distinti",
+        "Human factors per il corpo, ergonomics per la mente",
+        "Ergonomics per il lavoro, human factors per i prodotti"
+      ],
+      "why": "La docente li usa come sinonimi: human factors è il termine tipico della letteratura statunitense, ergonomics è più usato in ambito anglosassone. Indicano la stessa disciplina, non due ambiti distinti. La distinzione corpo/mente riguarda un'altra cosa, cioè ergonomia non cognitiva (below the neck) contro ergonomia cognitiva (from the neck up)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Origini dell'ergonomia",
+      "q": "Come nasce storicamente l'ergonomia?",
+      "opts": [
+        "Come scienza del lavoro, centrata su luoghi di lavoro",
+        "Come branca dell'informatica per le interfacce grafiche",
+        "Come studio di laboratorio sulla percezione visiva",
+        "Come disciplina del design dei prodotti di consumo"
+      ],
+      "why": "L'ergonomia nasce come scienza del lavoro: i primi studi riguardano prodotti, sistemi e ambienti dei luoghi di lavoro, per promuovere benessere e produttività del lavoratore. Solo in seguito si è estesa a ogni tipo di prodotto e ambiente. Le interfacce grafiche e i beni di consumo sono applicazioni successive, non l'origine."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ergonomia non cognitiva",
+      "q": "Cosa studia l'ergonomia non cognitiva, detta human factors below the neck?",
+      "opts": [
+        "Fattori fisici come affaticamento, postura e prese sicure",
+        "Processi cognitivi ed emotivi nell'interazione H-T",
+        "Teorie di laboratorio applicate alle interfacce",
+        "Bisogni dell'utente e principi di design"
+      ],
+      "why": "L'ergonomia non cognitiva riguarda ciò che sta sotto il collo: fattori che causano affaticamento fisico, posture di lavoro scorrette, prese non sicure. È l'ergonomia che di solito viene in mente alle persone, per esempio la sedia che non fa venire mal di schiena. I processi cognitivi ed emotivi sono invece l'oggetto dell'ergonomia cognitiva, e le teorie di laboratorio applicate sono tipiche dell'engineering psychology."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ergonomia cognitiva",
+      "q": "Cosa si intende con human factors from the neck up?",
+      "opts": [
+        "Studio di processi cognitivi, emotivi e comportamentali nell'interazione",
+        "Studio di postura e affaticamento muscolare dell'operatore",
+        "Studio delle sole funzioni sensoriali della vista",
+        "Progettazione grafica ed estetica delle interfacce"
+      ],
+      "why": "From the neck up indica l'ergonomia cognitiva: lo studio dei processi cognitivi, degli aspetti emotivi e comportamentali coinvolti nell'interazione persona-tecnologia. Postura e affaticamento appartengono invece all'ergonomia below the neck. Non si limita alla vista né all'estetica: include percezione, attenzione, memoria, decisione e risposta."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Engineering psychology",
+      "q": "Quale sotto-area nasce dalla sovrapposizione tra psicologia e ingegneria, senza il design?",
+      "opts": [
+        "Engineering psychology",
+        "Ergonomia non cognitiva",
+        "Nudging",
+        "Human information processing"
+      ],
+      "why": "Nel diagramma dei tre cerchi, la zona in cui si sovrappongono solo psicologia ed engineering è l'engineering psychology, sottocategoria dell'ergonomia cognitiva. L'ergonomia non cognitiva è invece la sovrapposizione tra design ed engineering, senza psicologia. Il nudging riguarda l'architettura delle scelte e l'HIP è un modello teorico, non una sotto-area del diagramma."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Engineering psychology",
+      "q": "Come viene descritta l'engineering psychology?",
+      "opts": [
+        "Psicologia sperimentale applicata all'interazione H-T",
+        "Psicologia clinica applicata ai luoghi di lavoro",
+        "Design basato sull'analisi dei bisogni dell'utente",
+        "Ingegneria dei materiali usati nei dispositivi"
+      ],
+      "why": "L'engineering psychology è psicologia sperimentale applicata: si basa su teorie di attenzione, percezione, memoria e selezione della risposta e applica all'interazione persona-tecnologia principi studiati in laboratorio. L'analisi dei bisogni dell'utente è tipica di altri ambiti dell'ergonomia cognitiva, meno ancorati alla teoria. Psicologia clinica e ingegneria dei materiali non c'entrano."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sistema persona-macchina",
+      "q": "Qual è la funzione del display in un sistema persona-macchina?",
+      "opts": [
+        "Dare all'operatore informazioni sullo stato del sistema",
+        "Permettere azioni che modificano lo stato del sistema",
+        "Selezionare la risposta più adatta per l'operatore",
+        "Registrare i movimenti eseguiti dall'operatore"
+      ],
+      "why": "Il display fornisce all'operatore informazioni sullo stato operativo del sistema. Permettere azioni che modificano lo stato del sistema è invece il compito dei dispositivi di controllo. La selezione della risposta è un processo cognitivo dell'operatore, non una funzione del display."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sistema persona-macchina",
+      "q": "Qual è la funzione dei dispositivi di controllo?",
+      "opts": [
+        "Permettere azioni che influenzano lo stato del sistema",
+        "Informare l'operatore sullo stato del sistema",
+        "Costruire il percetto degli oggetti sullo schermo",
+        "Valutare l'usabilità dell'interfaccia"
+      ],
+      "why": "I dispositivi di controllo, come mouse e tastiera, permettono all'operatore di compiere azioni che influenzano lo stato del sistema. Informare sullo stato del sistema è invece la funzione del display. Costruire il percetto è un processo dell'operatore, nella fase di codifica percettiva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Human Information Processing",
+      "q": "Cos'è il modello HIP usato come framework nel corso?",
+      "opts": [
+        "Un modello a tre stadi dell'elaborazione dell'informazione",
+        "Un modello predittivo dei tempi di movimento verso un target",
+        "Una checklist di euristiche per valutare le interfacce",
+        "Un modello della compatibilità tra stimolo e risposta"
+      ],
+      "why": "HIP sta per Human Information Processing: è il modello generale a tre stadi dell'elaborazione dell'informazione negli esseri umani, ancora oggi usato come cornice per analizzare i processi cognitivi nell'interazione. Le euristiche sono una tecnica di valutazione per ispezione. La compatibilità S-R è uno dei principi di design dei controlli, non il modello generale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Human Information Processing",
+      "q": "Quali sono i tre stadi del modello HIP presentato a lezione?",
+      "opts": [
+        "Codifica percettiva, elaborazione centrale, risposta",
+        "Sensazione, attenzione, memoria a lungo termine",
+        "Selezione, esecuzione e feedback della risposta",
+        "Percezione, decisione e valutazione"
+      ],
+      "why": "Il modello distingue tre fasi tra stimolo e risposta: codifica percettiva (perceptual encoding), elaborazione cognitiva centrale (central processing) e risposta/azione (responding). Selezione ed esecuzione sono sottofasi dello stadio della risposta, non stadi a sé. Attenzione e memoria sono processi dello stadio centrale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Codifica percettiva",
+      "q": "Cosa avviene nello stadio di codifica percettiva?",
+      "opts": [
+        "Registrazione sensoriale e costruzione del percetto",
+        "Recupero dalla memoria e presa di decisione",
+        "Programmazione dei movimenti muscolari",
+        "Scelta del tasto da premere"
+      ],
+      "why": "La codifica percettiva comprende una fase sensoriale, in cui l'informazione arriva dagli organi di senso, e una fase percettiva, in cui le informazioni sensoriali vengono integrate in un percetto e lo stimolo viene identificato. Recupero dalla memoria e decisione appartengono allo stadio centrale. Scegliere il tasto e programmare i muscoli appartengono allo stadio della risposta."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Elaborazione centrale",
+      "q": "Quali processi appartengono allo stadio di elaborazione centrale?",
+      "opts": [
+        "Attenzione, working memory e decision making",
+        "Registrazione sensoriale e percezione",
+        "Selezione ed esecuzione della risposta",
+        "Controllo muscolare e movimento"
+      ],
+      "why": "Lo stadio centrale comprende i processi intermedi coinvolti nel pensiero e nella presa di decisioni: attenzione, memoria di lavoro, recupero dalla memoria a lungo termine e decision making. Registrazione sensoriale e percezione stanno nello stadio di codifica percettiva. Selezione ed esecuzione, compreso il controllo muscolare, stanno nello stadio della risposta."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Stadio della risposta",
+      "q": "In quali due fasi si divide lo stadio della risposta?",
+      "opts": [
+        "Selezione della risposta ed esecuzione della risposta",
+        "Codifica sensoriale e identificazione dello stimolo",
+        "Decisione e recupero dalla memoria a lungo termine",
+        "Registrazione sensoriale e feedback"
+      ],
+      "why": "Dentro lo stadio della risposta si distinguono la response selection, in cui si sceglie quale risposta dare, e la response execution, in cui si programmano i movimenti dei muscoli per eseguirla. Codifica e identificazione appartengono allo stadio percettivo. Decisione e memoria appartengono allo stadio centrale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Codifica percettiva",
+      "q": "Cos'è un percetto?",
+      "opts": [
+        "Una rappresentazione interna di ciò che c'è all'esterno",
+        "Il segnale grezzo registrato dagli organi di senso",
+        "Il programma motorio pronto per essere eseguito",
+        "La decisione elaborata nella working memory"
+      ],
+      "why": "Il percetto è la rappresentazione interna di ciò che c'è fuori, costruita mettendo insieme le informazioni sensoriali nella fase percettiva. Non è il segnale grezzo, che corrisponde alla fase sensoriale precedente. Programmi motori e decisioni appartengono a stadi successivi del modello."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Loop di feedback",
+      "q": "Cosa si intende per loop di feedback nell'interazione?",
+      "opts": [
+        "La risposta cambia l'ambiente e crea nuove informazioni",
+        "L'utente ripete la stessa risposta finché ha successo",
+        "Il sistema registra i tempi di risposta dell'utente",
+        "Il display mostra sempre lo stato iniziale del sistema"
+      ],
+      "why": "Una risposta può cambiare l'ambiente e creare un nuovo pattern di informazioni che i sistemi sensoriali e percettivi devono rilevare. Questo può portare a modificare decisioni e scelte di risposta successive. Non è una semplice ripetizione della risposta né una registrazione dei tempi da parte del sistema."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Definizione di ergonomia",
+      "q": "Qual è lo scopo dell'ergonomia secondo la definizione del corso?",
+      "opts": [
+        "Migliorare l'interazione H-T, il benessere e la prestazione",
+        "Ridurre i costi di produzione delle tecnologie",
+        "Massimizzare solo la velocità di risposta dell'utente",
+        "Rendere le interfacce esteticamente più attraenti"
+      ],
+      "why": "Secondo la definizione, l'ergonomia studia capacità e limiti umani per migliorare l'interazione tra persone e tecnologie, promuovendo salute, benessere e soddisfazione dell'utente e la prestazione del sistema. Non mira solo alla velocità, che è solo una parte della prestazione. Costi ed estetica non rientrano nella definizione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Engineering psychology",
+      "q": "Cosa distingue l'engineering psychology da altri ambiti dell'ergonomia cognitiva?",
+      "opts": [
+        "È più ancorata alle teorie di laboratorio, meno al design",
+        "È più legata alla task analysis e ai bisogni dell'utente",
+        "Si occupa di postura e affaticamento fisico",
+        "Non usa i risultati della psicologia sperimentale"
+      ],
+      "why": "L'engineering psychology applica principi della psicologia sperimentale su attenzione, percezione, memoria e selezione della risposta. Altri ambiti dell'ergonomia cognitiva sono meno ancorati alla teoria e più legati a task analysis, bisogni dell'utente e principi di design: quindi la seconda opzione descrive proprio l'opposto. Postura e affaticamento sono ergonomia non cognitiva."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Collocazione del corso",
+      "q": "In quale ambito si collocano i principi di progettazione del modulo Treccani?",
+      "opts": [
+        "Engineering psychology",
+        "Ergonomia non cognitiva",
+        "Design centrato sui bisogni dell'utente",
+        "Nudging e architettura delle scelte"
+      ],
+      "why": "La docente precisa che i principi di progettazione trattati sono ancorati all'engineering psychology: psicologia sperimentale applicata alla progettazione dei dispositivi di controllo. Non riguardano il design vero e proprio né l'ergonomia fisica. Il nudging è esplicitamente escluso dal corso."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Display e HIP",
+      "q": "A quale stadio del modello HIP è tipicamente collegato il display?",
+      "opts": [
+        "Codifica percettiva",
+        "Esecuzione della risposta",
+        "Selezione della risposta",
+        "Elaborazione centrale"
+      ],
+      "why": "Il display è tipicamente connesso alla fase di codifica percettiva, cioè agli aspetti sensoriali (vista, udito) e percettivi. I dispositivi di controllo sono invece collegati alla fase della risposta, cioè a selezione ed esecuzione. L'elaborazione centrale riguarda decisioni e memoria, che avvengono dopo la percezione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Controlli e HIP",
+      "q": "A quale fase del modello HIP sono collegati i dispositivi di controllo?",
+      "opts": [
+        "Fase di risposta, con selezione, esecuzione e feedback",
+        "Fase di codifica percettiva degli stimoli",
+        "Fase di recupero dalla memoria a lungo termine",
+        "Fase di costruzione del percetto"
+      ],
+      "why": "I dispositivi di controllo sono tipicamente connessi alla fase di azione e risposta: selezione ed esecuzione della risposta, più il loop di feedback. La codifica percettiva e la costruzione del percetto sono invece legate al display. Il recupero dalla memoria appartiene allo stadio centrale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Stadio della risposta",
+      "q": "Che differenza c'è tra selezione ed esecuzione della risposta?",
+      "opts": [
+        "Si sceglie quale azione fare, poi si programmano i muscoli",
+        "Si programmano i muscoli, poi si sceglie quale azione fare",
+        "Sono due nomi per lo stesso processo",
+        "La selezione è percettiva, l'esecuzione è centrale"
+      ],
+      "why": "Nella selezione si decide quale risposta dare, per esempio premere un tasto invece di un altro. Nell'esecuzione si programmano i movimenti dei muscoli per premerlo davvero. Sono due fasi distinte e la selezione viene prima. Entrambe stanno nello stadio della risposta, non in quello percettivo o centrale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Codifica percettiva",
+      "q": "Che differenza c'è tra fase sensoriale e fase percettiva della codifica?",
+      "opts": [
+        "Nella prima arriva l'informazione, nella seconda si integra",
+        "Nella prima si integra l'informazione, nella seconda arriva",
+        "Nella prima si decide, nella seconda si risponde",
+        "Sono entrambe fasi dello stadio della risposta"
+      ],
+      "why": "Nella fase sensoriale l'informazione arriva attraverso gli organi di senso, per esempio occhi e nervo ottico. Nella fase percettiva le informazioni sensoriali vengono messe insieme per costruire un percetto. Entrambe stanno nello stadio di codifica percettiva, prima di decisione e risposta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Collocazione del corso",
+      "q": "Come viene collocato il nudging rispetto al corso?",
+      "opts": [
+        "Riguarda il decision making e non viene trattato",
+        "È un ambito dell'ergonomia non cognitiva",
+        "È parte dei principi di compatibilità S-R",
+        "È una tecnica di valutazione per ispezione"
+      ],
+      "why": "Il nudging usa scelte di design per orientare le decisioni delle persone, cioè l'architettura delle scelte. Riguarda il decision making e la docente lo esclude dal corso, anche per ragioni di tempo. Non c'entra con l'ergonomia fisica, con la compatibilità S-R o con le tecniche di ispezione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Struttura del corso",
+      "q": "Perché i display sono più legati al modulo Scaltritti e i controlli al modulo Treccani?",
+      "opts": [
+        "Scaltritti tratta percezione e attenzione, Treccani la risposta",
+        "Scaltritti tratta la valutazione, Treccani i display",
+        "Scaltritti tratta ergonomia fisica, Treccani quella cognitiva",
+        "Scaltritti tratta il decision making, Treccani la percezione"
+      ],
+      "why": "Il display è legato alla codifica percettiva, e il modulo di Scaltritti tratta attenzione visiva, lettura ed eye tracking, cioè processi legati al display. I dispositivi di controllo sono legati a selezione ed esecuzione della risposta, che è il tema di Treccani nella parte di progettazione. La valutazione delle interfacce è anch'essa nel modulo Treccani, non in quello di Scaltritti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ergonomia cognitiva e non cognitiva",
+      "q": "Cosa hanno in comune ergonomia cognitiva e non cognitiva?",
+      "opts": [
+        "Entrambe mirano a migliorare l'interazione persone-tecnologie",
+        "Entrambe si basano sulla psicologia sperimentale",
+        "Entrambe studiano solo processi cognitivi",
+        "Entrambe sono nate per le interfacce digitali"
+      ],
+      "why": "Sono entrambe parti della human factors & ergonomics, che ha come scopo migliorare l'interazione tra persone e tecnologie. L'ergonomia non cognitiva però ha poca psicologia e si occupa di fattori fisici, quindi non si basa sulla psicologia sperimentale. Nessuna delle due è nata per il digitale: l'ergonomia nasce come scienza del lavoro."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Definizione di ergonomia",
+      "q": "Come va intesa la parola tecnologia nella definizione di human factors?",
+      "opts": [
+        "In senso ampio: prodotti, sistemi e ambienti fatti dall'uomo",
+        "Solo come computer e dispositivi digitali",
+        "Solo come macchinari presenti nei luoghi di lavoro",
+        "Solo come interfacce grafiche di siti e app"
+      ],
+      "why": "Nella definizione la tecnologia è intesa nel senso più ampio: strumenti creati dall'uomo, cioè prodotti, sistemi e ambienti, come le postazioni di lavoro. Non si limita al digitale. I macchinari dei luoghi di lavoro erano l'oggetto iniziale dell'ergonomia, ma oggi il campo è molto più vasto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Elaborazione centrale",
+      "q": "Nel modello HIP, che ruolo ha la memoria a lungo termine?",
+      "opts": [
+        "Fornisce informazioni elaborate nella working memory per decidere",
+        "Registra i segnali sensoriali prima della percezione",
+        "Programma i movimenti muscolari della risposta",
+        "Conserva il percetto solo durante l'esecuzione"
+      ],
+      "why": "Nello stadio centrale, una volta identificato lo stimolo, si recuperano informazioni dalla memoria a lungo termine e le si elabora nella working memory per prendere una decisione. La registrazione sensoriale appartiene alla codifica percettiva. La programmazione dei muscoli appartiene all'esecuzione della risposta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Definizione di ergonomia",
+      "q": "Cosa studia l'ergonomia, secondo la definizione data a lezione?",
+      "opts": [
+        "Capacità e limiti umani e le funzioni per cui si progetta",
+        "Solo i limiti fisici dell'operatore al lavoro",
+        "Solo le prestazioni tecniche delle macchine",
+        "Solo le preferenze estetiche degli utenti"
+      ],
+      "why": "La definizione parla dello studio delle capacità e limitazioni umane e delle funzioni per cui le tecnologie vengono progettate. Mette insieme il lato umano e il lato della tecnologia. Limitarsi ai limiti fisici descriverebbe solo l'ergonomia non cognitiva; limitarsi alle macchine ignorerebbe l'essere umano."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Engineering psychology",
+      "q": "Che rapporto c'è tra ergonomia cognitiva ed engineering psychology?",
+      "opts": [
+        "L'engineering psychology è una sua sottocategoria più teorica",
+        "Sono due nomi per la stessa disciplina",
+        "L'ergonomia cognitiva è una sottocategoria dell'engineering psychology",
+        "L'engineering psychology studia solo i fattori fisici"
+      ],
+      "why": "L'engineering psychology è considerata una sottocategoria dell'ergonomia cognitiva: la parte in cui interagiscono psicologia e ingegneria, senza il design. È più teorica perché applica la psicologia sperimentale. Non sono sinonimi e il rapporto non è al contrario. I fattori fisici riguardano l'ergonomia non cognitiva."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Human Information Processing",
+      "q": "Cosa distingue lo stadio centrale dallo stadio della risposta?",
+      "opts": [
+        "Nel centrale si decide cosa fare, nella risposta si sceglie e attua l'azione",
+        "Nel centrale si percepisce, nella risposta si decide",
+        "Nel centrale si programmano i muscoli, nella risposta si sceglie",
+        "Non c'è differenza: sono un unico stadio"
+      ],
+      "why": "Nello stadio centrale si ragiona e si decide, per esempio di proseguire nella navigazione di un sito. Nello stadio della risposta si seleziona l'azione concreta, come cliccare il pulsante per andare avanti, e la si esegue. La percezione avviene prima, nella codifica percettiva. La programmazione dei muscoli è nello stadio della risposta, non in quello centrale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Ergonomia non cognitiva",
+      "q": "Un'azienda studia sedie da ufficio per ridurre il mal di schiena. Che ambito è?",
+      "opts": [
+        "Ergonomia non cognitiva",
+        "Ergonomia cognitiva",
+        "Engineering psychology",
+        "Human information processing"
+      ],
+      "why": "Postura e mal di schiena sono fattori fisici, quindi si tratta di human factors below the neck, cioè ergonomia non cognitiva. Qui la psicologia è quasi assente. L'ergonomia cognitiva e l'engineering psychology si occupano invece di processi mentali. L'HIP è un modello teorico, non un ambito di studio."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Engineering psychology",
+      "q": "Un team applica teorie sull'attenzione testate in laboratorio al cruscotto di un'auto. Che ambito è?",
+      "opts": [
+        "Engineering psychology",
+        "Ergonomia non cognitiva",
+        "Human factors below the neck",
+        "Nudging"
+      ],
+      "why": "Applicare all'interazione persona-tecnologia principi studiati in laboratorio, come le teorie sull'attenzione, è la definizione di engineering psychology. Ergonomia non cognitiva e below the neck sono la stessa cosa e riguardano fattori fisici. Il nudging serve a orientare le scelte, non a progettare un cruscotto in base all'attenzione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Codifica percettiva",
+      "q": "Navighi in un sito e riconosci il pulsante Avanti sullo schermo. Quale stadio HIP è coinvolto?",
+      "opts": [
+        "Codifica percettiva",
+        "Esecuzione della risposta",
+        "Selezione della risposta",
+        "Elaborazione centrale"
+      ],
+      "why": "Riconoscere e identificare un elemento sul display è il compito della codifica percettiva, dove si costruisce il percetto degli oggetti. Decidere cosa fare viene dopo, nello stadio centrale. Selezionare ed eseguire il click viene ancora dopo, nello stadio della risposta."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Elaborazione centrale",
+      "q": "Dopo aver letto la pagina, decidi di proseguire la navigazione invece di uscire. Quale stadio HIP è?",
+      "opts": [
+        "Elaborazione centrale",
+        "Codifica percettiva",
+        "Esecuzione della risposta",
+        "Registrazione sensoriale"
+      ],
+      "why": "Prendere una decisione su cosa fare, dopo aver identificato gli elementi della pagina, avviene nello stadio di elaborazione centrale, con memoria e decision making. La codifica percettiva e la registrazione sensoriale riguardano il riconoscimento degli stimoli, già concluso. L'esecuzione arriva solo dopo aver selezionato la risposta."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Stadio della risposta",
+      "q": "Hai deciso di proseguire e scegli di premere Avanti e non Indietro. Quale fase è?",
+      "opts": [
+        "Selezione della risposta",
+        "Esecuzione della risposta",
+        "Codifica percettiva",
+        "Registrazione sensoriale"
+      ],
+      "why": "Scegliere quale tasto premere tra quelli disponibili è la selezione della risposta. La decisione di proseguire è già stata presa nello stadio centrale; ora si sceglie l'azione concreta per attuarla. L'esecuzione, cioè il movimento del dito, viene subito dopo. Codifica e registrazione sensoriale riguardano la percezione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Stadio della risposta",
+      "q": "Il dito si muove e preme fisicamente il tasto scelto. Quale fase HIP è?",
+      "opts": [
+        "Esecuzione della risposta",
+        "Selezione della risposta",
+        "Elaborazione centrale",
+        "Codifica percettiva"
+      ],
+      "why": "Programmare e attuare il movimento dei muscoli per premere il tasto è l'esecuzione della risposta. La selezione, cioè la scelta di quale tasto premere, è già avvenuta. Elaborazione centrale e codifica percettiva vengono prima nella catena del modello HIP."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Loop di feedback",
+      "q": "Un guidatore accelera, vede una pattuglia dietro un cartello e rallenta. Cosa illustra?",
+      "opts": [
+        "Il loop di feedback: la risposta rivela nuove informazioni",
+        "Un errore nella fase di esecuzione della risposta",
+        "Un caso di ergonomia non cognitiva del veicolo",
+        "Il funzionamento della sola codifica percettiva"
+      ],
+      "why": "È l'esempio del corso: premere l'acceleratore cambia la situazione e rivela nuove informazioni, cioè la polizia, che portano a rivedere la scelta della risposta. Questo è il loop di feedback. Non c'è un errore di esecuzione: il movimento è stato eseguito correttamente. Non riguarda la postura né solo la percezione, perché coinvolge anche decisione e nuova risposta."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Sistema persona-macchina",
+      "q": "In un bancomat con schermo e tastierino, cosa sono i due elementi?",
+      "opts": [
+        "Lo schermo è il display, il tastierino il controllo",
+        "Il tastierino è il display, lo schermo il controllo",
+        "Schermo e tastierino sono entrambi display",
+        "Schermo e tastierino sono entrambi controlli"
+      ],
+      "why": "Lo schermo fornisce all'utente informazioni sullo stato del sistema, quindi è un display. Il tastierino permette all'utente di compiere azioni che cambiano lo stato del sistema, quindi è un dispositivo di controllo. Insieme permettono l'interazione tra persona e macchina."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Controlli e HIP",
+      "q": "Un designer progetta il dispositivo di controllo di un software. Su quale fase HIP si concentra?",
+      "opts": [
+        "Selezione ed esecuzione della risposta",
+        "Registrazione sensoriale degli stimoli",
+        "Costruzione del percetto sullo schermo",
+        "Recupero dalla memoria a lungo termine"
+      ],
+      "why": "I dispositivi di controllo sono tipicamente collegati alla fase della risposta: come l'utente seleziona ed esegue un'azione, più il loop di feedback. Registrazione sensoriale e percetto sono più legati al display. Il recupero dalla memoria è un processo dello stadio centrale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Collocazione del corso",
+      "q": "Un'app usa scelte di design per spingere gli utenti verso acquisti sostenibili. Di cosa si tratta?",
+      "opts": [
+        "Nudging, cioè architettura delle scelte",
+        "Engineering psychology",
+        "Ergonomia non cognitiva",
+        "Compatibilità stimolo-risposta"
+      ],
+      "why": "Usare il design per orientare le persone verso certe scelte, per esempio più sostenibili, è il nudging, citato a lezione come ambito del decision making. Non è engineering psychology né ergonomia fisica. La compatibilità S-R riguarda la corrispondenza tra stimoli e risposte, non l'orientare le decisioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Engineering psychology",
+      "q": "Un team progetta un'interfaccia partendo da interviste sui bisogni degli utenti, senza teorie di laboratorio. Dove si colloca?",
+      "opts": [
+        "In un'ergonomia cognitiva poco ancorata alla teoria",
+        "Nell'engineering psychology, che applica la teoria",
+        "Nell'ergonomia non cognitiva, cioè fisica",
+        "Nella human factors below the neck, sotto il collo"
+      ],
+      "why": "Analisi dei bisogni dell'utente e principi di design senza basi teoriche di laboratorio caratterizzano gli ambiti dell'ergonomia cognitiva meno ancorati alla teoria. L'engineering psychology invece applica principi della psicologia sperimentale. Ergonomia non cognitiva e below the neck sono la stessa cosa e riguardano fattori fisici."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Loop di feedback",
+      "q": "Dopo un click compare sullo schermo un messaggio inatteso. Quale stadio lo elabora per primo?",
+      "opts": [
+        "Codifica percettiva",
+        "Selezione della risposta",
+        "Esecuzione della risposta",
+        "Elaborazione centrale"
+      ],
+      "why": "Nel loop di feedback la risposta crea un nuovo pattern di informazioni che deve prima essere rilevato dai sistemi sensoriali e percettivi. Quindi il messaggio entra per primo nella codifica percettiva. Solo dopo può portare a rivedere le decisioni nello stadio centrale e a selezionare una nuova risposta."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Definizione di ergonomia",
+      "q": "Uno studio misura la soddisfazione dell'operatore e la prestazione del sistema. È coerente con l'ergonomia?",
+      "opts": [
+        "Sì: soddisfazione e prestazione sono entrambi suoi obiettivi",
+        "No: l'ergonomia guarda solo alla salute fisica",
+        "No: l'ergonomia guarda solo alla prestazione",
+        "Sì, ma solo se lo studio è in un luogo di lavoro"
+      ],
+      "why": "La definizione di human factors include il benessere e la soddisfazione dell'operatore e anche la prestazione del sistema. Quindi misurarle entrambe è pienamente coerente. La salute fisica è solo una parte del benessere. Il vincolo del luogo di lavoro valeva per l'ergonomia delle origini, non per quella attuale."
+    }
+  ]
+}

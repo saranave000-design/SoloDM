@@ -1,0 +1,535 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 11,
+  "titolo_modulo": "Attenzione selettiva",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Funzioni dell'attenzione selettiva",
+      "q": "Quali sono le quattro funzioni dell'attenzione selettiva trattate a lezione?",
+      "opts": [
+        "Supervisione, cambiamenti, ricerca, orientamento",
+        "Selezione, divisione, sostegno e inibizione",
+        "Percezione, decisione, risposta e feedback",
+        "Salienza, sforzo, aspettativa e valore"
+      ],
+      "why": "Le quattro funzioni sono: controllo e supervisione, notare i cambiamenti, ricerca visiva, dirigere e orientare l'attenzione. Salienza, sforzo, aspettativa e valore sono invece i quattro fattori del modello SEEV, che spiega dove guardiamo nel controllo di supervisione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Area of interest",
+      "q": "Cos'è un'area di interesse (AOI)?",
+      "opts": [
+        "La collocazione fisica dove si trova un'informazione utile",
+        "La parte del campo visivo vista con la fovea",
+        "L'insieme dei distrattori in un display",
+        "La zona dello schermo con più colori"
+      ],
+      "why": "L'AOI è la collocazione fisica in cui possiamo trovare informazioni utili ai nostri scopi, come il tachimetro quando guidiamo. Una stessa AOI può servire a più scopi e uno stesso scopo può richiedere più AOI. Il concetto si lega alla misura dei movimenti oculari."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modello SEEV",
+      "q": "Cosa significa l'acronimo SEEV?",
+      "opts": [
+        "Salience, Effort, Expectancy, Value",
+        "Search, Eye, Effort, Vision",
+        "Selection, Encoding, Execution, Verification",
+        "Salience, Error, Expectancy, Vigilance"
+      ],
+      "why": "SEEV sta per Salience (salienza), Effort (sforzo), Expectancy (aspettativa) e Value (valore): i quattro fattori che determinano se guardiamo o no un'area di interesse."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modello SEEV",
+      "q": "Cos'è la salienza nel modello SEEV?",
+      "opts": [
+        "Quanto l'AOI si distingue dallo sfondo",
+        "Il costo di spostare lo sguardo tra AOI",
+        "Quanti cambiamenti avvengono nell'AOI",
+        "Quanto è utile l'informazione dell'AOI"
+      ],
+      "why": "La salienza è quanto un'AOI si distingue dallo sfondo o da altre AOI per caratteristiche visive come colore, dimensione e contrasto. Le AOI salienti attirano l'attenzione, anche in senso negativo, come i pop-up pubblicitari. Il costo di spostamento è lo sforzo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modello SEEV",
+      "q": "Come viene quantificata l'aspettativa nel modello SEEV?",
+      "opts": [
+        "Come numero di cambiamenti per unità di tempo",
+        "Come distanza in gradi tra due AOI",
+        "Come contrasto tra AOI e sfondo",
+        "Come numero di distrattori nel display"
+      ],
+      "why": "Tendiamo a guardare dove ci aspettiamo che accada qualcosa, e l'aspettativa è stata quantificata come numero di cambiamenti per unità di tempo in quella zona: per esempio le auto intorno a noi nel traffico intenso. A volte le aspettative sono guidate da indizi contestuali, come la segnaletica di incidenti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modello SEEV",
+      "q": "Quali fattori del modello SEEV sono bottom-up?",
+      "opts": [
+        "Salienza e sforzo",
+        "Aspettativa e valore",
+        "Salienza e valore",
+        "Sforzo e aspettativa"
+      ],
+      "why": "Salienza e sforzo sono bottom-up perché dipendono da proprietà fisiche dello stimolo e del display, come colore e distanza. Aspettativa e valore sono top-down, perché nascono dal modello mentale che la persona ha dell'ambiente."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Change blindness",
+      "q": "Cos'è la change blindness?",
+      "opts": [
+        "Non notare un cambiamento significativo avvenuto nel tempo",
+        "Non notare un evento visibile perché l'attenzione è altrove",
+        "Non riuscire a cercare un bersaglio tra i distrattori",
+        "Non tornare a guardare zone già esplorate"
+      ],
+      "why": "La change blindness, o cecità al cambiamento, è l'incapacità di rilevare una differenza rispetto a uno stato precedente: richiede una comparazione. Non notare un evento inatteso ma visibile perché l'attenzione è altrove è invece l'inattentional blindness."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Inattentional blindness",
+      "q": "Cos'è l'inattentional blindness?",
+      "opts": [
+        "Non notare un evento inatteso ma visibile, perché l'attenzione è altrove",
+        "Non notare un cambiamento rispetto a uno stato precedente",
+        "Non vedere stimoli fuori dalla fovea",
+        "Non tornare su zone già esaminate"
+      ],
+      "why": "L'inattentional blindness, o cecità attentiva, è il fallimento nel rilevare qualcosa di presente e pienamente visibile perché l'attenzione è concentrata altrove: guardiamo ma non vediamo, come nell'esperimento del gorilla di Simons e Chabris (1999)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ricerca visiva",
+      "q": "Cos'è lo useful field of view (UFOV)?",
+      "opts": [
+        "Lo spazio in cui, a occhi fermi, si identifica uno stimolo",
+        "L'intero campo visivo di entrambi gli occhi insieme",
+        "L'area dello schermo che contiene più elementi",
+        "La distanza minima consigliata tra due icone"
+      ],
+      "why": "L'UFOV è la porzione di spazio entro cui, senza muovere gli occhi, possiamo identificare uno stimolo bersaglio o un distrattore. È strettamente legato ai movimenti oculari con cui scansioniamo l'ambiente durante la ricerca visiva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modello SSTS",
+      "q": "Cosa prevede il modello di ricerca seriale auto-terminata (SSTS)?",
+      "opts": [
+        "Si esaminano gli elementi uno a uno e ci si ferma trovato il bersaglio",
+        "Si esaminano tutti gli elementi insieme in parallelo",
+        "Si esaminano sempre tutti gli elementi, anche dopo il bersaglio",
+        "Si esaminano solo gli elementi salienti"
+      ],
+      "why": "Nel modello SSTS gli elementi vengono esaminati in serie e, appena si trova il bersaglio, la ricerca si interrompe e gli oggetti rimanenti non vengono guardati. Se il bersaglio è assente, si esaminano tutti gli elementi prima di rispondere di no."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modello SSTS",
+      "q": "Qual è la formula del tempo di ricerca con bersaglio presente nel modello SSTS?",
+      "opts": [
+        "T = a + bN/2",
+        "T = a + bN",
+        "T = a + b log2(N)",
+        "T = a + b log2(2D/W)"
+      ],
+      "why": "Con bersaglio presente il tempo di ricerca è a + bN/2, perché in media il bersaglio si trova a metà della ricerca. Con bersaglio assente è a + bN, perché bisogna esaminare tutti gli elementi. b è il tempo per ispezionare un oggetto e decidere se è il bersaglio."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Effetto pop-out",
+      "q": "Cos'è l'effetto pop-out nella ricerca visiva?",
+      "opts": [
+        "Il bersaglio emerge subito per una caratteristica saliente, come il colore",
+        "Il bersaglio compare solo dopo aver esaminato tutti gli elementi",
+        "Il bersaglio sparisce quando lo si guarda",
+        "Il bersaglio viene coperto da un distrattore"
+      ],
+      "why": "Quando il bersaglio si distingue per una specifica caratteristica saliente, come il colore, la ricerca può avvenire in parallelo e il bersaglio salta subito all'occhio: è l'effetto pop-out. Richiede poche risorse attentive, a differenza della ricerca seriale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Stopping policy",
+      "q": "Cos'è la stopping policy nella ricerca visiva?",
+      "opts": [
+        "Il criterio con cui decidiamo quando interrompere la ricerca",
+        "Il tempo massimo concesso per trovare il bersaglio",
+        "Il meccanismo che blocca i movimenti oculari",
+        "La regola che impone di cercare in ordine alfabetico"
+      ],
+      "why": "La stopping policy è il criterio con cui decidiamo quando smettere di cercare. Non sempre la ricerca termina dopo aver esplorato tutto lo spazio in cui il bersaglio potrebbe trovarsi, e questo è cruciale per l'accuratezza, per esempio nei controlli medici o di sicurezza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Paradigma di Posner",
+      "q": "Cosa si osserva nel paradigma di Posner quando il cue è valido?",
+      "opts": [
+        "Risposte più rapide e accurate al target",
+        "Risposte più lente e meno accurate al target",
+        "Nessuna differenza rispetto al cue invalido",
+        "Risposte più rapide ma meno accurate"
+      ],
+      "why": "Nel paradigma di Posner un cue indica una posizione prima del target. Se è valido, cioè il target compare dove indicato, le risposte sono facilitate in velocità e accuratezza. Se è invalido, c'è un costo: risposte più lente e meno accurate."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Inibizione di ritorno",
+      "q": "Cos'è l'inibizione di ritorno (inhibition of return)?",
+      "opts": [
+        "Un meccanismo che evita di tornare su zone già esaminate",
+        "Un meccanismo che riporta sempre l'attenzione al centro",
+        "La tendenza a ignorare i cue endogeni",
+        "La difficoltà a staccare lo sguardo da un volto"
+      ],
+      "why": "Un cue esogeno attira l'attenzione per poco tempo, circa 300 ms; poi l'attenzione si sposta e subentra l'inibizione di ritorno, un meccanismo che impedisce di riorientare l'attenzione verso porzioni di spazio già esaminate. In questo modo la ricerca procede verso zone nuove."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Compiacenza per l'automazione",
+      "q": "Cos'è la compiacenza per l'automazione (automation complacency)?",
+      "opts": [
+        "Un sistema molto affidabile riduce il monitoraggio dell'operatore",
+        "L'operatore rifiuta di usare sistemi automatici",
+        "Un sistema automatico che segnala troppi falsi allarmi",
+        "L'automazione che migliora sempre la prestazione"
+      ],
+      "why": "Sistemi altamente, ma non perfettamente, affidabili scoraggiano il monitoraggio da parte dell'operatore: più il sistema è affidabile, più cresce la fiducia e più diminuisce la capacità di rilevare i suoi errori. È il caso dell'incidente della nave Royal Majesty."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sforzo",
+      "q": "Come cresce lo sforzo di spostare lo sguardo tra due AOI al crescere della distanza?",
+      "opts": [
+        "A gradini: fovea, poi occhi, testa, busto",
+        "In modo lineare rispetto alla distanza",
+        "In modo esponenziale già da subito",
+        "Non cresce: lo sforzo resta sempre uguale"
+      ],
+      "why": "Lo sforzo non cresce linearmente. Entro circa 4 gradi gli elementi cadono nella fovea e non serve muovere gli occhi; oltre serve una saccade, con un costo che resta abbastanza costante fino a circa 20-30 gradi; poi bisogna girare la testa e, ancora oltre, tutto il busto, con salti di sforzo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sforzo",
+      "q": "Perché lo sforzo è importante per il design, secondo il modello SEEV?",
+      "opts": [
+        "Più sforzo serve, meno è probabile il comportamento prescritto",
+        "Più sforzo serve, più l'utente presta attenzione",
+        "Lo sforzo non influenza il comportamento",
+        "Lo sforzo conta solo per gli esperti"
+      ],
+      "why": "Lo sforzo è un buon predittore della probabilità che l'utente metta in atto il comportamento desiderato: se richiede troppa fatica, la probabilità diminuisce. Come nell'esempio di chi non si gira a guardare alle spalle entrando in autostrada."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Aspettativa e valore",
+      "q": "Aspettativa e valore vanno sempre di pari passo?",
+      "opts": [
+        "No: aspettativa bassa e valore alto è possibile",
+        "Sì: sono sempre direttamente proporzionali",
+        "Sì: il valore dipende solo dall'aspettativa",
+        "No: sono sempre inversamente proporzionali"
+      ],
+      "why": "Spesso vanno insieme, ma non sempre. Un allarme di emergenza o l'avviso di batteria scarica hanno valore altissimo ma aspettativa bassa, quindi rischiamo di perderli; la segnaletica autostradale quando l'uscita è lontana ha molti cambiamenti ma poco valore per noi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modello SEEV",
+      "q": "Quali indicazioni dà il modello SEEV per un display ottimale?",
+      "opts": [
+        "AOI importanti salienti, frequenti e sequenziali vicine",
+        "Tutte le AOI uguali per salienza e per distanza",
+        "AOI importanti in periferia per non distrarre",
+        "AOI frequenti lontane per ridurre l'affollamento"
+      ],
+      "why": "Secondo il modello, le AOI importanti devono essere salienti, la distanza tra AOI utili deve essere inversamente proporzionale alla loro frequenza d'uso, e le AOI usate in sequenza devono stare vicine. Mettere AOI importanti in periferia le renderebbe facili da perdere."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Change blindness",
+      "q": "Quando la change blindness è più probabile?",
+      "opts": [
+        "Con alto carico e stimolo lontano dalla fissazione",
+        "Con stimolo saliente e chiaramente atteso",
+        "Con basso carico e stimolo vicino alla fovea",
+        "Solo con stimoli che si muovono rapidamente"
+      ],
+      "why": "La change blindness è più probabile quando il carico cognitivo è alto e quando il cambiamento avviene lontano dal punto che stiamo fissando. È meno probabile se lo stimolo è saliente e se è atteso. Le soluzioni coincidono con i fattori del modello SEEV: salienza, aspettative, riduzione dello sforzo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Inattentional blindness",
+      "q": "Da cosa dipende l'inattentional blindness?",
+      "opts": [
+        "Dalla difficoltà del compito e dalla somiglianza",
+        "Solo dalla distanza dello stimolo dalla fovea",
+        "Solo dal colore dello stimolo inatteso",
+        "Dal numero di cambiamenti per unità di tempo"
+      ],
+      "why": "Dipende dalla difficoltà del compito principale, che consuma risorse attentive (per esempio parlare al telefono), e dalla somiglianza visiva tra evento atteso e inatteso: chi contava i passaggi delle maglie nere notava di più il gorilla, nero anch'esso."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Change e inattentional blindness",
+      "q": "Cosa distingue la change blindness dall'inattentional blindness?",
+      "opts": [
+        "La prima richiede un confronto con uno stato precedente",
+        "La seconda richiede un confronto con uno stato precedente",
+        "La prima riguarda solo eventi molto piccoli",
+        "Non c'è differenza: sono sinonimi"
+      ],
+      "why": "La change blindness è non accorgersi di una differenza rispetto a prima, quindi implica una comparazione nel tempo. L'inattentional blindness è non rilevare qualcosa di presente e visibile perché l'attenzione è altrove, senza bisogno di alcun confronto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modello SSTS",
+      "q": "Perché la pendenza della ricerca è doppia quando il bersaglio è assente?",
+      "opts": [
+        "Bisogna esaminare tutti gli elementi, non metà",
+        "Perché il bersaglio assente è più saliente",
+        "Perché aumenta il numero di distrattori",
+        "Perché la ricerca diventa di tipo parallelo"
+      ],
+      "why": "Con bersaglio presente lo si trova in media a metà della ricerca (bN/2). Con bersaglio assente bisogna esaminare tutti gli elementi prima di rispondere di no (bN). Quindi la pendenza in funzione del numero di elementi è doppia."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Fattori della ricerca visiva",
+      "q": "Quale di queste condizioni rende la ricerca visiva più facile?",
+      "opts": [
+        "Distrattori omogenei invece che eterogenei",
+        "Bersaglio definito dall'assenza di una caratteristica",
+        "Ricerca congiuntiva invece che disgiuntiva",
+        "Più bersagli senza caratteristiche comuni"
+      ],
+      "why": "La ricerca è più facile con distrattori omogenei (LLLKLLL) che eterogenei (BJRKITRG), quando il bersaglio è definito dalla presenza e non dall'assenza di una caratteristica, quando la ricerca è disgiuntiva e non congiuntiva, e quando più bersagli condividono una caratteristica che li distingue dai distrattori."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Fattori della ricerca visiva",
+      "q": "Perché la ricerca congiuntiva è più difficile di quella disgiuntiva?",
+      "opts": [
+        "Il bersaglio si distingue per una combinazione",
+        "Il bersaglio ha un colore unico e diverso",
+        "Ci sono meno distrattori da esaminare",
+        "Il bersaglio è sempre in posizione centrale"
+      ],
+      "why": "Nella ricerca congiuntiva il bersaglio si distingue dai distrattori solo per una combinazione di caratteristiche, per esempio una X rossa tra lettere di vari colori: la pendenza della ricerca aumenta. Nella disgiuntiva basta una sola caratteristica e si può avere pop-out."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ricerca esaustiva",
+      "q": "Quando la ricerca visiva diventa esaustiva invece che auto-terminata?",
+      "opts": [
+        "Con più bersagli o bersagli difficili da identificare",
+        "Quando il bersaglio ha un colore molto saliente",
+        "Quando i distrattori sono tutti omogenei",
+        "Quando c'è un solo elemento da esaminare"
+      ],
+      "why": "La ricerca deve essere esaustiva quando ci sono più bersagli o quando è difficile identificare univocamente il bersaglio: non ci si può fermare al primo. In quel caso si esaminano tutti gli elementi anche quando il bersaglio è presente."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Numero di voci nei menu",
+      "q": "Cosa riguarda il numero ottimale di 7 più o meno 2 voci per menu di Lee e McGregor (1985)?",
+      "opts": [
+        "Il numero di voci ottimale in un menu, non la memoria di lavoro",
+        "Il numero di elementi tenuti in memoria di lavoro",
+        "Il numero massimo di livelli di un menu",
+        "Il numero di cue validi per orientare l'attenzione"
+      ],
+      "why": "Lee e McGregor hanno mostrato che il numero ottimale di voci o icone in un menu o in una pagina di scelta è 7 più o meno 2. Le slide sottolineano che non c'entra con il numero di elementi in memoria di lavoro: è un risultato sulla ricerca visiva."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Affollamento visivo",
+      "q": "Quali aspetti dell'affollamento visivo ostacolano la ricerca?",
+      "opts": [
+        "Densità globale e locale, disordine, eterogeneità",
+        "Salienza, sforzo, aspettativa e valore delle AOI",
+        "Ampiezza, profondità, lunghezza e frequenza",
+        "Validità, accuratezza, latenza e durata dei cue"
+      ],
+      "why": "L'affollamento visivo comprende densità globale (numero di elementi, la N del modello SSTS), densità locale (elementi entro circa 1 grado che ostacolano l'analisi, con possibile mascheramento), mancanza di organizzazione ed eterogeneità degli elementi non bersaglio."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Cue esogeni ed endogeni",
+      "q": "Che differenza c'è tra cue esogeno ed endogeno nel paradigma di Posner?",
+      "opts": [
+        "Esogeno: periferico e automatico; endogeno: simbolico come una freccia",
+        "Esogeno: una freccia al centro; endogeno: un flash periferico",
+        "Esogeno: sempre valido; endogeno: sempre invalido",
+        "Non c'è differenza nell'orientamento"
+      ],
+      "why": "Il cue esogeno è un segnale periferico che orienta l'attenzione in modo rapido e automatico, con effetti anche se la validità è al 50%. Il cue endogeno è simbolico, come una freccia centrale che indica dove comparirà il target, e richiede un'interpretazione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Cue esogeni ed endogeni",
+      "q": "Quali sono i limiti del cueing esogeno?",
+      "opts": [
+        "Può non essere notato e può mascherare il target",
+        "È troppo lento e deve essere interpretato",
+        "Funziona soltanto se è valido al 100%",
+        "Non produce mai effetti di facilitazione"
+      ],
+      "why": "Il cueing esogeno orienta in modo rapido e automatico, ma se è alla periferia rischia di non essere notato, deve essere reso saliente (per esempio lampeggiante) e può mascherare visivamente il target. Il cueing endogeno evita il mascheramento, ma è meno preciso nell'indicare la posizione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Accuratezza dei cue",
+      "q": "Come cambiano benefici e costi dei cue all'aumentare della loro accuratezza?",
+      "opts": [
+        "Crescono benefici e interferenza insieme",
+        "Crescono i benefici, cala l'interferenza",
+        "Calano sia i benefici sia l'interferenza",
+        "Restano invariati a ogni livello"
+      ],
+      "why": "Avvicinandosi al 100% di accuratezza crescono sia i benefici dei cue corretti sia l'interferenza di quelli sbagliati: un cue corretto al 90% aiuta di più di uno al 75%, ma quando sbaglia interferisce di più. Più ci si fida, più l'errore costa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tunneling attentivo",
+      "q": "Cos'è il tunneling, o restringimento attentivo?",
+      "opts": [
+        "Con cue molto affidabili si trascurano altre zone importanti",
+        "Con cue poco affidabili si guarda ovunque",
+        "La tendenza a guardare solo al centro dello schermo",
+        "Il restringimento del campo visivo con l'età"
+      ],
+      "why": "Più un cue è affidabile nel localizzare un bersaglio importante, meno l'operatore presta attenzione ad altre zone, anche sapendo che possono contenere informazioni altrettanto critiche. Nei menu bisogna quindi che l'enfasi su certe voci corrisponda alla loro reale rilevanza."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Valore predittivo positivo",
+      "q": "Cosa succede quando il valore predittivo positivo (PPV) di un allarme scende sotto il 25%?",
+      "opts": [
+        "Le latenze di risposta aumentano molto",
+        "Gli operatori rispondono più in fretta",
+        "L'allarme diventa più saliente",
+        "Non cambia nulla nella risposta"
+      ],
+      "why": "Se pochi allarmi corrispondono a un problema reale, cioè il PPV è basso, sotto il 25% le latenze di risposta aumentano considerevolmente (Getty et al., 1995). Nell'incidente di Ladbroke Grove l'allarme di occupazione del binario richiedeva un'azione solo nell'1% dei casi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modello SSTS",
+      "q": "Con a = 200 ms, b = 50 ms e 20 elementi, quanto dura in media la ricerca con bersaglio presente?",
+      "opts": [
+        "700 ms",
+        "1200 ms",
+        "1000 ms",
+        "450 ms"
+      ],
+      "why": "Con bersaglio presente T = a + bN/2 = 200 + 50 x 20 / 2 = 200 + 500 = 700 ms. 1200 ms sarebbe il caso con bersaglio assente (a + bN), quando bisogna esaminare tutti i 20 elementi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modello SSTS",
+      "q": "Con a = 200 ms, b = 50 ms e 20 elementi, quanto dura la ricerca con bersaglio assente?",
+      "opts": [
+        "1200 ms",
+        "700 ms",
+        "1000 ms",
+        "250 ms"
+      ],
+      "why": "Con bersaglio assente bisogna esaminare tutti gli elementi: T = a + bN = 200 + 50 x 20 = 1200 ms. 700 ms è il tempo medio con bersaglio presente, quando in media si esamina metà degli elementi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Change blindness",
+      "q": "In un sistema di controllo, un indicatore importante cambia in un angolo del display mentre l'operatore è sovraccarico. Cosa rischi e come rimedi?",
+      "opts": [
+        "Change blindness; rendere il cambiamento saliente e vicino alla fissazione",
+        "Pop-out; ridurre il contrasto dell'indicatore",
+        "Inibizione di ritorno; spostare l'indicatore più lontano",
+        "Nessun rischio; l'operatore lo noterà comunque"
+      ],
+      "why": "Alto carico cognitivo e posizione lontana dalla fissazione rendono probabile la change blindness. I rimedi seguono il modello SEEV: aumentare la salienza del cambiamento, avvicinarlo alle zone guardate, creare aspettative. Nel 2008 una collisione aerea fu in parte dovuta a un cambiamento di display non notato."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Inattentional blindness",
+      "q": "Un autista al telefono non vede un pedone ben visibile sulle strisce. Cosa illustra?",
+      "opts": [
+        "Inattentional blindness",
+        "Change blindness",
+        "Effetto pop-out",
+        "Inibizione di ritorno"
+      ],
+      "why": "Il pedone è presente e visibile, ma l'attenzione è assorbita dalla conversazione, che riduce le risorse disponibili: è inattentional blindness. Parlare al telefono è proprio l'esempio delle slide di compito principale che rende più probabile il fenomeno."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Stopping policy",
+      "q": "Agli addetti al controllo bagagli le armi capitano rarissimamente. Cosa fanno molte agenzie per contrastare i mancati rilevamenti?",
+      "opts": [
+        "Inseriscono finti bersagli per mantenere alta l'aspettativa",
+        "Riducono il tempo concesso per ogni bagaglio",
+        "Tolgono i colori dalle immagini radiografiche",
+        "Aumentano il numero di bagagli per addetto"
+      ],
+      "why": "Con aspettative basse la ricerca si interrompe prima di aver coperto tutta l'area: Wolfe et al. (2005) mostrano che, passando dal 50% all'1% di probabilità del bersaglio, i mancati rilevamenti salgono dal 7% al 30%. Inserire finti bersagli alza la prevalenza percepita e quindi l'attenzione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Stopping policy",
+      "q": "Nello studio di Barclay et al. (2006) sui polipi del colon, quali medici erano più bravi a trovarli?",
+      "opts": [
+        "Quelli che esaminavano più a lungo le immagini senza polipi",
+        "Quelli che concludevano più in fretta",
+        "Quelli che guardavano solo il centro dell'immagine",
+        "Quelli con meno esperienza clinica"
+      ],
+      "why": "C'era una correlazione di .9 tra capacità di individuare i polipi e tempo speso a esaminare le immagini quando erano assenti: chi adottava una stopping policy più conservativa prima di escludere il problema era anche più bravo a trovarlo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Orientare l'attenzione",
+      "q": "Nell'incidente ferroviario di Ladbroke Grove (1999), cosa contribuì al ritardo dei supervisori?",
+      "opts": [
+        "Il tempo per trovare il treno sul display",
+        "Un allarme troppo saliente e accecante",
+        "Un menu troppo ampio e poco profondo",
+        "Un cue endogeno valido al 100%"
+      ],
+      "why": "I supervisori impiegarono 18 secondi a trovare sul display del traffico quale treno stava causando l'allarme. In più gli allarmi avevano livelli diversi solo nelle scritte, non nel suono, e un valore predittivo bassissimo: l'occupazione reale del binario era solo l'1% dei casi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Compiacenza per l'automazione",
+      "q": "L'equipaggio della Royal Majesty seguì per un giorno il sistema ARPA, ignorando i segnali di acque basse. Cosa illustra?",
+      "opts": [
+        "Compiacenza per l'automazione con un cue poco saliente",
+        "Inattentional blindness per un compito troppo facile",
+        "Pop-out del segnale di guasto",
+        "Inibizione di ritorno verso il display"
+      ],
+      "why": "Il sistema, privo del segnale GPS, smise di correggere la rotta, ma il cambiamento era segnalato solo da una lettera su un display: un cue poco saliente. L'equipaggio, fidandosi dell'automazione e impegnato in altri compiti, ignorò segnali evidenti come le luci della costa."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Design per la ricerca visiva",
+      "q": "Devi far trovare in fretta una voce importante in un menu. Quale soluzione è coerente con le slide?",
+      "opts": [
+        "Metterla in cima e renderla saliente",
+        "Mescolarla a voci molto simili tra loro",
+        "Metterla in fondo in un elenco affollato",
+        "Evidenziare tutte le voci allo stesso modo"
+      ],
+      "why": "Considerando anche i fattori top-down, le voci più cercate possono essere messe in cima alla lista e rese salienti, con un pop-out per esempio di colore. L'enfasi deve però corrispondere alla reale rilevanza per l'utente, altrimenti crea interferenza."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modello SEEV",
+      "q": "La batteria del laptop si scarica senza che tu noti l'avviso. Come lo spiega il modello SEEV?",
+      "opts": [
+        "L'avviso aveva alto valore ma bassa aspettativa",
+        "L'avviso aveva bassa salienza e alto sforzo",
+        "L'avviso aveva alta aspettativa e basso valore",
+        "L'avviso era troppo vicino alla fovea"
+      ],
+      "why": "È l'esempio della lezione: l'indicatore della batteria ha un valore alto, perché perdere il lavoro costa, ma ci aspettiamo raramente che cambi, quindi non lo guardiamo. È il caso insidioso di aspettativa bassa e valore alto, tipico dei segnali di emergenza."
+    }
+  ]
+}

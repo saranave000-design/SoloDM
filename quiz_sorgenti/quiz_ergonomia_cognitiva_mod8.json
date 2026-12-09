@@ -1,0 +1,499 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 8,
+  "titolo_modulo": "Analisi su dati utente: user testing, questionari, web analytics e modelli",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "User testing",
+      "q": "Cosa si intende per user (usability) testing?",
+      "opts": [
+        "Valutazione con dati utente da ricerca pianificata",
+        "Valutazione di esperti senza coinvolgere utenti",
+        "Analisi a posteriori dei dati di navigazione",
+        "Simulazione della prestazione con modelli cognitivi"
+      ],
+      "why": "Lo user testing (o usability testing) è la valutazione con dati degli utenti raccolti con una ricerca empirica pianificata a priori, dal vivo o da remoto, con osservazione o esperimento. Gli esperti senza utenti fanno l'ispezione; i dati web a posteriori sono le web analytics; le simulazioni sono i modelli predittivi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Metodi qualitativi",
+      "q": "Quali di questi sono metodi qualitativi di user testing citati a lezione?",
+      "opts": [
+        "Interviste, focus group e osservazione con think aloud",
+        "Questionario SUS e questionario a differenziale semantico",
+        "ANOVA e t-test sui tempi di esecuzione",
+        "Web analytics e modelli predittivi"
+      ],
+      "why": "Interviste, focus group e metodo osservazionale con think aloud sono metodi qualitativi: alla fine non si ha un numero ma un elenco di problemi. I questionari di usabilità sono invece metodi quantitativi. ANOVA e t-test sono analisi statistiche."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Think aloud",
+      "q": "Cos'è la tecnica del think aloud?",
+      "opts": [
+        "Chiedere all'utente di dire ad alta voce cosa pensa mentre esegue il compito",
+        "Chiedere all'utente di leggere ad alta voce le istruzioni",
+        "Registrare i movimenti degli occhi durante il compito",
+        "Discutere in gruppo il prodotto dopo averlo usato"
+      ],
+      "why": "Nel think aloud si chiede al partecipante di verbalizzare ciò che sta facendo e pensando mentre esegue il compito, per esempio sto cercando il tasto per andare avanti e non lo vedo. Spesso il ricercatore resta presente come facilitatore. La discussione di gruppo è il focus group."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Think aloud",
+      "q": "Dove colloca Nielsen il metodo osservazionale con think aloud tra i metodi di usability testing?",
+      "opts": [
+        "Al primo posto, come metodo migliore",
+        "All'ultimo posto, perché troppo soggettivo",
+        "Allo stesso livello dei questionari",
+        "Lo considera utile solo per i bambini"
+      ],
+      "why": "Nielsen mette il think aloud al primo posto tra i metodi di usability testing: secondo lui, se applicato bene, il metodo osservazionale con think aloud fa emergere davvero tutti i problemi dell'utente, anche perché rivela perché l'utente si blocca."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Metodo osservazionale",
+      "q": "Cosa caratterizza il metodo osservazionale descrittivo?",
+      "opts": [
+        "Non si manipolano variabili, si osserva e si descrive",
+        "Si manipola una variabile e se ne misura l'effetto",
+        "Si usano solo esperti e nessun utente",
+        "Si usano solo dati raccolti dal web"
+      ],
+      "why": "Nel metodo osservazionale descrittivo non si manipolano variabili e non si assegnano le persone a condizioni diverse: si osserva come le variabili si presentano. Può essere qualitativo o quantitativo. Se si manipola qualcosa, si tratta di un esperimento."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Questionari",
+      "q": "Cos'è una scala a differenziale semantico?",
+      "opts": [
+        "Coppie di aggettivi opposti su cui collocarsi",
+        "Affermazioni con cui indicare il grado di accordo",
+        "Domande aperte a cui rispondere liberamente",
+        "Una scala che misura i tempi di risposta"
+      ],
+      "why": "Il differenziale semantico presenta coppie di caratteristiche in antitesi, per esempio facile-difficile, e l'utente mette una crocetta nella posizione che rappresenta il suo giudizio. L'accordo con affermazioni è invece la scala Likert."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Questionari",
+      "q": "Cos'è una scala Likert?",
+      "opts": [
+        "Grado di accordo con un'affermazione, es. 5 livelli",
+        "Una scala fatta di coppie di aggettivi opposti",
+        "Una scala che misura l'efficienza in secondi",
+        "Una lista di euristiche usate per l'ispezione"
+      ],
+      "why": "Nella scala Likert si presenta un'affermazione con un'opinione forte e la persona indica quanto è d'accordo, per esempio su 5 livelli da completamente in disaccordo a completamente d'accordo. Le coppie di aggettivi sono il differenziale semantico."
+    },
+    {
+      "lvl": 1,
+      "argomento": "SUS",
+      "q": "Cos'è la SUS?",
+      "opts": [
+        "La System Usability Scale, questionario di 10 affermazioni",
+        "Un questionario di 26 coppie di aggettivi",
+        "Una norma ISO sulla sicurezza dei prodotti",
+        "Un software per l'analisi delle web analytics"
+      ],
+      "why": "La SUS è la System Usability Scale: un questionario di 10 affermazioni con scala Likert a 5 punti, che fornisce un punteggio complessivo di usabilità. Il questionario con 26 coppie di aggettivi è quello a differenziale semantico con sei scale presentato a lezione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "SUS",
+      "q": "Su quale base teorica si fonda la SUS?",
+      "opts": [
+        "Sull'usabilità definita dalla ISO 9241",
+        "Sulle dieci euristiche di Nielsen",
+        "Sulla legge di Hick-Hyman sulle scelte",
+        "Sul modello predittivo a tre stadi"
+      ],
+      "why": "Alla base della SUS c'è la definizione di usabilità della ISO 9241, con efficacia, efficienza e soddisfazione. I suoi creatori ritengono che si possa dare un punteggio complessivo di usabilità che in qualche modo riassume le opinioni degli utenti su questi tre aspetti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "SUS",
+      "q": "Qual è il punteggio SUS mediano, secondo i dati di Sauro presentati a lezione?",
+      "opts": [
+        "68",
+        "50",
+        "85",
+        "40"
+      ],
+      "why": "Il punteggio mediano della SUS nell'insieme di studi raccolto da Sauro è 68: circa metà dei prodotti valutati ha ottenuto un punteggio superiore e metà inferiore. Un 68 corrisponde quindi a una situazione intermedia, nella categoria C. 40 è la somma massima prima della moltiplicazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Questionario a differenziale semantico",
+      "q": "Quali scale misura il questionario a differenziale semantico con 26 item presentato a lezione?",
+      "opts": [
+        "Attrattività, efficienza, apprendibilità e altre 3 scale UX",
+        "Efficacia, efficienza e soddisfazione in un unico punteggio",
+        "Accessibilità, sicurezza e usabilità del prodotto",
+        "Affidabilità, validità e generalizzabilità dei dati"
+      ],
+      "why": "Il questionario di user experience presentato ha 26 item a differenziale semantico e fornisce punteggi separati per sei scale: attrattività, efficienza, apprendibilità (perspicuità), controllabilità, stimolazione e originalità. Non dà un punteggio unico, a differenza della SUS."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Web analytics",
+      "q": "Cosa sono le web analytics?",
+      "opts": [
+        "Dati d'uso di siti e app analizzati a posteriori",
+        "Esperimenti pianificati con utenti in laboratorio",
+        "Questionari di usabilità somministrati online",
+        "Ispezioni di esperti eseguite su siti web"
+      ],
+      "why": "Le web analytics, come Google Analytics, forniscono dati sull'uso di siti e app: quante persone arrivano, da dove, in che lingua, per quanto tempo, quali pagine visitano, con quale dispositivo. Sono dati raccolti nel web e analizzati a posteriori, non uno user testing pianificato."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modelli predittivi",
+      "q": "Cosa fanno i modelli predittivi nella valutazione di interfacce?",
+      "opts": [
+        "Simulano la prestazione con modelli cognitivi",
+        "Raccolgono i dati di navigazione di utenti reali",
+        "Applicano le euristiche di Nielsen all'interfaccia",
+        "Misurano la soddisfazione con un questionario"
+      ],
+      "why": "I modelli predittivi permettono una valutazione senza utenti: usano modelli dell'elaborazione umana proposti dalla psicologia cognitiva per prevedere come gli utenti interagiranno, quanto tempo impiegheranno per un'azione e così via, facendo vere e proprie simulazioni."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Osservazionale e sperimentale",
+      "q": "Il metodo osservazionale coincide con i metodi qualitativi?",
+      "opts": [
+        "No, può essere anche quantitativo, ad esempio con un questionario",
+        "Sì, il metodo osservazionale è sempre qualitativo",
+        "No, è sempre quantitativo",
+        "Sì, e l'esperimento è sempre qualitativo"
+      ],
+      "why": "Le due distinzioni non coincidono: il metodo osservazionale spesso usa tecniche qualitative, ma può anche essere quantitativo, per esempio distribuendo un questionario con punteggio a tutti gli utenti senza manipolare nulla. Quello che lo distingue dall'esperimento è l'assenza di manipolazione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Osservazionale e sperimentale",
+      "q": "Quando l'uso di un questionario rende uno studio un esperimento?",
+      "opts": [
+        "Quando si manipola una variabile (es. versione)",
+        "Sempre, perché il questionario dà dei numeri",
+        "Mai: i questionari sono sempre osservazionali",
+        "Quando il questionario ha più di dieci item"
+      ],
+      "why": "Usare un questionario non dice di per sé se lo studio è osservazionale o sperimentale. Se si manipola qualcosa, per esempio si assegnano versioni diverse dell'app e poi si misura il punteggio, è un esperimento; se si somministra il questionario e basta, è un'osservazione descrittiva, una survey."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Think aloud",
+      "q": "Qual è un problema tipico del think aloud?",
+      "opts": [
+        "Spesso le persone smettono di verbalizzare",
+        "Produce troppi dati numerici da analizzare",
+        "Non fa capire perché l'utente si blocca",
+        "Richiede di manipolare una variabile indipendente"
+      ],
+      "why": "Parlare da soli è strano e imbarazzante, quindi spesso le persone smettono di verbalizzare, e chi non è addestrato non riesce a dire ciò che pensa. Per questo il facilitatore resta presente e aiuta. Il vantaggio è proprio capire perché l'utente non va avanti, che la sola osservazione non rivela."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Think aloud",
+      "q": "Perché, secondo Nielsen, il think aloud è meglio della sola osservazione?",
+      "opts": [
+        "Rivela perché l'utente non va avanti, non solo che è bloccato",
+        "Permette di ottenere un punteggio numerico di usabilità",
+        "Richiede meno tempo di qualsiasi altro metodo",
+        "Elimina la necessità di avere un facilitatore"
+      ],
+      "why": "Osservando soltanto, si vede che l'utente non procede, ma non si capisce se non ha capito cosa fare, se non trova il comando o altro. Con il think aloud l'utente esprime le sue difficoltà e si capisce la causa. È però un metodo oneroso in termini di tempo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Questionari",
+      "q": "Che differenza c'è tra la SUS e il questionario a differenziale semantico con sei scale?",
+      "opts": [
+        "La SUS dà un punteggio unico, l'altro un punteggio per ogni scala",
+        "La SUS usa coppie di aggettivi, l'altro affermazioni",
+        "La SUS ha 26 item, l'altro 10",
+        "Sono lo stesso questionario con nomi diversi"
+      ],
+      "why": "La SUS ha 10 affermazioni con scala Likert e produce un punteggio complessivo di usabilità basato sulla ISO 9241. Il questionario a differenziale semantico ha 26 coppie di aggettivi e dà sei punteggi separati, perché si basa su un costrutto teorico diverso, legato alla user experience."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Questionari",
+      "q": "Nel differenziale semantico, perché poli positivi e negativi vanno distribuiti a sinistra e a destra?",
+      "opts": [
+        "Per evitare risposte automatiche sempre da un lato",
+        "Per rendere il questionario più breve da compilare",
+        "Per ottenere alla fine un punteggio complessivo",
+        "Perché il polo positivo va sempre messo a destra"
+      ],
+      "why": "La docente spiega che i poli positivi e negativi vanno divisi a metà tra sinistra e destra: se tutti gli aggettivi positivi stessero da un lato, i partecipanti che vogliono fare in fretta tenderebbero a rispondere sempre da quella parte. Sono i bias di risposta, e una disposizione uniforme imbeccherebbe l'utente. Il polo positivo non va quindi messo sempre a destra."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Campionamento",
+      "q": "Quale principio deve guidare la scelta dei partecipanti in uno user testing?",
+      "opts": [
+        "Devono rappresentare gli utenti a cui il prodotto è rivolto",
+        "Devono essere esperti di usabilità",
+        "Devono essere i più facili da reclutare",
+        "Devono essere il più possibile diversi dagli utenti target"
+      ],
+      "why": "I partecipanti devono essere rappresentativi della popolazione target. Nell'esempio della lezione, un'app per anziani che prenotano visite mediche testata con ragazze tra 16 e 24 anni dà uno studio praticamente inutile. Gli esperti di usabilità servono per l'ispezione, non come utenti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Campionamento",
+      "q": "Come incide la variabilità tra i partecipanti sul numero di persone da reclutare?",
+      "opts": [
+        "Più variabilità richiede più partecipanti",
+        "Più variabilità richiede meno partecipanti",
+        "La variabilità non incide sul numero",
+        "Con alta variabilità basta un partecipante"
+      ],
+      "why": "Quanti dati servono per avere un punteggio stabile dipende dalla variabilità, cioè dalla deviazione standard e dal grado di accordo tra i partecipanti. Se le opinioni variano molto, servono più partecipanti per ottenere una stima affidabile."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Web analytics",
+      "q": "Perché le web analytics non sono considerate user testing?",
+      "opts": [
+        "I dati non vengono da una ricerca pianificata",
+        "Perché non riguardano utenti reali",
+        "Perché sono metodi solo qualitativi",
+        "Perché le fanno solo esperti di usabilità"
+      ],
+      "why": "Lo user testing è una ricerca pianificata dal valutatore. Con le web analytics invece si prendono dati raccolti dal web e li si analizza a posteriori, senza aver progettato lo studio. Riguardano comunque utenti reali e si possono combinare con lo user testing o con l'ispezione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Web analytics",
+      "q": "Come si complementano web analytics e user testing con pochi utenti?",
+      "opts": [
+        "Le analytics danno una panoramica, il testing dettagli sull'esperienza",
+        "Le analytics danno dettagli, il testing una panoramica",
+        "Si escludono a vicenda e non vanno combinate",
+        "Servono entrambe solo a misurare la soddisfazione"
+      ],
+      "why": "L'analisi dei dati web può fornire una panoramica generale dell'interazione degli utenti con il sito, mentre lo user testing con pochi utenti tipici può rivelare dettagli sulla user experience e problemi di progettazione. Combinarli è utile, a seconda di obiettivi e risorse."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Web analytics",
+      "q": "Cosa aggiunge la possibilità di scaricare i dati dei singoli utenti dalle nuove analytics?",
+      "opts": [
+        "Permette test statistici invece di guardare solo l'andamento",
+        "Permette di identificare il nome di ogni utente",
+        "Rende inutile qualsiasi altro metodo",
+        "Permette di manipolare la versione del sito"
+      ],
+      "why": "Guardando solo il grafico aggregato non si può dire se un picco è significativo. Avendo i dati dei singoli utenti, che includono la variabilità, si possono fare gli stessi test statistici usati negli esperimenti, per esempio un t-test tra due giorni."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modelli predittivi",
+      "q": "Cosa hanno in comune ispezione, web analytics e modelli predittivi?",
+      "opts": [
+        "Non richiedono di pianificare test con utenti",
+        "Richiedono tutti centinaia di utenti in laboratorio",
+        "Sono tutti metodi solo qualitativi",
+        "Si basano tutti sulle euristiche di Nielsen"
+      ],
+      "why": "L'ispezione usa esperti, le web analytics usano dati già raccolti dal web, i modelli predittivi simulano la prestazione con teorie della psicologia cognitiva: in nessun caso si pianifica un test con utenti reali. Per questo i modelli sono utili quando gli utenti non sono disponibili."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modelli predittivi",
+      "q": "Perché i modelli predittivi possono essere utili con utenti con disabilità?",
+      "opts": [
+        "Evitano di sottoporli a test lunghi e stressanti",
+        "Perché queste persone non usano interfacce digitali",
+        "Perché i modelli sono più precisi dei test reali",
+        "Perché le norme vietano di testare questi utenti"
+      ],
+      "why": "Con un'app rivolta a persone con certe disabilità non si possono stressare gli utenti con tutte le condizioni per misurare efficacia ed efficienza: si può simulare la loro prestazione con strumenti teorici. Le previsioni restano approssimative, ma sono possibili."
+    },
+    {
+      "lvl": 3,
+      "argomento": "SUS",
+      "q": "In un item dispari (positivo) della SUS l'utente sceglie la quarta casella su cinque. Che punteggio ottiene l'item?",
+      "opts": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "why": "Negli item dispari, formulati in positivo, il punteggio è la posizione della casella meno 1: la prima casella vale 0, la quinta vale 4. Quindi la quarta casella vale 3. Negli item pari, formulati in negativo, il calcolo è invertito."
+    },
+    {
+      "lvl": 3,
+      "argomento": "SUS",
+      "q": "La somma dei punteggi dei 10 item SUS di un utente è 22. Qual è il suo punteggio SUS?",
+      "opts": [
+        "55",
+        "22",
+        "88",
+        "44"
+      ],
+      "why": "Dopo aver dato i punteggi ai singoli item, da 0 a 4, si sommano e la somma va moltiplicata per 2,5. Quindi 22 x 2,5 = 55, su una scala da 0 a 100. Il massimo della somma è 40, che diventa 100."
+    },
+    {
+      "lvl": 3,
+      "argomento": "SUS",
+      "q": "La tua app ottiene un punteggio SUS di 68. Come lo interpreti?",
+      "opts": [
+        "È nella media: circa metà fa meglio",
+        "È eccellente, tra i migliori in assoluto",
+        "È pessimo, tra i peggiori in assoluto",
+        "È insufficiente perché sotto 70 su 100"
+      ],
+      "why": "68 è il punteggio mediano negli studi raccolti da Sauro: circa il 50% dei prodotti ha ottenuto un punteggio superiore e il 50% inferiore. È una situazione intermedia, categoria C: non fantastica, ma nemmeno pessima."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Osservazionale e sperimentale",
+      "q": "Mandi a tutti gli utenti della tua app un questionario di soddisfazione. Che metodo stai usando?",
+      "opts": [
+        "Osservazionale descrittivo quantitativo",
+        "Sperimentale con disegno tra i soggetti",
+        "Osservazionale qualitativo con think aloud",
+        "Ispezione euristica"
+      ],
+      "why": "Non manipoli alcuna variabile: somministri un questionario e raccogli i punteggi. È quindi un metodo osservazionale descrittivo, cioè una survey, e quantitativo perché produce numeri. Sarebbe un esperimento se assegnassi versioni diverse dell'app a gruppi diversi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Campionamento",
+      "q": "Un'app per prenotare visite mediche per anziani viene testata con studenti universitari. Qual è il problema?",
+      "opts": [
+        "Il campione non rappresenta gli utenti target",
+        "Il numero di partecipanti è sicuramente troppo alto",
+        "Bisognava usare solo esperti di usabilità",
+        "Bisognava usare un disegno entro i soggetti"
+      ],
+      "why": "È l'errore di campionamento citato a lezione: gli utenti testati devono rappresentare la popolazione a cui il prodotto è rivolto. Gli studenti hanno abitudini e capacità diverse dagli anziani, quindi i risultati sono praticamente inutili."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Think aloud",
+      "q": "Un utente dice: ci sono troppe informazioni sullo schermo, non riesco a concentrarmi. Con quale metodo è stato raccolto il dato?",
+      "opts": [
+        "Think aloud",
+        "Questionario SUS",
+        "Web analytics",
+        "Modello predittivo"
+      ],
+      "why": "Una verbalizzazione spontanea durante l'esecuzione del compito è tipica del think aloud: l'utente dice ciò che pensa mentre usa il prodotto. La SUS dà punteggi, le web analytics dati d'uso aggregati, i modelli predittivi simulazioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Questionari",
+      "q": "Vuoi valutare soprattutto quanto la tua app sia originale e stimolante. Quale questionario è più adatto?",
+      "opts": [
+        "Quello a differenziale semantico con sei scale",
+        "La SUS, perché dà un punteggio unico",
+        "Un'ispezione euristica",
+        "Un'analisi con Google Analytics"
+      ],
+      "why": "Il questionario a differenziale semantico presentato fornisce punteggi separati anche per stimolazione e originalità, oltre ad attrattività, efficienza, apprendibilità e controllabilità. La SUS dà solo un punteggio complessivo di usabilità e non misura questi aspetti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Questionari",
+      "q": "La SUS ha affermazioni troppo generiche per il tuo prodotto specifico. Cosa puoi fare, secondo la lezione?",
+      "opts": [
+        "Costruire un questionario proprio (Likert o differenziale)",
+        "Usare la SUS togliendo tutti gli item pari",
+        "Rinunciare a qualsiasi misura di soddisfazione",
+        "Sostituire il questionario con le web analytics"
+      ],
+      "why": "La docente spiega che in certi contesti la SUS non va bene perché le affermazioni sono troppo generiche: si può costruire una versione specifica per il prodotto, scegliendo affermazioni e scala Likert, oppure un proprio differenziale semantico. Togliere item renderebbe il punteggio SUS non valido."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Web analytics",
+      "q": "Un influencer vuole sapere se una campagna ha aumentato le visite al suo sito. Quale strumento è più adatto?",
+      "opts": [
+        "Web analytics: traffico prima e dopo",
+        "Un cognitive walkthrough con esperti",
+        "Un think aloud con un solo utente",
+        "Un modello predittivo a tre stadi"
+      ],
+      "why": "Tra gli usi delle web analytics c'è proprio valutare l'efficacia di una campagna, mostrando come cambia il traffico verso il sito durante e dopo. Per dire se l'aumento è significativo conviene scaricare i dati dei singoli utenti e fare un test statistico."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Web analytics",
+      "q": "Il grafico mostra più visite il 22 novembre che il 21. Puoi dire che l'aumento è significativo?",
+      "opts": [
+        "Non dal grafico: serve un test sui dati dei singoli utenti",
+        "Sì, perché la linea sale in modo visibile",
+        "Sì, se l'aumento supera il 10%",
+        "No, le web analytics non permettono mai confronti"
+      ],
+      "why": "Guardando solo le medie o l'andamento non si può dire se la differenza è casuale. Servono i valori dei singoli utenti nei due giorni, che includono la variabilità, per fare un test statistico. Le nuove versioni delle analytics permettono di scaricarli."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modelli predittivi",
+      "q": "Nel 2000 un produttore di cellulari ha simulato diverse tastiere invece di testarle tutte. Che metodo ha usato?",
+      "opts": [
+        "Modelli predittivi basati su pochi dati di utenti",
+        "Web analytics sui telefoni già venduti",
+        "Valutazione euristica con cinque esperti",
+        "Un esperimento con disegno tra i soggetti"
+      ],
+      "why": "È l'esempio della lezione (Nokia, 2000): a partire da pochi dati sugli utenti sono stati stimati dei parametri e poi simulate tastiere con caratteristiche diverse, senza provarle. Lo studio ha guidato decisioni su dimensione e posizione dei tasti e sequenze di tasti per le attività comuni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modelli predittivi",
+      "q": "Vuoi stimare grossolanamente il tempo di un compito con un modello. Quale modello del corso puoi usare?",
+      "opts": [
+        "Il modello a tre stadi: percezione, elaborazione centrale, risposta",
+        "Il modello della compatibilità tra assi ortogonali",
+        "Il modello delle dieci euristiche",
+        "Il modello del differenziale semantico"
+      ],
+      "why": "La docente suggerisce che si può usare, in modo grossolano, il modello a tre stadi visto all'inizio: per ogni passaggio l'utente fa codifica percettiva, elaborazione centrale e risposta, e si stimano i tempi di ciascuna operazione. Leggi come Hick-Hyman e Fitts aiutano a stimarli."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Metodi qualitativi",
+      "q": "Prima di sviluppare un'app vuoi capire i bisogni degli utenti discutendone con un piccolo gruppo. Quale metodo usi?",
+      "opts": [
+        "Un focus group",
+        "Un questionario SUS",
+        "Un'ANOVA a due vie",
+        "Le web analytics"
+      ],
+      "why": "Interviste e focus group sono metodi qualitativi per raccogliere informazioni, usati sia prima dello sviluppo, per capire i bisogni, sia dopo, per la valutazione. La SUS richiede un prodotto da usare; l'ANOVA è un'analisi statistica; le web analytics richiedono un sito già attivo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "SUS",
+      "q": "Perché nella SUS gli item pari si calcolano in modo diverso dai dispari?",
+      "opts": [
+        "Perché i pari sono formulati in negativo",
+        "Perché i pari valgono il doppio",
+        "Perché i pari misurano l'efficienza",
+        "Perché i pari sono facoltativi"
+      ],
+      "why": "Nella SUS si alternano affermazioni positive (item dispari) e negative (item pari), come ho trovato il sistema inutilmente complesso. Per gli item negativi il punteggio va invertito, così che un punteggio alto indichi sempre una valutazione migliore. Poi la somma si moltiplica per 2,5."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Osservazione in laboratorio",
+      "q": "In un laboratorio di usabilità, a cosa può servire uno specchio unidirezionale?",
+      "opts": [
+        "A osservare l'utente senza essere nella stanza",
+        "A registrare i movimenti degli occhi",
+        "A mostrare all'utente le istruzioni",
+        "A misurare i tempi di reazione"
+      ],
+      "why": "Nel metodo osservazionale l'utente può essere lasciato solo nella stanza mentre il ricercatore lo osserva da dietro uno specchio unidirezionale. In alternativa il ricercatore resta presente come facilitatore, ad esempio per il think aloud, eventualmente con telecamera e microfono."
+    }
+  ]
+}

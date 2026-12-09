@@ -1,0 +1,308 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 2,
+  "titolo_modulo": "Complessità della decisione",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Incertezza e alternative",
+      "q": "Da cosa dipende la velocità con cui si seleziona una risposta, secondo il principio della complessità della decisione?",
+      "opts": ["Dall'incertezza, cioè dal numero di alternative", "Dalla distanza e dalla grandezza del target", "Dalla corrispondenza spaziale tra stimolo e risposta", "Dal numero di elementi tenuti in memoria"],
+      "why": "Il principio dice che la velocità di selezione dipende dall'incertezza circa la risposta, cioè dal numero di alternative di stimolo e di risposta. Distanza e grandezza del target riguardano la legge di Fitts, cioè l'esecuzione del movimento. La corrispondenza spaziale riguarda la compatibilità S-R, un altro principio."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Donders",
+      "q": "Cosa caratterizza il tempo di reazione semplice nel paradigma di Donders?",
+      "opts": ["Uno stimolo e una sola risposta", "Due o più stimoli e una sola risposta", "Due o più stimoli e due o più risposte", "Uno stimolo e due o più risposte"],
+      "why": "Nel TR semplice c'è un solo stimolo e una sola risposta: non c'è scelta. Due o più stimoli con una risposta definiscono il compito Go/No go. Due o più stimoli con due o più risposte definiscono il TR di scelta."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Donders",
+      "q": "Cosa caratterizza un compito Go/No go?",
+      "opts": ["Due o più stimoli e una sola risposta", "Uno stimolo e una sola risposta", "Due o più stimoli e due o più risposte", "Una risposta diversa per ogni stimolo"],
+      "why": "Nel Go/No go ci sono almeno due stimoli ma una sola risposta: si risponde a uno stimolo e non agli altri. Serve quindi discriminare lo stimolo, ma non selezionare tra più risposte. Il TR di scelta invece prevede più stimoli e più risposte."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Donders",
+      "q": "Qual è l'ordine dei tempi di reazione nei compiti di Donders, dal più rapido al più lento?",
+      "opts": ["Semplice, Go/No go, scelta", "Go/No go, semplice, scelta", "Scelta, Go/No go, semplice", "Semplice, scelta, Go/No go"],
+      "why": "Il TR semplice è il più rapido, poi viene il Go/No go e infine il TR di scelta. Ogni compito aggiunge un processo: il Go/No go aggiunge la discriminazione dello stimolo, il compito di scelta aggiunge anche la selezione della risposta. Più processi servono, più lungo è il TR."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Legge di Hick-Hyman",
+      "q": "Come aumenta il TR all'aumentare del numero di alternative, secondo la legge di Hick-Hyman?",
+      "opts": ["In modo logaritmico", "In modo lineare", "In modo esponenziale", "Non aumenta oltre due alternative"],
+      "why": "Il TR aumenta in modo logaritmico con il numero di alternative: cresce sempre, ma di quantità via via minori. Non è lineare rispetto al numero di alternative; è lineare solo rispetto ai bit, cioè al logaritmo. Non è esponenziale, perché in quel caso gli aumenti sarebbero sempre più grandi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Legge di Hick-Hyman",
+      "q": "Qual è la formula della legge di Hick-Hyman con alternative equiprobabili?",
+      "opts": ["TR = a + b · log2(N)", "TR = a + b · N", "TR = a · log2(N) + b", "TR = a + b · log2(D/W)"],
+      "why": "Con alternative equiprobabili TR = a + b · log2(N), dove N è il numero di alternative. La versione TR = a + b · N sarebbe una crescita lineare, che la legge esclude. Una formula con distanza e ampiezza del target ricorda invece la legge di Fitts, che riguarda il movimento."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teoria dell'informazione",
+      "q": "Cos'è un bit nella teoria dell'informazione usata da Hick-Hyman?",
+      "opts": ["L'informazione per scegliere tra due alternative equiprobabili", "Il tempo necessario per una decisione binaria", "Il numero totale di alternative di risposta", "L'informazione per scegliere tra otto alternative"],
+      "why": "Un bit è la quantità di informazione che serve a distinguere tra due eventi equiprobabili, cioè una decisione binaria. Non è un tempo: il tempo per bit è il parametro b. Scegliere tra otto alternative equiprobabili richiede 3 bit, non uno."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teoria dell'informazione",
+      "q": "A cosa corrisponde il numero di bit di una scelta tra alternative equiprobabili?",
+      "opts": ["Al numero di decisioni binarie necessarie", "Al numero di alternative disponibili", "Al numero di livelli di un menu", "Al numero di errori commessi"],
+      "why": "Ogni decisione si può pensare come una serie di decisioni binarie, e il numero di bit è il numero di queste decisioni, cioè log2 del numero di alternative. Il numero di alternative e il numero di bit coincidono solo con 2 alternative. I livelli di un menu sono un'altra cosa (la profondità)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Parametri a e b",
+      "q": "Cosa rappresenta l'intercetta a nella legge di Hick-Hyman?",
+      "opts": ["La latenza dei processi non legati alla decisione", "Il tempo aggiunto per ogni bit di informazione", "Il numero di bit elaborati in un secondo", "La quantità di informazione trasmessa"],
+      "why": "L'intercetta a è la somma delle latenze dei processi non collegati alla decisione, cioè alla riduzione dell'incertezza: per esempio codificare lo stimolo ed eseguire la risposta. Il tempo per ogni bit in più è la pendenza b. I bit al secondo sono 1/b, la quantità di informazione è HT."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Parametri a e b",
+      "q": "Cosa rappresenta la pendenza b nella legge di Hick-Hyman?",
+      "opts": ["Il tempo aggiunto per ogni bit di informazione in più", "La latenza di codifica dello stimolo e di esecuzione", "Il numero di alternative di risposta", "La probabilità della risposta più frequente"],
+      "why": "La pendenza b è la quantità di tempo che si aggiunge per ogni bit in più, cioè per ogni raddoppio delle alternative se equiprobabili. Le latenze di codifica ed esecuzione stanno nell'intercetta a. Il numero di alternative entra nella formula tramite log2(N), non tramite b."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Parametri a e b",
+      "q": "Cosa indica 1/b, con b espresso in secondi?",
+      "opts": ["I bit di informazione elaborati in un secondo", "Il tempo di reazione semplice dell'individuo", "Il numero di alternative che si possono gestire", "Le decisioni prese al secondo in un Go/No go"],
+      "why": "1/b indica quanti bit al secondo un individuo elabora con un certo compito o dispositivo, data la pratica fatta. Per questo è stato proposto come misura di efficienza nella selezione della risposta. Non è un tempo di reazione né un numero di alternative."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Quantità di informazione trasmessa",
+      "q": "Cosa indica HT nella formula TR = a + b · HT?",
+      "opts": ["La quantità di informazione trasmessa in bit", "Il tempo di reazione nella condizione più semplice", "Il numero di livelli del menu", "La velocità di elaborazione in bit al secondo"],
+      "why": "HT è la quantità di informazione trasmessa connessa a una scelta; con alternative equiprobabili corrisponde a log2(N). Il TR cresce linearmente con HT. La velocità di elaborazione in bit al secondo è invece 1/b."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Decision complexity advantage",
+      "q": "Cos'è il decision complexity advantage?",
+      "opts": ["Fare una scelta complessa è meglio di tante scelte semplici", "Fare tante scelte semplici è meglio di una complessa", "Le scelte complesse sono più accurate ma più lente", "Le scelte binarie sono sempre le più efficienti"],
+      "why": "Il decision complexity advantage indica che le persone riescono meglio a fare una decisione da più bit che più decisioni da un bit nello stesso tempo. Per esempio, una scelta tra 8 alternative va meglio di 3 scelte binarie al secondo (Broadbent, 1971). È l'opposto di quanto prevederebbe un tasso fisso di bit al secondo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Menu",
+      "q": "Cosa si intende per ampiezza (breadth) di un menu?",
+      "opts": ["Il numero di alternative a ogni livello", "Il numero di livelli del menu", "La larghezza in pixel delle voci", "Il numero di voci nell'ultimo livello"],
+      "why": "L'ampiezza è il numero di scelte possibili a ogni livello del menu. Il numero di livelli è invece la profondità (depth). Le dimensioni grafiche delle voci non c'entrano con questa distinzione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Menu",
+      "q": "Cosa si intende per profondità (depth) di un menu?",
+      "opts": ["Il numero di livelli della gerarchia", "Il numero di alternative per livello", "Il tempo di caricamento di ogni livello", "La lunghezza dei nomi delle voci"],
+      "why": "La profondità è il numero di livelli del menu gerarchico, cioè quante scelte successive servono per arrivare in fondo. Il numero di alternative per livello è l'ampiezza. Il tempo di caricamento dipende dal sistema, non dalla struttura del menu."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Limite decisionale",
+      "q": "Qual è circa il limite massimo di decisioni al secondo, anche nei compiti più semplici?",
+      "opts": ["Circa 2,5 decisioni al secondo", "Circa 7 decisioni al secondo", "Circa 6,66 decisioni al secondo", "Circa 1 decisione al secondo"],
+      "why": "Sembra esserci un limite alla frequenza delle decisioni, indipendente dalla loro complessità: circa 2,5 decisioni al secondo anche per il compito più semplice, il Go/No go (Debecker e Desmedt, 1970). Il 7 richiama il numero magico della memoria, che è un'altra cosa. 6,66 sono i bit al secondo dell'esempio con b = 150 ms."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Donders",
+      "q": "Quale processo si aggiunge nel Go/No go rispetto al TR semplice?",
+      "opts": ["La discriminazione dello stimolo", "La selezione della risposta", "La programmazione della risposta", "La detezione dello stimolo"],
+      "why": "Nel TR semplice ci sono solo detezione dello stimolo e programmazione della risposta. Il Go/No go aggiunge la discriminazione dello stimolo, perché bisogna capire se è quello a cui rispondere. La selezione della risposta si aggiunge solo nel TR di scelta, dove le risposte sono più di una."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Donders",
+      "q": "Quale processo si aggiunge nel TR di scelta rispetto al Go/No go?",
+      "opts": ["La selezione della risposta", "La discriminazione dello stimolo", "La detezione dello stimolo", "La programmazione della risposta"],
+      "why": "Nel TR di scelta, oltre a detezione, discriminazione e programmazione, serve selezionare quale risposta dare tra più alternative. Nel Go/No go c'è una sola risposta, quindi non c'è selezione. Discriminazione e detezione sono già presenti nel Go/No go."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Legge di Hick-Hyman",
+      "q": "Rispetto a cosa il TR aumenta in modo lineare, secondo Hick-Hyman?",
+      "opts": ["Al numero di bit, cioè di decisioni binarie", "Al numero di alternative di risposta", "Al numero di livelli del menu", "Al numero di stimoli presentati in sequenza"],
+      "why": "Il TR è una funzione lineare della quantità di informazione, cioè del numero di decisioni binarie implicate dalla scelta. Rispetto al numero di alternative invece la crescita è logaritmica. Per questo ogni raddoppio delle alternative aggiunge lo stesso tempo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Legge di Hick-Hyman",
+      "q": "Secondo la legge, quando il TR aumenta di una quantità costante?",
+      "opts": ["A ogni raddoppio delle alternative equiprobabili", "A ogni alternativa che si aggiunge", "A ogni livello di menu che si aggiunge", "A ogni errore commesso dall'operatore"],
+      "why": "Il TR aumenta di una quantità costante (b) per ogni bit in più, cioè per ogni raddoppio del numero di alternative equiprobabili. Non per ogni singola alternativa aggiunta: passare da 2 a 3 alternative pesa più che passare da 15 a 16. Questa è la differenza tra crescita logaritmica e lineare."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Assunzioni teoriche",
+      "q": "Quale idea teorica sta alla base della legge di Hick-Hyman?",
+      "opts": ["Un tasso costante di elaborazione in bit al secondo", "Un limite di 7±2 elementi in memoria", "Un limite di 2,5 decisioni al secondo", "Una relazione tra precisione e velocità del movimento"],
+      "why": "Alla base c'è l'idea che gli esseri umani elaborino l'informazione a un tasso costante, cioè che ogni bit richieda un tempo costante. Il limite di 2,5 decisioni al secondo è invece il dato che mette in crisi questa idea. Il 7±2 riguarda la memoria, il rapporto velocità-precisione riguarda lo speed-accuracy tradeoff."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Assunzioni teoriche",
+      "q": "Le assunzioni teoriche della legge di Hick-Hyman sono state confermate?",
+      "opts": ["No, ma la legge prevede comunque molto bene il TR", "Sì, e per questo la legge prevede bene il TR", "No, e la legge non prevede bene il TR", "Sì, ma solo con alternative non equiprobabili"],
+      "why": "Le assunzioni non hanno trovato piena conferma: non sembra che decidiamo tra più alternative con una serie di decisioni binarie, né che ci sia un tasso fisso di bit al secondo. Eppure, una volta stimati a e b, la legge prevede il TR straordinariamente bene. Funziona anche con alternative non equiprobabili."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Alternative non equiprobabili",
+      "q": "Cosa succede a HT se le alternative non sono equiprobabili?",
+      "opts": ["HT è minore di log2(N), ma la legge resta valida", "HT è maggiore di log2(N) e la legge non vale", "HT resta uguale a log2(N)", "HT diventa uguale al numero di alternative"],
+      "why": "Con alternative non equiprobabili, o accuratezza sotto il 100%, la quantità di informazione trasmessa è minore di log2(N): per esempio con due alternative, una con probabilità 0,7, HT = 0,88 invece di 1. La legge resta valida usando HT al posto di log2(N). L'incertezza si riduce perché una risposta è più prevedibile."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Compatibilità e pratica",
+      "q": "Come influiscono compatibilità S-R e pratica sulla legge di Hick-Hyman?",
+      "opts": ["Riducono la pendenza b", "Aumentano la pendenza b", "Riducono solo l'intercetta a", "Non hanno effetto sui parametri"],
+      "why": "Maggiore compatibilità S-R e più pratica riducono la pendenza b: ogni bit in più costa meno tempo, quindi la selezione della risposta è più efficiente. Con compatibilità massima la retta diventa quasi piatta. Con bassa compatibilità o poca pratica la pendenza aumenta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Compatibilità e pratica",
+      "q": "Perché con compatibilità massima il TR non aumenta con le alternative?",
+      "opts": ["Perché non c'è incertezza su quale risposta dare", "Perché l'intercetta a diventa zero", "Perché le alternative diventano equiprobabili", "Perché si passa a un compito Go/No go"],
+      "why": "Nell'esempio di compatibilità massima si preme il tasto con il dito su cui viene applicata una vibrazione: la risposta è indicata direttamente dallo stimolo e non c'è incertezza. Quindi la pendenza è praticamente nulla. L'intercetta non si annulla, perché codifica ed esecuzione richiedono sempre tempo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Pendenza e intelligenza",
+      "q": "Che relazione è stata trovata tra pendenza b e misure di intelligenza?",
+      "opts": ["Una correlazione negativa: b minore con QI più alto", "Una correlazione positiva: b maggiore con QI più alto", "Nessuna correlazione tra b e QI", "Una correlazione negativa tra a e QI"],
+      "why": "C'è una correlazione negativa tra b e varie misure di intelligenza: chi ha QI più alto ha b più piccolo, quindi 1/b più grande e più bit elaborati al secondo. L'idea è che rifletta una maggiore rapidità di elaborazione. La correlazione riguarda la pendenza, non l'intercetta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Decision complexity advantage",
+      "q": "Se esistesse davvero un tasso fisso di bit al secondo, cosa dovremmo osservare?",
+      "opts": ["Una scelta tra 8 e tre scelte binarie sarebbero equivalenti", "Una scelta tra 8 sarebbe molto più lenta di tre binarie", "Tre scelte binarie sarebbero più veloci di una tra 8", "Il TR non dipenderebbe dal numero di alternative"],
+      "why": "Con un limite fisso in bit al secondo, conterebbe solo il totale dei bit: una scelta da 3 bit e tre scelte da 1 bit sarebbero equivalenti. In realtà non è così: fare una decisione da 3 bit è più facile, cioè c'è il decision complexity advantage. Il limite umano sembra legato al numero di decisioni, non di bit."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Menu",
+      "q": "Quale tipo di menu è più efficiente secondo il decision complexity advantage?",
+      "opts": ["Ampio e poco profondo (broad-shallow)", "Stretto e profondo (narrow-deep)", "Con scelte binarie a ogni livello", "Con lo stesso numero di livelli e voci"],
+      "why": "Un principio generale è che i menu ampi e poco profondi sono più efficienti di quelli stretti e profondi (Commarford et al., 2008). Ogni scelta è più complessa, ma ci sono meno decisioni da prendere. Le scelte binarie a ogni livello portano al menu più profondo possibile, il meno efficiente."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Menu",
+      "q": "Perché il limite di memoria di 7±2 elementi conta poco nel progettare l'ampiezza di un menu?",
+      "opts": ["Perché le voci sono davanti a noi e non vanno memorizzate", "Perché i menu non superano mai sette voci", "Perché la memoria non entra nella selezione della risposta", "Perché il limite vale solo per i menu profondi"],
+      "why": "Quando navighiamo un menu cerchiamo la voce con lo sguardo: le voci sono visibili e non dobbiamo memorizzarle. Quindi difficilmente i limiti della memoria hanno effetto. Contano di più l'organizzazione semantica delle voci, il raggruppamento percettivo (fattori gestaltici) e la cattura attentiva."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Navigazione nei menu",
+      "q": "Nella navigazione di un menu, da cosa dipende il tempo della ricerca visiva della voce?",
+      "opts": ["Dall'ampiezza del menu", "Dalla profondità del menu", "Dalla velocità di caricamento", "Dalla distanza del puntatore"],
+      "why": "Il primo passo è cercare la voce con lo sguardo, e questo tempo dipende dall'ampiezza, cioè da quante voci ci sono nel livello. La distanza del puntatore conta nel passo successivo, la selezione con il mouse o il dito (legge di Fitts). La profondità determina quante volte si ripete tutto il ciclo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Navigazione nei menu",
+      "q": "Nella navigazione di un menu, cosa determina quante volte si ripete il ciclo cerca-seleziona-attendi?",
+      "opts": ["La profondità del menu", "L'ampiezza del menu", "La grandezza delle voci", "L'ordine alfabetico delle voci"],
+      "why": "Il ciclo di ricerca visiva, selezione e attesa del livello successivo si ripete finché non si arriva alla base della gerarchia, quindi dipende dalla profondità. Per il decision complexity advantage, il numero di ripetizioni andrebbe limitato. L'ampiezza incide invece sul tempo di ogni singola ricerca."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Navigazione nei menu",
+      "q": "Nella selezione della voce di menu con mouse o dito, cosa incide sul tempo?",
+      "opts": ["Distanza dal puntatore e grandezza del target", "Numero di livelli e di voci del menu", "Organizzazione semantica delle voci", "Velocità di caricamento della pagina"],
+      "why": "Nella fase di selezione, il tempo dipende dalla distanza tra il puntatore o il dito e la voce, e dalla grandezza della voce: è la legge di Fitts. L'organizzazione semantica incide sulla ricerca visiva. La velocità di caricamento incide sull'attesa del livello successivo e non dipende dalla struttura del menu."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Linee guida per i menu",
+      "q": "Quando un menu con molte alternative può essere comunque efficiente?",
+      "opts": ["Se le voci sono in ordine familiare e con nomi familiari", "Se le voci sono in ordine casuale ma brevi", "Se il menu è diviso in molti livelli binari", "Se le voci hanno tutte lo stesso colore"],
+      "why": "Un menu con molte voci funziona bene se l'ordine è familiare per l'utente, come quello alfabetico, e se i nomi sono familiari e precisi, cioè il termine esatto per quell'elemento. In questo caso l'utente aggiusta subito lo sguardo sulla voce giusta senza leggere tutto, come nell'elenco delle regioni italiane. Dividere in molti livelli binari peggiora l'efficienza."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Calcolo con Hick-Hyman",
+      "q": "Con a = 150 ms, b = 150 ms e 16 alternative equiprobabili, quanto vale il TR previsto?",
+      "opts": ["750 ms", "600 ms", "2550 ms", "900 ms"],
+      "why": "Con 16 alternative equiprobabili HT = log2(16) = 4 bit. Quindi TR = 150 + 150 · 4 = 150 + 600 = 750 ms. 600 ms è solo il contributo dei bit senza intercetta; 2550 ms si ottiene moltiplicando b per 16 invece che per log2(16)."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Calcolo con Hick-Hyman",
+      "q": "Con a = 200 ms, b = 100 ms e 8 alternative equiprobabili, quanto vale il TR previsto?",
+      "opts": ["500 ms", "1000 ms", "300 ms", "1100 ms"],
+      "why": "Con 8 alternative equiprobabili HT = log2(8) = 3 bit. TR = 200 + 100 · 3 = 500 ms. 1000 ms si ottiene usando N invece di log2(N); 300 ms ignora l'intercetta o usa un solo bit."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Calcolo con Hick-Hyman",
+      "q": "Quanti bit di informazione servono per scegliere tra 32 alternative equiprobabili?",
+      "opts": ["5 bit", "32 bit", "16 bit", "6 bit"],
+      "why": "Il numero di bit è log2(32) = 5, perché 2 elevato alla 5 fa 32: servono 5 decisioni binarie. 32 è il numero di alternative, non di bit. 16 è la metà delle alternative, 6 bit servirebbero per 64 alternative."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Calcolo con Hick-Hyman",
+      "q": "Con b = 200 ms, quanti bit al secondo elabora l'utente con quel dispositivo?",
+      "opts": ["5 bit al secondo", "200 bit al secondo", "0,2 bit al secondo", "2,5 bit al secondo"],
+      "why": "1/b va calcolato con b in secondi: 200 ms = 0,2 s, quindi 1/0,2 = 5 bit al secondo. 200 bit al secondo deriva dal non convertire i millisecondi; 0,2 è b stesso, non il suo reciproco. 2,5 è il limite di decisioni al secondo, un altro concetto."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Calcolo con Hick-Hyman",
+      "q": "Con b = 150 ms, di quanto cresce il TR passando da 4 a 8 alternative equiprobabili?",
+      "opts": ["Di 150 ms", "Di 600 ms", "Di 300 ms", "Di 75 ms"],
+      "why": "Passare da 4 a 8 alternative è un raddoppio, cioè un bit in più (da 2 a 3 bit). Quindi il TR aumenta di b, cioè 150 ms. 600 ms si otterrebbe moltiplicando b per le 4 alternative aggiunte, come se la crescita fosse lineare nel numero di alternative."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Efficienza dei dispositivi",
+      "q": "Due dispositivi danno b = 120 ms e b = 180 ms con lo stesso compito. Quale è più efficiente?",
+      "opts": ["Quello con b = 120 ms", "Quello con b = 180 ms", "Sono equivalenti, conta solo a", "Non si può dire senza conoscere N"],
+      "why": "Un b minore significa meno tempo per ogni bit, quindi 1/b più grande e più informazione elaborata al secondo: la selezione della risposta è più efficiente. Calcolare b è proprio un modo per valutare l'efficienza di un sistema. Non serve conoscere N, perché b descrive il costo di ogni bit indipendentemente dal numero di alternative."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Menu",
+      "q": "Devi organizzare 64 voci. Quale struttura è più efficiente secondo Snowberry et al. (1983)?",
+      "opts": ["Un solo livello con tutte le 64 voci", "Sei livelli con scelte binarie", "Tre livelli da 4 voci ciascuno", "Due livelli da 8 voci ciascuno"],
+      "why": "Snowberry et al. confrontarono le strutture 2^6, 4^3, 8^2 e 64^1: velocità e accuratezza miglioravano all'aumentare dell'ampiezza. Quindi la struttura migliore è il menu più ampio, con le 64 voci in un solo livello. Le scelte binarie su sei livelli sono la struttura peggiore, perché richiedono più decisioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Donders",
+      "q": "In un compito premi un tasto solo quando appare una luce rossa e non con quella verde. Che compito è?",
+      "opts": ["Go/No go", "Tempo di reazione semplice", "Tempo di reazione di scelta", "Compito di Hick-Hyman con 2 risposte"],
+      "why": "Ci sono due stimoli, rosso e verde, ma una sola risposta, che si dà solo per il rosso: è un Go/No go. Serve discriminare lo stimolo ma non selezionare tra risposte. Sarebbe un TR di scelta se ci fosse un tasto diverso per ciascun colore."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Linee guida per i menu",
+      "q": "Un menu alterna voci come Salva, Modifica (verbi) e Impostazioni, Cronologia (nomi). Quale indicazione viola?",
+      "opts": ["Essere congruenti nella forma delle voci", "Mantenere il menu ampio e poco profondo", "Ordinare le voci in ordine alfabetico", "Ridurre il numero di alternative"],
+      "why": "Tra le indicazioni per i menu c'è la congruenza: le voci dovrebbero essere tutte dello stesso tipo, per esempio tutti verbi o tutti sostantivi. Mescolare verbi e nomi rende il menu meno coerente. Il problema non riguarda ampiezza, profondità o numero di alternative."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Linee guida per i menu",
+      "q": "Un sito chiede di scegliere la regione italiana da un elenco unico di 20 voci. Come conviene ordinarle?",
+      "opts": ["In ordine alfabetico", "In ordine casuale", "Raggruppate in livelli da due", "Per numero di abitanti"],
+      "why": "Con molte alternative il menu resta efficiente se l'ordine è familiare, come quello alfabetico, e i nomi sono quelli esatti. L'utente sa cosa cerca e sposta subito lo sguardo nel punto giusto, senza leggere tutte le voci. Un ordine casuale o per abitanti obbliga a scorrere l'elenco; i livelli binari aggiungono decisioni inutili."
+    }
+  ]
+}

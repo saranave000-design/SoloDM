@@ -1,0 +1,691 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 6,
+  "titolo_modulo": "Comportamenti di cittadinanza organizzativa e soddisfazione lavorativa",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "OCB: definizione",
+      "q": "Come definisce Organ (1988) gli OCB?",
+      "opts": [
+        "Comportamenti discrezionali non premiati utili all'azienda",
+        "Compiti obbligatori previsti dal contratto di lavoro",
+        "Comportamenti premiati con bonus dal sistema formale",
+        "Comportamenti che danneggiano l'efficienza dell'azienda"
+      ],
+      "why": "Gli OCB sono comportamenti individuali discrezionali, non riconosciuti direttamente dal sistema formale di ricompense, che nell'insieme promuovono efficienza ed efficacia dell'organizzazione. Non sono compiti obbligatori. Nella revisione del 1997 Organ ammette che possano anche essere riconosciuti formalmente."
+    },
+    {
+      "lvl": 1,
+      "argomento": "OCB: definizione",
+      "q": "Chi ha introdotto il termine OCB?",
+      "opts": [
+        "Bateman e Organ (1983)",
+        "Podsakoff et al. (2000)",
+        "Williams e Anderson (1991)",
+        "Hackman e Oldham (1975)"
+      ],
+      "why": "Il termine è stato introdotto da Bateman e Organ nel 1983. Podsakoff et al. hanno proposto le sette tipologie, Williams e Anderson la distinzione OCBo-OCBi, Hackman e Oldham il Job Characteristics Model."
+    },
+    {
+      "lvl": 1,
+      "argomento": "OCB: definizione",
+      "q": "Come cambia la definizione di OCB nella revisione di Organ (1997)?",
+      "opts": [
+        "Sostengono il contesto sociale della task performance",
+        "Diventano obbligatori e previsti dal contratto",
+        "Riguardano solo i comportamenti rivolti ai clienti",
+        "Coincidono del tutto con la task performance"
+      ],
+      "why": "Nel 1997 gli OCB diventano comportamenti che supportano il contesto sociale e psicologico durante la task performance: fanno parte della performance contestuale, non devono essere per forza extra-ruolo e possono essere riconosciuti dal sistema di ricompense. Non coincidono con la task performance."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tipologie di OCB",
+      "q": "Nella classificazione di Podsakoff et al. (2000), che cos'è la sportività?",
+      "opts": [
+        "Accettare senza lamentarsi gli inconvenienti banali",
+        "Partecipare alle attività sportive aziendali",
+        "Competere lealmente con i colleghi",
+        "Difendere la reputazione dell'azienda"
+      ],
+      "why": "La sportività è la disponibilità ad accettare inconvenienti lavorativi banali, per esempio non lamentarsi per problemi di poco conto. Difendere la reputazione è lealtà verso l'organizzazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tipologie di OCB",
+      "q": "Quale tipologia di OCB corrisponde a «partecipare alle riunioni aziendali»?",
+      "opts": [
+        "Virtù civica",
+        "Obbedienza all'organizzazione",
+        "Iniziativa individuale",
+        "Auto-sviluppo"
+      ],
+      "why": "Partecipare alle riunioni esprime dedizione all'organizzazione: è virtù civica. L'obbedienza è interiorizzare regole e valori (puntualità, scadenze), l'iniziativa individuale andare oltre il ruolo, l'auto-sviluppo impegnarsi nell'automiglioramento."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tipologie di OCB",
+      "q": "Quale classificazione degli OCB è la più usata?",
+      "opts": [
+        "Quella di Williams e Anderson in OCBo e OCBi",
+        "Quella di Podsakoff in sette tipologie",
+        "Quella di Organ in ruolo ed extra-ruolo",
+        "Quella di Locke in facet ponderate"
+      ],
+      "why": "La classificazione più usata è quella di Williams e Anderson (1991): OCBo, a beneficio dell'organizzazione, e OCBi, a beneficio di uno o più colleghi. Podsakoff propone invece sette tipologie. Le facet ponderate sono del Value Percept Model."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tipologie di OCB",
+      "q": "Che cosa sono gli OCBi?",
+      "opts": [
+        "Comportamenti a beneficio di uno o più colleghi",
+        "Comportamenti a beneficio di se stessi",
+        "Comportamenti a beneficio dell'intera azienda",
+        "Comportamenti a beneficio dei clienti esterni"
+      ],
+      "why": "Gli OCBi sono rivolti agli individui, cioè ai colleghi, per esempio aiutare un collega che è stato assente. È la trappola Wooclap: dire che sono comportamenti verso se stessi è l'affermazione sbagliata. Quelli verso l'organizzazione sono gli OCBo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Antecedenti degli OCB",
+      "q": "Quale di questi è un antecedente organizzativo con relazione negativa con gli OCB?",
+      "opts": [
+        "La pressione temporale",
+        "Il supporto del superiore",
+        "La chiarezza degli obiettivi",
+        "La partecipazione alle decisioni"
+      ],
+      "why": "La pressione temporale ha una relazione negativa con gli OCB, come la cultura ad alta formalizzazione. Supporto del superiore e organizzativo, chiarezza degli obiettivi, autonomia, partecipazione e giustizia organizzativa hanno invece relazioni positive."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Antecedenti degli OCB",
+      "q": "Quali tratti di personalità sono antecedenti degli OCB?",
+      "opts": [
+        "Coscienziosità e amicalità",
+        "Estroversione e apertura",
+        "Nevroticismo e apertura",
+        "Estroversione e nevroticismo"
+      ],
+      "why": "Tra le caratteristiche individuali le slide indicano coscienziosità, amicalità e dimensioni affettive e umore, insieme ad atteggiamenti come soddisfazione, commitment e identificazione. È coerente con il capitolo 5, dove la coscienziosità è legata a più OCB."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Identificazione organizzativa",
+      "q": "Come si definisce l'identificazione organizzativa?",
+      "opts": [
+        "Percezione di unità o appartenenza all'organizzazione",
+        "Valutazione positiva delle caratteristiche del lavoro",
+        "Dedizione dimostrata partecipando alle riunioni",
+        "Convinzione di saper svolgere bene il proprio ruolo"
+      ],
+      "why": "L'identificazione organizzativa è la percezione di unità o di appartenenza all'organizzazione, basata sulla Social Identity Theory. La valutazione positiva del lavoro è la soddisfazione, partecipare alle riunioni è virtù civica, la convinzione di saper fare è autoefficacia."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Identificazione organizzativa",
+      "q": "Su quali teorie si basa l'identificazione organizzativa?",
+      "opts": [
+        "Social Identity Theory e Self-Categorization Theory",
+        "Teoria dell'aspettativa e Goal setting",
+        "Teoria bifattoriale e gerarchia dei bisogni",
+        "Teoria social-cognitiva e determinismo triadico"
+      ],
+      "why": "Si basa sulla Social Identity Theory di Tajfel e Turner (1979) e sulla Self-Categorization Theory di Turner et al. (1987): le appartenenze ai gruppi costruiscono il Sé. Aspettativa e goal setting sono teorie della motivazione, la social-cognitiva è di Bandura."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Soddisfazione lavorativa",
+      "q": "Come si definisce la soddisfazione lavorativa?",
+      "opts": [
+        "Un sentimento positivo nato dal valutare il lavoro",
+        "Convinzione di poter svolgere bene i propri compiti",
+        "Percezione di appartenenza alla propria organizzazione",
+        "Insieme di comportamenti discrezionali di aiuto"
+      ],
+      "why": "La soddisfazione è un sentimento positivo riguardo al proprio lavoro, risultante da una valutazione delle sue caratteristiche, con una componente cognitiva e una affettiva. Le altre opzioni descrivono autoefficacia, identificazione organizzativa e OCB."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Soddisfazione lavorativa",
+      "q": "Quali componenti ha la soddisfazione lavorativa?",
+      "opts": [
+        "Una cognitiva e una affettiva",
+        "Una genetica e una culturale",
+        "Una economica e una sociale",
+        "Una individuale e una di gruppo"
+      ],
+      "why": "La soddisfazione ha una componente cognitiva, un giudizio consapevole basato su aspettative e confronti, e una affettiva, le emozioni suscitate dall'esperienza. La carenza comune dei modelli classici è proprio aver trascurato la parte affettiva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modelli della soddisfazione",
+      "q": "Nel modello Cornell, che cosa sono le cornici di riferimento?",
+      "opts": [
+        "Gli standard per valutare i risultati del proprio lavoro",
+        "I valori lavorativi ritenuti più importanti",
+        "Le cinque caratteristiche motivanti del lavoro",
+        "Le alternative di lavoro disponibili sul mercato"
+      ],
+      "why": "Le cornici di riferimento sono gli standard che le persone usano per valutare i risultati ottenuti con il lavoro, formati da esperienze passate e condizioni economiche e di vita. Le alternative sono il secondo filtro del modello. I valori ponderati sono del Value Percept Model."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modelli della soddisfazione",
+      "q": "«La soddisfazione nasce dalla discrepanza tra desiderato e attuale, ponderata per l'importanza». Quale modello?",
+      "opts": [
+        "Value Percept Model di Locke",
+        "Modello Cornell",
+        "Job Characteristics Model",
+        "Teoria degli eventi affettivi"
+      ],
+      "why": "È il Value Percept Model di Locke: Si = (Vci − Pi) × Vi, cioè discrepanza tra quantità desiderata e percepita moltiplicata per l'importanza. Il modello Cornell confronta input e outcome, il JCM guarda alle caratteristiche del lavoro, l'AET agli eventi affettivi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modelli della soddisfazione",
+      "q": "Che cos'è la Growth Need Strength (GNS) nel Job Characteristics Model?",
+      "opts": [
+        "Il bisogno di crescita personale",
+        "Il bisogno di uno stipendio più alto",
+        "La forza del legame con i colleghi",
+        "Il potenziale motivante del lavoro"
+      ],
+      "why": "La GNS è il bisogno di crescita: il legame tra caratteristiche del lavoro e soddisfazione è più forte per chi ha GNS alto (r medio .68) che basso (.38), ma è significativo in entrambi i casi. Il potenziale motivante è l'MPS."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modelli disposizionali",
+      "q": "Quali sono le core self-evaluations?",
+      "opts": [
+        "Autostima, autoefficacia, locus interno, stabilità",
+        "Estroversione, apertura, amicalità, coscienziosità",
+        "Competenza, autonomia, relazione, appartenenza",
+        "Identità, significatività, varietà, feedback"
+      ],
+      "why": "Le core self-evaluations sono autostima, autoefficacia generalizzata, locus of control interno e stabilità emotiva: disposizioni stabili che influenzano la soddisfazione. Le altre opzioni elencano tratti Big Five, bisogni e caratteristiche del JCM."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teoria degli eventi affettivi",
+      "q": "Che cosa mette al centro la Teoria degli eventi affettivi (AET)?",
+      "opts": [
+        "Gli eventi lavorativi e gli stati affettivi",
+        "Le caratteristiche stabili del lavoro",
+        "I confronti con le alternative di mercato",
+        "La componente genetica della soddisfazione"
+      ],
+      "why": "L'AET mette al centro gli eventi lavorativi, che producono stati affettivi effimeri e guidano comportamenti spontanei come OCB o ritiro. Le caratteristiche stabili sono oggetto di valutazioni cognitive. È una risposta alla carenza affettiva dei modelli classici."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Misurare la soddisfazione",
+      "q": "Che cos'è il Job Descriptive Index (JDI)?",
+      "opts": [
+        "Un questionario di 72 item su più aspetti",
+        "Un singolo item sulla soddisfazione generale",
+        "Un diario quotidiano delle emozioni sul lavoro",
+        "Un questionario sui tratti di personalità"
+      ],
+      "why": "Il JDI ha 72 item con risposta Sì, No o ? su cinque sottodimensioni (attività, retribuzione, promozioni, supervisione, colleghi) più una scala generale. È una misura multidimensionale, non single-item."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Lavoratore felice e produttivo",
+      "q": "Come ha chiamato Landy (1989) la relazione tra soddisfazione e performance?",
+      "opts": [
+        "Il Santo Graal degli psicologi industriali",
+        "Il paradosso del lavoratore felice",
+        "L'effetto Hawthorne della soddisfazione",
+        "La spirale positiva del benessere"
+      ],
+      "why": "Landy ha definito la relazione tra soddisfazione e performance «il Santo Graal degli psicologi industriali», per quanto è stata cercata. Judge et al. (2001) ne distinguono sette modelli."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Soddisfazione lavorativa",
+      "q": "Qual è la correlazione tra stipendio e soddisfazione secondo Judge et al. (2010)?",
+      "opts": [
+        "Bassa, circa .15",
+        "Alta, circa .70",
+        "Moderata, circa .40",
+        "Negativa, circa −.20"
+      ],
+      "why": "La correlazione tra stipendio e soddisfazione è solo r = .15: lo stipendio conta poco per la soddisfazione complessiva. È una curiosità coerente con l'idea che il lavoro in sé sia uno degli aspetti più importanti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Conseguenze degli OCB",
+      "q": "Che cosa ha trovato Podsakoff et al. (2009) sugli OCB?",
+      "opts": [
+        "Si legano alla performance e sembrano precederla",
+        "Non hanno alcun legame con la task performance",
+        "Riducono in modo netto la soddisfazione dei clienti",
+        "Aumentano sia il turnover sia l'assenteismo"
+      ],
+      "why": "OCBi e OCBo correlano .56 tra loro e circa .40 con la task performance; a livello di unità la relazione con l'efficacia è più forte negli studi longitudinali (.56 contro .37), un indizio che gli OCB precedono i risultati. Riducono inoltre turnover e assenteismo e aumentano la soddisfazione dei clienti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Antecedenti degli OCB",
+      "q": "Quale tipo di cultura organizzativa favorisce gli OCB?",
+      "opts": [
+        "Quella orientata all'apprendimento continuo",
+        "Quella ad alta formalizzazione",
+        "Quella fondata sulla pressione temporale",
+        "Quella di comando e controllo"
+      ],
+      "why": "La cultura ha una relazione positiva con gli OCB se è orientata all'apprendimento continuo, negativa se è ad alta formalizzazione. Anche la pressione temporale ha relazione negativa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Antecedenti degli OCB",
+      "q": "Quale forma di giustizia organizzativa è citata come antecedente degli OCB?",
+      "opts": [
+        "Soprattutto quella procedurale",
+        "Soprattutto quella distributiva",
+        "Soprattutto quella retributiva",
+        "Nessuna forma di giustizia"
+      ],
+      "why": "La giustizia organizzativa, in particolare procedurale, ha una relazione positiva con gli OCB. È coerente con il capitolo 1, dove la procedurale era la forma più legata alla performance."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Antecedenti degli OCB",
+      "q": "Quali stili di leadership promuovono gli OCB secondo gli appunti?",
+      "opts": [
+        "La trasformazionale e una buona LMX",
+        "L'autoritaria e la direttiva",
+        "Il laissez-faire puro",
+        "Nessuno stile ha alcun effetto"
+      ],
+      "why": "Gli appunti citano la leadership trasformazionale e la qualità della relazione leader-collaboratore (LMX) come promotori degli OCB. Lo stile autoritario e il laissez-faire non sono indicati."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Identificazione organizzativa",
+      "q": "Con quale esito l'identificazione organizzativa ha la relazione più forte?",
+      "opts": [
+        "Soddisfazione e intenzioni di turnover",
+        "Comportamenti di ruolo",
+        "Benessere negli studi longitudinali",
+        "Assenza di stress"
+      ],
+      "why": "L'identificazione correla .54 o .45 con la soddisfazione e −.48 con le intenzioni di turnover. Con i comportamenti di ruolo la relazione è più debole (.17–.27), con il benessere ancora di più (.21, e .13 negli studi longitudinali)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Identificazione organizzativa",
+      "q": "Qual è il lato negativo dell'identificazione organizzativa secondo Conroy et al. (2016)?",
+      "opts": [
+        "Condotte non etiche per il gruppo e chiusura al cambiamento",
+        "Più intenzioni di lasciare l'organizzazione per un'altra",
+        "Meno comportamenti extra-ruolo verso i colleghi",
+        "Minore soddisfazione lavorativa nel lungo periodo"
+      ],
+      "why": "Identificarsi troppo può portare a comportamenti non etici per il bene del gruppo, resistenza al cambiamento, conflitti tra gruppi e iper-coinvolgimento con costi per la salute. Le altre opzioni descrivono l'opposto degli effetti positivi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Identificazione organizzativa",
+      "q": "Per quali motivi le persone si identificano con un'organizzazione?",
+      "opts": [
+        "Appartenenza, autostima e meno incertezza",
+        "Stipendio più alto e promozioni più rapide",
+        "Obbligo contrattuale e paura di sanzioni",
+        "Pressione dei clienti e delle famiglie"
+      ],
+      "why": "Ci si identifica per bisogno di appartenenza, per autostima positiva e per ridurre l'incertezza. I gruppi definiscono chi siamo, soprattutto quando sono salienti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modelli della soddisfazione",
+      "q": "Secondo il modello Cornell, come influiscono le alternative di lavoro sulla soddisfazione?",
+      "opts": [
+        "Più alternative appetibili, minore soddisfazione",
+        "Più alternative appetibili, maggiore soddisfazione",
+        "Le alternative non influiscono sulla soddisfazione",
+        "Influiscono solo in caso di licenziamento"
+      ],
+      "why": "Più alternative appetibili ci sono, minore è la soddisfazione, perché cambiano il modo in cui si valutano i propri input. Le alternative dipendono dal mercato del lavoro e soprattutto dalle esperienze passate."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modelli della soddisfazione",
+      "q": "Che cosa ha mostrato Wainer (1976) sul Value Percept Model?",
+      "opts": [
+        "Che ponderare le discrepanze è inutile",
+        "Che l'importanza è l'unico fattore che conta",
+        "Che il modello vale solo per lo stipendio",
+        "Che la discrepanza non predice la soddisfazione"
+      ],
+      "why": "Wainer ha mostrato che ponderare ogni discrepanza per l'importanza è sostanzialmente inutile. È un limite del modello di Locke, che pure dà grande peso alla variabilità interindividuale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modelli della soddisfazione",
+      "q": "Che cosa vale per il punteggio di potenziale motivante (MPS) del JCM?",
+      "opts": [
+        "Non predice meglio della media delle cinque dimensioni",
+        "È il miglior predittore della soddisfazione",
+        "Va sempre calcolato per valutare un lavoro",
+        "Conta solo per chi ha basso bisogno di crescita"
+      ],
+      "why": "L'MPS non predice meglio della semplice media delle cinque dimensioni. Per questo, nella domanda d'esame sul Value Percept Model e i modelli classici, dire che bisogna sempre calcolare il potenziale motivante è l'affermazione sbagliata."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modelli disposizionali",
+      "q": "Quali prove sostengono i modelli disposizionali della soddisfazione?",
+      "opts": [
+        "Soddisfazione stabile anche cambiando lavoro",
+        "Grandi variazioni quando cambia lo stipendio",
+        "Nessuna somiglianza tra gemelli separati",
+        "Soddisfazione che dipende solo dal capo"
+      ],
+      "why": "Staw e Ross trovano soddisfazione stabile anche cambiando lavoro, Staw, Bell e Clausen una correlazione .34 tra personalità a 12–14 anni e soddisfazione a 54–62, Arvey et al. coerenza tra gemelli monozigoti cresciuti separati."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modelli disposizionali",
+      "q": "Che cosa hanno trovato Hahn et al. (2015) sulla genetica della soddisfazione?",
+      "opts": [
+        "28% genetico non additivo, 72% ambiente unico",
+        "72% genetico additivo; 28% ambiente condiviso",
+        "50% genetico e 50% ambiente familiare condiviso",
+        "Nessuna componente genetica rilevante"
+      ],
+      "why": "Il 28% della variabilità è genetico, soprattutto non additivo e quindi in gran parte non trasmesso ai figli; il 72% dipende dall'ambiente unico. L'ambiente condiviso non conta. I tratti coinvolti sono coscienziosità, estroversione e stabilità emotiva."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modelli della soddisfazione",
+      "q": "Su cosa pongono l'accento i diversi modelli della soddisfazione?",
+      "opts": [
+        "Chi sul lavoro, chi sulla persona, chi sul contesto",
+        "Tutti sulla personalità del lavoratore",
+        "Tutti sullo stipendio e sulla carriera",
+        "JCM sulla persona, Cornell sul lavoro in sé"
+      ],
+      "why": "JCM e Value Percept enfatizzano le caratteristiche del lavoro, i modelli disposizionali quelle personali, il modello Cornell quelle macro o esogene. La carenza comune è aver trascurato gli aspetti affettivi ed emotivi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Teoria degli eventi affettivi",
+      "q": "Nell'AET, che cosa guidano le caratteristiche stabili del lavoro e gli eventi lavorativi?",
+      "opts": [
+        "Le prime azioni ragionate, i secondi azioni spontanee",
+        "Le prime comportamenti spontanei, i secondi ragionati",
+        "Entrambi solo comportamenti ragionati",
+        "Entrambi solo comportamenti spontanei"
+      ],
+      "why": "Le caratteristiche stabili sono oggetto di valutazioni cognitive che guidano comportamenti ragionati, come il turnover. Gli eventi producono stati affettivi effimeri che guidano comportamenti spontanei, come OCB o ritiro. La personalità modera entrambe le dinamiche."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Misurare la soddisfazione",
+      "q": "Basta un solo item per misurare la soddisfazione?",
+      "opts": [
+        "Sì, correla bene con le misure complete",
+        "No, un item non ha alcuna validità",
+        "Sì, ma solo per gli impiegati statali",
+        "No, serve sempre il JDI completo"
+      ],
+      "why": "La meta-analisi di Wanous et al. (1997) trova una correlazione corretta di .67 tra misura single-item e multidimensionale, e Dolbier et al. (2005) trovano validità simili con supporto, stress e sintomi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Lavoratore felice e produttivo",
+      "q": "Secondo lo studio longitudinale di Riketta (2008), qual è la direzione della relazione?",
+      "opts": [
+        "Dalla soddisfazione alla prestazione",
+        "Dalla prestazione alla soddisfazione",
+        "In entrambe le direzioni allo stesso modo",
+        "Non c'è alcuna relazione nel tempo"
+      ],
+      "why": "Riketta trova soddisfazione → prestazione β = .06 e prestazione → soddisfazione β = .00: è supportato il modello 1 (la soddisfazione aumenta la prestazione), non il modello 2 basato sulle ricompense."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Lavoratore felice e produttivo",
+      "q": "Che cosa mostra lo studio di Schleicher et al. (2004) sulla coerenza affettivo-cognitiva?",
+      "opts": [
+        "La correlazione è alta solo se sono coerenti",
+        "La correlazione è sempre .57 a prescindere",
+        "La correlazione è alta solo se sono incoerenti",
+        "La coerenza riduce la correlazione a zero"
+      ],
+      "why": "La correlazione soddisfazione-performance è .57 quando valutazione affettiva (OJS) e cognitiva (MSQ) sono coerenti, −.03 quando non lo sono. La coerenza fa quindi da moderatore: modello 5."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Lavoratore felice e produttivo",
+      "q": "In quali paesi la relazione soddisfazione-performance è più forte (Ng et al., 2009)?",
+      "opts": [
+        "Nei paesi individualisti",
+        "Nei paesi collettivisti",
+        "È uguale in tutte le culture",
+        "Nei paesi con stipendi più alti"
+      ],
+      "why": "La relazione è più forte nei paesi individualisti, dove si agisce secondo le proprie preferenze; nei collettivisti contano di più le norme di gruppo. La cultura fa da moderatore."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Lavoratore felice e produttivo",
+      "q": "Che cosa cambia nella relazione soddisfazione-performance tra livello between e within?",
+      "opts": [
+        "È più forte a livello within (.57)",
+        "È più forte a livello between (.57)",
+        "È identica ai due livelli, circa .30",
+        "Sparisce del tutto a livello within"
+      ],
+      "why": "Tra persone la correlazione è .30 (Judge et al., 2001); dentro la stessa persona, con misure quotidiane per due settimane, sale a .57 (Fisher, 2003). È il modello 7: la relazione si vede meglio cambiando livello di analisi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Lavoratore felice e produttivo",
+      "q": "Che cosa succede alla relazione soddisfazione-performance controllando la personalità?",
+      "opts": [
+        "Scende da .30 a .19",
+        "Sale da .30 a .57",
+        "Resta identica a .30",
+        "Diventa negativa"
+      ],
+      "why": "Controllando la personalità la correlazione scende da .30 a .19 (Bowling, 2007): parte della relazione è dovuta a una terza variabile, come prevede il modello 4."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Lavoratore felice e produttivo",
+      "q": "Che legame c'è tra soddisfazione e tipo di prestazione secondo Ng et al. (2009)?",
+      "opts": [
+        "Simile per task e performance contestuale",
+        "Molto più forte per la task performance",
+        "Presente solo per la performance contestuale",
+        "Assente per entrambi i tipi di prestazione"
+      ],
+      "why": "La relazione è ρ = .32 con la task performance e .35 con la performance contestuale: simile nei comportamenti di ruolo ed extra-ruolo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tipologie di OCB",
+      "q": "Una collega aiuta un nuovo assunto a orientarsi nei primi giorni di lavoro. Che tipo di OCB è?",
+      "opts": [
+        "Comportamento di aiuto",
+        "Virtù civica",
+        "Sportività",
+        "Obbedienza all'organizzazione"
+      ],
+      "why": "Offrire aiuto ai colleghi per affrontare o prevenire problemi è il comportamento di aiuto, come assistere un nuovo collega. È anche un OCBi, perché rivolto a un collega."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tipologie di OCB",
+      "q": "Un dipendente non sparla della propria azienda sui social, anzi ne difende la reputazione. Che OCB è?",
+      "opts": [
+        "Lealtà verso l'organizzazione",
+        "Virtù civica",
+        "Sportività",
+        "Iniziativa individuale"
+      ],
+      "why": "Promuovere l'organizzazione difendendone la reputazione è lealtà verso l'organizzazione. La virtù civica è dedizione, come partecipare alle riunioni; la sportività accettare piccoli inconvenienti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tipologie di OCB",
+      "q": "Un impiegato è sempre puntuale e rispetta le scadenze, perché ne condivide il valore. Che OCB è?",
+      "opts": [
+        "Obbedienza all'organizzazione",
+        "Lealtà verso l'organizzazione",
+        "Iniziativa individuale",
+        "Auto-sviluppo"
+      ],
+      "why": "L'obbedienza all'organizzazione è l'interiorizzazione di regole e valori aziendali, come puntualità e rispetto delle scadenze. La lealtà riguarda la reputazione, l'iniziativa individuale andare oltre il ruolo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tipologie di OCB",
+      "q": "Una tecnica si offre di prendersi maggiori responsabilità in un nuovo progetto. Che OCB è?",
+      "opts": [
+        "Iniziativa individuale",
+        "Auto-sviluppo",
+        "Virtù civica",
+        "Comportamento di aiuto"
+      ],
+      "why": "Andare oltre le richieste di ruolo, come accettare maggiori responsabilità, è iniziativa individuale. L'auto-sviluppo sarebbe partecipare a corsi di formazione per migliorarsi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tipologie di OCB",
+      "q": "Un operaio si iscrive di sua iniziativa a un corso serale per migliorare le sue competenze. Che OCB è?",
+      "opts": [
+        "Auto-sviluppo",
+        "Iniziativa individuale",
+        "Obbedienza all'organizzazione",
+        "Virtù civica"
+      ],
+      "why": "Impegnarsi attivamente nell'automiglioramento, come prendere parte a corsi di formazione, è auto-sviluppo. L'iniziativa individuale riguarda il prendersi più responsabilità nel ruolo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tipologie di OCB",
+      "q": "Un impiegato avvisa con largo anticipo il capo quando sa che dovrà assentarsi. OCBo o OCBi?",
+      "opts": [
+        "OCBo, perché va a beneficio dell'organizzazione",
+        "OCBi, perché riguarda il proprio capo",
+        "OCBi, perché riguarda se stesso",
+        "Non è un OCB, è un obbligo contrattuale"
+      ],
+      "why": "Avvisare in anticipo in caso di assenza è l'esempio di OCBo di Williams e Anderson: va a beneficio dell'organizzazione nel suo insieme. Gli OCBi riguardano i colleghi, mai se stessi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tipologie di OCB",
+      "q": "Una dipendente rimane mezz'ora in più per spiegare a un collega rientrato dalla malattia cosa è cambiato. OCBo o OCBi?",
+      "opts": [
+        "OCBi, perché va a beneficio di un collega",
+        "OCBo, perché va a beneficio dell'azienda",
+        "OCBo, perché è un comportamento di obbedienza",
+        "Non è un OCB, perché è fuori orario"
+      ],
+      "why": "Aiutare un collega che è stato assente è l'esempio di OCBi di Williams e Anderson: è rivolto a un individuo. Il fatto che sia fuori orario non lo esclude dagli OCB, che sono discrezionali."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modelli della soddisfazione",
+      "q": "Due insegnanti fanno lo stesso lavoro; quella che vive in una città ricca è meno soddisfatta. Quale modello lo spiega?",
+      "opts": [
+        "Il modello Cornell",
+        "Il Value Percept Model di Locke",
+        "Il Job Characteristics Model",
+        "La Teoria degli eventi affettivi"
+      ],
+      "why": "Secondo il modello Cornell chi vive in comunità ricche ha standard più alti e quindi, a parità di lavoro, è meno soddisfatto. Le cornici di riferimento mostrano quanto conti il contesto economico e sociale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modelli della soddisfazione",
+      "q": "Marco tiene moltissimo allo stipendio, Anna poco: con lo stesso stipendio basso Marco è molto più insoddisfatto. Quale modello?",
+      "opts": [
+        "Value Percept Model",
+        "Modello Cornell",
+        "Job Characteristics Model",
+        "Modello disposizionale"
+      ],
+      "why": "Nel Value Percept Model la discrepanza tra desiderato e percepito è ponderata per l'importanza: una discrepanza sullo stipendio pesa molto per chi gli dà molto valore e poco per gli altri."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modelli della soddisfazione",
+      "q": "Un artigiano segue un mobile dall'inizio alla fine. Quale caratteristica del JCM è presente?",
+      "opts": [
+        "Identità del compito",
+        "Significatività del compito",
+        "Varietà delle competenze",
+        "Feedback"
+      ],
+      "why": "Seguire il lavoro dall'inizio alla fine è l'identità del compito. La significatività riguarda l'impatto sugli altri, la varietà l'uso di competenze diverse, il feedback la conoscenza dei risultati."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Teoria degli eventi affettivi",
+      "q": "Un cliente ringrazia calorosamente un'impiegata, che poi aiuta spontaneamente una collega. Quale teoria lo spiega?",
+      "opts": [
+        "La Teoria degli eventi affettivi",
+        "Il modello Cornell",
+        "Il Value Percept Model",
+        "Il modello disposizionale"
+      ],
+      "why": "Secondo l'AET un evento lavorativo produce uno stato affettivo effimero che guida comportamenti spontanei come gli OCB. È il livello intraindividuale: evento, emozione, comportamento da emozione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Teoria degli eventi affettivi",
+      "q": "Per studiare come la soddisfazione cambia di giorno in giorno nella stessa persona, quale metodo serve?",
+      "opts": [
+        "Diari ed experience sampling",
+        "Un singolo questionario JDI",
+        "Un confronto tra gemelli",
+        "Un'intervista una tantum al capo"
+      ],
+      "why": "Le conclusioni delle slide indicano di studiare gli aspetti transitori della soddisfazione a livello intraindividuale con diari ed experience sampling. Un questionario una tantum coglie solo il livello between."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Misurare la soddisfazione",
+      "q": "L'item «Il suo capo ha dei favoriti» del JDI a quale sottodimensione appartiene?",
+      "opts": [
+        "Supervisione",
+        "Colleghi",
+        "Promozioni",
+        "Attività svolta"
+      ],
+      "why": "Nel JDI «Il suo capo ha dei favoriti» appartiene alla supervisione. «Le persone sono responsabili» è dei colleghi, «La politica delle promozioni è ingiusta» delle promozioni, «Il lavoro è di routine» dell'attività svolta."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Lavoratore felice e produttivo",
+      "q": "L'item «La maggior parte dei giorni sono entusiasta del mio lavoro» misura una soddisfazione più:",
+      "opts": [
+        "Affettiva",
+        "Cognitiva",
+        "Disposizionale",
+        "Retributiva"
+      ],
+      "why": "È un item della OJS, più di pancia, classificata al 100% come affettiva da 37 psicologi esperti. «Sono soddisfatto della mia paga e della quantità di lavoro» è invece un item della MSQ, più cognitiva."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Lavoratore felice e produttivo",
+      "q": "Secondo Wartenberg et al. (2023), con quale esito la soddisfazione degli insegnanti ha il legame più forte?",
+      "opts": [
+        "Le intenzioni di lasciare",
+        "I risultati degli studenti",
+        "La gestione della classe",
+        "La motivazione degli studenti"
+      ],
+      "why": "Nella meta-analisi sugli insegnanti la soddisfazione correla −.59 con le intenzioni di lasciare, il legame più forte tra gli esiti studiati. Con l'assenteismo il legame è −.21, con i risultati degli studenti .12."
+    }
+  ]
+}

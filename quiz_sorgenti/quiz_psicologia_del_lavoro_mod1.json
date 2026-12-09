@@ -1,0 +1,943 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 1,
+  "titolo_modulo": "Che cos'è la psicologia del lavoro e da dove viene",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Cos'è il lavoro",
+      "q": "Secondo Mounier, che cosa significa lavorare?",
+      "opts": [
+        "Fare un uomo e al tempo stesso una cosa",
+        "Scambiare il proprio tempo con una retribuzione",
+        "Eseguire compiti decisi e valutati da altri",
+        "Applicare energia fisica a un compito prescritto"
+      ],
+      "why": "Mounier sottolinea la doppia natura del lavoro: mentre trasforma la realtà (la cosa), la persona realizza anche se stessa (l'uomo). La retribuzione è solo uno degli aspetti, quello economico. Che i risultati siano decisi e valutati da altri è una caratteristica del lavoro citata dal libro, non la definizione di Mounier."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Cos'è il lavoro",
+      "q": "Quale di questi è uno dei cinque aspetti del lavoro indicati da Friedman (1955)?",
+      "opts": [
+        "Fisiologico: sforzo, fatica e salute",
+        "Giuridico: contratti e tutele legali",
+        "Politico: rapporti di potere e conflitti",
+        "Spirituale: vocazione e senso religioso"
+      ],
+      "why": "Friedman descrive il lavoro come fenomeno multidimensionale con cinque aspetti: tecnico, fisiologico, psicologico, sociale ed economico. L'aspetto fisiologico riguarda sforzo, fatica e salute. Giuridico, politico e spirituale non fanno parte del suo elenco, anche se sembrano temi vicini."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Una disciplina scientifica e una professione",
+      "q": "Quali sono i tre pilastri su cui si regge la psicologia del lavoro?",
+      "opts": [
+        "Oggetto, approccio evidence-based, valenza applicativa",
+        "Selezione, formazione, valutazione delle prestazioni",
+        "Persona, compito, organizzazione del lavoro",
+        "Teoria, metodo clinico, intervento psicotecnico"
+      ],
+      "why": "Le slide presentano tre pilastri: l'oggetto (il comportamento legato al lavoro), l'approccio evidence-based e la valenza applicativa. Selezione, formazione e valutazione sono temi della psicologia delle risorse umane, non pilastri della disciplina. Persona, compito e organizzazione richiamano piuttosto i livelli di analisi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Una disciplina scientifica e una professione",
+      "q": "Che cosa vuol dire che la psicologia del lavoro è una disciplina evidence-based?",
+      "opts": [
+        "Usa dati sistematici per costruire modelli e interventi affidabili",
+        "Sceglie gli interventi in base all'esperienza del consulente",
+        "Descrive i lavoratori partendo da singoli casi clinici",
+        "Applica ai lavoratori i test validati in ambito militare"
+      ],
+      "why": "Evidence-based significa procedere con una conoscenza sistematica dei dati della realtà per costruire modelli interpretativi ed effettuare interventi affidabili. Affidarsi solo all'esperienza del consulente è proprio ciò che l'approccio evita. I casi clinici singoli e i test militari non bastano a definire il metodo della disciplina."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Una disciplina scientifica e una professione",
+      "q": "Che cosa prevede lo Scientist-Practitioner Model (Dunnette, 1990)?",
+      "opts": [
+        "Integrare conoscenze scientifiche e pratica professionale",
+        "Separare il ruolo del ricercatore da quello del consulente",
+        "Basare gli interventi solo sull'esperienza fatta sul campo",
+        "Costruire le teorie esclusivamente in laboratorio"
+      ],
+      "why": "Secondo questo modello lo psicologo del lavoro deve ricercare e integrare le conoscenze scientifiche con quelle pratiche per realizzare interventi efficaci. Ricerca e pratica quindi non vanno separate. Basarsi solo sul campo o solo sul laboratorio significa perdere una delle due metà del modello."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Una disciplina scientifica e una professione",
+      "q": "Che cosa si intende per grounded theory (Glaser e Strauss, 1967)?",
+      "opts": [
+        "Una teoria costruita a partire dai dati",
+        "Una scoperta casuale fatta durante una ricerca",
+        "La verifica di ipotesi derivate da teorie generali",
+        "Una teoria fondata sull'osservazione clinica"
+      ],
+      "why": "La grounded theory è una teoria che nasce dai dati raccolti, invece di essere formulata prima e poi verificata. La scoperta casuale è invece la serendipity, di cui gli studi di Mayo sono l'esempio classico. Verificare ipotesi tratte da teorie generali è il percorso inverso, deduttivo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Una disciplina scientifica e una professione",
+      "q": "Gli studi di Mayo sono l'esempio classico di serendipity. Che cosa indica questo termine?",
+      "opts": [
+        "La scoperta casuale di un risultato non cercato",
+        "La costruzione di una teoria a partire dai dati",
+        "Il cambiamento di condotta dovuto alla ricerca stessa",
+        "L'integrazione tra ricerca e pratica professionale"
+      ],
+      "why": "Serendipity indica una scoperta casuale: a Hawthorne si cercavano le condizioni fisiche ottimali e si scoprì invece il peso dei fattori sociali. La teoria costruita dai dati è la grounded theory. Il cambiamento di condotta dovuto alla partecipazione a una ricerca è l'effetto Hawthorne, che è il risultato trovato, non il termine per la scoperta casuale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Obiettivi e temi",
+      "q": "Quale di questi NON è un obiettivo della psicologia del lavoro di oggi?",
+      "opts": [
+        "Occuparsi di paghe e contributi",
+        "Migliorare la qualità della vita lavorativa",
+        "Sostenere efficienza e produttività",
+        "Valorizzare le risorse umane e le diversità"
+      ],
+      "why": "Gli obiettivi attuali sono quattro: sostenere efficienza e produttività, migliorare la qualità della vita lavorativa, valorizzare le risorse umane nel rispetto dei diritti e delle diversità, affrontare le sfide dei cambiamenti. Paghe e contributi sono materia amministrativa, non psicologica. La dispensa la segnala come domanda d'esame ricorrente."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Una disciplina scientifica e una professione",
+      "q": "Quali ambiti scientifici si incontrano nel job design?",
+      "opts": [
+        "Psicologia del lavoro, ergonomia e ingegneria",
+        "Psicologia clinica, sociologia ed economia",
+        "Medicina del lavoro, diritto e statistica",
+        "Psicologia sociale, pedagogia e informatica"
+      ],
+      "why": "Il job design è l'esempio che la dispensa usa per mostrare l'interdisciplinarità: vi si incontrano psicologia del lavoro, ergonomia e ingegneria. Sociologia, economia e medicina del lavoro sono discipline con cui la psicologia del lavoro dialoga, ma non sono quelle indicate per il job design. Il motivo dell'interdisciplinarità è che il lavoro è un fenomeno complesso."
+    },
+    {
+      "lvl": 1,
+      "argomento": "I livelli di analisi",
+      "q": "Quali sono i cinque livelli di analisi della psicologia del lavoro?",
+      "opts": [
+        "Intrasoggettivo, soggetto-compito, gruppo, organizzativo, sociale",
+        "Individuale, interpersonale, gruppo, organizzativo, sociale",
+        "Intrasoggettivo, interpersonale, team, settore, nazionale",
+        "Cognitivo, emotivo, comportamentale, gruppo, sociale"
+      ],
+      "why": "I cinque livelli sono intrasoggettivo, soggetto-compito, gruppo, organizzativo e sociale: lo stesso fenomeno viene guardato da distanze diverse. Il livello interpersonale non compare, e manca invece il soggetto-compito, che è il più diffuso. Cognitivo, emotivo e comportamentale sono aspetti dei processi interni, cioè del solo livello intrasoggettivo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "I livelli di analisi",
+      "q": "Qual è il livello di analisi più diffuso nella ricerca in psicologia del lavoro?",
+      "opts": [
+        "Il livello soggetto-compito",
+        "Il livello intrasoggettivo",
+        "Il livello organizzativo",
+        "Il livello di gruppo"
+      ],
+      "why": "Il livello soggetto-compito, che studia l'interazione tra persona e compito (modelli mentali, script, analisi del lavoro), è indicato come il più diffuso. L'intrasoggettivo riguarda i processi interni come motivazione e coping. Il livello organizzativo e quello di gruppo sono importanti ma meno frequenti nella ricerca."
+    },
+    {
+      "lvl": 1,
+      "argomento": "I livelli di analisi",
+      "q": "Secondo la meta-analisi di Szalma e Hancock (2011), quale rumore peggiora di più la prestazione?",
+      "opts": [
+        "Il rumore parlato intermittente",
+        "Il rumore non parlato intermittente",
+        "Un rumore continuo ad alto volume",
+        "Un brusio costante di sottofondo"
+      ],
+      "why": "Nel complesso il rumore disturba poco, ma conta il tipo: il parlato intermittente è il più dannoso per la prestazione. Il rumore intermittente non parlato, al contrario, non interferisce. Le altre opzioni non sono il risultato indicato dalla meta-analisi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "I livelli di analisi",
+      "q": "Secondo Szalma e Hancock (2011), su quale aspetto della prestazione incide di più il rumore?",
+      "opts": [
+        "Sull'accuratezza più che sulla velocità",
+        "Sulla velocità più che sull'accuratezza",
+        "Allo stesso modo su velocità e accuratezza",
+        "Sulla motivazione più che sulla prestazione"
+      ],
+      "why": "La meta-analisi conclude che il rumore disturba poco nel complesso, e più l'accuratezza che la velocità. Dire che incide di più sulla velocità inverte il risultato. La motivazione non è l'esito studiato in questo esempio, che riguarda la prestazione al livello soggetto-compito."
+    },
+    {
+      "lvl": 1,
+      "argomento": "I livelli di analisi",
+      "q": "Che cosa distingue un'analisi within da un'analisi between?",
+      "opts": [
+        "Within: stessa persona in momenti diversi; between: differenze tra persone",
+        "Within: differenze tra persone; between: stessa persona nel tempo",
+        "Within: dentro un'organizzazione; between: tra organizzazioni diverse",
+        "Within: dati qualitativi; between: dati quantitativi"
+      ],
+      "why": "L'analisi within studia cause e conseguenze di un fenomeno nella stessa persona in momenti diversi, quella between ciò che distingue alcune persone dalle altre. La seconda opzione inverte le definizioni. Il confronto tra organizzazioni o tra tipi di dati non è la distinzione proposta dalla slide."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Le tre anime della disciplina",
+      "q": "«Le persone sono viste come parte del processo lavorativo e organizzativo». Di quale ambito si tratta?",
+      "opts": [
+        "Psicologia delle risorse umane",
+        "Psicologia del lavoro in senso stretto",
+        "Psicologia delle organizzazioni",
+        "Psicologia sociale applicata"
+      ],
+      "why": "Nella psicologia delle risorse umane le persone sono parte del processo lavorativo e organizzativo, e ci si occupa di gestione e valutazione del personale. Nella psicologia del lavoro in senso stretto le persone sono addette a un compito. Nella psicologia delle organizzazioni sono membri della struttura."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: i precursori",
+      "q": "Chi coniò il termine psicologia industriale e usò per primo la psicotecnica?",
+      "opts": [
+        "Hugo Münsterberg",
+        "James McKeen Cattell",
+        "Frederick W. Taylor",
+        "Wilhelm Wundt"
+      ],
+      "why": "Münsterberg, allievo di Wundt, coniò il termine psicologia industriale e applicò per primo la psicotecnica, per esempio alla selezione. Cattell è noto per il termine mental test e per la misurazione oggettiva. Taylor era un ingegnere e Wundt aprì il primo laboratorio di psicologia sperimentale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: i precursori",
+      "q": "A chi si deve il termine mental test e i primi protocolli per misurare le abilità?",
+      "opts": [
+        "James McKeen Cattell",
+        "Hugo Münsterberg",
+        "Robert Yerkes",
+        "Alfred Binet"
+      ],
+      "why": "Cattell, influenzato da Galton, portò misurazione oggettiva e statistica e coniò il termine mental test. Münsterberg è legato alla psicotecnica e alla psicologia industriale. Yerkes creò gli Army Alpha e Beta e Binet, con Simon, la scala d'intelligenza del 1905."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: il taylorismo",
+      "q": "Che cosa intendeva Taylor con il principio della one best way?",
+      "opts": [
+        "Scomporre il compito per trovare l'unico modo ottimale di eseguirlo",
+        "Scegliere il lavoratore con le caratteristiche psicofisiche adatte",
+        "Pagare ogni lavoratore in base alla complessità del compito",
+        "Far progettare il lavoro alla direzione e farlo eseguire agli operai"
+      ],
+      "why": "La one best way consiste nello studiare analiticamente tempi e movimenti di ogni elemento del compito per trovare l'unico modo migliore di svolgerlo. Scegliere il lavoratore adatto è il principio dell'uomo giusto al posto giusto. Le paghe differenziate e la ripartizione tra direzione e operai sono altri due dei cinque principi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: il taylorismo",
+      "q": "Quale logica guida il modello dell'organizzazione scientifica del lavoro di Taylor?",
+      "opts": [
+        "Una logica economica di risparmio di energie e di tempi",
+        "Una logica sociale centrata sulle relazioni di gruppo",
+        "Una logica umanistica di autorealizzazione",
+        "Una logica partecipativa di gruppi autonomi"
+      ],
+      "why": "Lo Scientific Management segue una logica economica di risparmio di energia e di tempi, orientata a efficienza e produttività. Le relazioni di gruppo sono la scoperta di Mayo, l'autorealizzazione è un tema degli anni '40–'50. I gruppi autonomi, come le UMI della Olivetti, sono proprio il superamento del taylorismo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: il taylorismo",
+      "q": "Che cosa indica il termine soldiering usato da Taylor?",
+      "opts": [
+        "Il sotto-lavoro sistematico dei lavoratori",
+        "La disciplina militare imposta in fabbrica",
+        "Il lavoro in squadra organizzato per turni",
+        "L'assegnazione delle reclute con i test"
+      ],
+      "why": "Per Taylor il soldiering è il sotto-lavoro sistematico, «il maggior male» dei lavoratori, contro cui serve una rivoluzione mentale di direzione e operai. Non indica una disciplina militare. Il lavoro in squadra è per Taylor la causa del soldiering, non il suo significato, e l'assegnazione delle reclute riguarda gli Army test."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: l'istituzione",
+      "q": "Da quale evento derivò la prima applicazione su larga scala della psicologia alle organizzazioni?",
+      "opts": [
+        "L'ingresso degli USA nella Prima guerra mondiale",
+        "La crisi economica della Grande Depressione",
+        "La fine della Seconda guerra mondiale",
+        "L'avvio della Seconda rivoluzione industriale"
+      ],
+      "why": "Nel 1917, con l'ingresso degli USA nella Prima guerra mondiale, bisognava assegnare rapidamente oltre un milione di reclute: Yerkes creò gli Army Alpha e Beta. La Grande Depressione spostò l'attenzione sul benessere dei lavoratori. La Seconda rivoluzione industriale fa da sfondo al periodo dei precursori."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: Mayo e Hawthorne",
+      "q": "Come definisce Haslam (2001) l'effetto Hawthorne?",
+      "opts": [
+        "Il cambiamento di condotta dovuto alla partecipazione a una ricerca",
+        "L'aumento di produzione dovuto a una migliore illuminazione",
+        "Il calo di prestazione causato dal lavoro in gruppo",
+        "L'aumento di motivazione dovuto ai premi di gruppo"
+      ],
+      "why": "L'effetto Hawthorne è la capacità del comportamento delle persone di modificarsi per il fatto di partecipare a una ricerca, invece che per la natura delle manipolazioni. Gli esperimenti mostrarono proprio che l'efficienza non seguiva l'intensità luminosa. I premi di gruppo richiamano il piano Scanlon, non l'effetto Hawthorne."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: Mayo e Hawthorne",
+      "q": "Qual è stato il principale merito degli studi di Elton Mayo?",
+      "opts": [
+        "Portare all'attenzione del management la natura sociale del lavoro",
+        "Dimostrare che l'illuminazione determina la produttività",
+        "Introdurre i test attitudinali nella selezione industriale",
+        "Fondare il primo laboratorio di psicologia sperimentale"
+      ],
+      "why": "Il merito principale di Mayo è aver posto all'attenzione del management la natura sociale del lavoro umano, da cui nasce il movimento delle Relazioni Umane. Gli studi mostrarono il contrario sull'illuminazione. I test attitudinali e il primo laboratorio (Wundt, 1879) appartengono ad altre fasi della storia."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: Lewin e i gruppi",
+      "q": "Secondo Lewin, che cosa costituisce un gruppo?",
+      "opts": [
+        "L'interdipendenza del destino e del compito",
+        "La somiglianza tra i suoi membri",
+        "La presenza di un leader riconosciuto",
+        "La vicinanza fisica sul luogo di lavoro"
+      ],
+      "why": "Per Lewin il gruppo è un'unità non riducibile agli individui, e a costituirlo non è la somiglianza ma l'interdipendenza del destino e del compito. La somiglianza è proprio l'idea che Lewin scarta. Leader e vicinanza fisica non sono indicati come elementi costitutivi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: Lewin e i gruppi",
+      "q": "Chi ha introdotto il T-Group come strumento formativo?",
+      "opts": [
+        "Kurt Lewin",
+        "Abraham Maslow",
+        "Elton Mayo",
+        "Douglas McGregor"
+      ],
+      "why": "I T-Group (1947) sono gruppi di 8–15 persone che imparano dal feedback reciproco, introdotti da Lewin, che fondò anche il Centro di ricerca per le dinamiche di gruppo. La dispensa avverte esplicitamente che non li ha introdotti Maslow, un distrattore ricorrente. Mayo e McGregor sono legati a relazioni umane e Teorie X e Y."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: l'espansione",
+      "q": "Quale modello propose nel dopoguerra il Tavistock Institute di Londra?",
+      "opts": [
+        "Il modello sociotecnico",
+        "Il modello delle relazioni umane",
+        "Il Job Characteristics Model",
+        "Lo Scientific Management"
+      ],
+      "why": "Il Tavistock Institute (1947) propose il modello sociotecnico, che integra sistema tecnologico e sistema sociale nell'organizzazione del lavoro. Le relazioni umane nascono da Mayo, il Job Characteristics Model da Hackman e Oldham (1975) e lo Scientific Management da Taylor."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: l'espansione",
+      "q": "Che cosa valutano i quattro livelli di Kirkpatrick (1959)?",
+      "opts": [
+        "L'efficacia della formazione",
+        "Le competenze dei manager",
+        "La soddisfazione lavorativa",
+        "Il clima organizzativo"
+      ],
+      "why": "I quattro livelli di Kirkpatrick (reazione, apprendimento, comportamento, risultati) servono a valutare la formazione. Le competenze dei manager si valutano con l'assessment center di Bray. La soddisfazione si misura con strumenti come il JDI, nato negli anni '60."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: la modernizzazione",
+      "q": "Che cosa stabilì la sentenza Griggs v. Duke Power (1971)?",
+      "opts": [
+        "Vietate pratiche eque nella forma ma discriminatorie nei fatti",
+        "Vietata la segregazione razziale nelle scuole pubbliche del paese",
+        "Obbligatorio usare test validati in tutte le selezioni del personale",
+        "Vietata la discriminazione solo quando è intenzionale e dimostrata"
+      ],
+      "why": "Con Griggs v. Duke Power il giudice Burger stabilì che sono vietate anche le pratiche eque nella forma ma discriminatorie nella pratica, se non si dimostra che sono legate alla prestazione. La segregazione nelle scuole riguarda Brown v. Board of Education (1954). Dire che conta solo l'intenzione è l'opposto della sentenza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: la modernizzazione",
+      "q": "Che cosa descrive il groupthink studiato da Janis (1972)?",
+      "opts": [
+        "Un pensiero di gruppo poco autonomo",
+        "La coesione che migliora la performance",
+        "L'apprendimento dal feedback reciproco",
+        "La divisione equa dei compiti nel team"
+      ],
+      "why": "Il groupthink indica il rischio che il gruppo, pur permettendo l'azione collettiva, produca un pensiero poco autonomo. La coesione legata alla performance è il tema di Chiocchio ed Essiembre. L'apprendimento dal feedback reciproco descrive i T-Group di Lewin."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: affinamento e adattamento",
+      "q": "Quali sono le tre forme di giustizia organizzativa distinte nel capitolo?",
+      "opts": [
+        "Distributiva, procedurale, interazionale",
+        "Distributiva, retributiva, relazionale",
+        "Procedurale, contrattuale, interazionale",
+        "Formale, informale, interazionale"
+      ],
+      "why": "La giustizia distributiva riguarda l'equità di ciò che si riceve, quella procedurale l'equità del processo decisionale, quella interazionale o relazionale la qualità della comunicazione e del rispetto. Retributiva e contrattuale non sono forme della classificazione. Formale e informale sono termini generici non usati nel modello."
+    },
+    {
+      "lvl": 1,
+      "argomento": "La psicologia del lavoro in Italia",
+      "q": "Chi è la figura principale della psicotecnica italiana, tollerata dal fascismo?",
+      "opts": [
+        "Padre Agostino Gemelli",
+        "Cesare Musatti",
+        "Francesco Novara",
+        "Adriano Olivetti"
+      ],
+      "why": "Padre Agostino Gemelli, medico e frate, fondatore dell'Università Cattolica, è la figura principale della psicotecnica italiana. Musatti e poi Novara guidarono il Centro di psicologia della Olivetti, voluto da Adriano Olivetti. Olivetti era l'imprenditore, non uno psicologo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "La psicologia del lavoro in Italia",
+      "q": "Che cosa erano le UMI introdotte alla Olivetti nel 1971?",
+      "opts": [
+        "Piccoli gruppi autonomi che montavano, collaudavano e riparavano",
+        "Centri di riqualificazione per lavoratori malati o infortunati",
+        "Linee di montaggio in movimento con ritmo costante e imposto",
+        "Uffici per colloqui sistematici affiancati ai test attitudinali"
+      ],
+      "why": "Le Unità di Montaggio Integrate erano gruppi autonomi di 10–30 persone che si occupavano di assemblaggio, collaudo, diagnosi e riparazione, concordando tempi e rotazioni. Il Centro di riqualificazione era un altro intervento, sul versante risorse umane. La linea in movimento è proprio quella abbandonata perché impoveriva i gesti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Storia: la modernizzazione",
+      "q": "Che cosa aggiunge la teoria dell'apprendimento sociale di Bandura (1977)?",
+      "opts": [
+        "Che si impara anche per imitazione",
+        "Che si impara solo per rinforzo diretto",
+        "Che il gruppo conta più dell'individuo",
+        "Che la motivazione dipende dal salario"
+      ],
+      "why": "Bandura mostra che si impara anche osservando e imitando gli altri, e da qui nascono i concetti di agentività e autoefficacia. Il solo rinforzo diretto è la visione comportamentista precedente. Il peso del gruppo è il contributo di Mayo e Lewin, e la motivazione ridotta al salario è la visione di Taylor."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: il taylorismo",
+      "q": "Perché il modello di Taylor viene definito pre-psicologico?",
+      "opts": [
+        "Mette al centro il fattore umano senza gli strumenti per capirlo",
+        "Nasce prima del primo laboratorio di psicologia sperimentale",
+        "Esclude del tutto il fattore umano dall'organizzazione del lavoro",
+        "Si basa solo sulle scale d'intelligenza di Binet e Simon"
+      ],
+      "why": "Taylor mette al centro il fattore umano, ma senza strumenti per comprenderne la complessità: la sua visione dell'uomo è ingenua e la motivazione ridotta al premio economico. Non precede la psicologia scientifica, perché il laboratorio di Wundt è del 1879. Non ignora il fattore umano, anzi lo seleziona e addestra."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: il taylorismo",
+      "q": "Secondo Taylor, da che cosa nasce il soldiering?",
+      "opts": [
+        "Dal lavorare in squadra invece che da soli",
+        "Dalle paghe troppo basse rispetto al compito",
+        "Dalla mancanza di relazioni sociali in fabbrica",
+        "Dalla monotonia dei compiti troppo semplificati"
+      ],
+      "why": "Per Taylor il sotto-lavoro sistematico nasce dal lavorare in squadra invece che come individui separati. Le paghe sono un tema dei suoi principi ma non la causa indicata. Monotonia e perdita di relazioni sono invece le critiche mosse al taylorismo, non le cause del soldiering secondo Taylor."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: il taylorismo",
+      "q": "Quale di queste NON è una critica mossa al taylorismo?",
+      "opts": [
+        "Lasciare troppa autonomia ai lavoratori",
+        "Rendere il lavoro ripetitivo e monotono",
+        "Imporre ritmi decisi dall'esterno",
+        "Ridurre le reti sociali dei lavoratori"
+      ],
+      "why": "Il taylorismo è criticato per gerarchia rigida, ritmi etero-determinati, ripetitività e monotonia, perdita di significato, rischi per la sicurezza e riduzione delle reti sociali. Il problema è semmai l'opposto dell'eccesso di autonomia: il lavoratore è un mero esecutore con poco controllo, come nel modello di Karasek."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: il taylorismo",
+      "q": "Quale pratica di oggi è considerata un'eredità della one best way di Taylor?",
+      "opts": [
+        "Le buone prassi",
+        "La job rotation",
+        "I gruppi autonomi",
+        "I T-Group"
+      ],
+      "why": "Le buone prassi sono indicate come erede della one best way, insieme a selezione, formazione e premi individuali. La job rotation nasce come idea motivazionale, non tayloristica. Gruppi autonomi e T-Group appartengono alla tradizione che supera il taylorismo, valorizzando autonomia e gruppo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: l'istituzione",
+      "q": "Qual era la differenza tra Army Alpha e Army Beta?",
+      "opts": [
+        "L'Alpha era verbale, il Beta non verbale per chi non leggeva",
+        "L'Alpha era non verbale, il Beta verbale per chi sapeva leggere",
+        "L'Alpha misurava l'intelligenza, il Beta la personalità",
+        "L'Alpha era per gli ufficiali, il Beta per i soldati semplici"
+      ],
+      "why": "Yerkes adattò lo Stanford-Binet creando l'Army Alpha, verbale, e l'Army Beta, non verbale, per le reclute che non sapevano leggere. La seconda opzione inverte i due test. Entrambi misuravano abilità mentali, non la personalità, e la distinzione non era tra gradi militari ma tra alfabetizzati e analfabeti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: l'istituzione",
+      "q": "Quale lezione si trae dall'uso dei test fatto da Yerkes negli anni '20?",
+      "opts": [
+        "Il testing non è neutro: dipende da come e per cosa si usa",
+        "I test di gruppo sono meno validi di quelli individuali",
+        "I test non verbali sono più equi di quelli verbali",
+        "I test militari non si possono usare nelle aziende"
+      ],
+      "why": "Yerkes era attivo nel movimento eugenetico e usò i test per sostenere politiche migratorie selettive (1923): la dispensa ne conclude che il testing psicologico non è mai neutro. Il confronto tra test di gruppo e individuali o tra verbali e non verbali non è il punto. Anzi, la logica dei test militari passò proprio alla selezione industriale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: Mayo e Hawthorne",
+      "q": "Quale affermazione sugli studi di Hawthorne è corretta?",
+      "opts": [
+        "Gli esperimenti sull'illuminazione del 1924 si devono a Snow",
+        "Dimostrarono che più luce aumenta sempre la produzione",
+        "Avevano un rigoroso gruppo di controllo",
+        "Le operaie furono scelte a caso tra le dipendenti"
+      ],
+      "why": "La prima fase (1924–27) sull'illuminazione si deve a Snow, non a Mayo: è una nota d'esame. L'efficienza non seguiva affatto l'intensità luminosa. Kompier (2006) critica proprio l'assenza di un gruppo di controllo e la scelta di operaie disponibili e cooperative, non casuali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: Mayo e Hawthorne",
+      "q": "Quale critica muove Kompier (2006) agli studi di Hawthorne?",
+      "opts": [
+        "Le operaie meno cooperative venivano sostituite",
+        "Furono raccolte troppo poche interviste ai lavoratori",
+        "Si studiarono soltanto le condizioni fisiche del lavoro",
+        "I risultati non vennero mai pubblicati ufficialmente"
+      ],
+      "why": "Kompier segnala operaie scelte perché cooperative, assenza di gruppo di controllo, sostituzione in corsa delle operaie poco cooperative e l'atteggiamento antisindacale di Mayo. Le interviste furono invece circa 20.000, un'eredità solida degli studi. Si partì dalle condizioni fisiche ma si arrivò ai fattori sociali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: Mayo e Hawthorne",
+      "q": "Che cosa hanno mostrato le rianalisi degli studi di Hawthorne (Jones, 1990; Levitt e List, 2011)?",
+      "opts": [
+        "Pause e aumenti pesavano più di quanto dichiarato",
+        "La produzione saliva sempre in ogni fase",
+        "La cooperazione delle operaie era del tutto spontanea",
+        "L'illuminazione era il fattore più importante"
+      ],
+      "why": "Le rianalisi mostrano che la produzione non saliva sempre, che pause e aumenti di stipendio pesavano più di quanto dichiarato e che la cooperazione non era così spontanea. Le altre opzioni ripetono il racconto classico che proprio le rianalisi ridimensionano, oppure contraddicono i risultati sull'illuminazione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: Lewin e i gruppi",
+      "q": "Nello studio di Lewin (1939), che cosa fa il gruppo con leader democratico quando il leader si assenta?",
+      "opts": [
+        "Continua a lavorare da solo",
+        "Si blocca e diventa aggressivo",
+        "Si disperde e smette di cooperare",
+        "Aumenta molto la quantità prodotta"
+      ],
+      "why": "Con il leader democratico il gruppo continua a lavorare anche da solo, con aggressività minima e qualità invariata. Bloccarsi e mostrare aggressività è tipico del gruppo autoritario. Disperdersi e cooperare poco è tipico del laissez-faire. La quantità prodotta dal gruppo democratico è anzi un po' minore."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: l'espansione",
+      "q": "Quale di questi strumenti NON nasce nel periodo 1940–1959?",
+      "opts": [
+        "La scala Likert per gli atteggiamenti",
+        "L'alfa di Cronbach",
+        "La tecnica degli incidenti critici",
+        "L'assessment center per i manager"
+      ],
+      "why": "La misura degli atteggiamenti di Likert risale al 1932, quindi al periodo 1920–1939. L'alfa di Cronbach (1951), gli incidenti critici di Flanagan (1954) e l'assessment center di Bray (1956) appartengono invece all'espansione del 1940–1959."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: la modernizzazione",
+      "q": "Quale evento ha inciso di più sulla disciplina nel periodo 1960–1979?",
+      "opts": [
+        "Nuove leggi contro la discriminazione al lavoro",
+        "L'inizio della guerra fredda",
+        "Fusioni, licenziamenti collettivi e offshoring",
+        "L'apice del neocomportamentismo"
+      ],
+      "why": "Negli anni '60–'70 arrivano il Civil Rights Act (1964) e la sentenza Griggs v. Duke Power (1971), l'evento del periodo più citato all'esame. La guerra fredda (1947) e l'apice del neocomportamentismo appartengono al 1940–1959. Fusioni, licenziamenti collettivi e offshoring caratterizzano il 1980–2010."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: la modernizzazione",
+      "q": "In che modo il Job Characteristics Model (1975) ribalta l'impostazione taylorista?",
+      "opts": [
+        "Il lavoro va progettato attorno ai bisogni delle persone",
+        "Il lavoratore deve adattarsi al compito già definito",
+        "Il lavoro va scomposto nei movimenti più semplici",
+        "La motivazione si ottiene con paghe differenziate"
+      ],
+      "why": "Con Hackman e Oldham non è più il lavoratore che si adatta al lavoro, ma il lavoro che va progettato attorno ai bisogni delle persone. Adattare il lavoratore al compito, scomporre i movimenti e motivare con le paghe sono invece principi tipici di Taylor."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: la modernizzazione",
+      "q": "Negli anni '60–'70 i test di personalità vengono criticati. Su cosa si sposta l'attenzione nella selezione?",
+      "opts": [
+        "Sui comportamenti, con l'intervista come norma",
+        "Sui tratti misurati con questionari più lunghi",
+        "Sui test di intelligenza non verbali",
+        "Sulla grafologia e sull'osservazione del volto"
+      ],
+      "why": "I test di personalità sono ritenuti poco predittivi, l'intervista di selezione diventa la norma e l'attenzione si sposta dai tratti e dagli esiti ai comportamenti. Puntare su tratti misurati meglio va nella direzione opposta. Grafologia e fisiognomica erano già state smontate come metodi pseudo-scientifici negli anni '20–'30."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: affinamento e adattamento",
+      "q": "Quale avanzamento scientifico caratterizza il periodo 1980–2010?",
+      "opts": [
+        "L'introduzione dei livelli di analisi",
+        "L'analisi fattoriale di Spearman",
+        "Il QI e le scale d'intelligenza",
+        "La scala Likert per gli atteggiamenti"
+      ],
+      "why": "Nel 1980–2010 emergono i livelli di analisi, insieme a meta-analisi, CFA, SEM e modelli multilivello. L'analisi fattoriale di Spearman (1904) e la scala di Binet e Simon (1905) appartengono al 1900–1914. La scala Likert è degli anni '30."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: affinamento e adattamento",
+      "q": "Nella meta-analisi di Cohen-Charash e Spector (2001), quale giustizia è più legata alla performance?",
+      "opts": [
+        "La giustizia procedurale",
+        "La giustizia distributiva",
+        "La giustizia interazionale",
+        "Tutte e tre allo stesso modo"
+      ],
+      "why": "La giustizia procedurale ha la relazione più forte con la performance (.47), contro .15 della distributiva e .06 dell'interazionale. Le tre forme quindi non pesano allo stesso modo. Sia la distributiva sia la procedurale riducono anche i comportamenti controproduttivi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: affinamento e adattamento",
+      "q": "Che cosa dimostra lo studio di campo di Greenberg (1990) sul taglio degli stipendi?",
+      "opts": [
+        "Il modo di comunicare la decisione cambia il comportamento",
+        "Un taglio degli stipendi provoca sempre gli stessi furti",
+        "Conta solo l'entità del danno economico subito",
+        "La spiegazione del capo non ha effetti sui furti"
+      ],
+      "why": "A parità di taglio del 15%, i furti quasi triplicano dove la spiegazione è inadeguata e le dimissioni sono 12 contro 1. L'ipotesi taglio-furti è vera solo in parte: conta come il cambiamento viene comunicato, cioè la giustizia interazionale. Le altre opzioni negano proprio questo risultato."
+    },
+    {
+      "lvl": 2,
+      "argomento": "I livelli di analisi",
+      "q": "Che cosa mostra la meta-analisi di Beus et al. (2010) su clima di sicurezza e infortuni?",
+      "opts": [
+        "Infortunio→clima è un po' più forte di clima→infortunio",
+        "Clima→infortunio è molto più forte di infortunio→clima",
+        "Clima e infortuni non sono correlati tra loro",
+        "La relazione cresce se il periodo di raccolta è lungo"
+      ],
+      "why": "Il risultato è controintuitivo: chi si è infortunato percepisce l'ambiente come meno sicuro, e questa direzione (−.29) è leggermente più forte di quella dal clima agli infortuni. La relazione esiste, quindi non sono scorrelati. Inoltre si indebolisce, non cresce, quanto più è lungo il periodo di raccolta dei dati."
+    },
+    {
+      "lvl": 2,
+      "argomento": "I livelli di analisi",
+      "q": "Che cosa hanno trovato Taht et al. (2020) sui giovani europei?",
+      "opts": [
+        "Con poca diseguaglianza, lo scarto stabili-temporanei quasi scompare",
+        "Con molta diseguaglianza, i giovani stabili sono più soddisfatti",
+        "La diseguaglianza non influisce sulla soddisfazione di vita",
+        "I contratti temporanei rendono sempre più soddisfatti"
+      ],
+      "why": "Dove le diseguaglianze sono maggiori la soddisfazione di vita è più bassa per tutti; dove sono minori, la differenza tra contratti stabili e temporanei quasi scompare. Dire che la diseguaglianza non influisce contraddice lo studio. I contratti temporanei non sono mai indicati come più soddisfacenti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "I livelli di analisi",
+      "q": "Secondo Chiocchio ed Essiembre (2009), in quali team la coesione conta di più per la performance?",
+      "opts": [
+        "Nei team di progetto",
+        "Nei team di produzione",
+        "Nei team di servizi",
+        "In tutti allo stesso modo"
+      ],
+      "why": "Lo studio, collocato al livello di gruppo, mostra che la coesione pesa di più sulla performance nei team di progetto rispetto a quelli di produzione o di servizi. Quindi il legame non è uguale in tutti i tipi di team."
+    },
+    {
+      "lvl": 2,
+      "argomento": "I livelli di analisi",
+      "q": "Perché la distinzione within-between è importante secondo McCormick et al. (2020)?",
+      "opts": [
+        "Le correlazioni possono cambiare grandezza o segno tra i livelli",
+        "Le correlazioni restano identiche a ogni livello di analisi",
+        "Il livello between è sempre più affidabile del within",
+        "Il livello within si usa solo negli studi di laboratorio"
+      ],
+      "why": "McCormick et al. mostrano che molte correlazioni tra gli stessi costrutti cambiano grandezza o addirittura segno passando da un livello all'altro. Ciò che rende felice un lavoratore in un momento non coincide con ciò che rende alcuni lavoratori più felici di altri. Nessun livello è dichiarato più affidabile in assoluto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Cos'è il lavoro",
+      "q": "Che cosa mostra l'esempio dell'orario a menù di un'azienda metalmeccanica?",
+      "opts": [
+        "Il lavoro è una costruzione sociale che si può rinegoziare",
+        "Il lavoro prescritto coincide con quello effettivo",
+        "L'orario va fissato dalla direzione in modo rigido",
+        "La produttività cresce solo riducendo le ore annue"
+      ],
+      "why": "I lavoratori indicano le preferenze, un software le incrocia con le esigenze produttive e le ore si calcolano su base annua: il lavoro si riconfigura con dialogo e negoziazione, a vantaggio di produttività e benessere. Il libro sottolinea anzi lo scarto tra lavoro prescritto ed effettivo. L'orario rigido deciso dall'alto è l'opposto dell'esempio."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Storia: sintesi",
+      "q": "Come cambia l'idea di persona nella storia della disciplina?",
+      "opts": [
+        "Da ingranaggio da addestrare a persona sociale, motivata e agente",
+        "Da persona sociale a ingranaggio da selezionare con i test",
+        "Da essere motivato dal salario a lavoratore senza bisogni",
+        "Da membro del gruppo a individuo isolato e razionale"
+      ],
+      "why": "La sintesi del capitolo descrive il passaggio dall'uomo come ingranaggio (Taylor, psicotecnica) alla persona sociale (Mayo, Lewin), motivata (Maslow, Herzberg, Hackman e Oldham), agente (Bandura) e sensibile alla giustizia (Greenberg). Le altre opzioni descrivono il percorso al contrario o in direzioni non previste."
+    },
+    {
+      "lvl": 3,
+      "argomento": "I livelli di analisi",
+      "q": "Una ricerca studia come il rumore in ufficio influisce sugli errori di battitura. A quale livello di analisi si colloca?",
+      "opts": [
+        "Soggetto-compito",
+        "Intrasoggettivo",
+        "Organizzativo",
+        "Sociale"
+      ],
+      "why": "Lo studio guarda all'interazione tra la persona e il compito in determinate condizioni, come nell'esempio di Szalma e Hancock sul rumore: è il livello soggetto-compito. L'intrasoggettivo riguarderebbe processi interni come motivazione o coping. Organizzativo e sociale guardano a clima e cultura o a macro-processi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "I livelli di analisi",
+      "q": "Un'università studia come disoccupazione e insicurezza influenzano il benessere dei giovani in vari paesi. Che livello è?",
+      "opts": [
+        "Sociale",
+        "Organizzativo",
+        "Di gruppo",
+        "Intrasoggettivo"
+      ],
+      "why": "Disoccupazione, diseguaglianze e confronto tra paesi sono macro-processi socioeconomici: è il livello sociale, come nell'esempio di Taht et al. (2020). Il livello organizzativo riguarda cultura e clima di un'organizzazione, quello di gruppo il team come unità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "I livelli di analisi",
+      "q": "Un'azienda indaga se il clima di sicurezza percepito nei suoi reparti è legato agli infortuni. Che livello è?",
+      "opts": [
+        "Organizzativo",
+        "Soggetto-compito",
+        "Di gruppo",
+        "Sociale"
+      ],
+      "why": "Il clima di un'organizzazione è il fuoco del livello organizzativo, come nell'esempio di Beus et al. (2010). Il livello soggetto-compito riguarda l'interazione con il compito, quello di gruppo il team come unità. Il livello sociale guarda a fenomeni che vanno oltre la singola organizzazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "I livelli di analisi",
+      "q": "Un ricercatore indaga quanto la coesione di un'équipe chirurgica predica i risultati dell'équipe. Che livello è?",
+      "opts": [
+        "Di gruppo",
+        "Intrasoggettivo",
+        "Soggetto-compito",
+        "Organizzativo"
+      ],
+      "why": "Il gruppo è studiato come unità, non come somma di individui, e l'équipe chirurgica è proprio l'esempio delle slide per questo livello. La coesione legata alla performance richiama Chiocchio ed Essiembre. L'organizzativo riguarderebbe l'intero ospedale, il soggetto-compito il singolo chirurgo con il suo compito."
+    },
+    {
+      "lvl": 3,
+      "argomento": "I livelli di analisi",
+      "q": "Uno studio chiede a migliaia di lavoratori che cosa li motiva: apprezzamento, sicurezza del posto, paga. Che livello è?",
+      "opts": [
+        "Intrasoggettivo",
+        "Soggetto-compito",
+        "Organizzativo",
+        "Sociale"
+      ],
+      "why": "La motivazione è un processo interno alla persona, quindi siamo al livello intrasoggettivo, come nell'esempio di Wiley (1995) sui 40 anni di studi su cosa motiva. Il fatto che i partecipanti siano molti non rende lo studio sociale od organizzativo: conta il fuoco dell'analisi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Le tre anime della disciplina",
+      "q": "Per ridurre il sovraccarico, un'azienda ridisegna i turni con orari più flessibili. Quale anima della disciplina è in gioco?",
+      "opts": [
+        "Psicologia delle organizzazioni",
+        "Psicologia delle risorse umane",
+        "Psicologia del lavoro",
+        "Psicotecnica"
+      ],
+      "why": "Nell'esempio dello stress, intervenire sulla struttura (orari più flessibili) è tipico della psicologia delle organizzazioni. Studiare le fonti di strain come il sovraccarico è psicologia del lavoro, valutare lo stress per tutelare il benessere è psicologia delle risorse umane. La psicotecnica è una tappa storica, non una delle tre anime."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Le tre anime della disciplina",
+      "q": "Un'azienda ti chiede di progettare il sistema di valutazione delle prestazioni del personale. In quale ambito lavori?",
+      "opts": [
+        "Psicologia delle risorse umane",
+        "Psicologia delle organizzazioni",
+        "Psicologia del lavoro",
+        "Psicologia dei gruppi"
+      ],
+      "why": "Selezione, valutazione delle prestazioni, carriera, formazione e tutela del benessere sono gli esempi della psicologia delle risorse umane. Struttura, leadership e cambiamento sono tipici delle organizzazioni. Tempi di lavoro, fatica mentale e rumore della psicologia del lavoro in senso stretto."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Le tre anime della disciplina",
+      "q": "Una ricerca misura carico e fatica mentale dei controllori di volo durante il turno. In quale ambito rientra?",
+      "opts": [
+        "Psicologia del lavoro",
+        "Psicologia delle risorse umane",
+        "Psicologia delle organizzazioni",
+        "Psicologia sociale"
+      ],
+      "why": "Carico e fatica mentale sono esempi tipici della psicologia del lavoro in senso stretto, che studia l'attività lavorativa in diverse condizioni con le persone come addette a un compito. Le risorse umane si occupano di gestione e valutazione del personale, le organizzazioni di struttura e funzionamento dei team."
+    },
+    {
+      "lvl": 3,
+      "argomento": "La psicologia del lavoro in Italia",
+      "q": "Alla Olivetti chi aveva subito un infortunio era seguito con counselling invece di essere demansionato. Quale anima?",
+      "opts": [
+        "Psicologia delle risorse umane",
+        "Psicologia delle organizzazioni",
+        "Psicologia del lavoro",
+        "Psicotecnica"
+      ],
+      "why": "Il Centro di riqualificazione per chi aveva avuto malattie o infortuni è l'intervento della Olivetti sul versante risorse umane, un antenato del welfare aziendale. Le UMI sono l'intervento organizzativo, mentre lo studio dei colloqui sulla linea in movimento riguarda la psicologia del lavoro."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Storia: il taylorismo",
+      "q": "Un capo reparto cronometra ogni gesto degli operai per trovare il metodo più rapido di montaggio. Quale principio di Taylor applica?",
+      "opts": [
+        "La one best way",
+        "L'uomo giusto al posto giusto",
+        "Le paghe differenziate",
+        "L'equa ripartizione del lavoro"
+      ],
+      "why": "Scomporre il compito e analizzare tempi e movimenti per trovare l'unico modo ottimale è la one best way. Scegliere il lavoratore adatto è l'uomo giusto al posto giusto. Le paghe differenziate legano il compenso alla complessità e l'equa ripartizione separa chi progetta da chi esegue."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Storia: il taylorismo",
+      "q": "In una fabbrica gli ingegneri decidono come svolgere ogni compito e gli operai si limitano a eseguire. Quale principio di Taylor è?",
+      "opts": [
+        "L'equa ripartizione del lavoro",
+        "La one best way",
+        "Il training analitico",
+        "L'uomo giusto al posto giusto"
+      ],
+      "why": "Per Taylor l'equa ripartizione del lavoro significa che la direzione progetta e gli operai eseguono. La one best way riguarda il metodo ottimale per il compito, il training analitico l'addestramento preciso su cosa fare e quando fare pause. L'uomo giusto al posto giusto riguarda la selezione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Storia: Mayo e Hawthorne",
+      "q": "In un reparto la produttività sale anche quando si fingono cambiamenti, perché i dipendenti sanno di essere studiati. Di che si tratta?",
+      "opts": [
+        "Effetto Hawthorne",
+        "Soldiering",
+        "Groupthink",
+        "Serendipity"
+      ],
+      "why": "Il comportamento cambia per la partecipazione alla ricerca e non per le manipolazioni: è l'effetto Hawthorne, come le operaie che lavoravano bene anche quando si fingeva di cambiare le lampadine. Il soldiering è il sotto-lavoro sistematico, il groupthink il pensiero poco autonomo del gruppo. La serendipity è la scoperta casuale da parte del ricercatore."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Storia: Lewin e i gruppi",
+      "q": "Un responsabile decide tutto da solo, critica e valuta ogni lavoro. Secondo lo studio di Lewin, che cosa è probabile?",
+      "opts": [
+        "Alta produttività, ma gruppo aggressivo e bloccato senza il leader",
+        "Poca produttività e gruppo che si disperde senza il leader",
+        "Produttività un po' minore ma gruppo autonomo senza il leader",
+        "Alta produttività e gruppo che continua da solo senza il leader"
+      ],
+      "why": "È lo stile autoritario: produttività alta e decisioni rapide, ma ragazzi aggressivi che si bloccano quando il leader manca. Disperdersi è tipico del laissez-faire. Continuare da solo, con produttività appena minore in quantità, è tipico dello stile democratico."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Storia: Lewin e i gruppi",
+      "q": "Un responsabile lascia che ognuno faccia come crede, senza dare indicazioni. Secondo Lewin, che cosa è probabile?",
+      "opts": [
+        "Gruppo poco produttivo e poco cooperativo",
+        "Gruppo molto produttivo ma aggressivo",
+        "Gruppo autonomo con aggressività minima",
+        "Gruppo rapido nelle decisioni comuni"
+      ],
+      "why": "Lo stile laissez-faire produce un gruppo poco produttivo e poco cooperativo, che si disperde senza il leader. Alta produttività con aggressività descrive lo stile autoritario, autonomia e aggressività minima lo stile democratico. Le decisioni rapide sono un tratto dello stile autoritario."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Storia: test situazionali",
+      "q": "Gestisci tre impiegati che litigano sulle ferie e scegli di raccogliere le loro preferenze e poi decidere tu. Come si classifica?",
+      "opts": [
+        "Totalmente adeguata, leadership consultiva",
+        "Adeguata, leadership delegativa",
+        "Inadeguata, leadership consensuale",
+        "Totalmente inadeguata, leadership direttiva"
+      ],
+      "why": "Nel test situazionale delle slide, raccogliere le preferenze e poi decidere è la risposta totalmente adeguata, con stile consultivo. Chiedere agli impiegati di preparare il piano garantendo la copertura è adeguata e delegativa. La riunione per un piano accettabile a tutti è inadeguata e consensuale, comunicare tu le ferie è totalmente inadeguata e direttiva."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Storia: test situazionali",
+      "q": "Nello stesso caso delle ferie, chiedi agli impiegati di preparare loro il piano purché l'ufficio resti coperto. Come si classifica?",
+      "opts": [
+        "Adeguata, leadership delegativa",
+        "Totalmente adeguata, leadership consultiva",
+        "Inadeguata, leadership consensuale",
+        "Totalmente inadeguata, leadership direttiva"
+      ],
+      "why": "Affidare agli impiegati la programmazione con il vincolo della copertura è una risposta adeguata con stile delegativo. La totalmente adeguata è raccogliere le preferenze e poi decidere (consultiva). Cercare in riunione un piano che vada bene a tutti è inadeguata (consensuale) e decidere tutto da soli è totalmente inadeguata (direttiva)."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Storia: la modernizzazione",
+      "q": "Nell'esempio del venditore di auto, «accogliere le obiezioni del cliente senza contraddirlo» è:",
+      "opts": [
+        "Un comportamento",
+        "Un tratto",
+        "Un outcome",
+        "Un'abilità di base"
+      ],
+      "why": "Nell'esempio delle slide i tratti sono comunicazione, conoscenza del prodotto e orientamento al cliente; i comportamenti sono azioni osservabili come fare domande aperte, invitare a provare l'auto e accogliere le obiezioni; gli outcome sono auto vendute, fatturato e customer satisfaction. Accogliere le obiezioni è quindi un comportamento."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Storia: la modernizzazione",
+      "q": "Nell'esempio del venditore di auto, il numero di auto vendute al mese è:",
+      "opts": [
+        "Un outcome",
+        "Un comportamento",
+        "Un tratto",
+        "Una competenza"
+      ],
+      "why": "Le auto vendute al mese, come fatturato, margine per vendita e customer satisfaction, sono outcome, cioè risultati. I comportamenti sono le azioni del venditore, come le domande aperte per capire i bisogni. I tratti sono caratteristiche come la capacità relazionale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Storia: affinamento e adattamento",
+      "q": "Un'azienda taglia gli stipendi del 15% e il capo lo comunica in fretta, freddo, dicendo che deve prendere un aereo. Cosa prevede Greenberg?",
+      "opts": [
+        "Più furti e più dimissioni che con una spiegazione adeguata",
+        "Gli stessi furti che con una spiegazione adeguata",
+        "Meno furti perché la notizia viene data in fretta",
+        "Nessun effetto, perché il danno economico è lo stesso"
+      ],
+      "why": "È lo stabilimento B dello studio di Greenberg: con la spiegazione inadeguata i furti quasi triplicano rispetto a quello con spiegazione adeguata e le dimissioni volontarie sono 12 contro 1. A parità di danno distributivo, il modo di comunicare (giustizia interazionale) cambia il comportamento."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Storia: affinamento e adattamento",
+      "q": "Un dipendente dice: «Le decisioni qui vengono prese in modo imparziale e con informazioni accurate». Di quale giustizia parla?",
+      "opts": [
+        "Procedurale",
+        "Distributiva",
+        "Interazionale",
+        "Retributiva"
+      ],
+      "why": "L'equità del processo decisionale, imparziale e basato su informazioni accurate, è la giustizia procedurale. La distributiva riguarda ciò che si riceve («il mio stipendio è equo»). L'interazionale riguarda il rispetto e la dignità con cui si è trattati. Retributiva non è una delle tre forme."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Storia: affinamento e adattamento",
+      "q": "Un dipendente dice: «Il mio capo mi tratta sempre con rispetto e dignità». Di quale giustizia parla?",
+      "opts": [
+        "Interazionale",
+        "Procedurale",
+        "Distributiva",
+        "Organizzativa formale"
+      ],
+      "why": "Rispetto e dignità nel trattamento riguardano la qualità della comunicazione, cioè la giustizia interazionale o relazionale (item di Niehoff e Moorman, 1993). La procedurale riguarda il processo decisionale, la distributiva l'equità di ciò che si riceve."
+    },
+    {
+      "lvl": 3,
+      "argomento": "La psicologia del lavoro in Italia",
+      "q": "Alla Olivetti i colloqui mostrano che la linea in movimento produce ansia e più scarti. Qual è stata la risposta?",
+      "opts": [
+        "Tornare alla linea tradizionale e rivedere i cottimi",
+        "Accelerare la linea e premiare i più veloci",
+        "Selezionare operai più adatti alla linea mobile",
+        "Introdurre pause più lunghe lasciando la linea"
+      ],
+      "why": "I colloqui del Centro di psicologia mostrarono che la linea in movimento impoveriva i gesti e produceva insoddisfazione, ansia e scarti: si tornò alla linea tradizionale e si rividero i cottimi. Accelerare o selezionare operai più adatti sarebbe stata una risposta taylorista, opposta allo spirito del Centro."
+    }
+  ]
+}

@@ -1,0 +1,631 @@
+{
+  "materia": "Psicologia del pensiero",
+  "modulo": 3,
+  "titolo_modulo": "Conferma induttiva, ubiquità dei giudizi di conferma, induzione categoriale",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Conferma induttiva",
+      "q": "A quale delle due domande sull'induzione risponde la conferma induttiva?",
+      "opts": [
+        "Qual è l'impatto delle premesse sulla conclusione",
+        "Qual è la probabilità della conclusione date le premesse",
+        "La conclusione segue necessariamente dalle premesse",
+        "Le premesse sono tutte vere e pertinenti"
+      ],
+      "why": "La conferma induttiva riguarda quanto un'evidenza cambia la credibilità di un'ipotesi. La probabilità della conclusione è oggetto del ragionamento probabilistico. La necessità della conclusione riguarda la deduzione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Conferma bayesiana",
+      "q": "Quando un'evidenza E conferma un'ipotesi H secondo il criterio bayesiano?",
+      "opts": [
+        "Quando P(H|E) > P(H)",
+        "Quando P(H|E) > 0,5",
+        "Quando P(E|H) = 1",
+        "Quando P(H|E) > P(¬H|E)"
+      ],
+      "why": "C'è conferma quando l'evidenza aumenta la probabilità dell'ipotesi rispetto a quella iniziale. Che P(H|E) superi 0,5 o superi P(¬H|E) riguarda la probabilità dell'ipotesi, non l'impatto dell'evidenza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Conferma bayesiana",
+      "q": "Quando un'evidenza E è neutrale rispetto a un'ipotesi H?",
+      "opts": [
+        "Quando P(H|E) = P(H)",
+        "Quando P(H|E) = 0,5",
+        "Quando P(E) = P(H)",
+        "Quando P(E|H) = P(H|E)"
+      ],
+      "why": "C'è neutralità quando l'evidenza non cambia la probabilità dell'ipotesi: P(H|E) = P(H), quindi c(H,E) = 0. P(H|E) = 0,5 indica solo incertezza massima, non assenza di impatto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Probabilità e conferma",
+      "q": "Un'ipotesi può restare improbabile anche se un'evidenza la conferma?",
+      "opts": [
+        "Sì, l'evidenza può aumentarne la probabilità senza renderla alta",
+        "No, se un'evidenza conferma un'ipotesi la rende probabile",
+        "No, la conferma richiede che P(H|E) superi 0,5",
+        "Sì, ma solo se l'evidenza è neutrale rispetto all'ipotesi"
+      ],
+      "why": "Probabilità e conferma sono giudizi distinti. Con un test positivo e prevalenza 1%, P(h|e) sale al 7,5%: l'ipotesi resta improbabile, ma la sua probabilità è aumentata di 7,5 volte, quindi è confermata."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Probabilità e conferma",
+      "q": "Prevalenza 1%, P(malattia|test +) = 7,5%. Il test positivo conferma la malattia? È probabile?",
+      "opts": [
+        "La conferma, ma la malattia resta improbabile",
+        "Non la conferma, perché resta improbabile",
+        "La conferma e la rende probabile",
+        "Non la conferma e la rende improbabile"
+      ],
+      "why": "P(h|e) = 7,5% è maggiore di P(h) = 1%, quindi c'è conferma. Ma P(h|e) è molto inferiore a P(¬h|e) = 92,5%, quindi la malattia resta improbabile. Sono due domande diverse."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Misure di conferma",
+      "q": "Quale formula corrisponde alla misura di conferma D di Carnap?",
+      "opts": [
+        "p(h|e) − p(h)",
+        "ln[p(h|e) / p(h)]",
+        "ln[p(e|h) / p(e|¬h)]",
+        "p(e|h) − p(e|¬h)"
+      ],
+      "why": "D di Carnap è la differenza tra probabilità a posteriori e a priori. ln[p(h|e)/p(h)] è la R di Keynes, ln[p(e|h)/p(e|¬h)] la L di Good, p(e|h) − p(e|¬h) la N di Nozick."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Misure di conferma",
+      "q": "A chi è attribuita la misura di conferma p(e|h) − p(e|¬h)?",
+      "opts": [
+        "Nozick",
+        "Carnap",
+        "Keynes",
+        "Good"
+      ],
+      "why": "La misura N, o z, di Nozick è la differenza tra le verosimiglianze. Carnap ha proposto D e C, Keynes il rapporto R, Good il logaritmo del rapporto tra verosimiglianze L."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Misure di conferma",
+      "q": "A chi è attribuita la misura ln[p(e|h) / p(e|¬h)]?",
+      "opts": [
+        "Good",
+        "Keynes",
+        "Nozick",
+        "Carnap"
+      ],
+      "why": "Il logaritmo del rapporto tra verosimiglianze è la misura L di Good. Keynes usa il logaritmo del rapporto tra probabilità a posteriori e a priori. Nozick usa la differenza tra verosimiglianze."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Misure di conferma",
+      "q": "Su cosa concordano tutte le misure di conferma bayesiana?",
+      "opts": [
+        "Sul segno: conferma, neutralità o disconferma",
+        "Sull'ordinamento quantitativo degli argomenti",
+        "Sul valore numerico della conferma",
+        "Sulla probabilità a posteriori dell'ipotesi"
+      ],
+      "why": "Tutte le misure concordano sul segno, cioè se c'è conferma, neutralità o disconferma, ma possono ordinare diversamente argomenti diversi. Per questo si discute quali siano le più fondate normativamente, tipicamente l e z."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Utilità della conferma",
+      "q": "Perché in un processo può servire il valore probatorio di una singola prova?",
+      "opts": [
+        "Per decidere se ammetterla, a prescindere dalla colpevolezza complessiva",
+        "Perché il verdetto si basa solo sulla prova più forte",
+        "Perché il valore probatorio coincide con la probabilità di colpevolezza",
+        "Perché la probabilità di colpevolezza non è quantificabile"
+      ],
+      "why": "Il verdetto richiede la probabilità di colpevolezza alla luce di tutte le prove, ma per decidere se ammettere un singolo elemento, come un movente, serve stimarne l'impatto. È un giudizio di conferma, non di probabilità assoluta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Utilità della conferma",
+      "q": "In medicina, a cosa serve un giudizio di conferma più che di probabilità?",
+      "opts": [
+        "A scegliere quale esame diagnostico prescrivere",
+        "A scegliere il trattamento da somministrare",
+        "A stimare la prevalenza della malattia",
+        "A calcolare gli effetti collaterali di un farmaco"
+      ],
+      "why": "Per scegliere un trattamento serve la probabilità delle ipotesi. Per scegliere un esame serve il suo valore informativo atteso, cioè quanto sposterà la probabilità a prescindere dall'esito: un giudizio di impatto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Esperimento delle urne",
+      "q": "Cosa è emerso nell'esperimento delle urne di Tentori e colleghi (2007)?",
+      "opts": [
+        "Giudizi di conferma accurati, giudizi di probabilità poco accurati",
+        "Giudizi di probabilità accurati, giudizi di conferma poco accurati",
+        "Entrambi i giudizi altamente accurati",
+        "Entrambi i giudizi poco accurati"
+      ],
+      "why": "I giudizi di probabilità erano poco accurati, mentre quelli di conferma erano buoni e correlati soprattutto con le misure più fondate, l e z. Il risultato è stato replicato con evidenza incerta da Mastropasqua e colleghi (2010)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tentori, Chater e Crupi (2016)",
+      "q": "Come sono stati ottenuti i valori oggettivi nello studio di Tentori, Chater e Crupi (2016)?",
+      "opts": [
+        "Da un questionario a 200 studenti su caratteristiche personali",
+        "Da estrazioni di biglie da due urne di composizione nota",
+        "Da dati epidemiologici sulla prevalenza di malattie",
+        "Dalla media dei giudizi dati da un gruppo di esperti"
+      ],
+      "why": "Duecento studenti hanno compilato un questionario, per esempio su patente, sci, console, e da lì si sono calcolati i valori oggettivi di probabilità e conferma per 56 argomenti. Un nuovo campione di 35 studenti ha poi dato i giudizi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tentori, Chater e Crupi (2016)",
+      "q": "Quale risultato ha ottenuto lo studio di Tentori, Chater e Crupi (2016)?",
+      "opts": [
+        "I giudizi di conferma sono più stabili e accurati di quelli di probabilità",
+        "I giudizi di probabilità sono più stabili e accurati di quelli di conferma",
+        "I due tipi di giudizio hanno la stessa stabilità e accuratezza",
+        "I giudizi di conferma dipendono dalla scala di risposta usata"
+      ],
+      "why": "I giudizi di conferma erano più stabili nel test-retest e più vicini ai valori oggettivi, e permettevano di prevedere gli errori nei giudizi di probabilità. Il risultato non dipendeva dalla misura né dalla scala usata."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tentori, Chater e Crupi (2016)",
+      "q": "Quale conclusione teorica si trae dallo studio di Tentori, Chater e Crupi?",
+      "opts": [
+        "La conferma sembra un giudizio cognitivo più primitivo della probabilità",
+        "La conferma è un derivato più complesso del giudizio di probabilità",
+        "La probabilità è la base su cui si costruisce la conferma",
+        "Conferma e probabilità sono lo stesso processo cognitivo"
+      ],
+      "why": "Formalmente la conferma è definita in funzione della probabilità, ma cognitivamente sembra un giudizio più primitivo e affidabile, forse la base su cui si costruisce, in modo più fragile, il giudizio di probabilità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Valutazione complessiva",
+      "q": "Come risultano le capacità induttive delle persone secondo il corso?",
+      "opts": [
+        "Scarse nei giudizi di probabilità, buone in quelli di conferma",
+        "Buone nei giudizi di probabilità, scarse in quelli di conferma",
+        "Scarse sia nei giudizi di probabilità sia di conferma",
+        "Buone sia nei giudizi di probabilità sia di conferma"
+      ],
+      "why": "Misurate con i giudizi di probabilità, le capacità induttive non sono ottimali, come mostrano le fallacie del modulo precedente. Misurate con i giudizi di impatto, sono sorprendentemente buone."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ragionamento causale",
+      "q": "Come si calcola il Δp nel ragionamento causale?",
+      "opts": [
+        "P(e|c presente) − P(e|c assente)",
+        "P(c|e presente) − P(c|e assente)",
+        "P(e|c presente) / P(e)",
+        "P(e ∧ c) − P(e)"
+      ],
+      "why": "Il Δp è la differenza tra la probabilità dell'effetto in presenza e in assenza della causa. È di fatto una misura di conferma applicata alla causalità, proposta da Jenkins e Ward (1965) e Allan (1980)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Condizionali",
+      "q": "Cosa richiede la tesi del supporto evidenziale per accettare 'se A, B'?",
+      "opts": [
+        "Che p(B|A) sia alto e superiore a p(B)",
+        "Che p(B|A) sia alto, a prescindere da p(B)",
+        "Che A e B siano entrambi veri",
+        "Che B implichi logicamente A"
+      ],
+      "why": "Secondo Douven e Verbrugge (2012) non basta che B sia probabile dato A, come vuole la tesi di Adams: serve anche che A confermi B, cioè p(B|A) > p(B). Così si spiegano i condizionali bizzarri."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Condizionali",
+      "q": "'Se il Brasile vince il mondiale, uscirà testa nei primi 10 milioni di lanci.' Perché suona strano?",
+      "opts": [
+        "A non ha alcun impatto su B, anche se p(B|A) è alto",
+        "p(B|A) è molto basso, quindi il condizionale è falso",
+        "A e B sono eventi incompatibili tra loro",
+        "Il condizionale nega l'antecedente"
+      ],
+      "why": "Con una moneta equa, testa nei primi 10 milioni di lanci è quasi certa, quindi p(B|A) è altissimo e la tesi di Adams lo accetterebbe. Ma A non cambia la probabilità di B: manca la rilevanza, come prevede la tesi del supporto evidenziale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Condizionali",
+      "q": "Perché i 'missing-link conditionals' risultano bizzarri secondo Krzyżanowska e colleghi (2017)?",
+      "opts": [
+        "Per assenza di rilevanza probabilistica tra antecedente e conseguente",
+        "Per motivi puramente pragmatici di cortesia conversazionale",
+        "Perché il conseguente ha probabilità bassa",
+        "Perché l'antecedente è sempre falso"
+      ],
+      "why": "I condizionali senza nesso risultano strani non per motivi solo pragmatici, ma perché l'antecedente non è rilevante per il conseguente in senso probabilistico. Un condizionale è asseribile solo se c'è questa rilevanza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Linguaggio e PMI",
+      "q": "A cosa è formalmente equivalente la Pointwise Mutual Information tra due parole?",
+      "opts": [
+        "A una misura di conferma",
+        "A una probabilità condizionata",
+        "A una misura di similarità categoriale",
+        "A una frequenza assoluta"
+      ],
+      "why": "La PMI, log[p(w1|w2)/p(w1)], ha la stessa forma della misura di conferma R. Paperno e colleghi (2014) hanno mostrato che i giudizi linguistici risentono di questa conferma."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Linguaggio e PMI",
+      "q": "Cosa hanno mostrato Paperno, Marelli, Tentori e Baroni (2014)?",
+      "opts": [
+        "Un effetto di conferma anche tra parole con la stessa probabilità",
+        "Che le persone scelgono sempre la parola più probabile",
+        "Che la PMI non influenza i giudizi linguistici",
+        "Che le parole simili sono giudicate meno probabili"
+      ],
+      "why": "Anche quando due parole target avevano la stessa probabilità di comparire con il contesto, i giudizi dipendevano dalla conferma. È un effetto di conferma subliminale, sotto la soglia della consapevolezza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Condizionamento classico",
+      "q": "Secondo Rescorla (1968), quale variabile è critica per il condizionamento?",
+      "opts": [
+        "La contingenza tra stimolo condizionato e incondizionato",
+        "La contiguità, cioè quante volte gli stimoli co-occorrono",
+        "L'intensità dello stimolo incondizionato",
+        "La durata dell'intervallo tra gli stimoli"
+      ],
+      "why": "Non basta la contiguità, cioè la co-occorrenza: conta quanto lo stimolo condizionato è informativo sull'incondizionato. Per questo la risposta si lega al campanello e non alla presenza costante di Pavlov."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Condizionamento classico",
+      "q": "Cosa produce una contingenza negativa tra CS e UCS?",
+      "opts": [
+        "Un condizionamento inibitorio",
+        "Un condizionamento eccitatorio",
+        "Nessun apprendimento",
+        "Un'estinzione immediata della risposta"
+      ],
+      "why": "Se il CS segnala una diminuzione della probabilità dell'UCS si impara a sopprimere una risposta: è il condizionamento inibitorio. La contingenza positiva produce quello eccitatorio, quella zero nessun apprendimento."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Condizionamento classico",
+      "q": "A quale misura di conferma corrisponde la teoria di Rescorla?",
+      "opts": [
+        "Alla misura di Nozick, p(e|h) − p(e|¬h)",
+        "Alla misura di Carnap, p(h|e) − p(h)",
+        "Alla misura di Keynes, ln[p(h|e)/p(h)]",
+        "Alla Pointwise Mutual Information"
+      ],
+      "why": "Per Rescorla c'è apprendimento solo con contingenza positiva o negativa, mai con contingenza zero, proprio come previsto dalla misura di Nozick, la differenza tra le verosimiglianze."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Condizionamento classico",
+      "q": "L'UCS compare nel 60% delle prove con CS e nel 60% di quelle senza. Ci sarà apprendimento?",
+      "opts": [
+        "No, la contingenza è zero",
+        "Sì, condizionamento eccitatorio",
+        "Sì, condizionamento inibitorio",
+        "Sì, perché la contiguità è alta"
+      ],
+      "why": "Δp = 0,6 − 0,6 = 0: il CS non è informativo sull'UCS, quindi secondo Rescorla non c'è apprendimento, nonostante gli stimoli co-occorrano spesso. Conta la contingenza, non la contiguità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ubiquità",
+      "q": "In quali domini emergono i giudizi di conferma, secondo il modulo?",
+      "opts": [
+        "Causalità, condizionali, linguaggio, apprendimento, memoria, stereotipi",
+        "Solo nei compiti di aggiornamento di ipotesi esplicite",
+        "Solo nel ragionamento deduttivo e nei sillogismi",
+        "Solo nelle decisioni economiche in condizioni di rischio"
+      ],
+      "why": "La logica della conferma si ritrova in ragionamento causale, condizionali, linguaggio, condizionamento, percezione, memoria e stereotipi: da qui il termine ubiquità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Perché la conferma batte la probabilità",
+      "q": "Quale congettura spiega perché la conferma è più affidabile della probabilità?",
+      "opts": [
+        "La conferma lega due variabili, la probabilità richiede tutto il contesto",
+        "La conferma è un calcolo più semplice da eseguire a mente",
+        "La probabilità non è mai definibile in modo oggettivo",
+        "La conferma non dipende in alcun modo dall'evidenza"
+      ],
+      "why": "La conferma cattura una relazione tra due variabili, spesso stabile perché riflette dipendenze causali. La probabilità è assoluta e richiede di conoscere tutto il contesto, tassi di base compresi, quindi è più fragile."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Perché la conferma batte la probabilità",
+      "q": "Perché è più facile valutare quanto la tosse con sangue conferma la TBC che la sua probabilità?",
+      "opts": [
+        "L'impatto è simile ovunque, la probabilità dipende dalla prevalenza locale",
+        "La probabilità della TBC è sempre bassa, quindi non serve stimarla",
+        "L'impatto si calcola con la sola sensibilità del sintomo",
+        "La conferma non richiede di conoscere il sintomo"
+      ],
+      "why": "Il sintomo ha ovunque un impatto positivo rilevante sull'ipotesi TBC. Calcolarne la probabilità richiede invece di conoscere la prevalenza locale della TBC e delle patologie alternative, informazione difficile da stimare."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Euristiche e bias",
+      "q": "Cosa conclude il modulo sulle fallacie viste nel ragionamento probabilistico?",
+      "opts": [
+        "Sono in parte spiegabili come prevalenza dei giudizi di conferma",
+        "Sono errori casuali dovuti al sovraccarico cognitivo",
+        "Scompaiono negli esperti con adeguata formazione",
+        "Dipendono solo da come vengono formulate le domande"
+      ],
+      "why": "Gli errori sono sistematici, non casuali, e si trovano anche negli esperti. Ma gli stessi processi che sbagliano nei giudizi di probabilità funzionano bene in quelli di impatto: molte fallacie si spiegano con il prevalere della conferma."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Induzione categoriale",
+      "q": "Che cos'è un argomento induttivo categoriale?",
+      "opts": [
+        "Attribuisce una proprietà a una categoria perché la possiede un'altra",
+        "Attribuisce una proprietà a un individuo perché la possiede la categoria",
+        "Contiene quantificatori universali e particolari nelle premesse",
+        "Deriva una regola generale da più casi individuali"
+      ],
+      "why": "Un argomento categoriale passa da una categoria a un'altra, come dagli spinaci ai broccoli ricchi di vitamina K. Le proposizioni con quantificatori caratterizzano i sillogismi categoriali, che sono deduttivi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Induzione categoriale",
+      "q": "Che cos'è un predicato opaco?",
+      "opts": [
+        "Una proprietà comprensibile ma di cui non si conosce l'estensione",
+        "Una proprietà inventata che non ha alcun significato",
+        "Una proprietà familiare di cui si conoscono le cause",
+        "Una proprietà che vale per tutte le categorie"
+      ],
+      "why": "Un predicato opaco, come ricco di vitamina K o avere ossa sesamoidi, è comprensibile ma non si sa a quali categorie si applichi. Con questi predicati il giudizio si concentra sulle categorie e sui loro rapporti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Similarità",
+      "q": "Quale argomento è più forte: 'pettirossi ⊢ merli' o 'pettirossi ⊢ struzzi' (ossa sesamoidi)?",
+      "opts": [
+        "Pettirossi ⊢ merli, per maggiore similarità",
+        "Pettirossi ⊢ struzzi, per maggiore diversità",
+        "Sono equivalenti, perché sono tutti uccelli",
+        "Pettirossi ⊢ struzzi, per maggiore tipicità"
+      ],
+      "why": "I pettirossi sono più simili ai merli che agli struzzi, quindi l'argomento verso i merli è più forte. È il principio di similarità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tipicità",
+      "q": "Quale argomento è più forte: 'pettirossi ⊢ uccelli' o 'pinguini ⊢ uccelli'?",
+      "opts": [
+        "Pettirossi ⊢ uccelli, perché più tipici",
+        "Pinguini ⊢ uccelli, perché più diversi",
+        "Sono equivalenti, hanno la stessa conclusione",
+        "Pinguini ⊢ uccelli, perché più sorprendenti"
+      ],
+      "why": "I pettirossi sono più tipici della categoria uccelli rispetto ai pinguini, quindi generalizzare a tutti gli uccelli da loro è più forte. È il principio di tipicità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tipicità",
+      "q": "Come si riconduce la tipicità alla similarità secondo Osherson e colleghi (1990)?",
+      "opts": [
+        "Media delle similarità con le sottocategorie salienti",
+        "Massimo delle similarità con le sottocategorie salienti",
+        "Similarità con la sottocategoria più frequente",
+        "Differenza tra similarità massima e minima"
+      ],
+      "why": "La tipicità di una sottocategoria è la media delle sue similarità con le sottocategorie salienti della categoria. Il massimo si usa invece nel calcolo della copertura."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Copertura",
+      "q": "Come si calcola la copertura (coverage) di un insieme di premesse?",
+      "opts": [
+        "Media, sulle sottocategorie, della massima similarità con le premesse",
+        "Media delle similarità tra le premesse prese a coppie",
+        "Massimo delle similarità tra premesse e conclusione",
+        "Numero di premesse diviso il numero di sottocategorie"
+      ],
+      "why": "Per ogni sottocategoria saliente si prende la similarità massima con una qualsiasi premessa, poi si fa la media di questi massimi. Più l'insieme copre la categoria, più forte è l'argomento."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Copertura",
+      "q": "Perché aggiungere una premessa non può diminuire la copertura (effetto di monotonicità)?",
+      "opts": [
+        "Perché la copertura usa il massimo delle similarità",
+        "Perché la copertura usa la media delle similarità",
+        "Perché le nuove premesse sono sempre più tipiche",
+        "Perché la conclusione diventa più specifica"
+      ],
+      "why": "Usando il massimo, una nuova premessa può solo alzare o lasciare invariata la similarità massima per ciascuna sottocategoria, quindi nel modello la copertura cresce o resta uguale. Empiricamente però la forza percepita può calare aggiungendo premesse, come nel caso dei cani con X12 (Medin et al., 2003)."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Diversità",
+      "q": "'Falchi, passeri, aquile ⊢ uccelli' contro 'passeri, aquile ⊢ uccelli'. Quale è giudicato più forte?",
+      "opts": [
+        "Il primo, perché copre meglio la categoria",
+        "Il secondo, perché ha premesse più simili",
+        "Sono equivalenti, perché sono tutti rapaci",
+        "Il secondo, perché ha meno premesse"
+      ],
+      "why": "L'insieme falchi, passeri, aquile copre meglio la categoria uccelli, e nello studio di Osherson e colleghi il 94% lo ha giudicato più forte. È il principio di diversità e copertura."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Diversità",
+      "q": "'Ippopotami e criceti ⊢ mammiferi' o 'ippopotami e rinoceronti ⊢ mammiferi': quale è più forte?",
+      "opts": [
+        "Ippopotami e criceti, premesse più diverse",
+        "Ippopotami e rinoceronti, premesse più simili",
+        "Sono equivalenti, stesse dimensioni",
+        "Ippopotami e rinoceronti, più tipici"
+      ],
+      "why": "Ippopotami e criceti sono più diversi e coprono meglio i mammiferi. In termini bayesiani, è meno probabile che due categorie diverse condividano una proprietà ignota, quindi P(E1&E2) è più bassa e la conferma più alta."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Violazioni dei principi",
+      "q": "'Barboncini spezzano il fil di ferro col morso ⊢ pastori tedeschi' è più forte che con i doberman. Perché?",
+      "opts": [
+        "Se basta il morso debole del barboncino, a maggior ragione quello del pastore",
+        "Il barboncino è più simile al pastore tedesco del doberman",
+        "Il barboncino è più tipico della categoria cani",
+        "Le premesse con il barboncino coprono meglio la categoria"
+      ],
+      "why": "Con un predicato familiare entra in gioco una spiegazione: se ce la fa il barboncino, che morde debolmente, ce la farà anche il pastore. È una violazione della similarità, perché il doberman è più simile al pastore."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Violazioni dei principi",
+      "q": "'Pastori ⊢ barboncini' (X12) è più forte di 'pastori, doberman, rottweiler ⊢ barboncini'. Cosa mostra?",
+      "opts": [
+        "Che aggiungere premesse può indebolire l'argomento: non è monotono",
+        "Che la similarità tra le premesse rafforza sempre l'argomento",
+        "Che la copertura cresce con il numero di premesse",
+        "Che con i predicati opachi la tipicità non conta"
+      ],
+      "why": "Medin e colleghi (2003) hanno trovato 4,53 per 'pastori ⊢ barboncini' e 3,41 per la versione con tre razze grandi. Le tre razze suggeriscono che X12 richieda la taglia grande, e questo rende meno plausibile che ce l'abbiano i barboncini. Gli argomenti induttivi, anche categoriali, non sono monotoni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Violazioni dei principi",
+      "q": "'Pulci e farfalle ⊢ pettirossi' (X12) è più forte di 'pulci e cani ⊢ pettirossi'. Perché?",
+      "opts": [
+        "Pulci e cani vivono insieme, il che spiega la proprietà comune",
+        "Pulci e farfalle sono più diversi di pulci e cani",
+        "Le farfalle sono più tipiche degli insetti delle pulci",
+        "Gli argomenti con insetti sono sempre più forti"
+      ],
+      "why": "Pulci e cani sono più diversi, ma la loro contiguità fisica spiega perché condividano la proprietà, senza rafforzare il legame con i pettirossi. Pulci e farfalle suggeriscono invece una trasmissione verso i pettirossi. È una violazione della diversità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Conferma e induzione categoriale",
+      "q": "Come spiega la conferma bayesiana il principio di diversità delle premesse?",
+      "opts": [
+        "Premesse diverse hanno P(E1&E2) più bassa, quindi conferma maggiore",
+        "Premesse diverse hanno P(E1&E2|H) più bassa, quindi conferma minore",
+        "Premesse diverse rendono la conclusione meno probabile",
+        "Premesse diverse aumentano la probabilità a priori della conclusione"
+      ],
+      "why": "Se la conclusione è una categoria più ampia, P(E1&E2|H) = 1 in entrambi gli argomenti. Ma è meno probabile che categorie diverse condividano una proprietà ignota, quindi P(E1&E2) è più bassa e per Bayes la conferma è maggiore."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Conferma e induzione categoriale",
+      "q": "Come spiega la conferma bayesiana la violazione della diversità con pulci e cani?",
+      "opts": [
+        "Animali dello stesso ambiente hanno P(E1&E2) più alta, quindi conferma minore",
+        "Pulci e cani sono simili, quindi la loro conferma è maggiore",
+        "Pulci e cani hanno P(E1&E2|H) più bassa, quindi conferma minore",
+        "La conferma non si applica agli argomenti categoriali"
+      ],
+      "why": "È più probabile che una proprietà sia condivisa da animali che vivono insieme, come pulci e cani, quindi P(E1&E2) è più alta e la conferma più bassa. Così si spiega l'inversione osservata."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Conferma e induzione categoriale",
+      "q": "Perché la conferma bayesiana è considerata il quadro unificante dell'induzione categoriale?",
+      "opts": [
+        "Spiega sia i principi standard sia le loro violazioni",
+        "Sostituisce la similarità con la sola probabilità a priori",
+        "Spiega solo i casi con predicati opachi",
+        "Si applica solo agli argomenti con più premesse"
+      ],
+      "why": "Similarità, tipicità e copertura sono euristiche che funzionano finché non entrano in gioco conoscenze causali. La conferma bayesiana spiega sia questi casi sia le violazioni, e si estende anche ad argomenti non categoriali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tamponi COVID",
+      "q": "Che cos'è il valore predittivo positivo (PPV) di un test?",
+      "opts": [
+        "P(infetto | test positivo)",
+        "P(test positivo | infetto)",
+        "P(test negativo | non infetto)",
+        "P(non infetto | test negativo)"
+      ],
+      "why": "Il PPV è la probabilità di essere infetti dato un test positivo, ciò che interessa davvero alla persona testata. P(positivo|infetto) è la sensibilità, P(negativo|non infetto) la specificità, P(non infetto|negativo) il valore predittivo negativo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tamponi COVID",
+      "q": "Che cos'è la sensibilità di un test?",
+      "opts": [
+        "P(test positivo | infetto)",
+        "P(infetto | test positivo)",
+        "P(test negativo | non infetto)",
+        "P(non infetto | test negativo)"
+      ],
+      "why": "La sensibilità è la probabilità che il test risulti positivo in una persona infetta. P(negativo|non infetto) è la specificità, mentre P(infetto|positivo) è il valore predittivo positivo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tamponi COVID",
+      "q": "Da cosa dipendono fortemente PPV e NPV, oltre che da sensibilità e specificità?",
+      "opts": [
+        "Dalla prevalenza dell'infezione nella popolazione",
+        "Dal numero di tamponi eseguiti nello stesso giorno",
+        "Dalla gravità dei sintomi della persona testata",
+        "Dal tipo di misura di conferma adottata"
+      ],
+      "why": "Valori predittivi positivo e negativo dipendono dalla prevalenza al momento del test. Con prevalenza bassa, anche un test molto accurato può avere un PPV basso, per l'alto numero di falsi positivi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tamponi COVID",
+      "q": "Quale errore principale emerge nello studio sui tamponi (Pighin e Tentori, BMJ Open 2021)?",
+      "opts": [
+        "Base rate fallacy sul PPV quando la prevalenza è bassa",
+        "Base rate fallacy sul NPV quando la prevalenza è alta",
+        "Sottostima sistematica della sensibilità del tampone",
+        "Sovrastima sistematica della specificità del tampone"
+      ],
+      "why": "Con prevalenza bassa (20% o meno) i partecipanti trascuravano la prevalenza nello stimare il PPV: è la base rate fallacy. Per il NPV con prevalenza oltre 80 la fallacia era assente. La sensibilità era sovrastimata e la specificità sottostimata, l'opposto delle altre opzioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tamponi COVID",
+      "q": "Un tampone positivo con prevalenza molto bassa. Cosa si può dire dell'ipotesi 'infetto'?",
+      "opts": [
+        "È confermata, ma può restare poco probabile",
+        "È confermata e quindi diventa molto probabile",
+        "Non è confermata, perché la prevalenza è bassa",
+        "È disconfermata dai falsi positivi"
+      ],
+      "why": "Un positivo aumenta sempre la probabilità di infezione, quindi la conferma. Ma con prevalenza bassa i falsi positivi possono superare i veri positivi, e la probabilità assoluta può restare bassa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tamponi COVID",
+      "q": "Nello studio sui tamponi, come sono stati giudicati i risultati positivi rispetto ai negativi?",
+      "opts": [
+        "Più informativi di quelli negativi",
+        "Meno informativi di quelli negativi",
+        "Ugualmente informativi",
+        "Informativi solo se ripetuti"
+      ],
+      "why": "I risultati positivi sono stati giudicati molto più informativi dei negativi per il comportamento di una persona asintomatica, e ripetere il test a breve sembrava più utile dopo un positivo. In generale i partecipanti sovrastimavano l'impatto sul comportamento di entrambi i risultati."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tamponi COVID",
+      "q": "Come sono state stimate sensibilità e specificità del tampone nello studio BMJ Open 2021?",
+      "opts": [
+        "Sensibilità sovrastimata, specificità sottostimata",
+        "Sensibilità sottostimata, specificità sovrastimata",
+        "Entrambe sovrastimate",
+        "Entrambe stimate correttamente"
+      ],
+      "why": "I partecipanti, 566 residenti in Italia durante il lockdown di aprile 2020, hanno sovrastimato la sensibilità e sottostimato la specificità. Di conseguenza sottostimavano i falsi negativi e sovrastimavano i falsi positivi."
+    }
+  ]
+}

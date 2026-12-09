@@ -1,0 +1,835 @@
+{
+  "materia": "Psicologia del pensiero",
+  "modulo": 5,
+  "titolo_modulo": "Decisione, forecasting, controllo di ipotesi",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Contesti di scelta",
+      "q": "Che cosa distingue una scelta in condizioni di rischio da una in condizioni di incertezza?",
+      "opts": [
+        "Rischio: probabilità oggettive note; incertezza: probabilità soggettive",
+        "Rischio: una sola conseguenza; incertezza: più conseguenze",
+        "Rischio: dipende da altri; incertezza: dipende solo da sé",
+        "Rischio: probabilità soggettive; incertezza: probabilità note"
+      ],
+      "why": "Nel rischio le conseguenze possibili hanno probabilità oggettive note, nell'incertezza probabilità soggettive. Una sola conseguenza per azione è la certezza, la dipendenza dalle scelte altrui è l'interazione strategica."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Contesti di scelta",
+      "q": "Che cosa caratterizza l'interazione strategica?",
+      "opts": [
+        "Le conseguenze dipendono anche dalle scelte di altri soggetti",
+        "Ogni azione ha una sola conseguenza certa",
+        "Le probabilità delle conseguenze sono note e oggettive",
+        "Le probabilità delle conseguenze sono soggettive"
+      ],
+      "why": "Nell'interazione strategica l'esito dipende anche da ciò che scelgono gli altri. Gli altri contesti sono certezza, rischio e incertezza, distinti in base a conseguenze e probabilità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Utilità attesa",
+      "q": "Che cosa afferma il principio di von Neumann e Morgenstern (1947)?",
+      "opts": [
+        "Il decisore razionale massimizza la propria utilità attesa",
+        "Il decisore razionale massimizza il valore monetario atteso",
+        "Il decisore razionale sceglie l'opzione più sicura",
+        "Il decisore razionale sceglie la prima opzione soddisfacente"
+      ],
+      "why": "Il decisore razionale sceglie l'opzione con la massima utilità attesa, cioè la somma delle utilità degli esiti pesate per la loro probabilità. Le utilità non coincidono con il guadagno monetario. La prima opzione soddisfacente è il satisficing di Simon."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Utilità attesa",
+      "q": "Prospetto: 100 euro con p = .6 e 20 euro con p = .4. Qual è il valore atteso?",
+      "opts": [
+        "68 euro",
+        "60 euro",
+        "72 euro",
+        "40 euro"
+      ],
+      "why": "Il valore atteso è .6 × 100 + .4 × 20 = 60 + 8 = 68 euro. Con una funzione di utilità concava, come la radice quadrata, l'utilità attesa risulta più bassa dell'utilità di 68 euro certi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Equivalente certo",
+      "q": "Che cosa indica un equivalente certo inferiore al valore atteso?",
+      "opts": [
+        "Avversione al rischio",
+        "Propensione al rischio",
+        "Neutralità al rischio",
+        "Avversione all'ambiguità"
+      ],
+      "why": "L'equivalente certo è la somma sicura per cui si è indifferenti alla lotteria. Se è minore del valore atteso si è avversi al rischio, se è uguale neutrali, se è maggiore propensi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Equivalente certo",
+      "q": "Marta accetta 50 euro sicuri invece di una lotteria con valore atteso 80. Il suo atteggiamento?",
+      "opts": [
+        "Avversa al rischio",
+        "Propensa al rischio",
+        "Neutrale al rischio",
+        "Non si può stabilire"
+      ],
+      "why": "Il suo equivalente certo, 50 o meno, è inferiore al valore atteso di 80: rinuncia a parte del valore atteso pur di avere la certezza. È avversione al rischio."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Assiomi",
+      "q": "Quale assioma dice che le caratteristiche comuni alle opzioni vanno ignorate?",
+      "opts": [
+        "Cancellazione",
+        "Transitività",
+        "Dominanza",
+        "Invarianza"
+      ],
+      "why": "La cancellazione dice che la preferenza dipende solo da ciò che distingue le opzioni. La transitività riguarda le catene di preferenze, la dominanza le opzioni migliori su ogni esito, l'invarianza i modi di descrivere le opzioni."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Assiomi",
+      "q": "Quale assioma dice che il modo in cui si descrivono le opzioni non deve contare?",
+      "opts": [
+        "Invarianza",
+        "Cancellazione",
+        "Regolarità",
+        "Transitività"
+      ],
+      "why": "L'invarianza richiede di ignorare aspetti irrilevanti per il valore, come la formulazione delle opzioni. Il framing effect ne è la violazione più nota."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Assiomi",
+      "q": "Che cosa afferma il principio della cosa certa di Savage (1954)?",
+      "opts": [
+        "Se preferisco f sia sapendo B sia sapendo ¬B, lo preferisco anche senza saperlo",
+        "Se preferisco f a g e g a h, allora preferisco f a h",
+        "Se f è migliore di g su ogni esito, devo preferire f",
+        "Se aggiungo un'opzione, le altre non diventano più scelte"
+      ],
+      "why": "Il principio della cosa certa dice che, se f è preferita a g in entrambi i casi possibili, deve esserlo anche quando non si sa quale caso si è verificato. La seconda opzione descrive la transitività, la terza la dominanza, la quarta la regolarità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Assiomi",
+      "q": "Che cosa afferma il principio di regolarità?",
+      "opts": [
+        "Aggiungere un'opzione non può aumentare la scelta di una già presente",
+        "Le caratteristiche comuni delle opzioni vanno ignorate",
+        "Le preferenze tra opzioni devono essere transitive",
+        "La descrizione delle opzioni non deve influire sulla scelta"
+      ],
+      "why": "Per la regolarità, detta anche indipendenza dalle alternative irrilevanti, introdurre una nuova opzione non può aumentare la probabilità di scegliere un'opzione già presente. L'effetto attrazione la viola."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Disjunction effect",
+      "q": "Quale principio viola il disjunction effect di Tversky e Shafir (1992)?",
+      "opts": [
+        "Il principio della cosa certa",
+        "Il principio di transitività",
+        "Il principio di dominanza",
+        "Il principio di regolarità"
+      ],
+      "why": "Chi comprerebbe la vacanza sia sapendo di aver superato l'esame sia sapendo di averlo bocciato dovrebbe comprarla anche senza saperlo. Invece, nell'incertezza, in pochi la comprano."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Disjunction effect",
+      "q": "Vacanza: la compra il 54% se promosso, il 57% se bocciato. E se non sa l'esito?",
+      "opts": [
+        "Solo il 32% la compra",
+        "Circa il 55% la compra",
+        "Circa il 90% la compra",
+        "Nessuno la compra"
+      ],
+      "why": "Senza conoscere l'esito solo il 32% compra la vacanza e molti preferiscono pagare per rimandare la scelta. Una disgiunzione di ragioni diverse convince meno di ciascuna ragione presa da sola."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Disjunction effect",
+      "q": "Come si spiega il disjunction effect secondo Tversky e Shafir?",
+      "opts": [
+        "Nell'incertezza mancano buone ragioni esplicite per decidere",
+        "Le persone sono avverse al rischio nei guadagni",
+        "Le persone sopravvalutano le probabilità basse",
+        "Le persone si attaccano ai costi già sostenuti"
+      ],
+      "why": "Con l'esito noto c'è una ragione chiara, festeggiare o consolarsi; nell'incertezza nessuna delle due è disponibile e le persone esitano a ragionare fino in fondo sulle implicazioni. Cercano buone ragioni esplicite."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Paradosso di Ellsberg",
+      "q": "Che cosa rivela il paradosso di Ellsberg (1961)?",
+      "opts": [
+        "Avversione all'ambiguità, con stime di probabilità incoerenti",
+        "Propensione al rischio nel dominio delle perdite",
+        "Sovrastima sistematica delle probabilità basse",
+        "Preferenza per l'opzione già in vigore"
+      ],
+      "why": "Le persone preferiscono scommettere su probabilità note piuttosto che ambigue, ma le loro scelte nelle due scommesse implicano stime opposte sulla composizione dell'urna. È avversione all'ambiguità, che viola il principio della cosa certa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Paradosso di Allais",
+      "q": "Quale assioma viene tipicamente violato nel paradosso di Allais (1953)?",
+      "opts": [
+        "Indipendenza, o cancellazione",
+        "Transitività delle preferenze",
+        "Invarianza procedurale",
+        "Regolarità delle scelte"
+      ],
+      "why": "Nel paradosso di Allais le scelte tra due coppie di scommesse violano l'indipendenza, cioè la cancellazione degli esiti comuni. Le teorie del rimpianto, secondo Bell, propongono una spiegazione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Transitività",
+      "q": "Che cosa ha mostrato Tversky (1969) con scommesse costruite ad hoc?",
+      "opts": [
+        "Preferenze cicliche: A>B>C>D>E ma anche E>A",
+        "Preferenze sempre transitive e coerenti",
+        "Preferenze che cambiano con il framing",
+        "Preferenze influenzate da opzioni dominate"
+      ],
+      "why": "Con scommesse appositamente costruite, i soggetti preferivano A a B, B a C e così via fino a E, ma anche E ad A: un ciclo che viola la transitività."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Preference reversal",
+      "q": "P-bet (29/36 di vincere 2 dollari) e $-bet (7/36 di vincere 9 dollari). Cosa accade?",
+      "opts": [
+        "Si sceglie il P-bet ma si dà un prezzo più alto al $-bet",
+        "Si sceglie il $-bet e gli si dà anche il prezzo più alto",
+        "Si sceglie il P-bet e gli si dà anche il prezzo più alto",
+        "Si sceglie il $-bet ma si dà un prezzo più alto al P-bet"
+      ],
+      "why": "Nella scelta si guarda di più la probabilità e si preferisce il P-bet, nella valutazione di prezzo si guarda l'importo e si valuta di più il $-bet. È un'inversione delle preferenze che viola l'invarianza procedurale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Reason-based choice",
+      "q": "Dilemma della custodia: il genitore B è sia il più scelto per l'affido sia per negarlo. Perché?",
+      "opts": [
+        "Offre ragioni forti sia a favore sia contro, cercate in base alla domanda",
+        "È il genitore più nella media su tutte le caratteristiche",
+        "I partecipanti sono indifferenti tra i due genitori",
+        "Il genitore B è dominato dal genitore A"
+      ],
+      "why": "Il genitore B ha sia vantaggi sia svantaggi marcati. Con la domanda assegna si cercano ragioni a favore, con nega ragioni contro, e in entrambi i casi B ne offre di più. È la scelta basata su ragioni (Shafir, Simonson e Tversky, 1993)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Framing",
+      "q": "Che cos'è il framing effect?",
+      "opts": [
+        "Valutare diversamente le stesse opzioni a seconda di come sono presentate",
+        "Preferire l'opzione già in vigore solo perché è lo status quo",
+        "Valutare di più un bene solo perché lo si possiede",
+        "Persistere in un progetto per le risorse già investite"
+      ],
+      "why": "Il framing effect viola l'invarianza descrittiva: opzioni identiche portano a scelte diverse se formulate come guadagni o come perdite. Le altre opzioni descrivono status quo bias, endowment effect e sunk cost."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Framing",
+      "q": "Malattia asiatica, frame positivo: '200 salvati per certo' o '1/3 di salvarne 600'. Cosa sceglie la maggioranza?",
+      "opts": [
+        "L'opzione certa, il 72%",
+        "L'opzione rischiosa, il 72%",
+        "L'opzione certa, il 28%",
+        "Le due opzioni allo stesso modo"
+      ],
+      "why": "Quando l'esito è formulato in vite salvate, cioè come guadagno, le persone sono avverse al rischio e il 72% sceglie l'opzione certa."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Framing",
+      "q": "Malattia asiatica, frame negativo: '400 morti per certo' o '1/3 che non muoia nessuno'. Cosa si sceglie?",
+      "opts": [
+        "L'opzione rischiosa, il 78%",
+        "L'opzione certa, il 78%",
+        "L'opzione rischiosa, il 22%",
+        "Le due opzioni allo stesso modo"
+      ],
+      "why": "Formulato in morti, cioè come perdita, l'esito porta alla propensione al rischio: il 78% sceglie l'opzione rischiosa. Eppure 400 morti su 600 equivale a 200 salvati: le opzioni sono identiche."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Framing",
+      "q": "Cosa hanno mostrato McNeil e colleghi (1982) con chirurgia e radioterapia?",
+      "opts": [
+        "Il framing in mortalità riduce la preferenza per la chirurgia",
+        "Il framing non ha effetto sulle decisioni mediche",
+        "I medici sono immuni al framing a differenza dei pazienti",
+        "Il framing in sopravvivenza riduce la preferenza per la chirurgia"
+      ],
+      "why": "Presentando le stesse statistiche in termini di mortalità anziché di sopravvivenza, la preferenza per la chirurgia cala in modo significativo. Il framing effect si estende alle decisioni mediche."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Effetti di contesto",
+      "q": "Che cos'è l'effetto attrazione o dominanza asimmetrica (Huber, Payne e Puto, 1982)?",
+      "opts": [
+        "Un'opzione dominata da B ma non da A sposta le scelte verso B",
+        "Un'opzione dominata da entrambe non cambia le scelte",
+        "Un'opzione migliore di tutte viene scelta sempre",
+        "Un'opzione già posseduta viene valutata di più"
+      ],
+      "why": "Aggiungere una terza opzione C, dominata da B ma non da A, aumenta le scelte di B, anche se C non viene quasi mai scelta. Viola la regolarità, ed è stato osservato anche in altre specie animali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Effetti di contesto",
+      "q": "Che cos'è lo status quo bias (Samuelson e Zeckhauser, 1988)?",
+      "opts": [
+        "Preferire l'opzione già in vigore solo perché è tale",
+        "Valutare di più un bene appena ricevuto",
+        "Persistere in un progetto per i costi già sostenuti",
+        "Preferire opzioni con probabilità note"
+      ],
+      "why": "Lo status quo bias è la tendenza a preferire l'opzione in vigore, anche quando non è stata scelta da noi. Valutare di più ciò che si possiede è l'endowment effect."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Effetti di contesto",
+      "q": "Tazza appena ricevuta: chi l'ha chiede circa 7 dollari per venderla, chi non l'ha ne paga circa 3. Effetto?",
+      "opts": [
+        "Endowment effect",
+        "Status quo bias",
+        "Sunk cost",
+        "Mental accounting"
+      ],
+      "why": "Il valore di un bene aumenta solo per il fatto di possederlo: il prezzo di vendita, circa 7,12 dollari, supera molto il prezzo di acquisto, circa 2,87. È l'endowment effect (Kahneman, Knetsch e Thaler, 1990)."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Sunk cost",
+      "q": "Aereo invisibile reso obsoleto: si investe l'ultimo 10% più spesso se si è già speso il 90%. Effetto?",
+      "opts": [
+        "Sunk cost o escalation of commitment",
+        "Endowment effect sul possesso",
+        "Status quo bias verso il default",
+        "Effetto attrazione da opzione dominata"
+      ],
+      "why": "Il denaro già speso non si recupera in nessun caso, quindi non dovrebbe influire sulla scelta. Invece, chi ha già investito 10 milioni è più disposto a finanziare il progetto rispetto a chi deve decidere un investimento nuovo dello stesso importo. È l'effetto dei costi affondati (Staw, 1976; Arkes e Blumer, 1985)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sunk cost",
+      "q": "A quale teoria è stata collegata l'escalation of commitment?",
+      "opts": [
+        "Alla dissonanza cognitiva di Festinger",
+        "Alla prospect theory di Kahneman e Tversky",
+        "Alla razionalità limitata di Simon",
+        "Alle teorie del rimpianto di Bell"
+      ],
+      "why": "Un feedback negativo crea uno squilibrio tra la scelta fatta, i risultati e l'immagine di sé come decisori razionali. Continuare a investire aiuta a ridurre questa dissonanza (Festinger, 1957)."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Mental accounting",
+      "q": "Perso un biglietto da 20 dollari, il 46% ne ricompra uno; persa una banconota da 20, l'88%. Perché?",
+      "opts": [
+        "Il biglietto perso pesa sul conto mentale dello svago",
+        "Le persone sono avverse al rischio nelle perdite",
+        "Il biglietto ha un valore affettivo maggiore",
+        "La banconota persa è un costo affondato"
+      ],
+      "why": "Con il mental accounting si tengono conti separati: perdere il biglietto pesa sul conto dello spettacolo e ricomprarlo sembra pagarlo due volte, mentre la banconota non è legata a quel conto. L'esito finale è identico."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Mental accounting",
+      "q": "Sconto di 5 euro: su 15 euro si cambia negozio nel 68%, su 125 euro nel 29%. Come si spiega?",
+      "opts": [
+        "Lo sconto è valutato in proporzione al prezzo, non in assoluto",
+        "Le persone ignorano gli sconti sui prodotti costosi",
+        "Le persone sono propense al rischio con i prodotti cari",
+        "I prodotti economici hanno un valore affettivo maggiore"
+      ],
+      "why": "Il risparmio assoluto è lo stesso, ma viene giudicato in rapporto al prezzo di riferimento: 5 euro su 15 sembrano molto, 5 su 125 poco. È la dipendenza dai rapporti, legata al mental accounting."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Razionalità limitata",
+      "q": "Che cosa si intende per satisficing (Simon, 1955)?",
+      "opts": [
+        "Scegliere la prima opzione che soddisfa criteri di adeguatezza",
+        "Scegliere l'opzione con la massima utilità attesa",
+        "Scegliere l'opzione già in vigore",
+        "Scegliere l'opzione suggerita dal contesto"
+      ],
+      "why": "Per limiti cognitivi, di informazione e di tempo, le persone non cercano l'ottimo ma un'opzione sufficientemente buona: si sceglie la prima che supera tutte le soglie, anche prima di valutarle tutte."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Prospect theory",
+      "q": "Come vengono codificati gli esiti nella fase di editing della prospect theory?",
+      "opts": [
+        "Come guadagni e perdite rispetto a un punto di riferimento",
+        "Come livelli assoluti di ricchezza finale",
+        "Come probabilità oggettive dei vari esiti",
+        "Come utilità attese di ciascuna opzione"
+      ],
+      "why": "Nell'editing si costruisce una rappresentazione dei prospetti codificando gli esiti come cambiamenti rispetto a un punto di riferimento, non come ricchezza assoluta. Segue la fase di valutazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Prospect theory",
+      "q": "Quali sono le tre proprietà della funzione di valore nella prospect theory?",
+      "opts": [
+        "Punto di riferimento, sensibilità decrescente, avversione alle perdite",
+        "Transitività, dominanza, cancellazione",
+        "Linearità, simmetria, invarianza",
+        "Ambiguità, regolarità, indipendenza"
+      ],
+      "why": "Il valore dipende dal punto di riferimento, ha sensibilità decrescente, come la legge di Weber-Fechner, e le perdite pesano più dei guadagni equivalenti. Transitività, dominanza e cancellazione sono assiomi dell'utilità attesa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Prospect theory",
+      "q": "Quale atteggiamento verso il rischio prevede la prospect theory nei guadagni e nelle perdite?",
+      "opts": [
+        "Avversione nei guadagni, propensione nelle perdite",
+        "Propensione nei guadagni, avversione nelle perdite",
+        "Avversione al rischio in entrambi i domini",
+        "Neutralità al rischio in entrambi i domini"
+      ],
+      "why": "Per la sensibilità decrescente, un guadagno certo attrae più di uno incerto di pari valore atteso, mentre una perdita incerta è preferita a una certa. È il pattern della malattia asiatica."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Prospect theory",
+      "q": "Come vengono trasformate le probabilità nei decision weights?",
+      "opts": [
+        "Le basse sono sovrastimate, le medio-alte sottostimate",
+        "Le basse sono sottostimate, le medio-alte sovrastimate",
+        "Sono riprodotte fedelmente come probabilità oggettive",
+        "Tutte vengono sovrastimate allo stesso modo"
+      ],
+      "why": "I pesi decisionali sovrastimano le probabilità basse e sottostimano quelle medio-alte, con poca sensibilità alle differenze tra probabilità intermedie."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teorie del rimpianto",
+      "q": "Da cosa dipende la soddisfazione per una decisione secondo le teorie del rimpianto?",
+      "opts": [
+        "Dall'utilità ottenuta e dal confronto con l'opzione scartata",
+        "Solo dall'utilità attesa dell'opzione scelta",
+        "Solo dal punto di riferimento iniziale",
+        "Dalla quantità di informazioni raccolte prima"
+      ],
+      "why": "Secondo Bell, Fishburn, Loomes e Sugden (1982) conta anche il rimpianto, cioè la differenza tra quanto si è ottenuto e quanto si sarebbe ottenuto scegliendo diversamente. Il rimpianto anticipato spiega fenomeni come il paradosso di Allais."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Distorsioni post-decisionali",
+      "q": "Cosa mostra lo studio del coinquilino (Mather, Shafir e Johnson, 2000)?",
+      "opts": [
+        "Si ricordano più pregi dell'opzione scelta e più difetti della scartata",
+        "Si ricordano in modo accurato pregi e difetti di entrambe",
+        "Si rimpiange sempre l'opzione scartata",
+        "Si ricordano più difetti dell'opzione scelta"
+      ],
+      "why": "Dopo la decisione si consolida l'opzione scelta, ricordandone anche erroneamente più caratteristiche positive, e più negative per quella scartata. Protegge dal rimpianto ma peggiora l'apprendimento. È la teoria della differenziazione-consolidamento di Svenson."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Decisore adattivo",
+      "q": "Che cosa caratterizza una strategia decisionale non compensatoria?",
+      "opts": [
+        "Un valore basso su un attributo non è compensato dagli altri",
+        "Un valore basso su un attributo è compensato da valori alti",
+        "Tutte le opzioni sono valutate su tutti gli attributi",
+        "Gli attributi vengono pesati e sommati"
+      ],
+      "why": "Le strategie non compensatorie eliminano opzioni in sequenza secondo un criterio, senza bilanciare. Quelle compensatorie bilanciano invece i valori su tutti gli attributi, come nel MAUT."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Decisore adattivo",
+      "q": "Quando, secondo Payne, Bettman e Johnson (1993), si usa un'analisi esaustiva?",
+      "opts": [
+        "Nei compiti complessi senza pressione temporale",
+        "Nei compiti rapidi che richiedono una risposta immediata",
+        "Nei compiti di difficoltà intermedia",
+        "In nessun caso, si usano sempre euristiche"
+      ],
+      "why": "Il decisore adattivo bilancia sforzo e accuratezza: nei compiti rapidi usa euristiche di riconoscimento, in quelli intermedi euristiche più elaborate, in quelli complessi senza fretta l'analisi completa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "MAUT",
+      "q": "Quali sono i passaggi della teoria dell'utilità multi-attributiva (MAUT)?",
+      "opts": [
+        "Opzioni e attributi, valutazioni, pesi, somma pesata",
+        "Editing, valutazione, confronto, scelta",
+        "Ipotesi, previsione, controllo, revisione",
+        "Soglie, eliminazione, confronto, scelta"
+      ],
+      "why": "Si individuano opzioni e attributi, si valuta ogni opzione su ogni attributo, si assegna un peso agli attributi e si calcola la somma pesata. Editing e valutazione sono le fasi della prospect theory."
+    },
+    {
+      "lvl": 2,
+      "argomento": "MAUT e PLOS ONE",
+      "q": "Cosa ha trovato lo studio di Tentori e colleghi (2018, PLOS ONE) sugli urologi?",
+      "opts": [
+        "Forte disallineamento tra stime dei medici e priorità dei pazienti",
+        "Ottimo accordo tra medici e pazienti su tutti gli attributi",
+        "Disaccordo solo sull'efficacia nel curare il cancro",
+        "Che i pazienti non sanno indicare le proprie priorità"
+      ],
+      "why": "Gli urologi non conoscevano bene i pesi che i pazienti davano ai vari aspetti del trattamento del tumore prostatico. L'unica eccezione era l'efficacia nel curare il cancro, su cui c'era ampio accordo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Decisioni dinamiche",
+      "q": "Che cosa sono i micro-mondi nello studio delle decisioni dinamiche?",
+      "opts": [
+        "Simulazioni al computer di ambienti che cambiano nel tempo",
+        "Esperimenti con scommesse su urne a composizione nota",
+        "Questionari su scenari ipotetici con poche opzioni",
+        "Osservazioni di decisori esperti sul campo"
+      ],
+      "why": "I micro-mondi, come Fire Chief o il controllo del traffico aereo, simulano ambienti dinamici in cui le decisioni sono interdipendenti e l'ambiente cambia anche in risposta alle azioni."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Decisioni dinamiche",
+      "q": "Che cos'è l'incistamento nelle decisioni dinamiche?",
+      "opts": [
+        "La fissazione rigida su una diagnosi o un piano non più adatti",
+        "Lo spostarsi disordinato tra scopi diversi",
+        "Il trattare i feedback ritardati come immediati",
+        "Il ricondurre la situazione a prototipi familiari"
+      ],
+      "why": "L'incistamento è il restare bloccati su un piano non più appropriato. Spostarsi disordinatamente tra scopi è il vagabondaggio tematico. Ricondurre la situazione a prototipi è il modello di Klein."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Decisioni dinamiche",
+      "q": "Cosa sostiene il modello Recognition-Primed Decision di Klein?",
+      "opts": [
+        "Si riconduce la situazione a prototipi familiari e si adotta la prima soluzione che funziona",
+        "Si analizzano in modo esaustivo tutte le alternative disponibili",
+        "Si sceglie l'opzione con la massima utilità attesa",
+        "Si elimina progressivamente ogni opzione inadeguata"
+      ],
+      "why": "Nelle decisioni reali spesso non c'è tempo per analizzare tutto: si riconoscono indizi che richiamano situazioni già vissute e si recupera una soluzione che ha funzionato, puntando alla prima che funziona e non all'ottimo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Nudging",
+      "q": "Che cos'è un nudge secondo Thaler e Sunstein (2008)?",
+      "opts": [
+        "Un elemento della scelta che orienta senza vietare né cambiare incentivi",
+        "Un divieto che impedisce le scelte dannose per la salute",
+        "Un incentivo economico che premia le scelte corrette",
+        "Una campagna informativa sui rischi delle scelte"
+      ],
+      "why": "Un nudge modifica il comportamento in modo prevedibile senza vietare opzioni né alterare in modo significativo gli incentivi, ed è facile da evitare. Vietare il junk food non è un nudge, metterci la frutta all'altezza degli occhi sì."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Nudging",
+      "q": "Quale di questi interventi è un nudge?",
+      "opts": [
+        "Iscrizione di default al piano pensione, con possibilità di uscirne",
+        "Divieto di vendita di bevande zuccherate nelle scuole",
+        "Tassa del 20% sulle bevande zuccherate",
+        "Multa per chi non si iscrive al piano pensione"
+      ],
+      "why": "L'iscrizione di default sfrutta lo status quo bias ma lascia libertà di uscire: è un nudge. Divieti, tasse e multe vietano opzioni o cambiano gli incentivi, quindi non lo sono."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Nudging",
+      "q": "Cosa hanno mostrato Costa e Kahn (2010) sui report energetici comparativi?",
+      "opts": [
+        "Riducono i consumi dei liberal ma li aumentano in alcuni conservatori",
+        "Riducono i consumi di tutti in misura simile",
+        "Non hanno alcun effetto sui consumi energetici",
+        "Aumentano i consumi dei liberal e li riducono nei conservatori"
+      ],
+      "why": "Lo stesso nudge ha effetti opposti a seconda dell'orientamento politico, il che pone la questione di a chi un nudge vada rivolto. È una delle critiche al nudging, insieme a quelle etiche."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Forecasting",
+      "q": "Che cos'è una scoring rule?",
+      "opts": [
+        "Una regola che dà un punteggio a una previsione dato l'esito osservato",
+        "Una regola per scegliere l'opzione con utilità massima",
+        "Una regola per decidere quante ipotesi considerare",
+        "Una regola per stimare la prevalenza di un evento"
+      ],
+      "why": "Una scoring rule confronta una previsione, cioè una distribuzione di probabilità su ipotesi esclusive ed esaustive, con l'esito osservato e restituisce un punteggio. Le più note sono quadratica, logaritmica e sferica."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Forecasting",
+      "q": "Perché una scoring rule strettamente propria aiuta a ottenere probabilità sincere?",
+      "opts": [
+        "Il punteggio atteso è massimo solo riportando la vera probabilità",
+        "Premia sempre le previsioni più estreme e sicure",
+        "Punisce solo le previsioni sbagliate e non quelle giuste",
+        "Dà lo stesso punteggio a tutte le previsioni coerenti"
+      ],
+      "why": "Con una regola strettamente propria non conviene mai dichiarare probabilità diverse da quelle in cui si crede, perché il punteggio atteso è massimo solo così. Per questo è chiamata siero della verità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Forecasting",
+      "q": "Cosa hanno trovato Tentori e colleghi (2024) sulle valutazioni intuitive di accuratezza?",
+      "opts": [
+        "La regola logaritmica è la più vicina, ma conta anche il ranking",
+        "La regola quadratica coincide perfettamente con le intuizioni",
+        "Le intuizioni non seguono nessuna regola riconoscibile",
+        "La regola sferica è la più vicina ai giudizi intuitivi"
+      ],
+      "why": "Tra le regole classiche la logaritmica cattura meglio i giudizi intuitivi, ma le persone considerano anche l'ordine delle ipotesi. Da qui la proposta della regola BLog, che combina logaritmo e ranking di Borda."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Forecasting",
+      "q": "Perché è difficile confrontare l'accuratezza di previsori diversi (Tetlock e Mellers, 2014)?",
+      "opts": [
+        "La difficoltà delle previsioni cambia molto da un contesto all'altro",
+        "Le scoring rules danno sempre punteggi incoerenti tra loro",
+        "I previsori non dichiarano mai le probabilità",
+        "L'esito degli eventi non è mai osservabile"
+      ],
+      "why": "Prevedere il meteo dove c'è quasi sempre sole è molto più facile che dove il tempo varia molto. Indovinare 50 stati alle presidenziali del 2012 impressiona meno sapendo che ripetere il 2008 ne indovinava 48."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Calibrazione",
+      "q": "Quando un giudizio di fiducia è ben calibrato?",
+      "opts": [
+        "Quando la fiducia coincide con la frequenza di risposte corrette",
+        "Quando la fiducia è sempre vicina al 100%",
+        "Quando la fiducia supera la frequenza di risposte corrette",
+        "Quando la fiducia non cambia nel tempo"
+      ],
+      "why": "Si è calibrati se, per esempio, il 75% delle risposte date con fiducia del 75% è corretto. Quando la fiducia supera l'accuratezza si parla di overconfidence."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Calibrazione",
+      "q": "Un medico è sicuro all'80% di 50 diagnosi, ma solo 35 sono corrette. Com'è calibrato?",
+      "opts": [
+        "Overconfident, di 10 punti percentuali",
+        "Underconfident, di 10 punti percentuali",
+        "Ben calibrato, la fiducia coincide",
+        "Overconfident, di 20 punti percentuali"
+      ],
+      "why": "Le diagnosi corrette sono 35 su 50, cioè il 70%, mentre la fiducia era dell'80%. La fiducia supera l'accuratezza di 10 punti: è overconfidence."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Calibrazione",
+      "q": "Perché i meteorologi tendono a essere ben calibrati?",
+      "opts": [
+        "Ricevono feedback frequenti e immediati sulle loro previsioni",
+        "Le previsioni meteorologiche sono più facili delle altre",
+        "Usano solo previsioni con probabilità vicine al 50%",
+        "Non sono influenzati dall'overconfidence per natura"
+      ],
+      "why": "Nel loro dominio i meteorologi ricevono feedback rapidi e quantitativi, il che permette di calibrarsi. Altri esperti, come i medici nello studio sulla polmonite, possono invece essere sistematicamente mal calibrati."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Calibrazione",
+      "q": "Perché l'overconfidence dei medici è collegata all'errore diagnostico?",
+      "opts": [
+        "Chi è troppo sicuro fa meno test, consulta meno e segue meno le linee guida",
+        "Chi è troppo sicuro prescrive troppi esami inutili",
+        "Chi è troppo sicuro sottostima la probabilità delle malattie",
+        "Chi è troppo sicuro si affida troppo ai colleghi"
+      ],
+      "why": "L'eccesso di fiducia porta a cercare meno test aggiuntivi, a consultarsi meno con altri e a seguire meno le linee guida cliniche, aumentando il rischio di errore."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Hindsight bias",
+      "q": "Che cos'è l'hindsight bias?",
+      "opts": [
+        "Sopravvalutare a posteriori quanto un evento fosse prevedibile",
+        "Giudicare una decisione in base al suo esito",
+        "Sovrastimare la probabilità degli eventi rari",
+        "Preferire informazioni che confermano le proprie ipotesi"
+      ],
+      "why": "Con il senno di poi si crede che un evento accaduto fosse più prevedibile di quanto era. Giudicare una decisione dal suo esito è l'outcome bias, un fenomeno collegato ma distinto."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Hindsight bias",
+      "q": "Dawson e colleghi (1988): diagnosi giusta come più probabile per il 30% prima e il 50% dopo. Che bias?",
+      "opts": [
+        "Hindsight bias",
+        "Outcome bias",
+        "Overconfidence",
+        "Confirmation bias"
+      ],
+      "why": "I medici che conoscevano già la diagnosi giusta credevano di averla considerata più probabile di quanto facessero quelli che non la conoscevano. È il senno di poi, che riduce l'apprendimento dai casi clinici."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Outcome bias",
+      "q": "Anestesisti: la stessa decisione è 'appropriata' con danno temporaneo, 'inappropriata' se permanente. Bias?",
+      "opts": [
+        "Outcome bias",
+        "Hindsight bias",
+        "Framing effect",
+        "Status quo bias"
+      ],
+      "why": "La qualità della decisione dovrebbe dipendere dalle informazioni disponibili quando è stata presa, non da come è andata. Giudicarla in base all'esito è l'outcome bias (Caplan, Posner e Cheney, 1991)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Super-forecasters",
+      "q": "Quali fattori migliorano l'accuratezza secondo il Good Judgment Project di Tetlock?",
+      "opts": [
+        "Training, lavoro in gruppo e raggruppamento dei migliori",
+        "Esperienza professionale, età e titolo di studio",
+        "Intuizione, rapidità di risposta e sicurezza",
+        "Accesso a informazioni riservate e fonti esclusive"
+      ],
+      "why": "Il training nel ragionamento probabilistico, l'aggregazione delle previsioni di più persone e il raggruppamento dei migliori previsori aumentano l'accuratezza. Le differenze individuali sono stabili nel tempo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Incertezza epistemica e aleatoria",
+      "q": "Come trattano le persone l'incertezza epistemica rispetto a quella aleatoria?",
+      "opts": [
+        "Danno più merito o colpa ai previsori e giudizi più estremi",
+        "Danno meno merito o colpa ai previsori e giudizi più cauti",
+        "Non distinguono tra i due tipi di incertezza",
+        "Considerano l'incertezza epistemica dovuta al caso"
+      ],
+      "why": "L'incertezza epistemica dipende da lacune conoscitive, quella aleatoria dal caso. Per gli eventi percepiti come epistemici si attribuisce più merito o colpa e si danno giudizi più estremi, quindi più overconfident (Ülkümen, Fox e Malle, 2016)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Controllo di ipotesi",
+      "q": "Che cosa distingueva Popper tra conferma e falsificazione?",
+      "opts": [
+        "La conferma non è mai conclusiva, bisogna cercare di falsificare",
+        "La falsificazione non è mai conclusiva, bisogna confermare",
+        "Conferma e falsificazione sono equivalenti",
+        "La conferma è più utile nelle ipotesi rare"
+      ],
+      "why": "Per Popper raccogliere evidenze a favore non dimostra mai un'ipotesi: la scienza dovrebbe cercare attivamente di confutarla. Che la conferma possa essere utile con ipotesi rare è l'argomento di Klayman e Ha."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Controllo di ipotesi",
+      "q": "Quali sono i tre processi del controllo esplicito delle ipotesi?",
+      "opts": [
+        "Selezione dei dati, codifica dei dati, integrazione dei dati",
+        "Formulazione, previsione, verifica sperimentale",
+        "Editing, valutazione, scelta",
+        "Osservazione, generalizzazione, deduzione"
+      ],
+      "why": "Il controllo coinvolge la raccolta e selezione dei dati, la loro interpretazione o codifica e la loro integrazione in un giudizio complessivo. Editing e valutazione sono le fasi della prospect theory."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Problema 2-4-6",
+      "q": "Ipotesi 'pari crescenti', regola vera 'tre numeri crescenti'. Quale tripletta può falsificare l'ipotesi?",
+      "opts": [
+        "3-5-9",
+        "4-8-12",
+        "2-6-10",
+        "10-20-30"
+      ],
+      "why": "3-5-9 non rispetta l'ipotesi ma riceverebbe un sì dalla regola vera, mostrando che l'ipotesi è troppo specifica. Le altre triplette sono pari crescenti: ricevono un sì ma confermano soltanto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Problema 2-4-6",
+      "q": "Cosa fa la maggioranza delle persone nel problema 2-4-6 di Wason (1960)?",
+      "opts": [
+        "Propone triplette coerenti con la propria ipotesi, ricevendo solo conferme",
+        "Propone triplette che violano la propria ipotesi per falsificarla",
+        "Indovina la regola al primo tentativo",
+        "Testa più ipotesi alternative contemporaneamente"
+      ],
+      "why": "La maggioranza usa una strategia di conferma e riceve continui sì, senza scoprire che la regola è più generale. Solo il 21% indovina al primo tentativo, soprattutto chi testa più ipotesi insieme."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Testing positivo",
+      "q": "Quando il testing positivo è più efficace di quello negativo nel falsificare un'ipotesi?",
+      "opts": [
+        "Quando regola e ipotesi sono rare e solo in parte sovrapposte",
+        "Quando l'ipotesi è più specifica della regola vera",
+        "Quando regola e ipotesi coincidono esattamente",
+        "Quando la regola riguarda più della metà dei casi"
+      ],
+      "why": "Secondo Klayman e Ha (1987) e l'information gain di Oaksford e Chater, se regola e ipotesi sono rare e parzialmente sovrapposte il testing positivo dà più informazione. Se l'ipotesi è più specifica della regola, i casi positivi possono solo confermarla."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Testing positivo",
+      "q": "Perché il testing positivo non è irrazionale di per sé?",
+      "opts": [
+        "In situazioni comuni dà più informazione ed è più economico",
+        "Perché la conferma è sempre conclusiva come prova",
+        "Perché le ipotesi sono quasi sempre corrette",
+        "Perché la falsificazione è logicamente impossibile"
+      ],
+      "why": "Nelle situazioni più comuni nella vita reale, con regole e ipotesi rare, il testing positivo ha più probabilità di produrre informazione utile ed è cognitivamente più economico. Diventa un problema solo in altri contesti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Diagnosticità",
+      "q": "Cosa mostra lo studio dei Glom e dei Fizo (Skov e Sherman, 1986)?",
+      "opts": [
+        "Le persone scelgono le caratteristiche più diagnostiche",
+        "Le persone scelgono le caratteristiche più frequenti",
+        "Le persone ignorano la diagnosticità dei dati",
+        "Le persone scelgono a caso quale caratteristica verificare"
+      ],
+      "why": "Dovendo distinguere due popolazioni aliene, le persone verificano le caratteristiche che meglio discriminano tra le ipotesi: sono sensibili alla diagnosticità. A parità di diagnosticità preferiscono le caratteristiche estreme."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Codifica dei dati",
+      "q": "Che cos'è il feature-positive effect?",
+      "opts": [
+        "È più facile notare la presenza di uno stimolo che la sua assenza",
+        "È più facile ricordare le informazioni positive che le negative",
+        "Le caratteristiche positive di un'opzione pesano di più",
+        "Le persone preferiscono le domande con risposta sì"
+      ],
+      "why": "Nella codifica dei dati è più facile notare ciò che è presente che ciò che manca, e i giudizi basati su presenze sembrano più affidabili di quelli basati su assenze (Cherubini et al., 2014)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Integrazione dei dati",
+      "q": "Che cos'è una correlazione illusoria?",
+      "opts": [
+        "Percepire un'associazione tra variabili che non sono associate",
+        "Non accorgersi di un'associazione che esiste davvero",
+        "Confondere una correlazione con un nesso causale",
+        "Sopravvalutare la forza di una correlazione reale"
+      ],
+      "why": "Una correlazione illusoria è vedere un legame tra variabili che in realtà non sono collegate, per conoscenze pregresse o motivazioni. È uno degli effetti tipici dell'integrazione dei dati."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Integrazione dei dati",
+      "q": "Che vantaggio può avere mantenere le proprie convinzioni secondo Lakatos (1978)?",
+      "opts": [
+        "Evita di abbandonare troppo presto teorie scientifiche promettenti",
+        "Garantisce che le ipotesi più conservative siano vere",
+        "Elimina la necessità di raccogliere nuovi dati",
+        "Aumenta la calibrazione dei giudizi di fiducia"
+      ],
+      "why": "Un atteggiamento relativamente conservativo dei ricercatori verso il proprio approccio può favorire il progresso scientifico, evitando di abbandonare teorie promettenti alle prime difficoltà."
+    }
+  ]
+}

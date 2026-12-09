@@ -1,0 +1,487 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 10,
+  "titolo_modulo": "Introduzione al modulo Scaltritti: dall'analogico al digitale e centralità delle interfacce",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Etimologia",
+      "q": "A cosa rimanda la radice del termine ergonomia?",
+      "opts": [
+        "Al lavoro",
+        "Alla mente",
+        "Al movimento",
+        "Alla tecnologia"
+      ],
+      "why": "Il termine ergonomia contiene una radice che rimanda al lavoro. Scaltritti sottolinea che può essere ingannevole: con la diffusione delle tecnologie digitali l'ergonomia cognitiva ha dovuto estendersi ben oltre il mondo lavorativo, alla vita privata e quotidiana."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Società della conoscenza",
+      "q": "Cosa caratterizza la società della conoscenza, a partire dagli anni 70?",
+      "opts": [
+        "Informatizzazione e digitalizzazione di vita e lavoro",
+        "Il ritorno a tecnologie meccaniche e manuali",
+        "La separazione netta tra vita privata e lavoro",
+        "La diminuzione del carico di lavoro mentale"
+      ],
+      "why": "Con la società della conoscenza gli ambienti di vita e di lavoro si informatizzano e diventano più omogenei, con confini più sottili tra loro, e cresce la digitalizzazione e l'automazione delle tecnologie. Il carico mentale aumenta, non diminuisce."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Previsioni di Bartlett",
+      "q": "Quale di queste previsioni fece Barlett nel 1962?",
+      "opts": [
+        "Aumento del carico di lavoro mentale",
+        "Aumento del carico di lavoro fisico",
+        "Minor bisogno di comunicazione tecnologica",
+        "Riduzione delle decisioni richieste"
+      ],
+      "why": "Barlett prevedeva crescente isolamento fisico tra individui, più comunicazione mediata dalla tecnologia, riduzione del carico fisico e aumento di quello mentale, integrazione del lavoro di più persone in una sola, stimoli multimodali e crescente enfasi sul decision making."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Previsioni di Bartlett",
+      "q": "Cosa intendeva Barlett con integrazione del lavoro di più persone in una sola?",
+      "opts": [
+        "Un singolo utente svolge da solo compiti molto diversi",
+        "Più persone lavorano sullo stesso computer",
+        "Le macchine sostituiscono tutti i lavoratori",
+        "Le persone lavorano sempre in gruppo"
+      ],
+      "why": "Grazie alla flessibilità delle tecnologie digitali, un singolo utente svolge compiti che prima richiedevano persone diverse: per esempio per una tesi si fanno da soli analisi statistiche, grafici, testo e formattazione. È un vantaggio, ma anche un costo cognitivo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Rappresentazione analogica",
+      "q": "Cos'è una rappresentazione analogica?",
+      "opts": [
+        "Una rappresentazione continua, proporzionale al fenomeno",
+        "Una rappresentazione discreta in unità finite",
+        "Una rappresentazione basata su bit e pixel",
+        "Una rappresentazione compressa dell'informazione"
+      ],
+      "why": "Nella rappresentazione analogica il fenomeno è rappresentato in modo continuo e le variazioni della rappresentazione sono proporzionali a quelle del fenomeno. L'esempio classico è il termometro a mercurio. La rappresentazione in unità finite, come bit e pixel, è quella digitale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Rappresentazione digitale",
+      "q": "Cos'è una rappresentazione digitale?",
+      "opts": [
+        "Una rappresentazione discreta in unità finite",
+        "Una rappresentazione continua del fenomeno",
+        "Una rappresentazione con infinite sfumature",
+        "Una rappresentazione priva di risoluzione"
+      ],
+      "why": "La rappresentazione digitale è discreta: il fenomeno, anche continuo, viene rappresentato con unità finite come numeri, simboli o bit. Per ottenerla bisogna campionare e quantizzare il segnale continuo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Campionamento",
+      "q": "Cosa significa campionare un segnale continuo?",
+      "opts": [
+        "Rilevarne il valore a intervalli regolari",
+        "Comprimerlo per occupare meno spazio",
+        "Amplificarlo per renderlo più visibile",
+        "Convertirlo in un segnale analogico"
+      ],
+      "why": "Campionare significa selezionare degli intervalli e, a ciascuno, estrarre il valore del fenomeno continuo. Per esempio, ogni 10 millisecondi si registra il valore del segnale. Poi a ogni campione si assegna un valore numerico (quantificazione)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Quantificazione",
+      "q": "Cosa si intende per quantificazione nella digitalizzazione?",
+      "opts": [
+        "Assegnare un valore numerico a ciascun elemento campionato",
+        "Scegliere ogni quanto campionare il segnale",
+        "Ridurre la risoluzione dell'immagine",
+        "Integrare canali sensoriali diversi"
+      ],
+      "why": "La quantificazione è l'assegnazione di un valore numerico a ciascun elemento discreto con cui si campiona il fenomeno: l'informazione viene memorizzata in forma di byte. Scegliere ogni quanto campionare riguarda la frequenza di campionamento, cioè la risoluzione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Risoluzione",
+      "q": "Qual è circa la risoluzione dell'occhio umano a 50 cm, secondo la lezione?",
+      "opts": [
+        "Circa 300 pixel per pollice",
+        "Circa 72 pixel per pollice",
+        "Circa 36 pixel per pollice",
+        "Circa 1200 pixel per pollice"
+      ],
+      "why": "In modo approssimativo, a circa 50 cm l'occhio umano ha una risoluzione di circa 300 ppi, simile a quella dei display retina. Una risoluzione molto più alta, come 600 o 1200, non porterebbe differenze percepibili. 72 e 36 ppi sono gli esempi di fotografie a diversa risoluzione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Vantaggi del digitale",
+      "q": "Quale di questi è un vantaggio della codifica digitale citato a lezione?",
+      "opts": [
+        "Ridotta sensibilità ai disturbi",
+        "Infinite sfumature di valore",
+        "Corrispondenza forte tra strumento e operazione",
+        "Nessun bisogno di interfacce"
+      ],
+      "why": "I vantaggi della codifica digitale sono: memorizzazione più facile (anche con formati compressi), modifica più semplice, integrazione di canali diversi in una codifica comune e ridotta sensibilità ai disturbi, come la radio DAB rispetto alla FM. Le infinite sfumature sono proprie dell'analogico."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Interfaccia",
+      "q": "Perché con il digitale l'interfaccia diventa centrale?",
+      "opts": [
+        "Senza interfaccia i contenuti digitali sono inaccessibili",
+        "Perché l'hardware è sempre visibile all'utente",
+        "Perché i contenuti digitali sono continui",
+        "Perché l'interfaccia aumenta la risoluzione"
+      ],
+      "why": "Nei media digitali non si può avere un'esperienza diretta dell'oggetto al di fuori di quella fornita dall'interfaccia: tolto il sistema operativo, un laptop è un oggetto inutile anche se i dati sono ancora lì. La visibilità degli oggetti digitali dipende dalla bontà dell'interfaccia."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Evoluzione del computer",
+      "q": "Come si interagiva con i primi mainframe?",
+      "opts": [
+        "Intervenendo sull'hardware, ad esempio sui cavi",
+        "Attraverso comandi vocali rivolti alla macchina",
+        "Attraverso un'interfaccia grafica con finestre",
+        "Attraverso uno schermo touch e delle icone"
+      ],
+      "why": "Con i primi mainframe l'informatico o l'ingegnere, per ottenere risposte diverse, cambiava i collegamenti dei cavi: l'interazione era direttamente sull'hardware. Poi vennero le schede perforate, i personal computer, internet e l'ubiquitous computing."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Evoluzione del computer",
+      "q": "Qual è la sequenza dell'evoluzione del computer presentata a lezione?",
+      "opts": [
+        "Mainframe, schede perforate, personal computer, internet, ubiquitous computing",
+        "Personal computer, mainframe, internet, schede perforate",
+        "Schede perforate, internet, mainframe, personal computer",
+        "Internet, personal computer, mainframe, ubiquitous computing"
+      ],
+      "why": "Il percorso presentato parte dai mainframe con interventi sull'hardware, passa alle schede perforate, al personal computer che entra nelle case, a internet con la sua dimensione sociale, fino all'ubiquitous computing, in cui l'interfaccia tende a scomparire nell'ambiente."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ubiquitous computing",
+      "q": "Cosa caratterizza l'ubiquitous computing?",
+      "opts": [
+        "Interfacce che scompaiono sullo sfondo dell'ambiente",
+        "Interazione diretta sul cablaggio della macchina",
+        "Uso di schede perforate in codice binario",
+        "Interfacce a riga di comando minimali"
+      ],
+      "why": "Nell'ubiquitous computing le interfacce sono sempre più diffuse e tendono a scomparire sullo sfondo: per esempio con i comandi vocali si parla all'ambiente e questo risponde. Il corso però si concentrerà soprattutto su interfacce visive."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Temi del modulo",
+      "q": "Su quali temi si concentra il modulo di Scaltritti?",
+      "opts": [
+        "Attenzione visiva applicata, linguaggio scritto, eye tracking",
+        "Hick-Hyman, compatibilità S-R e legge di Fitts",
+        "Ispezione euristica e cognitive walkthrough",
+        "Ergonomia fisica e postura al lavoro"
+      ],
+      "why": "Il modulo tratta l'attenzione visiva applicata, alcuni aspetti dell'elaborazione del linguaggio scritto nelle interfacce e pagine web, e l'eye tracking, con un'esercitazione finale con i tracker oculari. Gli altri temi sono del modulo Treccani."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Considerazioni chiave",
+      "q": "Quali sono le tre considerazioni che orientano il modulo di Scaltritti?",
+      "opts": [
+        "Centralità della cognizione, delle interfacce, e confine sfumato tra vita e lavoro",
+        "Centralità dell'hardware, del lavoro fisico e degli esperti",
+        "Centralità della postura, del rumore e della luce",
+        "Centralità della statistica, dei questionari e degli esperimenti"
+      ],
+      "why": "Le tre considerazioni sono: l'ergonomia diventa necessariamente cognitiva, perché l'interazione è mediata da memoria, attenzione e apprendimento; le interfacce sono inevitabili per accedere ai contenuti digitali; il confine tra tecnologia del lavoro e della vita quotidiana si è sfumato."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ergonomia cognitiva",
+      "q": "Perché con le tecnologie digitali l'ergonomia diventa necessariamente cognitiva?",
+      "opts": [
+        "Perché l'interazione dipende da memoria, attenzione e apprendimento",
+        "Perché la forza fisica diventa il fattore principale",
+        "Perché scompaiono gli errori degli utenti",
+        "Perché le interfacce non sono più necessarie"
+      ],
+      "why": "Con queste tecnologie ciò che conta nell'interazione sono processi come memoria, attenzione e apprendimento, più che parametri fisici come forza o coordinazione muscolare, che interessano un'ergonomia più materiale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Analogico e digitale",
+      "q": "Cosa si perde e cosa si guadagna passando dall'analogico al digitale?",
+      "opts": [
+        "Si perdono sfumature, si guadagnano facilità di modifica e integrazione",
+        "Si perde la facilità di modifica, si guadagnano sfumature",
+        "Non si perde nulla e non si guadagna nulla",
+        "Si perde la necessità di interfacce, si guadagna risoluzione"
+      ],
+      "why": "La rappresentazione digitale è vincolata dal sistema di codifica e dalla risoluzione, quindi è meno ricca di quella analogica, che può assumere infinite sfumature. In cambio è più facile da memorizzare, modificare, integrare con altri canali, ed è più robusta ai disturbi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Risoluzione",
+      "q": "Che relazione c'è tra frequenza di campionamento e risoluzione?",
+      "opts": [
+        "Più alta è la frequenza, più alta è la risoluzione",
+        "Più alta è la frequenza, più bassa è la risoluzione",
+        "Sono indipendenti tra loro",
+        "La risoluzione dipende solo dalla quantificazione"
+      ],
+      "why": "Campionando più spesso, per esempio ogni 5 ms invece che ogni 10, la rappresentazione discreta descrive il fenomeno in modo più fedele, cioè ha una risoluzione più alta. Il costo è che i dati diventano più pesanti e computazionalmente ingombranti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Strumento e operazione",
+      "q": "Cosa cambia nel rapporto tra strumento e operazione con le tecnologie digitali?",
+      "opts": [
+        "Si perde la corrispondenza forte tra strumento e tipo di operazione",
+        "Ogni strumento serve per una sola operazione",
+        "Gli strumenti digitali non permettono operazioni diverse",
+        "La corrispondenza diventa più forte"
+      ],
+      "why": "Con le tecnologie analogiche c'era una forte corrispondenza: il robot da cucina per certe cose, il tornio per altre. Con il digitale uno stesso dispositivo, come lo smartphone, è telefono, televisore, lettore musicale e computer: la corrispondenza si perde."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Utenti formati e generici",
+      "q": "Perché conta molto progettare per utenti generici invece che per operatori formati?",
+      "opts": [
+        "Gli utenti generici non hanno formazione: l'interfaccia deve essere intuitiva",
+        "Gli utenti generici hanno sempre più esperienza degli operatori",
+        "Gli operatori formati non usano interfacce",
+        "Non conta: le interfacce sono uguali per tutti"
+      ],
+      "why": "Un operatore formato, come chi studia per ore un software statistico, può imparare un'interfaccia complessa. Un utente generico, per esempio con l'app di una compagnia aerea, non accetterebbe 42 ore di corso: l'interfaccia deve funzionare in modo intuitivo per chiunque."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tutorial di Word del 1989",
+      "q": "Cosa mostra il tutorial di Word del 1989 visto a lezione?",
+      "opts": [
+        "Che bisognava spiegare che i testi andavano salvati per non perderli",
+        "Che Word era già intuitivo come oggi",
+        "Che il digitale conservava sempre una traccia fisica",
+        "Che gli utenti preferivano la macchina da scrivere"
+      ],
+      "why": "Il video doveva spiegare e ripetere che ciò che si scrive sullo schermo non resta se non lo si salva. Per gli utenti di allora, abituati all'analogico, non era ovvio che il testo non avesse una traccia fisica recuperabile: un esempio del passaggio dall'analogico al digitale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Internet",
+      "q": "Cosa aggiunge internet rispetto al personal computer, secondo la lezione?",
+      "opts": [
+        "Una dimensione sociale: utenti diversi in relazione che producono contenuti",
+        "La possibilità di intervenire direttamente sull'hardware",
+        "La scomparsa totale delle interfacce",
+        "L'uso esclusivo da parte di operatori esperti"
+      ],
+      "why": "Con internet le tecnologie digitali non sono più solo interazione personale di un singolo utente, ma si aprono a una dimensione sociale: le interfacce vengono valutate anche per come mettono in relazione utenti diversi che producono contenuti condivisi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Interfacce professionali",
+      "q": "Cosa illustra il passaggio dalla console di R a RStudio?",
+      "opts": [
+        "Anche il software professionale diventa più amichevole",
+        "Gli strumenti professionali diventano più difficili",
+        "RStudio elimina il bisogno di scrivere codice",
+        "La vecchia console di R era più intuitiva"
+      ],
+      "why": "La semplice console di comando di R è stata tradotta in RStudio in una configurazione più amichevole, con accesso diretto a variabili, grafici e script. È un esempio di come il passaggio a interfacce più fruibili avvenga anche in ambiti professionali e specialistici."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Metafora della torcia",
+      "q": "Nella metafora della torcia, cosa corrisponde all'attenzione selettiva?",
+      "opts": [
+        "Un fascio stretto che illumina un elemento specifico",
+        "Un fascio ampio che illumina più elementi insieme",
+        "La durata della luce nel tempo",
+        "Il colore della luce emessa"
+      ],
+      "why": "L'attenzione selettiva o focalizzata è come un fascio di luce abbastanza stretto da mettere in luce l'elemento di interesse senza includere quelli irrilevanti. Il fascio ampio che copre più canali è l'attenzione divisa; la durata della luce è l'attenzione sostenuta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Metafora della torcia",
+      "q": "Nella metafora della torcia, cosa corrisponde all'attenzione sostenuta?",
+      "opts": [
+        "La durata della luce nel tempo",
+        "L'ampiezza del fascio di luce",
+        "Lo spostamento del fascio da un punto all'altro",
+        "L'intensità massima della luce"
+      ],
+      "why": "L'attenzione sostenuta è la capacità di mantenere e manipolare informazioni per periodi prolungati, quanto serve al compito: nella metafora, la luce della torcia deve durare nel tempo. Se sovraccaricata, rende molto complessa l'interazione con la tecnologia."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Bibliografia",
+      "q": "Qual è la regola di Scaltritti sul rapporto tra slide e capitoli del libro per l'esame?",
+      "opts": [
+        "Ciò che è nei capitoli ma non nelle slide non è in programma",
+        "Ciò che è nelle slide ma non nei capitoli non è in programma",
+        "Sono in programma solo i capitoli del libro",
+        "Sono in programma solo gli articoli consigliati"
+      ],
+      "why": "La regola è: se un argomento è nei capitoli ma non nelle slide, non fa parte del programma d'esame; se invece è trattato a lezione ma non nel testo, fa parte del programma. Gli articoli di Poole e Ball e di Groen e Noyes sono letture di approfondimento consigliate."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Analogico e digitale",
+      "q": "Un orologio con le lancette che scorrono in modo continuo è un esempio di rappresentazione:",
+      "opts": [
+        "Analogica",
+        "Digitale",
+        "Campionata",
+        "Quantizzata"
+      ],
+      "why": "Le lancette che si muovono in modo continuo rappresentano il tempo con variazioni proporzionali al fenomeno, come il termometro a mercurio: è una rappresentazione analogica. Un orologio che mostra cifre che cambiano a scatti sarebbe digitale, cioè campionato e quantizzato."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Campionamento",
+      "q": "Registri un segnale ogni 5 ms invece che ogni 10 ms. Cosa ottieni?",
+      "opts": [
+        "Più risoluzione, ma dati più pesanti",
+        "Meno risoluzione e dati più leggeri",
+        "Più risoluzione e dati più leggeri",
+        "La stessa risoluzione con meno dati"
+      ],
+      "why": "Raddoppiare la frequenza di campionamento descrive il segnale continuo in modo più fedele, quindi aumenta la risoluzione. Il prezzo è una maggiore quantità di dati da memorizzare ed elaborare: non sempre ce lo si può permettere e non sempre serve."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Risoluzione",
+      "q": "Un'azienda vuole uno schermo da laptop a 1200 ppi per l'uso a 50 cm. Cosa le diresti?",
+      "opts": [
+        "Oltre circa 300 ppi a quella distanza l'occhio non nota differenze",
+        "Più ppi significano sempre un'immagine percepita migliore",
+        "1200 ppi è la risoluzione minima per l'occhio umano",
+        "La risoluzione non dipende dalla distanza di visione"
+      ],
+      "why": "L'occhio umano a circa 50 cm ha una risoluzione approssimativa di 300 ppi, che è il motivo per cui i display retina usano valori simili. Andare molto oltre non porta benefici percepibili, perché l'occhio ha una sua frequenza di campionamento."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Vantaggi del digitale",
+      "q": "Modificare una foto digitale è più facile che ritoccare una vecchia stampa. Quale vantaggio del digitale illustra?",
+      "opts": [
+        "L'informazione digitale si modifica più facilmente",
+        "L'informazione digitale ha infinite sfumature",
+        "L'informazione digitale non ha bisogno di interfacce",
+        "L'informazione digitale è sempre più leggera"
+      ],
+      "why": "È l'esempio usato a lezione per il vantaggio della facilità di modifica: l'informazione digitale si può cambiare con poca fatica rispetto a quella analogica. Le infinite sfumature sono proprie dell'analogico e il digitale ha sempre bisogno di un'interfaccia."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Vantaggi del digitale",
+      "q": "La radio DAB si sente meglio della FM in presenza di interferenze. Quale vantaggio del digitale illustra?",
+      "opts": [
+        "Ridotta sensibilità ai disturbi",
+        "Maggiore facilità di memorizzazione",
+        "Integrazione di canali diversi",
+        "Corrispondenza tra strumento e operazione"
+      ],
+      "why": "La codifica digitale è relativamente robusta rispetto ai disturbi: l'esempio citato è proprio la radio DAB rispetto alla radio FM. Gli altri vantaggi del digitale sono memorizzazione più facile, modifica più facile e integrazione di canali diversi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Interfaccia",
+      "q": "Si rompe il sistema operativo del tuo laptop, ma il disco funziona. Perché non accedi ai file?",
+      "opts": [
+        "Perché senza interfaccia l'informazione digitale non è accessibile",
+        "Perché i file si cancellano con il sistema operativo",
+        "Perché il disco contiene informazione analogica",
+        "Perché l'hardware è stato danneggiato"
+      ],
+      "why": "I contenuti sono ancora scritti nel disco, ma senza un'interfaccia software non si può interagire con essi. È l'esempio usato a lezione per mostrare che la visibilità degli oggetti digitali dipende dall'esistenza e dalla qualità dell'interfaccia."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Strumento e operazione",
+      "q": "Con lo smartphone telefoni, guardi video, ascolti musica e lavori. Cosa illustra rispetto al digitale?",
+      "opts": [
+        "La perdita di corrispondenza tra strumento e operazione",
+        "La specializzazione degli strumenti digitali",
+        "Il ritorno alla meccanizzazione",
+        "La riduzione del carico mentale"
+      ],
+      "why": "Con il digitale uno stesso dispositivo integra canali e funzioni diverse: non c'è più una corrispondenza forte tra strumento e tipo di operazione svolta, come accadeva con gli strumenti analogici o meccanici."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Evoluzione del computer",
+      "q": "Un vecchio centralinista collegava le chiamate spostando fisicamente i cavi. A quale fase assomiglia?",
+      "opts": [
+        "Ai mainframe con interventi sull'hardware",
+        "Al personal computer con interfaccia grafica",
+        "All'ubiquitous computing con comandi vocali",
+        "A internet con contenuti condivisi"
+      ],
+      "why": "Come con i primi mainframe, in cui si cambiava il cablaggio per ottenere risposte diverse, il centralinista interveniva direttamente sul lato hardware. È l'esempio proposto in aula da una studentessa e accolto da Scaltritti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Ubiquitous computing",
+      "q": "Chiedi ad alta voce a un assistente domestico di accendere le luci. Che tipo di interazione è?",
+      "opts": [
+        "Ubiquitous computing: interfaccia nell'ambiente",
+        "Un'interazione diretta sull'hardware",
+        "Un'interazione tramite schede perforate",
+        "Un'interazione tramite riga di comando"
+      ],
+      "why": "Con i comandi vocali si parla all'ambiente e questo risponde: l'interfaccia è così diffusa che sembra scomparire. È l'esempio di ubiquitous computing citato a lezione, su cui però il corso si concentra meno rispetto alle interfacce visive."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Utenti formati e generici",
+      "q": "Progetti l'app di prenotazione di una compagnia aerea. Come devi pensare i tuoi utenti?",
+      "opts": [
+        "Come utenti generici senza formazione specifica",
+        "Come operatori esperti con molte ore di corso",
+        "Come informatici che conoscono il codice",
+        "Come utenti che leggeranno un manuale"
+      ],
+      "why": "L'app di una compagnia aerea è rivolta a chiunque: nessuno accetterebbe di seguire ore di corso per usarla. Va progettata per utenti generici, con un'interfaccia intuitiva, a differenza di strumenti professionali come i software statistici, rivolti a utenti formati."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Previsioni di Bartlett",
+      "q": "Oggi per un bonifico o per prenotare dal medico serve spesso un'app o un messaggio. Quale previsione di Barlett conferma?",
+      "opts": [
+        "Più comunicazione mediata dalla tecnologia",
+        "Riduzione del carico di lavoro mentale",
+        "Aumento del carico di lavoro fisico",
+        "Minore enfasi sul decision making"
+      ],
+      "why": "Barlett prevedeva maggiori richieste di comunicazione mediata dalla tecnologia, e Scaltritti la considera una previsione ben realizzata: anche operazioni quotidiane come prenotare dal medico passano ormai da app e messaggistica."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Previsioni di Bartlett",
+      "q": "Prepari da solo la tua tesi: analisi, grafici, testo, impaginazione. Quale previsione di Barlett illustra?",
+      "opts": [
+        "L'integrazione del lavoro di più persone in una sola",
+        "Il crescente isolamento fisico tra individui",
+        "La riduzione del carico di lavoro mentale",
+        "La diminuzione degli stimoli multimodali"
+      ],
+      "why": "È l'esempio fatto a lezione: grazie a tecnologie digitali multimodali e flessibili, una sola persona svolge compiti che prima richiedevano ruoli diversi. Questo offre flessibilità, ma comporta anche un costo cognitivo e più decisioni da prendere."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Vantaggi del digitale",
+      "q": "Perché la codifica digitale permette di integrare canali diversi?",
+      "opts": [
+        "Porta informazioni diverse a una codifica comune",
+        "Perché ogni canale ha un dispositivo dedicato",
+        "Perché conserva infinite sfumature analogiche",
+        "Perché elimina il bisogno di campionare"
+      ],
+      "why": "Con la codifica digitale informazioni visive, uditive e testuali vengono tradotte in un linguaggio comune, e quindi possono essere messe insieme in oggetti multimediali. È uno dei vantaggi del digitale, insieme a memorizzazione, modifica più facile e robustezza ai disturbi."
+    }
+  ]
+}

@@ -1,0 +1,1073 @@
+{
+  "materia": "Metodologia della ricerca qualitativa",
+  "modulo": 4,
+  "titolo_modulo": "Mantovani e Spagnolli, Metodi qualitativi in psicologia (cap. 1, 2)",
+  "domande": [
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Metodi e metodologie",
+      "q": "Secondo il capitolo, a cosa si deve l'attuale fortuna dei metodi qualitativi?",
+      "opts": [
+        "Al crescente interesse a capire i processi sociali dall'interno",
+        "Al minor costo rispetto agli esperimenti di laboratorio",
+        "Alla maggiore facilità di generalizzare i risultati",
+        "Alla diffusione dei software di analisi statistica"
+      ],
+      "why": "Il capitolo mostra che i metodi sono prodotti e giustificati da teorie sulla conoscenza e sulla realtà sociale. Adottarne uno è una scelta teorica consapevole. All'origine della fortuna dei metodi qualitativi c'è l'interesse a comprendere i processi sociali dall'interno, in prospettiva etnografica."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Qualitativo e quantitativo",
+      "q": "Cosa mettono in discussione, di solito, le critiche ai metodi quantitativi?",
+      "opts": [
+        "La capacità di cogliere processi sociali come la conversazione quotidiana",
+        "La loro validità nelle scienze biologiche e neuropsicologiche",
+        "L'uso di numeri e statistiche in qualsiasi tipo di ricerca",
+        "La possibilità di fare esperimenti controllati in laboratorio"
+      ],
+      "why": "Le critiche non contestano la validità dei metodi quantitativi in ambiti come le scienze biologiche o neuropsicologiche. Mettono in dubbio la loro capacità di cogliere processi sociali come la conversazione quotidiana o la comunicazione delle emozioni nei gruppi. Il testo nota anche che identificare il quantitativo con numeri e statistiche è superficiale."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Metodi e metodologie",
+      "q": "Come considera il testo le divergenze tra studiosi su metodi qualitativi e quantitativi?",
+      "opts": [
+        "Un tratto distintivo della produzione di conoscenza scientifica",
+        "Un sintomo di debolezza della ricerca in psicologia",
+        "Un problema da risolvere scegliendo un solo paradigma",
+        "Una fase transitoria destinata a finire presto"
+      ],
+      "why": "Le divergenze non vanno viste come debolezza, ma come tratto distintivo della scienza. La conoscenza scientifica trae vantaggio dal continuo riesame di credenze e pratiche consolidate. È invece ostacolata dalla passiva acquiescenza a concezioni superate."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Metodi e metodologie",
+      "q": "Cosa si chiama metodologia secondo il capitolo (Hughes)?",
+      "opts": [
+        "La cornice di teorie che sostiene le regole dei metodi",
+        "L'insieme delle regole procedurali da seguire passo passo",
+        "Lo strumento concreto per raccogliere i dati sul campo",
+        "La tecnica statistica usata per analizzare i risultati"
+      ],
+      "why": "I metodi sono di solito presentati come regole procedurali. Queste regole si basano però su teorie, sostenute da gruppi di studiosi: questa cornice di sostegno è ciò che si chiama metodologia. Non si può discutere seriamente di metodi senza chiamare in causa le metodologie che li fondano."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Metodi e metodologie",
+      "q": "Perché il testo critica i vecchi manuali di metodologia paragonandoli a libri di cucina?",
+      "opts": [
+        "Davano ricette di regole senza spiegarne le ragioni teoriche",
+        "Erano troppo teorici e poco utili nella pratica della ricerca",
+        "Insegnavano solo i metodi qualitativi e non quelli quantitativi",
+        "Lasciavano lo studente libero di inventare le proprie regole"
+      ],
+      "why": "I vecchi testi presentavano i metodi come ricette: regole procedurali da applicare come se si preparasse una cena. Li mostravano come unici e fissi, senza spiegarne le ragioni. Oggi i manuali discutono anche le teorie della conoscenza e la natura della realtà sociale (Brewer)."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 3,
+      "argomento": "Il rigore",
+      "q": "Cosa vuole dire la storiella dell'ubriaco che cerca la chiave sotto il lampione perché lì c'è luce?",
+      "opts": [
+        "Che si cerca dove sta l'oggetto, non dove c'è luce",
+        "Che bisogna usare solo i metodi più rigorosi e illuminati",
+        "Che la ricerca qualitativa cerca sempre nel posto sbagliato",
+        "Che senza luce, cioè senza dati, non si trova nulla"
+      ],
+      "why": "Il testo critica il rigore come unico criterio di validità. L'ubriaco cerca la chiave sotto il lampione perché lì c'è luce, anche se l'ha persa altrove. Per trovarla serve sì la luce, ma soprattutto cercare nel posto giusto: i metodi qualitativi portano luce in zone promettenti lontane da quella dei metodi tradizionali."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Il rigore",
+      "q": "Qual è il rischio segnalato da Billig a proposito del successo della psicologia discorsiva?",
+      "opts": [
+        "Che diventi a sua volta una nuova ortodossia che soffoca lo spirito critico",
+        "Che venga dimenticata dagli psicologi sociali più tradizionalisti",
+        "Che perda ogni rigore metodologico e diventi pura opinione",
+        "Che si limiti a studiare solo le conversazioni di laboratorio"
+      ],
+      "why": "Billig osserva che ogni volta che un'ortodossia si impone, una voce monologica rischia di soffocare lo spirito critico. La psicologia discorsiva ha scosso la psicologia sociale ortodossa, ma più ha successo più rischia di diventare una nuova ortodossia. Le sue parole non invitano all'approssimazione, ma a tenere vivo lo spirito critico."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Ricerca culturalmente situata",
+      "q": "Cosa cambia nelle scienze psicosociali nell'epoca della globalizzazione, secondo il capitolo?",
+      "opts": [
+        "Interessa la variabilità e non si generalizzano risultati occidentali",
+        "Interessa solo l'uniformità dei processi, ovunque si studino",
+        "Si cerca di sacrificare tutto al rigore dei metodi di misura",
+        "Si studiano gli individui come atomi isolati dalle comunità"
+      ],
+      "why": "Le scienze sociali vogliono cogliere la variabilità e non solo l'uniformità (Potter e Wetherell) e sono attente alla dimensione ecologica. Sono sempre più consapevoli della mediazione della cultura. Non si possono studiare individui isolati né generalizzare a tutte le società risultati che riguardano la cultura occidentale."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Ricerca culturalmente situata",
+      "q": "Cosa mostra Hannerz con l'esempio di Kafanchan, in Nigeria?",
+      "opts": [
+        "Che la globalizzazione può creare nuove culture, non solo omogeneità",
+        "Che la globalizzazione porta sempre alla perdita delle culture locali",
+        "Che le culture africane sono rimaste isolate dalle influenze esterne",
+        "Che la cultura occidentale ha sostituito del tutto quella locale"
+      ],
+      "why": "Per Hannerz i processi di globalizzazione non vanno necessariamente verso l'omogeneizzazione. A Kafanchan emergeva una cultura urbana nuova, dalla mescolanza di culture dell'Africa occidentale, dell'Europa e del Nord America. Servono metodologie attente alle situazioni specifiche per cogliere questi intrecci."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Multi-sited ethnography",
+      "q": "Cosa cerca di superare la multi-sited ethnography?",
+      "opts": [
+        "Lo studio di comunità in un solo luogo e la dicotomia globale/locale",
+        "L'uso dell'osservazione partecipante come metodo principale",
+        "La necessità di registrare e trascrivere le interviste",
+        "Il ricorso a più ricercatori nello stesso progetto"
+      ],
+      "why": "La multi-sited ethnography vuole uscire dalla cornice degli studi di comunità collocate in un solo luogo. Diventa un osservatorio situato in più luoghi contemporaneamente. Così supera dicotomie fuorvianti come globale e locale (Marcus)."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 3,
+      "argomento": "Migrazione e comunità",
+      "q": "Ghosh trova un villaggio egiziano che sembra il terminal di un aeroporto. Che conseguenza ne trae il testo per la ricerca?",
+      "opts": [
+        "Vedere la migrazione come forma base della socialità",
+        "Studiare solo le comunità stabili, legate da secoli a un unico luogo",
+        "Escludere i migranti dalle ricerche sugli atteggiamenti locali",
+        "Limitarsi agli studi di comunità collocate in un solo luogo"
+      ],
+      "why": "Gli abitanti del villaggio avevano viaggiato e lavorato in molti paesi. Il testo invita a smettere di identificare le comunità con luoghi circoscritti e a vedere viaggio, migrazione e diaspora come forme di base della socialità. Così appare meno ovvio impostare ricerche che separano noi e gli altri."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Azione situata",
+      "q": "Cosa ha mostrato Lave studiando le persone che fanno la spesa al supermercato?",
+      "opts": [
+        "Che i calcoli quotidiani sono sofisticati e irriducibili",
+        "Che fanno calcoli molto semplici e spesso sbagliati",
+        "Che usano sempre gli stessi schemi di calcolo appresi a scuola",
+        "Che pianificano tutto prima di entrare nel supermercato"
+      ],
+      "why": "Lave ha mostrato che le operazioni di calcolo nelle situazioni quotidiane sono molto sofisticate. Sono irriducibili alle formalizzazioni della scienza cognitiva. È uno dei contributi della teoria dell'azione situata, insieme a Suchman, Clancey e Clark."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Azione situata",
+      "q": "Secondo Suchman, da cosa nascono le capacità umane di pianificazione?",
+      "opts": [
+        "Dall'adattarsi plasticamente alle circostanze agendo",
+        "Da piani mentali completi formulati prima di agire",
+        "Da regole astratte apprese a scuola e poi applicate",
+        "Da istinti innati uguali in tutte le culture"
+      ],
+      "why": "Suchman, nella teoria dell'azione situata nata in California negli anni Ottanta, mostra che la pianificazione nasce dalla capacità di adattarsi plasticamente alle circostanze tramite l'azione. Clark aggiunge che l'attività cognitiva dipende dal fatto che la mente è situata nell'ambiente attraverso il corpo. Clancey critica le rappresentazioni della conoscenza della scienza cognitiva."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Contesto",
+      "q": "Cosa si sottolinea quando si usa il concetto di contesto?",
+      "opts": [
+        "Che un evento non si può comprendere isolatamente",
+        "Che un evento va studiato in laboratorio",
+        "Che un evento si ripete uguale ovunque",
+        "Che un evento dipende solo dall'individuo"
+      ],
+      "why": "Il concetto di contesto si usa per dire che un evento non può essere compreso isolatamente. Un'azione o un evento non si capiscono senza prendere in considerazione l'ambiente o la situazione in cui sono inseriti. Lo studio del contesto è una delle linee che hanno stimolato la ricerca qualitativa."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Psicologia culturale",
+      "q": "Cosa ha mostrato Shweder studiando la cultura indiana?",
+      "opts": [
+        "Che culture diverse costruiscono il Sé in modi diversi",
+        "Che il concetto di Sé è uguale in tutte le culture",
+        "Che le donne indiane hanno un'identità più debole",
+        "Che la cultura non influenza i processi cognitivi"
+      ],
+      "why": "Shweder ha mostrato che comunità diverse possono sviluppare sistemi molto diversi, a volte incompatibili, per dare senso all'esperienza e alle relazioni. Concezioni come quella del Sé sono costruite in modo diverso nelle diverse culture. Anche Cole mostra che le attività cognitive sono mediate dagli strumenti culturali."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Etnografia",
+      "q": "Come viene definita l'etnografia nel capitolo, citando Brewer?",
+      "opts": [
+        "Uno stile di ricerca per capire significati e attività in un ambiente",
+        "Una metodologia con regole precise e uguali per ogni ricerca",
+        "Un metodo specifico di raccolta dei dati tramite questionari",
+        "Una tecnica di analisi statistica delle conversazioni"
+      ],
+      "why": "L'etnografia non è una metodologia né un metodo specifico di raccolta dati. È uno stile di ricerca che vuole comprendere significati sociali e attività delle persone in un ambiente, associandosi a esso e a volte partecipandovi. È la principale ispirazione della ricerca qualitativa."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Etnografia",
+      "q": "Quali sono le due tradizioni da cui nasce l'etnografia moderna?",
+      "opts": [
+        "L'antropologia, soprattutto inglese, e la scuola sociologica di Chicago",
+        "La psicologia sperimentale tedesca e la sociologia francese",
+        "L'etnometodologia californiana e l'analisi del discorso inglese",
+        "La Grounded Theory e l'analisi della conversazione"
+      ],
+      "why": "Il primo nucleo è l'antropologia, soprattutto quella inglese (Malinowski, Radcliffe-Brown, Evans-Pritchard; Boas non era inglese), che rifletteva gli interessi dell'impero britannico. Il secondo è la scuola di sociologia dell'Università di Chicago, guidata da Robert Park, che studiò comunità marginali urbane negli anni Venti e Trenta. Entrambe davano grande enfasi all'osservazione diretta sul campo."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Etnografia",
+      "q": "Su cosa insistevano entrambe le tradizioni etnografiche d'origine?",
+      "opts": [
+        "Osservazione diretta in ambienti naturali",
+        "Esperimenti controllati in laboratorio con gruppi di confronto",
+        "Questionari standardizzati su campioni molto ampi",
+        "Analisi di documenti storici senza contatto con le persone"
+      ],
+      "why": "Entrambe le tradizioni ponevano grande enfasi sull'osservazione diretta nel lavoro sul campo. L'oggetto di studio doveva essere un ambiente naturale. Andava studiato senza imporre dall'esterno i significati delle azioni dei membri della società."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Validità e affidabilità",
+      "q": "Perché l'etnografia sembrava sfidare il modello delle scienze naturali?",
+      "opts": [
+        "Rivendicava validità ma non poteva garantire affidabilità",
+        "Garantiva affidabilità ma non riusciva ad avere validità",
+        "Lavorava solo in laboratorio, come le scienze naturali",
+        "Rifiutava qualsiasi contatto con le persone studiate"
+      ],
+      "why": "L'etnografia lavorava in ambienti naturali e chiedeva al ricercatore di diventare parte dell'oggetto di studio. Sosteneva di avere un'ottima validità, cioè di cogliere bene l'oggetto. Non riusciva però a soddisfare l'affidabilità, cioè la costanza delle misure nel tempo e nelle situazioni."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Tre risposte dell'etnografia",
+      "q": "Quali tre risposte sono state date alla sfida posta all'etnografia?",
+      "opts": [
+        "Scientista, interpretativa e postmoderna",
+        "Positivista, emozionalista e costruttivista",
+        "Realista, neopositivista e narrativa",
+        "Ingenua, critica e analitica"
+      ],
+      "why": "La risposta scientista avvicina l'etnografia alle scienze naturali accentuando il rigore. Quella interpretativa, che Hughes chiama umanista, sottolinea che le persone sono attori che costruiscono il loro mondo sociale. Quella postmoderna attacca la presunta oggettività delle stesse scienze naturali."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Tre risposte dell'etnografia",
+      "q": "Cosa sostiene la risposta interpretativa (o umanista)?",
+      "opts": [
+        "Le persone sono attori che creano il loro mondo con sistemi di significato",
+        "L'etnografia deve adottare il rigore delle scienze naturali",
+        "Anche le scienze naturali non rispettano i metodi che dichiarano",
+        "La realtà sociale è un dato oggettivo da descrivere fedelmente"
+      ],
+      "why": "Per la risposta interpretativa le persone non sono oggetti naturali ma attori. Si muovono autonomamente e creano il loro mondo sociale con significati e artefatti. È un tema caro anche a etnometodologia e fenomenologia: la realtà sociale si costruisce con le pratiche interpretative quotidiane."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Tre risposte dell'etnografia",
+      "q": "Cosa rimproverano i postmoderni all'etnografia interpretativa?",
+      "opts": [
+        "Di credere di poter descrivere fedelmente la realtà",
+        "Di essere troppo vicina ai metodi statistici e sperimentali",
+        "Di non usare l'osservazione partecipante sul campo",
+        "Di trattare le persone come semplici oggetti naturali"
+      ],
+      "why": "I postmoderni sostengono che anche le scienze naturali costruiscono il loro oggetto con strumenti concettuali e tecnologici. Estendono la critica all'etnografia interpretativa. Le rimproverano di condividere con le scienze naturali il presupposto naturalista di poter cogliere la realtà in modo accurato e univoco (Giddens)."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 3,
+      "argomento": "Partecipanti e dati",
+      "q": "Perché oggi si preferisce chiamare partecipanti, e non soggetti, le persone studiate?",
+      "opts": [
+        "Per sottolinearne il ruolo attivo e responsabile nella ricerca",
+        "Per indicare che sono pagate per prendere parte alla ricerca",
+        "Per distinguerle dagli esperti che conducono lo studio",
+        "Per indicare che hanno firmato il consenso informato"
+      ],
+      "why": "Oggi la maggior parte dei ricercatori non crede più in dati puri, come diamanti sepolti in una miniera. La ricerca costruisce il suo oggetto e sia ricercatore sia persone studiate hanno interessi e capacità strategiche. Gli standard internazionali suggeriscono di chiamarle partecipanti per sottolineare il loro ruolo attivo e responsabile."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Realismo ingenuo e relativismo",
+      "q": "Che accusa rivolgono i moderni alla prospettiva postmoderna più radicale?",
+      "opts": [
+        "Di relativismo e persino di nichilismo",
+        "Di realismo ingenuo e dogmatico",
+        "Di eccessivo rigore metodologico",
+        "Di ignorare il ruolo del linguaggio"
+      ],
+      "why": "I critici della scienza moderna rifiutano il realismo ingenuo, l'idea che la conoscenza rispecchi la realtà esterna così com'è. Ma la prospettiva postmoderna più radicale viene accusata di relativismo e nichilismo. Se nulla porta alla verità, tutti i discorsi sembrano equivalersi e nessun criterio metodologico regge."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Realismo raffinato",
+      "q": "Quali criteri di validità propone Hammersley con il realismo raffinato (subtle realism)?",
+      "opts": [
+        "Plausibilità, credibilità, evidenza e rilevanza",
+        "Affidabilità, validità e replicabilità",
+        "Situatività, contingenza e riflessività",
+        "Multi-vocalità e riflessività"
+      ],
+      "why": "Hammersley non rinuncia all'idea che la scienza punti alla verità, ma riconosce che ogni conoscenza è costruita. Propone plausibilità, credibilità, evidenza e rilevanza. Affidabilità, validità e replicabilità sono i criteri tradizionali, mentre la multi-vocalità è del realismo analitico."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Realismo critico",
+      "q": "Cosa chiede al ricercatore il realismo critico di Porter?",
+      "opts": [
+        "Dichiarare interessi, valori e scelte di metodo",
+        "Garantire che le misure siano costanti nel tempo",
+        "Far validare il resoconto finale ai partecipanti",
+        "Usare sempre almeno due metodi diversi"
+      ],
+      "why": "Il realismo critico rifiuta il naturalismo e l'idea della ricerca come raccolta di dati. Una buona ricerca richiede che il ricercatore dichiari interessi e valori, espliciti le scelte metodologiche e indichi i problemi teorici affrontati. Deve anche chiarire che tipo di realtà riconosce alle strutture sociali studiate."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 3,
+      "argomento": "Realismo analitico",
+      "q": "Una ricerca presenta molte prospettive e chiarisce la posizione del ricercatore verso ognuna. Quale approccio la valuterebbe bene?",
+      "opts": [
+        "Il realismo analitico di Altheide e Johnson, centrato sulla multi-vocalità",
+        "Il realismo raffinato di Hammersley, centrato sulla rilevanza sociale",
+        "Il realismo ingenuo, centrato sull'oggettività delle osservazioni",
+        "L'approccio tradizionale, centrato sulla replicabilità dei risultati"
+      ],
+      "why": "Per il realismo analitico il mondo sociale è prodotto dall'interpretazione di chi vi appartiene e degli etnografi che lo studiano. Il criterio centrale è la multi-vocalità: presentare molte prospettive ed esplicitare la propria posizione. La validità dipende dalla riflessività."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Criteri tradizionali",
+      "q": "Perché la replicabilità ha poco senso per molte ricerche qualitative?",
+      "opts": [
+        "Perché le situazioni studiate cambiano e la ricerca cerca ciò che è specifico",
+        "Perché le ricerche qualitative non descrivono le procedure seguite",
+        "Perché i ricercatori qualitativi rifiutano di condividere i dati",
+        "Perché le ricerche qualitative usano solo campioni casuali"
+      ],
+      "why": "I criteri tradizionali sono affidabilità, validità interna ed esterna e replicabilità. Nelle metodologie qualitative spesso non si possono soddisfare. La replicabilità ha poco senso per processi situati, perché le situazioni mutano e la ricerca vuole proprio far emergere ciò che è specifico."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Criteri di qualità attuali",
+      "q": "Quali sono i criteri di qualità più condivisi oggi nella ricerca qualitativa (Taylor)?",
+      "opts": [
+        "Situatività, contingenza e riflessività",
+        "Affidabilità, validità e replicabilità",
+        "Plausibilità, credibilità ed evidenza",
+        "Oggettività, neutralità e generalizzabilità"
+      ],
+      "why": "La situatività lega metodi, risultati e interpretazione allo specifico ambito. La contingenza dà ai risultati un valore situato, riferito a quella comunità e a quel momento. La riflessività chiede al ricercatore di essere consapevole della non neutralità delle sue posizioni."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Validazione da parte dei membri",
+      "q": "Cosa pensa il testo della validazione da parte dei membri (member validation)?",
+      "opts": [
+        "Non conferma la validità della ricerca",
+        "È il criterio più sicuro, perché dà la parola alla realtà",
+        "Serve solo a correggere gli errori di trascrizione",
+        "Va sempre usata insieme ai test statistici"
+      ],
+      "why": "La member validation consiste nel chiedere ai partecipanti come giudicano il resoconto o parti della ricerca, spesso solo la fedeltà delle trascrizioni. Il loro giudizio però non conferma la validità: non sono meno situati né più vicini alla verità del ricercatore. Indica piuttosto una crescente sensibilità politica dei ricercatori."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 3,
+      "argomento": "Validazione da parte dei membri",
+      "q": "Un ricercatore mostra che i partecipanti approvano il suo resoconto per rafforzare la propria autorità. Cosa direbbe Seale?",
+      "opts": [
+        "È un uso deteriore che riduce lo spazio di critica e autocritica",
+        "È l'uso corretto, perché aumenta la credibilità della ricerca",
+        "È una forma di triangolazione tra ricercatori diversi",
+        "È necessario per ottenere il consenso informato"
+      ],
+      "why": "Seale segnala un uso deteriore della member validation: rafforzare l'autorità del ricercatore mostrando il consenso dei partecipanti. In questo modo il criterio gioca un ruolo negativo per la qualità. Tende infatti a ridurre lo spazio di critica e autocritica."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Triangolazione",
+      "q": "Perché la triangolazione intesa come fare il punto è agli antipodi della posizione postmoderna?",
+      "opts": [
+        "Perché suppone una realtà esterna conoscibile in modo oggettivo",
+        "Perché rifiuta l'uso di più metodi nella stessa ricerca",
+        "Perché si basa solo sul giudizio dei partecipanti",
+        "Perché non permette descrizioni ricche dei fenomeni"
+      ],
+      "why": "Il termine viene dai navigatori, che trovano la posizione incrociando due punti di riferimento. Intesa così, la triangolazione suppone una realtà esterna che si può conoscere oggettivamente con più metodi (Blaikie). È quindi opposta alla posizione postmoderna."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Triangolazione",
+      "q": "Quali quattro tipi di triangolazione propone Denzin?",
+      "opts": [
+        "Dei dati, dei ricercatori, delle teorie e metodologica",
+        "Dei campioni, dei questionari, delle scale e statistica",
+        "Interna, esterna, sequenziale e simultanea",
+        "Dei partecipanti, dei luoghi, dei tempi e dei giudici"
+      ],
+      "why": "Denzin distingue triangolazione dei dati (da contesti, tempi e persone diverse), dei ricercatori, delle teorie e metodologica. Quest'ultima combina più metodologie, come osservazione etnografica e interviste in profondità. Per Denzin stimolerebbe descrizioni più ricche, ma secondo Seale non garantisce la validità."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Etnometodologia",
+      "q": "Da quale osservazione parte Garfinkel per fondare l'etnometodologia?",
+      "opts": [
+        "Le giurie usavano conoscenze di senso comune per decidere",
+        "I giudici applicavano sempre regole scritte in modo rigido",
+        "Gli studenti rispondevano ai questionari in modo incoerente",
+        "I pazienti descrivevano la malattia con termini medici"
+      ],
+      "why": "Studiando come le giurie prendono decisioni, Garfinkel si accorge che usano conoscenze di senso comune. Si propone allora di capire come queste conoscenze si formano e agiscono, diverse dalla razionalità studiata dalla sociologia ufficiale. L'etnometodologia nasce così negli anni Sessanta a Los Angeles."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 3,
+      "argomento": "Etnometodologia",
+      "q": "Garfinkel chiede agli studenti di comportarsi in famiglia come pensionanti. A cosa servono questi esperimenti?",
+      "opts": [
+        "A rendere visibili le norme implicite della vita quotidiana",
+        "A misurare quanto le famiglie tollerano gli estranei in casa",
+        "A insegnare agli studenti a osservare senza partecipare",
+        "A verificare un'ipotesi sui conflitti tra genitori e figli"
+      ],
+      "why": "Nei breaching experiments le persone violano le tacite regole convenzionali della cooperazione quotidiana. Le situazioni che ne nascono, imbarazzanti e irritanti per i familiari, rendono evidenti le norme implicite. Mostrano la presenza dell'ordine morale nell'azione sociale."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Etnometodologia",
+      "q": "In che senso i metodi che le persone usano nella vita quotidiana sono fatti morali?",
+      "opts": [
+        "Orientano l'azione perché sia normale, affidabile e riconoscibile",
+        "Obbediscono a norme astratte scritte in un codice esplicito",
+        "Dipendono solo dalle convinzioni religiose delle persone",
+        "Sono giudizi su ciò che è bene o male in senso filosofico"
+      ],
+      "why": "I metodi delle persone sono fatti morali non perché obbediscono a norme astratte. Orientano l'azione in modo che si svolga senza intralci e sia affidabile e socialmente riconoscibile. Fanno sì che ci comportiamo come ci si aspetta, in modo naturale e comprensibile (Fele)."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Analisi della conversazione",
+      "q": "Come considera la conversazione l'analisi conversazionale di Sacks, Jefferson e Schegloff?",
+      "opts": [
+        "Un'attività organizzata nella pratica, non governata da regole astratte",
+        "L'espressione di contenuti mentali individuali già formati",
+        "Un insieme di regole grammaticali da descrivere formalmente",
+        "Un fenomeno secondario rispetto alle istituzioni sociali"
+      ],
+      "why": "L'analisi della conversazione nasce dall'etnometodologia, in California. Vede la conversazione come un'attività organizzata praticamente nella vita quotidiana, non governata da regole intellettuali astratte. Per Schegloff il parlato in interazione è la forma elementare che fa funzionare le principali istituzioni sociali."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 3,
+      "argomento": "Trascrizione jeffersoniana",
+      "q": "Seale e Silverman confrontano due trascrizioni di un dialogo medico-paziente. Cosa mostra la versione jeffersoniana?",
+      "opts": [
+        "Che il paziente ha capito che la malattia è incurabile, dalle pause",
+        "Che il medico ha detto esplicitamente la parola incurabile",
+        "Che il paziente non ha capito nulla della diagnosi",
+        "Che la trascrizione sommaria è più precisa di quella dettagliata"
+      ],
+      "why": "Nella trascrizione sommaria non si capiva che il paziente aveva compreso che la malattia era incurabile, parola mai pronunciata. La trascrizione jeffersoniana, con pause e interiezioni esatte, mostra che l'informazione era stata data e colta. Per questo la trascrizione non è un dettaglio tecnico, ma, come dice Ochs, è teoria."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Trascrizione jeffersoniana",
+      "q": "Qual è il pericolo di una trascrizione molto accurata, secondo il testo?",
+      "opts": [
+        "Credere che i dati siano diventati così accurati da essere oggettivi",
+        "Perdere informazioni importanti come pause e interiezioni",
+        "Renderla incomprensibile agli altri studiosi",
+        "Impedire che altri controllino l'interpretazione"
+      ],
+      "why": "Una trascrizione accurata permette ad altri di controllare e modificare l'interpretazione. Il pericolo è credere che dati trascritti con tanta fatica siano diventati oggettivi. Il divario epistemologico non si risolve con metodi più precisi, perché nessuno ha accesso diretto all'esperienza altrui (Riessman)."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Critiche all'analisi della conversazione",
+      "q": "Cosa rimproverano Hymes e Duranti all'analisi della conversazione?",
+      "opts": [
+        "Di ignorare il contesto culturale delle interazioni",
+        "Di usare trascrizioni troppo semplici e poco accurate",
+        "Di basarsi solo su interviste e non su conversazioni reali",
+        "Di essere troppo legata alla teoria critica del potere"
+      ],
+      "why": "Hymes la critica per aver ignorato il contesto culturale delle interazioni: trattare i nastri come rotoli del Mar Morto è assurdo quando la vita si può osservare uscendo di casa. Duranti ritiene che il suo formalismo sacrifichi le esigenze di una ricerca culturalmente situata. Schegloff si difende sostenendo che coglie meccanismi autonomi dell'interazione."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Discorso e conversazione",
+      "q": "Qual è la differenza tra discorso e conversazione?",
+      "opts": [
+        "Il discorso include la conversazione ma va oltre, come un'arringa",
+        "La conversazione include il discorso, che ne è una parte",
+        "Sono due nomi per lo stesso fenomeno linguistico",
+        "Il discorso è scritto, la conversazione è sempre orale"
+      ],
+      "why": "Il discorso comprende la conversazione ma non si limita a essa. Una dichiarazione di voto, l'arringa di un avvocato o un libro di testo sono discorsi senza essere conversazioni. Van Dijk lo definisce come azione sociale di chi usa il linguaggio per comunicare in situazioni sociali."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Psicologia discorsiva",
+      "q": "Cosa sostiene Billig in Arguing and Thinking?",
+      "opts": [
+        "Pensare è discutere, e avere un atteggiamento è prendere posizione",
+        "Pensare è elaborare informazioni in modo razionale e individuale",
+        "Gli atteggiamenti sono contenuti mentali stabili e misurabili",
+        "Il linguaggio riflette fedelmente ciò che pensiamo"
+      ],
+      "why": "Per Billig pensare significa discutere, con sé e con gli altri. Avere un atteggiamento significa prendere posizione in una controversia, e il suo senso dipende da ciò che si rifiuta. Da qui nasce un approccio retorico, cioè argomentativo e persuasivo, alla psicologia sociale."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Psicologia discorsiva",
+      "q": "Come vedono gli atteggiamenti Potter e Wetherell?",
+      "opts": [
+        "Costruzioni discorsive prese in un dibattito",
+        "Contenuti mentali rivelati dal linguaggio",
+        "Tratti stabili misurabili con una scala",
+        "Reazioni automatiche a un oggetto esterno"
+      ],
+      "why": "Per Potter e Wetherell gli atteggiamenti non sono contenuti mentali rivelati dal linguaggio. Sono costruzioni discorsive, posizioni che le persone prendono in un dibattito in un contesto specifico. L'oggetto dell'atteggiamento può essere costruito in molti modi, e questo spiega l'incoerenza e la variabilità degli atteggiamenti."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Analisi critica del discorso",
+      "q": "Di cosa si occupa l'analisi critica del discorso (Fairclough)?",
+      "opts": [
+        "Di come il linguaggio è coinvolto nelle relazioni di potere",
+        "Delle regole formali che governano i turni di parola",
+        "Delle narrazioni autobiografiche e delle memorie private",
+        "Di come le giurie usano il senso comune per decidere"
+      ],
+      "why": "L'analisi critica del discorso si occupa di come il linguaggio è coinvolto nelle relazioni di potere. È critica perché mette in luce connessioni opache tra linguaggio e vita sociale e si impegna per un cambiamento sociale progressista. Per questa prospettiva l'ordine sociale rende alcuni generi di discorso dominanti e altri marginali."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Conversazione e discorso a confronto",
+      "q": "Quale differenza tra analisi della conversazione e analisi del discorso è corretta?",
+      "opts": [
+        "La prima studia l'ordine sociale, la seconda il significato",
+        "La prima riconosce i suoi debiti teorici, la seconda si dice libera da teorie",
+        "La prima usa trascrizioni semplici, la seconda solo la jeffersoniana",
+        "La prima studia il potere, la seconda le regole della conversazione"
+      ],
+      "why": "L'analisi conversazionale si occupa dei meccanismi di mantenimento dell'ordine sociale. L'analisi del discorso studia come si costruisce il significato e usa il linguaggio come strumento retorico. È l'analisi conversazionale a presentarsi come libera da teorie e a dare un ruolo decisivo alla trascrizione jeffersoniana."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 3,
+      "argomento": "Limiti dell'analisi del discorso",
+      "q": "Vuoi studiare memorie autobiografiche e riflessioni private. Cosa dice Willig dell'analisi del discorso per questo?",
+      "opts": [
+        "Non sembra adatta, perché è centrata su strategie e obiettivi",
+        "È l'approccio ideale, perché studia il discorso in sé",
+        "È adatta solo se si usa la trascrizione jeffersoniana",
+        "È adatta solo se si studiano testi pubblici scritti"
+      ],
+      "why": "L'analisi del discorso è centrata su strategie, motivazioni e obiettivi degli attori, soprattutto nel discorso pubblico. Secondo Willig gli aspetti meno spiegabili in termini strategici, come pensieri privati e memorie autobiografiche, non vi rientrano facilmente. Per questi l'analisi delle narrazioni è più adatta."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Analisi delle narrazioni",
+      "q": "Cosa intendono Ochs e Capps quando dicono che gli interlocutori diventano co-autori di una narrazione?",
+      "opts": [
+        "Che il racconto prende forma dai contributi degli altri nell'interazione",
+        "Che più persone scrivono insieme lo stesso testo autobiografico",
+        "Che il ricercatore riscrive la storia con parole proprie",
+        "Che il narratore copia storie già raccontate da altri"
+      ],
+      "why": "Per Ochs e Capps la narrazione personale dà ordine temporale e logico agli eventi. Riprendendo la dialogicità di Bachtin, la vedono come co-produzione: contenuto e direzione dipendono da chi ascolta, chiede, critica o rifiuta. Così la narrazione diventa un risultato dell'interazione e gli interlocutori co-autori."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Analisi delle narrazioni",
+      "q": "Cosa cerca di cogliere in particolare l'analisi delle narrazioni?",
+      "opts": [
+        "Le voci deboli e confuse di esperienze difficili",
+        "Le regole fisse con cui tutte le storie vengono costruite",
+        "Le frequenze delle parole più usate nei racconti",
+        "Le storie più coerenti, scartando quelle confuse"
+      ],
+      "why": "Le narrazioni personali spesso partono da un disorientamento davanti a esperienze che non si sanno collocare. Le vittime di violenze tacciono perché è troppo difficile parlare e ascoltare (Riessman). L'analisi delle narrazioni vuole cogliere queste voci deboli e confuse, uno degli ambiti in cui l'attenzione alla variabilità è più rivelatrice."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Grounded Theory",
+      "q": "Cosa volevano ottenere Glaser e Strauss con la Grounded Theory?",
+      "opts": [
+        "Una teoria che emerga dai dati in modo induttivo",
+        "Un metodo per verificare ipotesi dedotte dalla teoria",
+        "Una tecnica di trascrizione delle conversazioni",
+        "Un modo per misurare gli atteggiamenti con le scale"
+      ],
+      "why": "Glaser e Strauss, nel 1967, volevano un metodo per andare dai dati alla teoria in modo induttivo. Era una risposta alle metodologie ipotetico-deduttive allora dominanti in sociologia. Le teorie dovevano emergere nel corso della ricerca, radicate nei dati."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Grounded Theory",
+      "q": "In cosa differiscono le categorie della Grounded Theory da quelle dell'analisi del contenuto tradizionale?",
+      "opts": [
+        "Non sono predefinite né reciprocamente esclusive",
+        "Sono definite prima e si escludono sempre a vicenda",
+        "Sono prese da teorie già esistenti in letteratura",
+        "Sono scelte dai partecipanti alla fine della ricerca"
+      ],
+      "why": "Nella Grounded Theory le categorie non sono predefinite né reciprocamente esclusive: possono cambiare e stare dentro altre categorie. La codifica parte descrittiva e diventa via via più generale, sempre ancorata ai dati. Si usano anche le parole dei partecipanti, per non sovrapporre teorie estranee."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Grounded Theory",
+      "q": "Cosa si intende per analisi comparativa nella Grounded Theory?",
+      "opts": [
+        "Fare continuamente la spola tra dati e categorie",
+        "Confrontare i risultati con un gruppo di controllo",
+        "Confrontare due teorie esistenti prima di iniziare",
+        "Confrontare le risposte di due questionari"
+      ],
+      "why": "L'analisi comparativa è un cardine della Grounded Theory. Consiste nel fare continuamente la spola tra i dati e le categorie, in un andirivieni incessante. Si interrompe solo temporaneamente con la stesura del rapporto finale (Dey)."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 3,
+      "argomento": "Grounded Theory",
+      "q": "Glaser accusa Strauss e Corbin di proporre tecniche frammentate e dice: i dati, se torturati abbastanza, confessano. Cosa critica?",
+      "opts": [
+        "Una versione troppo prescrittiva che forza i dati",
+        "Una versione troppo libera che rinuncia alla codifica",
+        "L'uso di software per l'analisi dei testi",
+        "Il passaggio dalla scoperta alla generazione di teoria"
+      ],
+      "why": "Nel 1990 Strauss e Corbin pubblicarono una versione della Grounded Theory più precisa ma anche più prescrittiva. Nel 1992 Glaser obiettò che non era più Grounded Theory: tecniche complicate e pretenziose che distorcono i dati. Da qui la frase sui dati torturati che finiscono per cedere."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 2,
+      "argomento": "Grounded Theory",
+      "q": "Perché Willig considera la Grounded Theory, nella sua versione originale, vicina al positivismo?",
+      "opts": [
+        "Perché la conoscenza è là fuori, in attesa di essere catturata dal ricercatore",
+        "Perché usa esperimenti di laboratorio e test statistici molto rigorosi",
+        "Perché parte sempre da ipotesi dedotte da una teoria già esistente",
+        "Perché rifiuta qualsiasi ruolo ai dati e lavora solo con le teorie"
+      ],
+      "why": "Nella versione originale i processi identificati sono presentati come se esistessero indipendentemente dal ricercatore. La conoscenza potenziale è là fuori, in attesa di essere catturata. Per Willig questa è una posizione positivista, anche se la Grounded Theory è induttiva e non sperimentale."
+    },
+    {
+      "capitolo": "Cap. 1 - I metodi qualitativi in psicologia",
+      "lvl": 1,
+      "argomento": "Conclusioni del capitolo",
+      "q": "Come presenta il capitolo, in conclusione, metodi e metodologie qualitative?",
+      "opts": [
+        "Uno spazio di responsabilità conoscitiva e pratica del ricercatore",
+        "Un insieme di prescrizioni da seguire alla lettera",
+        "Un'alternativa che sostituisce del tutto i metodi quantitativi",
+        "Un campo ormai chiuso, dove tutto è già stato stabilito"
+      ],
+      "why": "Il capitolo presenta le metodologie qualitative non come prescrizioni da seguire, ma come uno spazio di responsabilità conoscitiva e pratica. Le questioni metodologiche si intrecciano con quelle teoriche, epistemologiche ed etiche. La psicologia è arrivata in ritardo ma ha dato contributi importanti, soprattutto con la psicologia sociale discorsiva."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 1,
+      "argomento": "Sistemi di attività quotidiana",
+      "q": "Da cosa dipende la scelta di porsi una certa domanda di ricerca, secondo il capitolo 2?",
+      "opts": [
+        "Dalle scelte teoriche, epistemologiche e metodologiche del ricercatore",
+        "Solo dalla disponibilità di fondi e di strumenti di misura",
+        "Solo dalle richieste dell'ente che ospita la ricerca",
+        "Dal caso, perché i temi emergono senza alcuna scelta"
+      ],
+      "why": "Chiedersi come si costruiscono le diagnosi o la collaborazione in sala operatoria mostra già un interesse per i sistemi di attività quotidiana. Porsi una domanda e raccogliere certi dati invece di altri dipende dalle scelte teoriche, epistemologiche e metodologiche. Alcune domande hanno senso solo dentro un certo paradigma."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 3,
+      "argomento": "Paradigmi e domande",
+      "q": "Secondo Gergen e Tojo, un ricercatore che vede l'individuo come decisore razionale cosa studierà?",
+      "opts": [
+        "Le euristiche di processamento delle informazioni",
+        "I desideri inconsci e l'autorità simbolica",
+        "La costruzione discorsiva delle diagnosi",
+        "Le pratiche di collaborazione in sala operatoria"
+      ],
+      "why": "Chi vede l'individuo come decisore razionale studierà le euristiche di elaborazione delle informazioni con esperimenti. Chi adotta una prospettiva psicoanalitica studierà desideri inconsci e autorità simbolica con strumenti proiettivi. Ognuno troverà speciosi i metodi dell'altro: i temi dipendono dal paradigma."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Sistemi di attività situata",
+      "q": "Quali soggetti esclude il paradigma dei sistemi di attività situata?",
+      "opts": [
+        "Soggetti in prestito, come studenti di psicologia",
+        "Attori sociali coinvolti in contesti reali di lavoro o di vita",
+        "Professionisti come medici, insegnanti ed equipaggi di aerei",
+        "Gruppi familiari osservati durante le attività quotidiane"
+      ],
+      "why": "Il paradigma considera centrale fare ricerca nei contesti di vita quotidiana, con gli attori sociali che ne fanno naturalmente parte. Esclude quindi i soggetti in prestito, come gli studenti di psicologia, e i compiti sperimentali costruiti dal ricercatore. Studia ad esempio chirurghi, insegnanti, equipaggi e coppie in mediazione."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Funzioni cognitive",
+      "q": "Secondo il paradigma, le funzioni cognitive sono sempre:",
+      "opts": [
+        "Specifiche per i compiti, mediate da strumenti e sociali",
+        "Generali, indipendenti dal compito e individuali",
+        "Innate, uguali in tutte le culture e stabili",
+        "Misurabili solo con test standardizzati"
+      ],
+      "why": "Le funzioni cognitive sono specifiche rispetto a compiti diversamente valorizzati dalle culture. Sono mediate da strumenti e artefatti, come cartella clinica e fonendoscopio per il medico. E sono sociali: nessun chirurgo opera senza anestesisti, ferristi e altri operatori."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 1,
+      "argomento": "Unità di analisi",
+      "q": "Qual è l'unità di analisi per chi studia i sistemi di attività quotidiana?",
+      "opts": [
+        "Il sistema di attività, con gli attori e le linee di azione congiunte",
+        "Il singolo individuo, con i suoi costrutti cognitivi e la sua mente",
+        "Lo strumento, studiato indipendentemente da chi lo usa",
+        "Il compito, analizzato senza considerare chi lo esegue"
+      ],
+      "why": "Per questo paradigma l'unità di analisi non è l'individuo o la sua mente, ma il sistema di attività. Gli attori sociali orchestrano linee di attività congiunte e distribuite, dentro i vincoli del loro ambito. Analizzare solo il soggetto, solo il compito o solo lo strumento sarebbe parziale."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Psicologia dell'interazione",
+      "q": "Quale scelta implica studiare i sistemi di attività rispetto alla psicologia cognitiva individuale?",
+      "opts": [
+        "Passare dalla mente singola alla cognizione distribuita",
+        "Concentrarsi sui modelli generali di presa delle decisioni individuali",
+        "Ridurre l'attività quotidiana a funzionamenti psicologici universali",
+        "Studiare gli individui in laboratorio con compiti standardizzati"
+      ],
+      "why": "Il programma non è identificare regole generali o strutture tipiche, come modelli di presa delle decisioni. È rendere conto di come, in situazioni specifiche, si crea un significato condiviso che rende ogni azione comprensibile. Ci si identifica con una psicologia dell'interazione e della cognizione distribuita."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Neutralità della metodologia",
+      "q": "Cosa significa che la metodologia non è mai uno strumento neutro?",
+      "opts": [
+        "Contribuisce a produrre i dati che raccoglie",
+        "Deve essere scelta in modo neutrale tra quelle disponibili",
+        "Va usata sempre allo stesso modo in tutte le ricerche",
+        "Non influenza i risultati se è applicata correttamente"
+      ],
+      "why": "La metodologia non è mai neutra nella produzione dei dati (Scribner). I dati psicologici sono artefatti prodotti dagli strumenti con cui si raccolgono: si dice che l'intelligenza è la sua misura, il QI. Le scelte metodologiche vanno quindi prese e argomentate."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 3,
+      "argomento": "Cos'è un dato",
+      "q": "Si dice che l'intelligenza è ciò che misura il test del QI. Cosa illustra questo esempio?",
+      "opts": [
+        "Che i dati sono prodotti dagli strumenti con cui li raccogliamo",
+        "Che il QI è la misura più oggettiva dell'intelligenza",
+        "Che i dati psicologici esistono indipendentemente dal ricercatore",
+        "Che ogni costrutto ha una sola misura corretta possibile"
+      ],
+      "why": "Il testo usa l'esempio per mostrare che i dati psicologici sono artefatti prodotti dagli strumenti scelti. Lo stesso vale per il locus of control o il commitment, che risultano da una scala specifica. Allo stesso modo la collaborazione emerge solo dall'analisi di attività e discorsi interattivi."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 1,
+      "argomento": "Etnografia delle pratiche",
+      "q": "Perché l'etnografia è definita un metodo ciclico e non lineare (Spradley)?",
+      "opts": [
+        "Gli strumenti si definiscono durante la ricerca",
+        "Si ripete sempre la stessa ricerca in cicli di un anno",
+        "Si decidono tutte le variabili prima di entrare sul campo",
+        "Si alternano esperimenti di laboratorio e questionari"
+      ],
+      "why": "Nell'etnografia l'articolazione metodologica e la scelta degli strumenti si definiscono durante la ricerca. È una focalizzazione progressiva: i risultati di ogni fase servono a definire strumenti e analisi della fase successiva. È l'opposto dei metodi che decidono a priori e rigidamente le variabili da controllare."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 1,
+      "argomento": "Etnografia delle pratiche",
+      "q": "Qual è l'obiettivo principale dell'etnografia come metodo di indagine?",
+      "opts": [
+        "Rendere comprensibili gli estranei ed esplicito ciò che è tacito",
+        "Verificare ipotesi già formulate su gruppi estranei",
+        "Misurare le differenze tra culture con scale standard",
+        "Generalizzare i risultati a tutte le culture umane"
+      ],
+      "why": "L'obiettivo principale è rendere comprensibili gli estranei (Shweder). Si cerca di rendere esplicito e visibile al ricercatore ciò che è implicito e tacito. Per questo l'etnografia è adatta a studiare i significati rilevanti per gli attori nei sistemi di attività quotidiana."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Validità della ricerca etnografica",
+      "q": "Dove sta, secondo il capitolo, la validità delle ricerche etnografiche?",
+      "opts": [
+        "Nell'autenticità e credibilità delle descrizioni",
+        "Nell'oggettività delle descrizioni, verificata con test statistici",
+        "Nella replicabilità esatta della ricerca da parte di altri",
+        "Nel numero di casi osservati e nella loro rappresentatività"
+      ],
+      "why": "La validità non sta tanto nell'oggettività della descrizione, ma in autenticità, plausibilità e credibilità, anche agli occhi degli attori osservati. La domanda se uno studio sia scientifico tende a essere sostituita da una domanda pragmatica. Si chiede se fornisca qualcosa di utile e ragionevole anche per gli attori sociali."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 1,
+      "argomento": "Descrizione densa",
+      "q": "Cosa sono le descrizioni dense di cui parla Geertz?",
+      "opts": [
+        "Descrizioni di casi specifici, senza ridurli a un modello",
+        "Descrizioni statistiche molto dettagliate di grandi campioni",
+        "Trascrizioni con tutti i simboli jeffersoniani possibili",
+        "Riassunti brevi dei punti principali di una ricerca"
+      ],
+      "why": "Le descrizioni dense riguardano quel paziente, quella situazione organizzativa, quella comunità specifica. Non riducono la complessità degli oggetti di ricerca a un modello tipico, ma ne rispettano la ricchezza. Osservazioni etnografiche e analisi dei discorsi sono quindi modi di costruire conoscenza adatti al problema, non deviazioni dal metodo scientifico."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Campionamento teoretico",
+      "q": "Su cosa si basa il campionamento teoretico usato in questa ricerca?",
+      "opts": [
+        "Sulla capacità esemplare e prototipica dei casi di dare descrizioni dense",
+        "Sulla rappresentatività statistica dei casi rispetto alla popolazione",
+        "Sull'estrazione casuale dei casi da una lista completa",
+        "Sulla disponibilità dei casi più vicini al ricercatore"
+      ],
+      "why": "Si parla di campionamento teoretico perché i casi sono selezionati per la loro natura esemplare e prototipica, non per la loro rappresentatività statistica. Devono permettere descrizioni ricche e dense (Glaser e Strauss). Lo stesso criterio vale per i workplace studies."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Ricerca etica ed emica",
+      "q": "Qual è la differenza tra ricerca etica ed emica nel capitolo 2?",
+      "opts": [
+        "L'etica cerca ciò che è comune, l'emica le differenze",
+        "L'etica rispetta il codice deontologico, l'emica no",
+        "L'etica usa interviste, l'emica solo osservazioni",
+        "L'etica è qualitativa, l'emica è quantitativa"
+      ],
+      "why": "La ricerca etica punta alla modellizzazione formale dei processi cognitivi, analizzando ciò che si suppone comune, stabile e generale. La ricerca emica descrive specificità, situatezza e differenze. Qui etica non riguarda la morale: indica un tipo di approccio."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Rassomiglianze di famiglia",
+      "q": "Invece di cercare azioni e situazioni tipiche, cosa cerca il ricercatore in questa prospettiva?",
+      "opts": [
+        "Rassomiglianze di famiglia tra diversi sistemi di attività situata",
+        "Essenze universali valide per ogni sistema di attività",
+        "Leggi generali sulle forme di collaborazione nei gruppi",
+        "Variabili da controllare con esperimenti di laboratorio"
+      ],
+      "why": "La scelta non è cercare essenze universali o aspetti generali. Si cercano aree di sovrapposizione parziale, cioè rassomiglianze di famiglia, che rendono parenti situazioni particolari. Non si produce una teoria generale della collaborazione, ma descrizioni sempre più ricche."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Accesso al campo",
+      "q": "Cosa caratterizza la fase di accesso ai sistemi di attività situata?",
+      "opts": [
+        "Tempi lunghi e negoziazione del proprio ruolo",
+        "Tempi brevi, perché basta una lettera di presentazione",
+        "Nessuna negoziazione, perché il ricercatore decide tutto",
+        "Una raccolta immediata dei dati con videocamera nascosta"
+      ],
+      "why": "L'accesso è spesso una delle fasi più problematiche e dall'esito incerto. Richiede tempi lunghi e la capacità di negoziare il proprio ruolo con operatori e responsabili. Non va dimenticato che mentre il ricercatore osserva gli attori, questi osservano il ricercatore."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 3,
+      "argomento": "Accesso al campo",
+      "q": "In ospedale non permettono di videoregistrare gli interventi ma accettano l'audio. Come va letta questa situazione?",
+      "opts": [
+        "Come parte della normale negoziazione con gli attori",
+        "Come un fallimento che impone di cambiare subito ospedale",
+        "Come un motivo per videoregistrare comunque di nascosto",
+        "Come la prova che la ricerca non è considerata scientifica"
+      ],
+      "why": "Nella fase di accesso il ricercatore chiede di usare strumenti di osservazione, e quelli più intrusivi possono essere rifiutati. Nella ricerca sul gruppo operatorio la videoregistrazione è stata negata, l'audio permesso. Obiettivi, strumenti e tempi si negoziano in un'ottica di ricerca dialogica."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Attori sociali",
+      "q": "Perché in questa prospettiva si parla di attori sociali e non di soggetti?",
+      "opts": [
+        "Per sottolineare il loro ruolo attivo e rilevante nella ricerca",
+        "Perché sono professionisti dello spettacolo e della comunicazione",
+        "Perché non hanno firmato il consenso informato",
+        "Perché sono osservati senza sapere di esserlo"
+      ],
+      "why": "L'uso del termine attori sociali vuole sottolineare il ruolo attivo ed epistemologicamente rilevante dei protagonisti del sistema di attività. Questo ruolo vale fin dalla fase di accesso. Di solito si negozia anche il ritorno, in termini di conoscenze, per il sistema e i suoi attori."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 1,
+      "argomento": "Accesso al campo",
+      "q": "Cosa garantiva la lettera di richiesta di accesso all'ospedale?",
+      "opts": [
+        "Fini scientifici, privacy e rispetto del codice etico",
+        "Un compenso economico per ogni operatore coinvolto",
+        "La pubblicazione dei nomi di chi partecipava alla ricerca",
+        "La consegna delle registrazioni integrali alla direzione"
+      ],
+      "why": "La lettera alla direzione sanitaria garantiva l'uso dei dati solo per fini scientifici. Assicurava il rispetto della privacy, con i nomi siglati, e delle norme del codice etico dell'Associazione Italiana di Psicologia. A tutti gli attori coinvolti è stato inoltre chiesto il consenso informato."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Etnografia di sfondo",
+      "q": "A cosa serve la fase di etnografia di sfondo?",
+      "opts": [
+        "A conoscere il contesto e i momenti più produttivi",
+        "A raccogliere subito tutti i dati discorsivi da analizzare",
+        "A verificare statisticamente le ipotesi iniziali",
+        "A selezionare a caso le persone da intervistare"
+      ],
+      "why": "L'etnografia di sfondo, con osservazione libera e interviste all'informatore, serve a familiarizzare con il contesto e con l'organizzazione quotidiana. Aiuta a identificare le pratiche comunicative più rilevanti e i contesti più produttivi da analizzare. Nella ricerca si sono studiati stabilità dei gruppi, numero e tipi di interventi."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Storie, interviste e osservazioni",
+      "q": "Come considera l'etnografo le domande giuste da fare in un sistema di attività?",
+      "opts": [
+        "Un risultato intermedio da scoprire nel sistema stesso",
+        "Un punto di partenza da conoscere prima di entrare",
+        "Una lista standard valida per tutti i contesti",
+        "Un elemento secondario rispetto alle variabili"
+      ],
+      "why": "L'etnografo non parte assumendo di conoscere già le domande giuste o le variabili essenziali. Scoprire quali domande fare è un risultato intermedio della ricerca. Le domande devono emergere nel sistema studiato ed essere significative per chi vi opera."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 3,
+      "argomento": "Raccolta dei dati",
+      "q": "Il ricercatore era un ferrista di sala. Perché questa qualifica è stata importante?",
+      "opts": [
+        "Gli ha permesso di capire il lessico e gli eventi",
+        "Gli ha permesso di partecipare agli interventi come chirurgo",
+        "Gli ha permesso di evitare di chiedere il consenso informato",
+        "Gli ha permesso di videoregistrare senza autorizzazione"
+      ],
+      "why": "La qualifica professionale ha permesso di accedere alla sala operatoria e di vedere aspetti poco comprensibili a un non addetto. Ha aiutato a capire il lessico specialistico e a definire inizio e fine degli eventi operatori. Senza di essa si sarebbe dovuto delegare la registrazione all'informatore, perdendo precisione."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Raccolta dei dati",
+      "q": "Come si assicura la rappresentatività dei dati discorsivi in questa prospettiva?",
+      "opts": [
+        "Con il loro essere situati e significativi per chi vi partecipa",
+        "Con un campione casuale di conversazioni molto ampio",
+        "Con la ripetizione degli stessi eventi in laboratorio",
+        "Con la scelta degli eventi più rari e insoliti"
+      ],
+      "why": "Un'analisi preliminare aiuta a identificare eventi discorsivi ricorrenti, come riunioni di lavoro, cene in famiglia o interazioni medico-paziente. La rappresentatività di questi dati è assicurata dal loro essere chiaramente situati. Conta anche che siano eventi rilevanti e significativi per chi vi partecipa."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Trascrizione",
+      "q": "Perché la trascrizione è considerata parte dell'analisi, non un'attività automatica?",
+      "opts": [
+        "Perché ogni sistema di trascrizione seleziona ciò che è rilevante",
+        "Perché si fa sempre con un software che analizza il testo",
+        "Perché la trascrive l'informatore e non il ricercatore",
+        "Perché si trascrivono solo le parti già interpretate"
+      ],
+      "why": "La trascrizione jeffersoniana conserva dettagli verbali e non verbali essenziali per un'analisi approfondita. Pause, sfumature e riferimenti esterni non si traducono in modo univoco nella lingua scritta. Come ricorda Ochs, ogni sistema di trascrizione seleziona aspetti legati alle ipotesi e agli obiettivi del ricercatore."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Trascrizione",
+      "q": "Che differenza c'è, nella presentazione dei dati, rispetto alle ricerche quantitative e sperimentali?",
+      "opts": [
+        "Qui i dati restano analizzabili anche da altri",
+        "Qui si presentano solo indici statistici complessivi sui dati",
+        "Qui i dati restano nascosti per tutelare la privacy",
+        "Qui i dati sono presentati come riassunti del ricercatore"
+      ],
+      "why": "Una caratteristica distintiva di queste ricerche è presentare dati comprensibili e analizzabili anche da altri, non troppo trasformati dal ricercatore. Nelle ricerche quantitative il passaggio dal dato all'interpretazione è nascosto al lettore. Lì sono accessibili per lo più indici statistici complessivi."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 3,
+      "argomento": "Risultati della ricerca",
+      "q": "Cosa è emerso sulla comunicazione nel gruppo operatorio durante gli interventi in urgenza?",
+      "opts": [
+        "Si parla meno: la collaborazione si basa su attese reciproche tacite",
+        "Si parla di più, perché serve coordinare ogni singola azione",
+        "Parlano solo gli infermieri, mentre i chirurghi tacciono",
+        "Non cambia nulla rispetto agli interventi in elezione"
+      ],
+      "why": "Negli interventi in urgenza tutti, soprattutto i chirurghi, interagiscono meno, con azioni frenetiche e lunghe pause. La collaborazione sembra basarsi su un quadro di attese e previsioni reciproche, per lo più tacito. Diventa esplicita solo quando qualcosa è inatteso, come una struttura anatomica strana."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 3,
+      "argomento": "Risultati della ricerca",
+      "q": "Con la nuova strumentazione laparoscopica, l'interazione tra chirurgo esperto e novizio diventa più fitta. Perché?",
+      "opts": [
+        "Lo strumento cambia le azioni e impedisce di prevedere cosa fare",
+        "Il chirurgo esperto vuole mettere alla prova il novizio",
+        "Il ricercatore ha chiesto di parlare di più per registrare",
+        "La laparoscopia richiede per legge istruzioni verbali"
+      ],
+      "why": "Lo strumento laparoscopico cambia profondamente sequenza delle azioni e visione del campo operatorio. Il novizio non riesce più a prevedere tacitamente cosa fare e cosa succederà. La collaborazione tacita si interrompe e lascia spazio a una negoziazione esplicita dei significati."
+    },
+    {
+      "capitolo": "Cap. 2 - Contesti di vita quotidiana, interazione e discorso",
+      "lvl": 2,
+      "argomento": "Conclusioni del capitolo 2",
+      "q": "Secondo Suchman, da cosa deriva la stabilità del mondo sociale?",
+      "opts": [
+        "Dalle azioni situate che creano comprensione condivisa nell'interazione",
+        "Dall'esistenza di una struttura sociale esterna e stabile",
+        "Da un insieme di significati condivisi stabiliti una volta per tutte",
+        "Dalle regole formali scritte nelle istituzioni"
+      ],
+      "why": "Il capitolo considera l'intelligibilità condivisa dell'azione come raggiunta di volta in volta nell'interazione, non data a priori. Il discorso serve a definire e costruire le situazioni. Per Suchman la stabilità del mondo sociale non deriva da una struttura esterna, ma dalle azioni situate che creano e sostengono la comprensione condivisa."
+    }
+  ]
+}

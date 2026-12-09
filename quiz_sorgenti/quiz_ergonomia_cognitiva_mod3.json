@@ -1,0 +1,487 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 3,
+  "titolo_modulo": "Aspettative circa la risposta e feedback",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Aspettativa",
+      "q": "Cosa dice il principio dell'aspettativa circa la risposta?",
+      "opts": [
+        "Rispondiamo meglio agli eventi che ci aspettiamo",
+        "Rispondiamo meglio agli eventi rari e nuovi",
+        "Rispondiamo meglio con più alternative di scelta",
+        "Rispondiamo meglio se lo stimolo è vicino al tasto"
+      ],
+      "why": "La ricerca mostra che la risposta è più veloce e accurata per eventi, o tipi di eventi, che ci aspettiamo, rispetto a quelli inattesi. Gli eventi rari sono proprio un tipo di evento inatteso, quindi peggiorano la risposta. Più alternative rallentano la risposta (Hick-Hyman) e la vicinanza al tasto riguarda la compatibilità S-R."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Aspettativa",
+      "q": "Cosa succede a TR e accuratezza per un evento inatteso?",
+      "opts": [
+        "TR più lungo e accuratezza minore",
+        "TR più breve e accuratezza minore",
+        "TR più lungo e accuratezza maggiore",
+        "TR e accuratezza non cambiano"
+      ],
+      "why": "Per eventi inattesi o di cui non si sa quando accadranno, il tempo di reazione è maggiore e l'accuratezza minore. Non c'è uno scambio tra velocità e accuratezza come nello speed-accuracy tradeoff: peggiorano entrambe. È la sintesi del principio riportata nelle slide."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Eventi inattesi",
+      "q": "Per quali motivi un evento può risultare inatteso, secondo la lezione?",
+      "opts": [
+        "Perché è raro o un segnale faceva prevedere altro",
+        "Perché è troppo grande o troppo vicino",
+        "Perché ha troppe alternative di risposta",
+        "Perché arriva sempre con lo stesso intervallo"
+      ],
+      "why": "Un evento è inatteso o perché capita raramente, o perché il segnale che lo precedeva faceva pensare che sarebbe accaduto qualcos'altro. Dimensione e distanza riguardano la legge di Fitts. Un intervallo sempre uguale rende l'evento più prevedibile, non meno."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Preparazione",
+      "q": "Oltre alla qualità del segnale di avviso, cosa studia l'ergonomia per aiutare la preparazione a un evento?",
+      "opts": [
+        "Quanto tempo prima dare il segnale",
+        "Quante alternative di risposta offrire",
+        "Quanto grande fare il pulsante",
+        "Quale colore usare per il feedback"
+      ],
+      "why": "Una parte dell'ergonomia cognitiva studia quali segnali usare per preparare a un evento e quanto tempo prima darli, perché serve tempo sufficiente per prepararsi. Il numero di alternative e la grandezza dei pulsanti riguardano altri principi. Il colore del feedback non è trattato in questo punto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Intervallo segnale-azione",
+      "q": "Come dovrebbe essere, in generale, l'intervallo tra segnale di allerta e segnale di azione?",
+      "opts": [
+        "Costante, sufficiente ma non troppo lungo",
+        "Variabile, per mantenere alta l'attenzione",
+        "Il più lungo possibile, per prepararsi bene",
+        "Assente: il segnale di allerta va eliminato"
+      ],
+      "why": "Conviene un intervallo costante, così si stima bene quando arriverà il segnale di azione. Deve essere abbastanza lungo per prepararsi ma non troppo, perché con intervalli lunghi la stima temporale diventa imprecisa. Un intervallo variabile allunga i tempi di risposta."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Intervallo segnale-azione",
+      "q": "Perché un intervallo troppo lungo tra allerta e azione peggiora la risposta?",
+      "opts": [
+        "Perché la stima di quando arriverà diventa meno precisa",
+        "Perché la memoria del segnale svanisce del tutto",
+        "Perché aumenta il numero di alternative",
+        "Perché il segnale diventa incompatibile"
+      ],
+      "why": "Siamo bravi a stimare intervalli brevi: su un secondo sbagliamo di millisecondi, su un minuto di secondi, su un'ora di minuti. Più l'intervallo è lungo, più l'errore di stima cresce e meno siamo pronti nel momento giusto. Numero di alternative e compatibilità non c'entrano."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Studi applicati",
+      "q": "Quale intervallo tra set e go sembra ottimale nell'atletica?",
+      "opts": [
+        "Circa mezzo secondo",
+        "Circa due secondi",
+        "Circa 150 millisecondi",
+        "Circa cinque secondi"
+      ],
+      "why": "Nella psicologia dello sport si è misurato empiricamente che circa 0,5 secondi tra set e go dà i tempi di reazione migliori: abbastanza per prepararsi, ma non troppo. 150 ms è il valore di b nell'esempio di Hick-Hyman. Intervalli di secondi renderebbero la stima meno precisa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Studi applicati",
+      "q": "Quale intervallo ha studiato la psicologia del traffico come segnale di allerta?",
+      "opts": [
+        "Quello tra luce gialla e luce rossa del semaforo",
+        "Quello tra due curve consecutive della strada",
+        "Quello tra frenata e arresto del veicolo",
+        "Quello tra due cartelli stradali uguali"
+      ],
+      "why": "La psicologia del traffico ha studiato, con simulatori e su strada, il tempo ottimale tra la luce gialla, che fa da segnale di allerta, e la luce rossa. Si sono valutati sia il tempo di reazione sia il rischio di errori come le false partenze. Gli altri intervalli non sono citati."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Predictive coding",
+      "q": "Cosa sostiene l'idea del cervello predittivo (predictive coding)?",
+      "opts": [
+        "Che la mente prevede di continuo cosa accadrà subito dopo",
+        "Che la mente reagisce solo agli stimoli presenti",
+        "Che la mente elabora un bit alla volta a tasso fisso",
+        "Che la mente ignora gli errori di previsione"
+      ],
+      "why": "Negli ultimi anni la psicologia cognitiva è passata dall'idea di un sistema che reagisce agli stimoli a quella di un cervello essenzialmente predittivo, che usa gli stimoli attuali per prevedere ciò che succederà un istante dopo. Gli errori di previsione non vengono ignorati: sono proprio ciò che richiama l'attenzione. Il tasso fisso di bit è l'assunzione di Hick-Hyman."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Predictive coding",
+      "q": "Secondo l'approccio predittivo alla guida, su cosa tende a concentrarsi l'attenzione del guidatore?",
+      "opts": [
+        "Sugli errori di predizione, cioè su ciò che non aveva previsto",
+        "Su tutti gli stimoli della strada allo stesso modo",
+        "Solo sui segnali stradali previsti",
+        "Solo sui comandi interni del veicolo"
+      ],
+      "why": "Il guidatore non presta attenzione a tutto: prevede continuamente movimenti di altri veicoli, segnali e comportamento dell'automazione. L'attenzione viene richiamata dagli errori di predizione, cioè da ciò che accade e non era stato previsto. Questo permette di agire di conseguenza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Predictive coding",
+      "q": "Che effetto hanno le predizioni del guidatore sul suo carico cognitivo?",
+      "opts": [
+        "Lo riducono",
+        "Lo aumentano",
+        "Non lo influenzano",
+        "Lo azzerano del tutto"
+      ],
+      "why": "Secondo questo approccio, prevedere ciò che accadrà riduce il carico cognitivo: non serve elaborare tutto con la stessa attenzione, ma solo ciò che non corrisponde alle previsioni. Il carico non si azzera, perché le predizioni vanno sempre aggiornate."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Feedback",
+      "q": "Qual è la regola fondamentale sul feedback nella progettazione di interfacce?",
+      "opts": [
+        "Mostrare sempre il feedback di ciò che l'azione ha prodotto",
+        "Mostrare il feedback solo in caso di errore",
+        "Mostrare il feedback solo alla fine del compito",
+        "Evitare il feedback per non distrarre l'utente"
+      ],
+      "why": "Una regola fondamentale è mostrare sempre il feedback dell'azione, cioè cosa ha prodotto nel sistema. Senza feedback l'utente non capisce se il sistema ha recepito la sua azione o se è tutto bloccato. Mostrarlo solo per gli errori o solo alla fine lascia l'utente nell'incertezza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Feedback",
+      "q": "Quali due aspetti del feedback sono decisioni progettuali importanti, secondo la docente?",
+      "opts": [
+        "Il tipo di feedback e il ritardo con cui mostrarlo",
+        "Il colore e la lingua del messaggio",
+        "La grandezza e la posizione del pulsante",
+        "Il numero di alternative e la loro probabilità"
+      ],
+      "why": "Oltre a mostrare sempre il feedback, bisogna decidere che tipo di feedback dare e con quale ritardo (delay) mostrarlo. Ritardi troppo lunghi o feedback troppo immediati possono entrambi creare problemi. Grandezza e posizione dei pulsanti riguardano la legge di Fitts."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Feedback",
+      "q": "Quale tipo di procedura si basa molto sul dare feedback e premi alle persone?",
+      "opts": [
+        "La gamification",
+        "L'ispezione euristica",
+        "Il cognitive walkthrough",
+        "Il calcolo delle curve SATO"
+      ],
+      "why": "La gamification rende giocose certe attività e si basa moltissimo sulla possibilità di dare feedback, fondamentalmente premi, alle persone. Ispezione euristica e cognitive walkthrough sono metodi di valutazione. Le curve SATO riguardano lo speed-accuracy tradeoff."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Feedback",
+      "q": "Perché un ritardo troppo lungo nel feedback è un problema?",
+      "opts": [
+        "L'utente non sa se il sistema ha recepito l'azione",
+        "L'utente diventa troppo rapido e sbaglia di più",
+        "L'utente si concentra troppo sul compito in corso",
+        "L'utente deve scegliere tra troppe alternative"
+      ],
+      "why": "Con un ritardo troppo lungo il feedback perde efficacia ed efficienza: la persona non capisce se sta agendo e se quello che fa viene recepito dal sistema. L'esempio è l'installazione di aggiornamenti che non mostra come procede. Non c'entra un eccesso di velocità o il numero di alternative."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Feedback",
+      "q": "Perché a volte un feedback immediato può essere controproducente?",
+      "opts": [
+        "Può ostacolare decisione, pensiero o controllo motorio",
+        "Rende il sistema più lento a rispondere",
+        "Aumenta il numero di alternative di risposta",
+        "Rende incompatibili stimolo e risposta"
+      ],
+      "why": "Un feedback mostrato subito può interferire con quello che l'operatore sta facendo: con la decisione, il pensiero o il controllo motorio dell'azione. Per questo in certi contesti si sceglie a priori un certo ritardo, anche per mantenere l'attenzione. Il problema non riguarda la velocità del sistema o la compatibilità S-R."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Feedback e modello HIP",
+      "q": "Che legame c'è tra feedback e loop di feedback del modello HIP?",
+      "opts": [
+        "Il feedback porta nuove informazioni che aggiornano le decisioni",
+        "Il feedback sostituisce la fase di codifica percettiva",
+        "Il feedback riguarda solo l'esecuzione motoria",
+        "Il feedback interviene prima della percezione dello stimolo"
+      ],
+      "why": "La risposta cambia l'ambiente e crea nuove informazioni: il feedback del sistema è proprio questa informazione, che rientra nella percezione e può far rivedere decisioni e scelte di risposta. Non sostituisce la percezione ma passa attraverso di essa. Non riguarda solo il movimento, ma anche decisione e pensiero."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Intervallo segnale-azione",
+      "q": "Perché un intervallo variabile tra click su Avanti e nuova schermata rallenta l'utente?",
+      "opts": [
+        "Perché non può prevedere quando prepararsi a rispondere",
+        "Perché aumenta la distanza dal pulsante successivo",
+        "Perché aumenta il numero di bit della scelta",
+        "Perché rende la schermata incompatibile"
+      ],
+      "why": "Se la schermata arriva sempre dopo lo stesso tempo, l'utente stima bene quando prepararsi ed è più pronto a rispondere. Con un intervallo variabile c'è incertezza temporale e si allungano anche i tempi di selezione della risposta, non solo quelli dovuti alla macchina. Distanza e numero di bit non cambiano."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Aspettativa e Hick-Hyman",
+      "q": "Cosa hanno in comune il principio dell'aspettativa e la legge di Hick-Hyman?",
+      "opts": [
+        "In entrambi l'incertezza rallenta la risposta",
+        "Entrambi riguardano la distanza del target",
+        "Entrambi dicono che gli eventi rari sono più veloci",
+        "Entrambi riguardano solo la fase percettiva"
+      ],
+      "why": "In Hick-Hyman più incertezza (più alternative o alternative equiprobabili) significa TR più lungo; nell'aspettativa, eventi inattesi o temporalmente incerti producono TR più lunghi. Anzi, con alternative non equiprobabili la risposta più probabile è anche la più attesa. La distanza del target riguarda Fitts."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Studi applicati",
+      "q": "Negli studi sull'intervallo tra luce gialla e luce rossa, cosa è stato misurato?",
+      "opts": [
+        "Il tempo di reazione e le false partenze",
+        "Solo la velocità media dei veicoli",
+        "Solo il consumo di carburante",
+        "Il numero di semafori per chilometro"
+      ],
+      "why": "La psicologia del traffico ha studiato, con simulatori di guida e su strada, l'intervallo ottimale tra luce gialla, che fa da segnale di allerta, e luce rossa. Si sono considerati sia il tempo di reazione sia il rischio di errori come le false partenze. Velocità media e consumi non sono misure dell'aspettativa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Paradosso del segnale di pericolo",
+      "q": "Cosa può succedere se un forte segnale di pericolo non è seguito dal pericolo atteso?",
+      "opts": [
+        "La prestazione può peggiorare per ciò che accade davvero",
+        "La prestazione migliora sempre perché si è più attenti",
+        "Il segnale non ha alcun effetto sulla prestazione",
+        "Si riduce il tempo di reazione a ogni evento"
+      ],
+      "why": "Se si crede molto probabile un certo pericolo e questo non si verifica, la prestazione può paradossalmente peggiorare. Nell'esempio, l'autista che si aspetta un bambino che attraversa può avere un incidente per qualcos'altro. L'aspettativa conta anche quando si prepara a un evento che poi non arriva."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Predictive coding",
+      "q": "In cosa si distingue l'idea del cervello predittivo dal modello HIP classico?",
+      "opts": [
+        "Il sistema anticipa gli eventi invece di solo reagire",
+        "Il sistema non ha più una fase percettiva",
+        "Il sistema elabora in parallelo infinite informazioni",
+        "Il sistema non produce più risposte motorie"
+      ],
+      "why": "Il modello HIP descrive un sistema che elabora l'informazione e reagisce agli stimoli. L'idea del cervello predittivo aggiunge che la mente predice di continuo ciò che accadrà, usando gli stimoli per verificare le previsioni. Percezione e risposta motoria restano, cambia l'enfasi sull'anticipazione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Predictive coding",
+      "q": "Quale fattore studiato nella guida può influenzare gli errori di predizione del guidatore?",
+      "opts": [
+        "La fiducia nell'automazione del veicolo",
+        "Il numero di cartelli in ordine alfabetico",
+        "La grandezza dei pulsanti del cruscotto",
+        "La compatibilità tra volante e ruote"
+      ],
+      "why": "Tra gli ambiti di ricerca citati c'è l'effetto della fiducia che il guidatore ha nei dispositivi di automazione del veicolo sui suoi errori di predizione. Lo scopo è anche progettare interfacce predittive. Grandezza dei pulsanti e compatibilità volante-ruote riguardano altri principi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Intervallo segnale-azione",
+      "q": "Cosa accomuna lo studio del set-go in atletica e quello del giallo-rosso al semaforo?",
+      "opts": [
+        "Cercano l'intervallo ottimale tra allerta e azione",
+        "Misurano la grandezza ottimale dei target",
+        "Confrontano menu ampi e menu profondi",
+        "Valutano la compatibilità spaziale dei comandi"
+      ],
+      "why": "In entrambi i casi c'è un segnale di allerta (set, luce gialla) e un segnale d'azione o di stop (go, luce rossa), e si cerca l'intervallo che produce le risposte migliori. Si studiano tempo di reazione ed errori come le false partenze. Gli altri temi appartengono ad altri capitoli."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Feedback",
+      "q": "Perché in certi contesti si inserisce di proposito un ritardo tra azione e feedback?",
+      "opts": [
+        "Per non interferire con l'operatore e mantenerne l'attenzione",
+        "Per far sembrare il sistema più potente",
+        "Per aumentare l'incertezza sulla risposta",
+        "Per obbligare l'utente a rispondere più in fretta"
+      ],
+      "why": "Si sceglie a priori un certo ritardo per non interferire con ciò che l'operatore sta facendo, cioè con decisione, pensiero e controllo motorio, e anche per mantenerne l'attenzione. Lo scopo non è creare incertezza o fretta, che peggiorerebbero la prestazione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sintesi dei principi",
+      "q": "Quale coppia principio-sintesi è corretta?",
+      "opts": [
+        "Aspettativa: eventi inattesi danno TR più lunghi e più errori",
+        "Aspettativa: eventi inattesi danno TR più brevi",
+        "Feedback: va mostrato solo se l'azione fallisce",
+        "Feedback: va sempre mostrato senza alcun ritardo"
+      ],
+      "why": "La sintesi del principio di aspettativa è: TR maggiore e accuratezza minore per eventi inattesi o con momento incerto. Per il feedback la sintesi è: mostrare sempre il feedback dell'azione, decidendo con cura il ritardo. Mostrarlo senza alcun ritardo non è sempre la scelta giusta."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Feedback",
+      "q": "Un'app installa aggiornamenti senza barra di avanzamento e l'utente pensa che sia bloccata. Cosa manca?",
+      "opts": [
+        "Il feedback sull'azione in corso",
+        "Un intervallo variabile tra i passaggi",
+        "Un menu più ampio e meno profondo",
+        "Un target più grande da cliccare"
+      ],
+      "why": "È l'esempio citato a lezione: senza feedback l'utente non capisce se il sistema sta procedendo o se si è bloccato tutto. Serve mostrare sempre cosa sta producendo l'azione, per esempio con una barra di avanzamento. Struttura del menu e grandezza dei target non risolvono questo problema."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Intervallo segnale-azione",
+      "q": "In un videogioco un avviso precede l'arrivo dei nemici di 1, 3 o 5 secondi a caso. Cosa succede ai tempi di reazione?",
+      "opts": [
+        "Peggiorano rispetto a un intervallo costante",
+        "Migliorano perché il giocatore resta sempre allerta",
+        "Non cambiano rispetto a un intervallo costante",
+        "Migliorano solo con l'intervallo di 5 secondi"
+      ],
+      "why": "Un intervallo variabile tra segnale di allerta e azione impedisce di stimare quando prepararsi, quindi i tempi di reazione si allungano. In generale è meglio un intervallo costante, sufficiente ma non troppo lungo. A volte la variabilità è necessaria, ma ha questo costo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Intervallo segnale-azione",
+      "q": "Un sistema avvisa l'operatore 10 minuti prima di un'azione da fare. Qual è il rischio principale?",
+      "opts": [
+        "Stimare male il momento esatto in cui agire",
+        "Avere troppe alternative di risposta",
+        "Commettere errori di compatibilità spaziale",
+        "Dover fare movimenti troppo ampi"
+      ],
+      "why": "Con intervalli lunghi la stima temporale diventa imprecisa: su un minuto si sbaglia di secondi, su dieci minuti di più. Quindi l'operatore rischia di non essere pronto nel momento giusto. L'intervallo dovrebbe essere sufficiente per prepararsi, ma non troppo lungo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Eventi rari",
+      "q": "Un allarme di guasto suona una volta all'anno. Cosa prevede il principio dell'aspettativa?",
+      "opts": [
+        "Risposta più lenta e meno accurata",
+        "Risposta più rapida perché l'evento è importante",
+        "Risposta più accurata perché l'evento è raro",
+        "Nessun effetto, conta solo il tipo di allarme"
+      ],
+      "why": "Un evento raro è per definizione poco atteso, quindi la risposta tende a essere più lenta e meno accurata. L'importanza dell'evento non annulla questo effetto. Per questo nella progettazione si studiano segnali di preparazione e tempi adeguati."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Feedback",
+      "q": "Un pulsante di acquisto non cambia aspetto quando lo premi e l'utente lo preme tre volte. Quale principio è violato?",
+      "opts": [
+        "Mostrare sempre il feedback dell'azione",
+        "Mantenere costante l'intervallo di allerta",
+        "Ridurre il numero di alternative",
+        "Rendere ampio e poco profondo il menu"
+      ],
+      "why": "Se il pulsante non dà alcun segno di aver ricevuto il comando, l'utente non sa se l'azione è andata a buon fine e la ripete. Serve un feedback immediatamente visibile di ciò che l'azione ha prodotto. Gli altri principi non riguardano questo problema."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Feedback",
+      "q": "In un simulatore di guida, un messaggio compare ogni volta che il volante si muove e il pilota si distrae. Cosa conviene fare?",
+      "opts": [
+        "Inserire un ritardo o ridurre il feedback durante l'azione",
+        "Mostrare il messaggio ancora più velocemente",
+        "Aumentare le alternative di risposta",
+        "Rendere variabile l'intervallo del messaggio"
+      ],
+      "why": "Un feedback immediato può interferire con il controllo motorio e con l'attenzione dell'operatore. In questi casi si può decidere a priori un ritardo o un feedback meno invasivo. Renderlo più rapido o variabile peggiorerebbe la situazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Paradosso del segnale di pericolo",
+      "q": "Un cartello avvisa di attraversamento animali; l'autista fissa i bordi e non vede l'auto che frena davanti. Cosa illustra?",
+      "opts": [
+        "Un'aspettativa forte può peggiorare la risposta ad altro",
+        "Un caso di compatibilità spaziale ben progettata",
+        "L'effetto della legge di Fitts sui movimenti",
+        "Il vantaggio dei menu ampi e poco profondi"
+      ],
+      "why": "Come nell'esempio dell'autista che si aspetta un bambino, un'aspettativa forte verso un pericolo che non si verifica può far peggiorare la risposta a ciò che accade davvero. L'attenzione è orientata verso l'evento atteso. Gli altri principi non spiegano questo caso."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Predictive coding",
+      "q": "Guidando su una strada nota, noti subito un'auto che esce da un passo carraio insolito. Come lo spiega il predictive coding?",
+      "opts": [
+        "È un errore di predizione e richiama l'attenzione",
+        "È un evento atteso e quindi ignorato",
+        "È un caso di compatibilità stimolo-risposta",
+        "È un effetto del numero di alternative"
+      ],
+      "why": "Su una strada nota il guidatore prevede ciò che accadrà e non presta la stessa attenzione a tutto. L'auto che esce in modo insolito non corrisponde alle previsioni: è un errore di predizione, ed è proprio questo che cattura l'attenzione e permette di reagire."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Intervallo segnale-azione",
+      "q": "Devi progettare il conto alla rovescia di un'app per scatti fotografici sportivi. Quale scelta è più coerente con la ricerca?",
+      "opts": [
+        "Un intervallo breve e sempre uguale prima dello scatto",
+        "Un intervallo casuale per sorprendere l'utente",
+        "Un intervallo molto lungo per prepararsi meglio",
+        "Nessun segnale prima dello scatto"
+      ],
+      "why": "La ricerca indica che un intervallo costante e sufficientemente breve permette di stimare bene il momento dell'azione, come il mezzo secondo tra set e go. Un intervallo casuale crea incertezza temporale; uno molto lungo rende la stima imprecisa. Senza segnale manca la preparazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Aspettativa",
+      "q": "Dopo il click su Avanti, l'utente si aspetta il carrello ma compare un sondaggio. Cosa prevede il principio?",
+      "opts": [
+        "Risposta più lenta e più errori sulla nuova schermata",
+        "Risposta più veloce perché la schermata è nuova",
+        "Nessun effetto, l'utente legge comunque tutto",
+        "Risposta più veloce ma meno accurata"
+      ],
+      "why": "L'aspettativa su ciò che si aprirà dopo il click su Avanti è critica per velocità e accuratezza. Se compare qualcosa di diverso da ciò che ci si aspetta, la risposta è più lenta e più incline all'errore. Non è uno scambio velocità-accuratezza: peggiorano entrambe."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Feedback",
+      "q": "Un'app di esercizi dà punti e badge dopo ogni risposta per motivare gli utenti. Che uso del feedback è?",
+      "opts": [
+        "Gamification basata su premi",
+        "Ispezione con euristiche",
+        "Analisi delle curve SATO",
+        "Compatibilità spaziale"
+      ],
+      "why": "Dare punti, badge e premi per rendere un'attività giocosa è gamification, che si basa molto sul feedback alle persone. L'ispezione euristica è un metodo di valutazione per esperti. Curve SATO e compatibilità spaziale riguardano altri principi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Intervallo segnale-azione",
+      "q": "Un semaforo pedonale passa dal verde al rosso con un lampeggio di durata diversa ogni volta. Che problema crea?",
+      "opts": [
+        "I pedoni non possono stimare quando arriverà il rosso",
+        "I pedoni devono scegliere tra troppe alternative",
+        "Il pulsante di chiamata diventa troppo piccolo",
+        "Il segnale diventa spazialmente incompatibile"
+      ],
+      "why": "Il lampeggio funziona da segnale di allerta prima del rosso. Se la sua durata cambia ogni volta, l'intervallo non è costante e i pedoni non riescono a stimare il momento del cambio, con risposte più lente e più errori. La psicologia del traffico studia proprio questi intervalli."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Feedback",
+      "q": "Un utente clicca Salva e dopo 15 secondi appare il messaggio di conferma; nel frattempo clicca di nuovo. Qual è il problema?",
+      "opts": [
+        "Ritardo del feedback troppo lungo",
+        "Feedback troppo immediato",
+        "Intervallo di allerta troppo breve",
+        "Troppe alternative nel menu"
+      ],
+      "why": "Con un ritardo troppo lungo l'utente non capisce se il sistema ha recepito l'azione e tende a ripeterla. Il delay del feedback va scelto con cura: né troppo lungo, né così immediato da interferire con l'azione. Qui il problema è chiaramente il ritardo eccessivo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Predictive coding",
+      "q": "Un'azienda vuole un cruscotto che mostri in anticipo cosa farà il sistema di guida assistita. A quale filone si collega?",
+      "opts": [
+        "Progettazione di interfacce predittive",
+        "Ergonomia non cognitiva della postura",
+        "Legge di Hick-Hyman sui menu",
+        "Effetto Simon"
+      ],
+      "why": "La ricerca sulla guida e sul predictive coding guarda anche alla progettazione di interfacce predittive, che aiutano il guidatore a prevedere cosa accadrà, incluso il comportamento dell'automazione. Postura, Hick-Hyman ed effetto Simon riguardano altri temi."
+    }
+  ]
+}

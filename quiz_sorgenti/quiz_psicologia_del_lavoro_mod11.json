@@ -1,0 +1,511 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 11,
+  "titolo_modulo": "Work engagement e workaholism: due modi di investire nel lavoro",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Work engagement",
+      "q": "Come definiscono il work engagement Schaufeli et al. (2002)?",
+      "opts": [
+        "Uno stato positivo di connessione e coinvolgimento con il lavoro",
+        "Una spinta compulsiva a lavorare sempre di più",
+        "Un giudizio cognitivo sull'importanza del lavoro",
+        "Un legame affettivo con l'organizzazione di appartenenza"
+      ],
+      "why": "L'engagement è uno stato psicologico positivo di connessione e coinvolgimento che porta a vivere il lavoro con piacere e intensità, a investirvi energie e a perseverare. La spinta compulsiva è il workaholism, il giudizio cognitivo il job involvement, il legame con l'organizzazione il commitment."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Work engagement",
+      "q": "Quali sono le tre dimensioni del work engagement?",
+      "opts": [
+        "Vigore, dedizione, assorbimento",
+        "Esaurimento, cinismo, inefficacia",
+        "Energia, impegno, efficacia",
+        "Passione, ossessione, controllo"
+      ],
+      "why": "Le tre dimensioni sono vigore (energia e resilienza), dedizione (identificazione sana, entusiasmo, orgoglio) e assorbimento (concentrazione e piacevole immersione). Esaurimento, cinismo e inefficacia sono le dimensioni del burnout."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Work engagement",
+      "q": "Quale dimensione dell'engagement riguarda concentrazione, piacevole immersione e tempo che vola?",
+      "opts": [
+        "Assorbimento",
+        "Vigore",
+        "Dedizione",
+        "Flow"
+      ],
+      "why": "L'assorbimento è la componente cognitiva: concentrazione e piacevole immersione, il tempo vola, si fatica a staccarsi. Il flow è un costrutto vicino ma momentaneo e volatile, non una dimensione dell'engagement."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Work engagement",
+      "q": "Quale dimensione dell'engagement è definita da entusiasmo, orgoglio e ispirazione?",
+      "opts": [
+        "Dedizione",
+        "Vigore",
+        "Assorbimento",
+        "Commitment"
+      ],
+      "why": "La dedizione è la componente motivazionale: identificazione profonda e sana con il lavoro, con entusiasmo, orgoglio, ispirazione, significato e sfida."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Work engagement",
+      "q": "Quale dimensione dell'engagement riguarda alta energia e resilienza mentale?",
+      "opts": [
+        "Vigore",
+        "Dedizione",
+        "Assorbimento",
+        "Commitment"
+      ],
+      "why": "Il vigore è la componente fisico-affettiva: alta energia, resilienza mentale, voglia di investire sforzi e perseveranza nelle difficoltà. Per alcuni autori è la dimensione principale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Work engagement",
+      "q": "Qual è la scala più usata per misurare il work engagement?",
+      "opts": [
+        "La UWES",
+        "La MBI",
+        "La DUWAS",
+        "Il JDI"
+      ],
+      "why": "La Utrecht Work Engagement Scale ha 17 item su una scala di frequenza da 0 a 6, con versioni brevi a 9 e 3 item. La MBI misura il burnout, la DUWAS il workaholism, il JDI la soddisfazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Work engagement",
+      "q": "Nel modello JD-R, l'engagement è l'esito di quale processo?",
+      "opts": [
+        "Del processo motivazionale",
+        "Del processo di decremento della salute",
+        "Del self-undermining",
+        "Del carico allostatico"
+      ],
+      "why": "Nel JD-R l'engagement è l'esito del processo motivazionale innescato dalle risorse lavorative e personali, e migliora la prestazione. Il burnout è invece lo strain del processo di decremento della salute."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Workaholism",
+      "q": "Chi ha coniato il termine workaholism?",
+      "opts": [
+        "Oates (1971)",
+        "Schaufeli (2002)",
+        "Maslach (1997)",
+        "Clark (2016)"
+      ],
+      "why": "Oates (1971) ha coniato il termine definendolo come la compulsione o il bisogno incontrollabile di lavorare incessantemente."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Workaholism",
+      "q": "Quali sono le due componenti del workaholism secondo Taris e Schaufeli (2003)?",
+      "opts": [
+        "Working excessively e compulsively",
+        "Vigore, dedizione e assorbimento",
+        "Overcommitment e ricompensa bassa",
+        "Esaurimento emotivo e cinismo"
+      ],
+      "why": "Il workaholism ha una componente comportamentale, working excessively (lavorare troppo), e una cognitivo-emotiva, working compulsively (ossessione per il lavoro anche quando non si lavora)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Workaholism",
+      "q": "Il workaholism compare nel DSM tra le dipendenze comportamentali?",
+      "opts": [
+        "No, non ha una diagnosi formale",
+        "Sì, con criteri diagnostici precisi",
+        "Sì, insieme al gioco d'azzardo",
+        "Sì, dal 2019 come nel caso del burnout"
+      ],
+      "why": "La work addiction è ancorata teoricamente alla dipendenza ma non ha una diagnosi formale e non compare nel DSM. In ambito clinico è vista come dipendenza, in ambito occupazionale si cercano strumenti di screening."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Workaholism",
+      "q": "Quanto è diffuso il workaholism secondo la meta-analisi di Andersen et al. (2023)?",
+      "opts": [
+        "Circa il 14%",
+        "Circa il 2%",
+        "Circa il 40%",
+        "Circa il 60%"
+      ],
+      "why": "Su 53 studi e oltre 71.000 persone in 23 paesi la stima è del 14,1%: più bassa nei campioni rappresentativi, più alta con la DUWAS che con la BWAS. Burke indicava un range dall'8% al 23%."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Workaholism",
+      "q": "Quale strumento misura il workaholism con 7 item sui criteri della dipendenza clinica?",
+      "opts": [
+        "La BWAS",
+        "La UWES",
+        "La DUWAS",
+        "Il WART"
+      ],
+      "why": "La Bergen Work Addiction Scale (Andreassen et al., 2012) ha 7 item su criteri come salienza, ricaduta e problemi. La DUWAS combina working excessively e compulsively, il WART ha 25 item, la UWES misura l'engagement."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Work engagement",
+      "q": "L'engagement è l'opposto del burnout sullo stesso continuum?",
+      "opts": [
+        "No, sono costrutti separati",
+        "Sì, come pensava Maslach",
+        "Sì, cambiano solo i nomi delle dimensioni",
+        "No, perché l'engagement è un tratto"
+      ],
+      "why": "All'inizio Maslach e Leiter lo pensavano come l'opposto del burnout, ma gli studi hanno mostrato che sono costrutti separati. Schaufeli lo definisce antitesi positiva del burnout, con definizione e misura proprie. Non è un tratto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Work engagement",
+      "q": "Secondo Mazzetti et al. (2021), quali antecedenti sono più legati all'engagement?",
+      "opts": [
+        "Le risorse personali",
+        "Le risorse sociali",
+        "Il supporto dei colleghi",
+        "Le domande lavorative"
+      ],
+      "why": "Le risorse personali (r = .48) risultano più forti di quelle organizzative (.47), di leadership (.46) e sociali (.36). Il supporto dei colleghi è il più debole (.27). Nel modello JD-R le risorse lavorative sono comunque indicate come predittori forti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Work engagement",
+      "q": "Con quale esito l'engagement ha la relazione più forte nella meta-analisi di Mazzetti?",
+      "opts": [
+        "Commitment",
+        "Prestazione",
+        "Salute fisica",
+        "Distress psicologico"
+      ],
+      "why": "Il commitment correla .63, la soddisfazione .60, la prestazione .49, la salute fisica .37; con il distress il legame è negativo (−.37) e con il turnover −.43."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Engagement e costrutti vicini",
+      "q": "In che cosa l'engagement si distingue dalla soddisfazione lavorativa?",
+      "opts": [
+        "È più attivato e proiettato al futuro",
+        "Ha meno attivazione ed è reattivo",
+        "È un tratto stabile della persona",
+        "Riguarda solo l'organizzazione"
+      ],
+      "why": "La soddisfazione ha un'attivazione più moderata, risponde di più ai bisogni ed è reattiva (si valuta a posteriori); l'engagement è più attivato e proiettato al futuro."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Engagement e costrutti vicini",
+      "q": "Che differenza c'è tra engagement e flow?",
+      "opts": [
+        "Il flow è simile all'assorbimento ma momentaneo e volatile",
+        "Il flow è più stabile dell'engagement",
+        "Il flow riguarda l'organizzazione, non il lavoro",
+        "Il flow è la componente motivazionale dell'engagement"
+      ],
+      "why": "Il flow è uno stato di totale coinvolgimento nel compito, simile all'assorbimento ma momentaneo e molto più volatile. L'engagement è uno stato più durevole."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Engagement e costrutti vicini",
+      "q": "Che differenza c'è tra engagement e commitment organizzativo?",
+      "opts": [
+        "L'oggetto: il lavoro o l'organizzazione",
+        "L'intensità: il commitment è più forte",
+        "La durata: il commitment è molto più breve",
+        "Nessuna: sono due sinonimi perfetti"
+      ],
+      "why": "Engagement e commitment condividono il coinvolgimento affettivo-motivazionale, ma l'oggetto cambia: per l'engagement è il lavoro, per il commitment l'organizzazione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Engagement e costrutti vicini",
+      "q": "Che differenza c'è tra engagement e job involvement?",
+      "opts": [
+        "Il job involvement è solo un giudizio cognitivo",
+        "Il job involvement è uno stato emotivo intenso",
+        "Il job involvement riguarda l'organizzazione",
+        "Il job involvement è il contrario del burnout"
+      ],
+      "why": "Il job involvement è un giudizio cognitivo sull'importanza del lavoro per il sé, mentre l'engagement include anche aspetti emotivi e comportamentali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Workaholism",
+      "q": "Quali elementi comuni trovano Clark et al. (2020) nelle definizioni di workaholism?",
+      "opts": [
+        "Spinta interna, niente distacco, eccesso",
+        "Piacere, passione e alta prestazione",
+        "Spinta economica, ambizione, carriera",
+        "Vigore, dedizione e assorbimento"
+      ],
+      "why": "Confrontando 13 concettualizzazioni emergono una spinta interna vissuta come pressione negativa, l'impossibilità di smettere di pensare al lavoro e un investimento di tempo ed energie oltre il ragionevole."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Workaholism",
+      "q": "La spinta del workaholic è motivazione intrinseca?",
+      "opts": [
+        "No, è una spinta compulsiva",
+        "Sì, perché nasce dall'interno",
+        "Sì, perché ama molto il proprio lavoro",
+        "No, è solo una spinta economica"
+      ],
+      "why": "La spinta è interna ma non va confusa con la motivazione intrinseca: è compulsiva, vissuta come pressione negativa con frustrazione quando non si lavora. Non dipende dai soldi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Workaholism",
+      "q": "Che relazione c'è tra workaholism e prestazione?",
+      "opts": [
+        "Ambigua o assente",
+        "Fortemente positiva",
+        "Fortemente negativa",
+        "Positiva solo nei manager"
+      ],
+      "why": "Il legame con la prestazione è ambiguo o assente: semmai è la prestazione a influenzare il workaholism, non il contrario. Gli esiti certi sono su salute e relazioni."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Workaholism",
+      "q": "Quali antecedenti organizzativi favoriscono il workaholism?",
+      "opts": [
+        "Clima che premia l'overwork",
+        "Alto controllo lavorativo",
+        "Orari rigidi e ben delimitati",
+        "Ferie obbligatorie per tutti"
+      ],
+      "why": "Favoriscono il workaholism la scelta di lavori con alte richieste, il clima che premia l'overwork, la competizione e la cultura always-on. Il controllo lavorativo è legato negativamente."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Workaholism",
+      "q": "Quale caratteristica individuale è più legata al workaholism?",
+      "opts": [
+        "Il perfezionismo",
+        "Il genere femminile",
+        "L'età giovane",
+        "Il numero di figli"
+      ],
+      "why": "Il perfezionismo è tra gli antecedenti più indicati, insieme ad autostima legata alla prestazione e affettività negativa. Non emergono differenze per genere, età, istruzione, stato civile o numero di figli."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Workaholism",
+      "q": "Quali dimensioni del burnout sono esiti del workaholism?",
+      "opts": [
+        "Esaurimento e cinismo, non l'inefficacia",
+        "Solo la ridotta efficacia professionale",
+        "Tutte e tre le dimensioni allo stesso modo",
+        "Nessuna delle dimensioni del burnout"
+      ],
+      "why": "Tra gli esiti individuali c'è il burnout, con esaurimento, cinismo e depersonalizzazione, ma non la ridotta efficacia. Seguono salute peggiore, minore soddisfazione di vita e conflitto lavoro-famiglia."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Engagement o workaholism",
+      "q": "Quale dimensione dell'engagement è più legata al workaholism?",
+      "opts": [
+        "L'assorbimento",
+        "Il vigore",
+        "La dedizione",
+        "Nessuna"
+      ],
+      "why": "Secondo la revisione di Di Stefano e Gaudino (2019) il punto di contatto è soprattutto l'assorbimento, legato sia a working excessively sia a working compulsively. È la domanda Wooclap."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Engagement o workaholism",
+      "q": "Che cosa separa davvero engagement e workaholism?",
+      "opts": [
+        "La capacità di staccare",
+        "Il numero di ore lavorate",
+        "Il livello di stipendio",
+        "Il tipo di contratto"
+      ],
+      "why": "Dall'esterno possono sembrare simili, ma il workaholism predice l'incapacità di staccare, con pensieri intrusivi nel tempo libero. Conta anche la qualità della passione: armonica nell'engagement, ossessiva nel workaholism."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Engagement o workaholism",
+      "q": "Quale tipo di motivazione SDT caratterizza il workaholism?",
+      "opts": [
+        "Estrinseca introiettata",
+        "Intrinseca",
+        "Estrinseca integrata",
+        "Amotivazione"
+      ],
+      "why": "Il workaholism è legato a una motivazione estrinseca introiettata, con colpa, ansia e vergogna. L'engagement è legato alla motivazione intrinseca e a emozioni positive."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Workaholism",
+      "q": "Quali interventi si possono fare per i lavoratori workaholic?",
+      "opts": [
+        "Policy contro l'always-on, recupero, terapia",
+        "Aumentare le ore di straordinario pagate",
+        "Premiare chi resta oltre l'orario",
+        "Eliminare le ferie per ridurre l'ansia"
+      ],
+      "why": "Primari: cultura e policy, per esempio contro l'always-on. Secondari: consapevolezza e recupero ai primi sintomi. Terziari: terapia cognitivo-comportamentale e gruppi di Workaholics Anonymous."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Work engagement",
+      "q": "Uno studente dice: «Al mattino ho voglia di andare a lezione». Quale dimensione dell'engagement?",
+      "opts": [
+        "Vigore",
+        "Dedizione",
+        "Assorbimento",
+        "Flow"
+      ],
+      "why": "Nella UWES per studenti «al mattino ho voglia di andare a lezione», insieme a «mi sento pieno di energie», è un item di vigore."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Work engagement",
+      "q": "Una studentessa dice: «Sono orgogliosa dei miei studi, mi ispirano». Quale dimensione?",
+      "opts": [
+        "Dedizione",
+        "Vigore",
+        "Assorbimento",
+        "Commitment"
+      ],
+      "why": "Entusiasmo, ispirazione e orgoglio sono gli item di dedizione della UWES per studenti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Work engagement",
+      "q": "Un ricercatore dice: «Quando lavoro mi lascio prendere completamente». Quale dimensione?",
+      "opts": [
+        "Assorbimento",
+        "Dedizione",
+        "Vigore",
+        "Overcommitment"
+      ],
+      "why": "Essere immersi e lasciarsi prendere completamente sono item di assorbimento, la componente cognitiva dell'engagement."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Work engagement",
+      "q": "Un dipendente fa solo il minimo indispensabile, senza ostilità ma senza slancio. Come lo classificano gli appunti?",
+      "opts": [
+        "Not engaged",
+        "Engaged",
+        "Actively disengaged",
+        "Workaholic"
+      ],
+      "why": "I not engaged eseguono il minimo prescritto. Gli engaged sono appassionati e proattivi, gli actively disengaged insoddisfatti e diffidenti, fino a minare il lavoro degli altri."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Work engagement",
+      "q": "Un collega critica ogni novità e ostacola il lavoro di chi è motivato. Come lo classificano gli appunti?",
+      "opts": [
+        "Actively disengaged",
+        "Not engaged",
+        "Engaged",
+        "Workaholic"
+      ],
+      "why": "Gli actively disengaged sono insoddisfatti, diffidenti, resistenti al cambiamento e minano il lavoro degli engaged. I not engaged invece si limitano a fare il minimo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Workaholism",
+      "q": "Un avvocato resta in ufficio sempre dopo che i colleghi se ne sono andati. Quale componente del workaholism?",
+      "opts": [
+        "Working excessively",
+        "Working compulsively",
+        "Assorbimento",
+        "Dedizione"
+      ],
+      "why": "Continuare a lavorare dopo che i colleghi hanno smesso è l'item di working excessively, la componente comportamentale e visibile."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Workaholism",
+      "q": "Una manager dice: «Mi sento in colpa quando mi prendo del tempo libero». Quale componente?",
+      "opts": [
+        "Working compulsively",
+        "Working excessively",
+        "Vigore",
+        "Detachment"
+      ],
+      "why": "Il senso di colpa nel tempo libero è un item di working compulsively, la componente cognitivo-emotiva, meno osservabile."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Workaholism",
+      "q": "D., CEO di un'azienda, non delega nulla, resta reperibile in ferie e si sente in colpa se non lavora. Che cosa mostra?",
+      "opts": [
+        "Workaholism",
+        "Work engagement",
+        "Burnout da sovraccarico",
+        "Proattività"
+      ],
+      "why": "Il caso di Vignoli (2025) mostra tutti gli ingredienti del workaholism: spinta interna e colpa, incapacità di staccare, ore eccessive, perfezionismo e autostima legata alla prestazione, con danni a salute e relazioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Workaholism",
+      "q": "Nel caso di D., quale antecedente contestuale favorisce il workaholism?",
+      "opts": [
+        "Il lavoro autonomo senza barriere orarie",
+        "Un capo autoritario che la controlla",
+        "Un contratto precario a tempo determinato",
+        "Colleghi poco competenti e inaffidabili"
+      ],
+      "why": "D. è fondatrice e CEO: il lavoro autonomo senza barriere orarie è l'antecedente contestuale. Ha anzi una collaboratrice competente e affidabile, ma non riesce a delegare per perfezionismo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Engagement o workaholism",
+      "q": "Due colleghi lavorano 10 ore al giorno: uno si diverte e la sera stacca, l'altro pensa sempre al lavoro. Chi è il workaholic?",
+      "opts": [
+        "Chi non riesce a staccare",
+        "Chi si diverte lavorando",
+        "Entrambi, per le ore lavorate",
+        "Nessuno dei due"
+      ],
+      "why": "Le ore da sole non bastano a distinguere: ciò che separa engagement e workaholism è il distacco psicologico. Chi pensa sempre al lavoro anche nel tempo libero mostra la componente compulsiva."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Workaholism",
+      "q": "Un'azienda introduce il divieto di inviare email dopo le 19. Che tipo di intervento sul workaholism è?",
+      "opts": [
+        "Primario",
+        "Secondario",
+        "Terziario",
+        "Individuale clinico"
+      ],
+      "why": "Intervenire su cultura e policy, per esempio contro l'always-on, è prevenzione primaria. Consapevolezza e recupero sono secondari, terapia e gruppi di auto-aiuto terziari."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Workaholism",
+      "q": "Un lavoratore workaholic partecipa a un gruppo di Workaholics Anonymous. Che intervento è?",
+      "opts": [
+        "Terziario",
+        "Primario",
+        "Secondario",
+        "Organizzativo"
+      ],
+      "why": "Terapia cognitivo-comportamentale e gruppi come Workaholics Anonymous sono interventi terziari, rivolti a chi ha già sviluppato il problema."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Workaholism",
+      "q": "Un'impiegata risponde «spesso» a «Ha lavorato così tanto da danneggiare la sua salute?». Quale scala?",
+      "opts": [
+        "La BWAS",
+        "La UWES",
+        "La MBI",
+        "Il JDI"
+      ],
+      "why": "È un item della Bergen Work Addiction Scale, che misura il workaholism con criteri della dipendenza clinica come i problemi causati."
+    }
+  ]
+}

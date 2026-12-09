@@ -1,0 +1,891 @@
+{
+  "materia": "Metodologia della ricerca qualitativa",
+  "modulo": 3,
+  "titolo_modulo": "McBurney, Metodologia della ricerca in psicologia (cap. 9)",
+  "domande": [
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Questionari esistenti",
+      "q": "Perché i ricercatori usano spesso questionari già esistenti invece di crearne di nuovi?",
+      "opts": [
+        "Per non reinventare la ruota e confrontare i risultati con altre ricerche",
+        "Perché i questionari nuovi sono vietati nelle ricerche universitarie",
+        "Perché i questionari esistenti non richiedono un campionamento",
+        "Perché così non serve decidere in anticipo come analizzare i dati"
+      ],
+      "why": "Usare strumenti già esistenti evita di reinventare la ruota. Permette anche di confrontare i propri risultati con quelli di ricerche precedenti che hanno usato lo stesso strumento. Raccolte come il Mental Measurements Yearbook passano in rassegna molti test e questionari."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Scopo del questionario",
+      "q": "Qual è la prima domanda da farsi quando si prepara un questionario?",
+      "opts": [
+        "Che cosa mi aspetto di stabilire?",
+        "Quante persone devo intervistare?",
+        "Che formato di risposta devo usare?",
+        "Quanto mi costerà somministrarlo?"
+      ],
+      "why": "La prima domanda, uguale per ogni ricerca, è: che cosa mi aspetto di stabilire? I ricercatori principianti tendono a somministrare un questionario senza riflettere prima sullo scopo. Numero di soggetti, formato e costi vengono dopo."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Scopo del questionario",
+      "q": "Gli studenti sono preoccupati per la sicurezza del campus. Quale questionario sarebbe più utile?",
+      "opts": [
+        "Uno che chieda quali iniziative concrete accetterebbero per migliorarla",
+        "Uno che confermi che gli studenti sono interessati al problema",
+        "Uno che misuri quanto ogni studente si sente ansioso in generale",
+        "Uno che chieda se il campus è più sicuro di altri campus"
+      ],
+      "why": "Mostrare che gli studenti sono interessati al problema non è un'informazione utile. Serve sapere quali iniziative specifiche sarebbero accettate, come più pattuglie, un servizio di scorta, meno entrate o un sistema elettronico. Così l'amministrazione sa dove investire le risorse."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Scopo del questionario",
+      "q": "Pensi che uomini e donne vedano un problema in modo diverso. Cosa devi fare già quando prepari il questionario?",
+      "opts": [
+        "Includere domande che permettano di classificare le persone su quelle variabili",
+        "Somministrare due questionari diversi, uno agli uomini e uno alle donne",
+        "Aspettare i risultati e poi decidere se dividere per genere",
+        "Evitare domande sul genere per non influenzare le risposte"
+      ],
+      "why": "Bisogna anticipare le domande che potrebbero emergere nell'interpretazione dei dati. Se si pensa che donne e uomini, o pendolari e residenti, la vedano diversamente, servono domande che permettano di classificarli. Il modo di analizzare i dati va deciso prima della raccolta."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Tipi di domanda",
+      "q": "Qual è la differenza tra domanda aperta e domanda chiusa?",
+      "opts": [
+        "L'aperta lascia rispondere con parole proprie, la chiusa dà alternative fisse",
+        "L'aperta si usa solo nelle interviste, la chiusa solo nei questionari scritti",
+        "L'aperta riguarda opinioni, la chiusa riguarda solo i dati anagrafici",
+        "L'aperta ha due alternative, la chiusa ne ha più di due"
+      ],
+      "why": "Una domanda aperta permette di rispondere con le proprie parole. Una domanda chiusa limita le risposte ad alternative decise in anticipo da chi ha preparato il questionario. Entrambe si possono usare in qualsiasi tipo di inchiesta."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Domande aperte",
+      "q": "Perché codificare le domande aperte dopo la raccolta può violare una regola cardinale della ricerca?",
+      "opts": [
+        "Perché si dovrebbe decidere in anticipo come analizzare i dati",
+        "Perché le risposte aperte non possono essere mai codificate",
+        "Perché la codifica richiede sempre due giudici indipendenti",
+        "Perché le categorie devono essere suggerite dai partecipanti"
+      ],
+      "why": "Le risposte aperte vanno categorizzate per sintetizzare i dati, ma questo avviene a inchiesta completata. Così si rischia di infrangere una delle regole cardinali: decidere in anticipo come saranno analizzati i dati. Inoltre le domande aperte richiedono più fatica e sono difficili per chi ha scarse abilità linguistiche."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Domande aperte",
+      "q": "Per quali ricerche le domande aperte sono più adatte, secondo McBurney?",
+      "opts": [
+        "Ricerche su scala minore e preliminari",
+        "Ricerche su grande scala e nazionali",
+        "Ricerche con campioni casuali stratificati",
+        "Ricerche telefoniche molto brevi"
+      ],
+      "why": "Pregi e difetti delle domande aperte le rendono più utili per ricerche piccole e preliminari. Codificare pochi questionari aperti è fattibile, centinaia no. Una prova preliminare con domande aperte aiuta anche a trovare la gamma di risposte da trasformare in alternative chiuse."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Domande aperte e chiuse",
+      "q": "Devi fare un grande questionario ma non sai quali alternative di risposta proporre. Cosa suggerisce il testo?",
+      "opts": [
+        "Fare prima una versione preliminare con domande aperte",
+        "Usare solo domande aperte anche nella versione finale",
+        "Inserire solo l'alternativa altro in ogni domanda",
+        "Copiare le alternative da un questionario su un altro tema"
+      ],
+      "why": "Provare prima una versione con domande aperte permette di determinare la gamma delle risposte probabili. Poi si possono standardizzare le alternative in forma di domande chiuse, più facili da gestire su larga scala. La categoria altro va usata con prudenza."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Domande chiuse",
+      "q": "Quale di questi è uno svantaggio delle domande chiuse?",
+      "opts": [
+        "Possono mettere le parole in bocca suggerendo alternative mai pensate",
+        "Sono difficili da codificare e da analizzare statisticamente",
+        "Richiedono una buona competenza linguistica per rispondere",
+        "Producono molte risposte fuori luogo e incomplete"
+      ],
+      "why": "Le domande chiuse possono semplificare troppo temi complessi e lasciare insoddisfatto chi non si riconosce in nessuna alternativa. Tendono a mettere le parole in bocca, suggerendo risposte mai pensate. Sono invece facili da codificare, hanno poche risposte fuori luogo e non richiedono abilità linguistiche."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Domande chiuse",
+      "q": "Perché molti questionari chiedono di registrare ogni risposta in due punti?",
+      "opts": [
+        "Per poter verificare la coerenza e scoprire errori",
+        "Per raddoppiare la quantità di dati disponibili",
+        "Per confrontare le risposte date a due intervistatori",
+        "Per poter usare due formati di risposta diversi"
+      ],
+      "why": "Nei questionari a risposte chiuse un'incomprensione o un errore di copiatura possono passare inosservati. Per ridurre gli errori molti questionari chiedono di registrare ogni risposta in due punti. Così si può verificare la coerenza."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Domande miste",
+      "q": "Che vantaggio dà offrire la possibilità di espandere la risposta a una domanda chiusa?",
+      "opts": [
+        "Dati facili da analizzare e un'idea dei motivi della scelta",
+        "Questionari più brevi e meno faticosi da compilare",
+        "Risposte più facili da confrontare con altri studi",
+        "Nessuna necessità di decidere prima l'analisi"
+      ],
+      "why": "Spesso domande aperte e chiuse sono mescolate. Offrire di espandere una risposta chiusa permette di codificare e analizzare i dati facilmente. Dà anche qualche possibilità di capire perché si è scelta quella alternativa."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Costruzione degli item",
+      "q": "Che problema ha l'item: gli studenti vanno valutati con i voti perché li prepara al mondo competitivo?",
+      "opts": [
+        "Contiene due argomenti, quindi è ambiguo",
+        "È una domanda aperta difficile da codificare",
+        "Ha alternative che non si escludono a vicenda",
+        "Favorisce le risposte di acquiescenza"
+      ],
+      "why": "Ogni item dovrebbe affrontare un solo argomento in modo chiaro. Questo contiene sia un'opinione sui voti sia una ragione per darli: si può essere d'accordo con l'una e non con l'altra. Meglio riscriverlo chiedendo solo se gli studenti vadano valutati con i voti."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Influenzare i soggetti",
+      "q": "Due politici chiedono agli elettori dell'aborto con formulazioni opposte e ottengono risultati opposti. Cosa mostra?",
+      "opts": [
+        "Che la formulazione delle domande può influenzare i risultati",
+        "Che i due elettorati hanno davvero opinioni opposte",
+        "Che le domande chiuse sono sempre inaffidabili",
+        "Che servono campioni più grandi per avere risultati stabili"
+      ],
+      "why": "Il testo dice che, anche con atteggiamenti identici nelle due circoscrizioni, le due domande potrebbero far apparire opinioni opposte. Una parlava di uccidere bambini prima della nascita, l'altra di donne forzate a partorire. Bisogna scrivere le domande in modo da non influenzare i risultati."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Influenzare i soggetti",
+      "q": "Cosa successe alla domanda sul deficit del questionario postale di Ross Perot quando fu ripetuta in modo neutrale?",
+      "opts": [
+        "Le risposte positive scesero dal 99% fino al 37%",
+        "Le risposte positive salirono dal 37% fino al 99%",
+        "Le risposte restarono uguali, intorno al 99%",
+        "Nessuno rispose alla versione neutrale"
+      ],
+      "why": "Perot riportò il 99% di risposte positive al suo questionario postale. Ripetendo la stessa domanda su un campione scelto scientificamente, la ditta Yankelovich ottenne il 67%. Con una formulazione neutrale, su un altro campione, le risposte positive scesero al 37%: l'esempio mostra insieme l'effetto del campionamento e quello della formulazione."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Alternative di risposta",
+      "q": "Cosa significa che le alternative di una domanda chiusa devono essere esaustive?",
+      "opts": [
+        "Ogni caso deve poter rientrare in una delle alternative",
+        "Nessun caso deve rientrare in più di una alternativa",
+        "Le alternative devono essere almeno sette",
+        "Le alternative devono avere la stessa desiderabilità"
+      ],
+      "why": "Le alternative devono escludersi a vicenda ed essere esaustive. Esaustive vuol dire che tutti i casi devono cadere in una delle alternative. Che nessun caso rientri in più categorie è invece la mutua esclusività."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Alternative di risposta",
+      "q": "Una domanda offre: studente oppure vincitore di borsa di studio. Che problema c'è?",
+      "opts": [
+        "Le categorie non si escludono a vicenda",
+        "Le categorie non sono abbastanza numerose",
+        "Le categorie sono troppo desiderabili",
+        "Le categorie favoriscono l'acquiescenza"
+      ],
+      "why": "Si può essere studenti e vincere una borsa di studio, quindi le due categorie non si escludono a vicenda. Studente e laureato invece si escludono, ma non sono esaustive: lasciano fuori il laureato iscritto a un'altra laurea. La categoria altro aiuta, ma diventa un problema se è scelta spesso."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Desiderabilità sociale",
+      "q": "Cos'è la desiderabilità sociale in un questionario?",
+      "opts": [
+        "Scegliere l'alternativa percepita come più accettabile",
+        "La tendenza a essere d'accordo con ogni affermazione",
+        "La tendenza a rispondere a caso quando si è stanchi",
+        "La tendenza a lasciare in bianco le domande delicate"
+      ],
+      "why": "La desiderabilità sociale è un effetto di disturbo: chi risponde percepisce un'alternativa come socialmente più accettabile e la sceglie. I ricercatori la riducono scrivendo le domande in modo che ogni alternativa sembri ugualmente desiderabile. Essere d'accordo con tutto è invece l'acquiescenza."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Desiderabilità sociale",
+      "q": "A cosa serve la scala di menzogna di un test come il MMPI?",
+      "opts": [
+        "A scoprire chi risponde in modo insincero per sembrare migliore",
+        "A misurare quanto spesso una persona mente nella vita",
+        "A eliminare le domande ambigue dal questionario",
+        "A controllare la coerenza tra due risposte uguali"
+      ],
+      "why": "Un insieme di item pensati per scoprire le risposte insincere si chiama chiave di verifica. Nel MMPI c'è la scala di menzogna, con domande come se non si è mai rubato nulla, neanche di piccolo. Chi dice di no a tutto fa nascere sospetti, perché quasi tutti dovrebbero ammetterlo."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Acquiescenza",
+      "q": "Perché è rischioso un questionario fatto solo di domande binarie accordo/disaccordo?",
+      "opts": [
+        "Perché è molto sensibile all'acquiescenza",
+        "Perché non si può codificare al computer",
+        "Perché le risposte non si escludono a vicenda",
+        "Perché richiede abilità linguistiche elevate"
+      ],
+      "why": "Le domande binarie sono facili da somministrare, ma molto sensibili all'acquiescenza. Chi è acquiescente tende a essere d'accordo con ogni affermazione, anche con una e il suo contrario. Secondo Krosnick questo effetto riguarda circa il 10% delle persone."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Acquiescenza",
+      "q": "Una persona risponde sì sia a mi piace il pesce sia a non mi piace il pesce. Che fenomeno è?",
+      "opts": [
+        "Acquiescenza",
+        "Desiderabilità sociale",
+        "Effetto intervistatore",
+        "Autoselezione del campione"
+      ],
+      "why": "È l'esempio del testo di acquiescenza: tendenza a essere d'accordo indipendentemente dal contenuto. Per bilanciarla si può includere anche una domanda che presenti il problema in modo inverso. La desiderabilità sociale riguarda invece la scelta dell'alternativa più accettabile."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Scale di valutazione",
+      "q": "Perché le scale di valutazione, o scale Likert, sono molto usate?",
+      "opts": [
+        "Misurano l'intensità di un'opinione, non solo la direzione",
+        "Eliminano del tutto la desiderabilità sociale nelle risposte",
+        "Sono più facili e veloci delle domande vero o falso",
+        "Non richiedono di decidere prima come analizzare i dati"
+      ],
+      "why": "Una scala di valutazione chiede di indicare il grado di accordo con un'affermazione. È molto usata perché misura l'intensità di un'opinione, non solo la sua direzione. Gli atteggiamenti sono spesso misurati su sette punti."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Scale di valutazione",
+      "q": "Perché gli atteggiamenti si misurano spesso su una scala a sette punti?",
+      "opts": [
+        "Sette categorie sono il massimo distinguibile nella maggior parte delle dimensioni",
+        "Sette categorie sono il minimo per poter fare un'analisi statistica valida",
+        "Sette categorie permettono di eliminare del tutto l'acquiescenza",
+        "Sette categorie sono imposte dalla definizione originale di Likert"
+      ],
+      "why": "Il testo dice che sette categorie di accordo sono il numero massimo che si riesce a distinguere nella maggior parte delle dimensioni. Per questo si usa spesso la scala a sette punti. Va scelta con la stessa cura di qualsiasi altro strumento di misura."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Item ramificati",
+      "q": "A cosa servono gli item ramificati in un questionario?",
+      "opts": [
+        "A far saltare le domande non pertinenti per chi risponde",
+        "A presentare la stessa domanda in due formati diversi",
+        "A controllare se il soggetto risponde in modo sincero",
+        "A collegare ogni risposta aperta a una categoria"
+      ],
+      "why": "Gli item ramificati permettono di evitare le domande non appropriate e di muoversi nel questionario in modo efficiente. Nell'esempio sul consumo di alcol, chi non beve salta direttamente alla sezione successiva. I termini usati, come drink o giorno feriale, vanno definiti con precisione."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Definire i termini",
+      "q": "Perché il questionario sul bere conta il venerdì come giorno del fine settimana?",
+      "opts": [
+        "Perché la gente spesso comincia a fare festa il venerdì",
+        "Perché il venerdì si beve sempre meno degli altri giorni",
+        "Perché il venerdì è un giorno festivo per legge",
+        "Perché così il fine settimana ha più giorni da contare"
+      ],
+      "why": "Il venerdì di solito è considerato feriale, ma il questionario lo mette nel fine settimana perché spesso si comincia a fare festa quel giorno. L'esempio mostra che i termini vanno definiti con precisione, perché persone diverse li usano in modo diverso. Qualcuno, ad esempio, non considera alcolica la birra."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Sequenza degli item",
+      "q": "Fai un questionario sulla sicurezza in città. Come ordini le domande?",
+      "opts": [
+        "Prima chi sono, poi una domanda aperta su cosa non piace, poi la sicurezza",
+        "Subito domande specifiche sulla sicurezza, poi i dati anagrafici",
+        "Prima le domande più delicate, poi quelle generali",
+        "In ordine casuale, per evitare effetti d'ordine"
+      ],
+      "why": "Di solito si parte dai dati anagrafici, per esempio per accertarsi che siano studenti. Se si inizia subito con domande sulla sicurezza, si rischia di far dire che ci si sente molto insicuri. Meglio chiedere prima in modo aperto cosa non piace della città, poi passare alle domande specifiche."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Metodi di somministrazione",
+      "q": "Quali sono i quattro modi di somministrare un questionario secondo McBurney?",
+      "opts": [
+        "Faccia a faccia, per iscritto, al computer, per telefono",
+        "Individuale, di gruppo, a coppie e in forma online",
+        "Strutturato, semistrutturato, libero e di tipo misto",
+        "Postale, telefonico, televisivo e allegato a una rivista"
+      ],
+      "why": "Il testo distingue quattro modi: faccia a faccia, per iscritto, attraverso il computer e per telefono. Ognuno ha vantaggi e svantaggi e il migliore dipende dalle circostanze. Le risposte scritte possono a loro volta essere date in gruppo, lasciate in un luogo o inviate per posta."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Faccia a faccia",
+      "q": "Qual è il principale svantaggio dell'intervista faccia a faccia?",
+      "opts": [
+        "L'effetto intervistatore, più forte che con qualsiasi altro metodo",
+        "La percentuale di risposta molto bassa, spesso sotto il 50%",
+        "L'impossibilità di chiarire le domande non capite",
+        "L'autoselezione delle persone che rispondono"
+      ],
+      "why": "Il principale svantaggio è l'altro lato dei suoi vantaggi: la presenza dell'intervistatore crea una situazione sociale che influenza le risposte. I soggetti possono dire ciò che pensano l'intervistatore voglia sentire. L'effetto intervistatore è più forte che in qualsiasi altro metodo."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Faccia a faccia",
+      "q": "Quale di questi è un vantaggio dell'intervista faccia a faccia?",
+      "opts": [
+        "Si può chiarire una domanda fraintesa e approfondire",
+        "È il metodo meno costoso tra quelli disponibili",
+        "Garantisce il massimo anonimato a chi risponde",
+        "Elimina del tutto l'effetto dell'intervistatore"
+      ],
+      "why": "Nell'intervista faccia a faccia si stabilisce un rapporto, si motiva il soggetto e ci si accorge se fraintende una domanda. Si può anche andare a fondo quando la risposta è breve o non pertinente. È però costosa, pone problemi di sicurezza e di supervisione degli intervistatori."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Questionari scritti",
+      "q": "Qual è il principale vantaggio dei questionari scritti?",
+      "opts": [
+        "Il basso costo di somministrazione",
+        "L'alta percentuale di risposta",
+        "La possibilità di chiarire le domande",
+        "Il controllo su chi li compila"
+      ],
+      "why": "Il principale vantaggio dei questionari scritti è il basso costo: lasciarli in un posto costa solo la stampa, e anche la posta è economica. Danno inoltre più anonimato, riducendo gli effetti dovuti allo sperimentatore. Il problema principale è invece la percentuale di risposta."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Questionari scritti",
+      "q": "Perché basse percentuali di risposta possono invalidare i risultati?",
+      "opts": [
+        "Per le differenze tra chi risponde e chi non risponde",
+        "Perché i dati raccolti diventano troppo pochi da codificare",
+        "Perché aumenta l'effetto dell'intervistatore",
+        "Perché le domande chiuse perdono la loro validità"
+      ],
+      "why": "Basse percentuali di risposta possono invalidare i risultati per via delle differenze tra chi risponde e chi no. Questionari lasciati in un luogo o spediti per posta hanno spesso meno del 50% di risposte. Non si possono nemmeno chiarire le domande, né sapere quanto seriamente siano state compilate."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Questionari scritti",
+      "q": "Un questionario sui prodotti per la casa viene compilato per gioco da un bambino. Quale limite illustra?",
+      "opts": [
+        "Non si può sapere chi lo compila né quanto seriamente",
+        "Le domande chiuse mettono le parole in bocca",
+        "La desiderabilità sociale altera le risposte",
+        "Il campione è stratificato in modo sbagliato"
+      ],
+      "why": "È l'esempio del testo sui limiti dei questionari scritti. È impossibile determinare quanto seriamente il soggetto ha preso il questionario, e chi lo ha compilato davvero. Inoltre alcuni del campione possono essere analfabeti o avere problemi di vista."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Somministrazione al computer",
+      "q": "Quale vantaggio ha il computer nella somministrazione dei questionari?",
+      "opts": [
+        "È impersonale e riduce la desiderabilità sociale",
+        "Garantisce un campione davvero casuale",
+        "Impedisce di mentire su età e genere",
+        "Raggiunge anche chi non ha un computer"
+      ],
+      "why": "Il computer è impersonale, quindi riduce la desiderabilità sociale, ed è costante nel presentare le domande. Può controllare risposte implausibili e gestire le ramificazioni. Però chi risponde online si autoseleziona, può mentire su età e genere e chi non ha un computer non partecipa."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Somministrazione al computer",
+      "q": "Perché è difficile avere un campione davvero casuale con i questionari in internet?",
+      "opts": [
+        "Perché chi risponde si autoseleziona",
+        "Perché il computer salta alcune domande",
+        "Perché le risposte non sono anonime",
+        "Perché le ramificazioni confondono"
+      ],
+      "why": "Chi risponde ai questionari in internet si autoseleziona (Azar), quindi il campione non è casuale. Chi non ha un computer, poi, non può partecipare. Nonostante questo, costi bassi, velocità e alta risposta li rendono una valida alternativa."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Somministrazione per telefono",
+      "q": "Come si risolve il problema dei numeri fuori elenco nelle inchieste telefoniche?",
+      "opts": [
+        "Con un sistema casuale di composizione del numero",
+        "Chiedendo i numeri ai gestori telefonici",
+        "Telefonando solo agli uffici pubblici",
+        "Usando solo gli elenchi telefonici aggiornati"
+      ],
+      "why": "Con la composizione casuale si sceglie una zona telefonica e poi si estraggono a caso le ultime quattro cifre da una tavola di numeri random. Così anche i numeri fuori elenco possono essere raggiunti. Possono servire in media cinque chiamate per trovare un'abitazione privata."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Somministrazione per telefono",
+      "q": "Quale di questi è un limite delle inchieste telefoniche?",
+      "opts": [
+        "Devono essere brevi e non permettono aiuti visivi",
+        "Hanno un costo molto più alto dell'intervista a casa",
+        "Hanno percentuali di risposta sotto il 10%",
+        "Non permettono di supervisionare gli intervistatori"
+      ],
+      "why": "La validità esterna è ridotta perché partecipa solo chi ha il telefono e accetta l'intrusione. Sono meno anonime di posta e internet, è difficile fare domande complesse o aperte e non si possono usare aiuti visivi. Devono essere brevi, ma permettono supervisione centralizzata e hanno buone percentuali di risposta."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Percentuali di risposta",
+      "q": "Secondo Neuman, quali percentuali di risposta hanno i diversi metodi?",
+      "opts": [
+        "Riviste 1-2%, posta 10-50%, telefono 80%, faccia a faccia 90%",
+        "Riviste 10-50%, posta 1-2%, telefono 90%, faccia a faccia 80%",
+        "Riviste 50%, posta 80%, telefono 90%, faccia a faccia 99%",
+        "Tutti i metodi hanno circa il 50% di risposte"
+      ],
+      "why": "I questionari stampati nelle riviste hanno l'1-2% di risposte, quelli postali tra il 10% e il 50%. Le inchieste telefoniche arrivano all'80% e quelle faccia a faccia al 90%. Nella popolazione adulta americana il rifiuto di partecipare supera un terzo."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Percentuali di risposta",
+      "q": "Un sondaggio tra lettori trova che il 67% crede alla percezione extrasensoriale, ma ha risposto il 2%. Cosa concludi?",
+      "opts": [
+        "I risultati sono distorti: chi ci crede era più motivato a rispondere",
+        "La maggioranza della popolazione crede alla percezione extrasensoriale",
+        "Il 2% è sufficiente se i lettori sono molti",
+        "Il risultato è valido perché la rivista è scientifica"
+      ],
+      "why": "È il caso del New Scientist (Evans 1973). Con una percentuale di ritorno intorno al 2%, chi credeva alla percezione extrasensoriale era probabilmente più motivato a rispondere. Un'inchiesta con bassa risposta pende verso chi alza di più la voce."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Percentuali di risposta",
+      "q": "Quale percentuale di risposta richiede la maggior parte dei ricercatori?",
+      "opts": [
+        "Almeno il 50%, preferendo il 90%",
+        "Almeno il 10%, preferendo il 30%",
+        "Almeno il 90%, sempre e comunque",
+        "Nessuna soglia minima precisa"
+      ],
+      "why": "La qualità dei dati dipende direttamente dalla percentuale di risposta, anche se una percentuale minore non porta sempre a risultati meno accurati (Krosnick). La maggior parte dei ricercatori chiede almeno il 50% e preferisce il 90%. Rifiuti e persone irreperibili vanno annotati."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Tipi di campionamento",
+      "q": "Quali quattro tipi di campionamento tratta McBurney?",
+      "opts": [
+        "Arbitrario, finalizzato, di convenienza, probabilistico",
+        "Casuale semplice, stratificato, a gruppi e a più stadi",
+        "Teorico, a palla di neve, per quote e casuale semplice",
+        "Arbitrario, casuale, sistematico e a grappolo multiplo"
+      ],
+      "why": "Il testo tratta campionamento arbitrario, finalizzato a uno scopo, di convenienza e probabilistico. Casuale semplice, stratificato, a gruppi e a più stadi sono invece varianti del campionamento probabilistico. Il valore di un'inchiesta dipende molto da come si campionano i soggetti."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Campionamento arbitrario",
+      "q": "Perché il Literary Digest sbagliò a prevedere la vittoria di Landon su Roosevelt nel 1936?",
+      "opts": [
+        "Campionò da elenchi telefonici e auto: in piena crisi li aveva chi votava repubblicano",
+        "Usò un campione troppo piccolo, con poche centinaia di persone in tutto il paese",
+        "Fece le domande in modo neutrale e gli intervistati non presero posizione",
+        "Fece le interviste solo per telefono e molti si rifiutarono di rispondere"
+      ],
+      "why": "Il Literary Digest cercò le persone negli elenchi telefonici e nei registri automobilistici. Durante la Grande Depressione chi poteva permettersi telefono e auto votava in maggioranza repubblicano. È il caso più famoso di campionamento arbitrario, quasi invalido quanto un campione senza controllo."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Campionamento finalizzato a uno scopo",
+      "q": "Qual è il problema principale dei campioni finalizzati a uno scopo?",
+      "opts": [
+        "Un errore di giudizio del ricercatore nel selezionarli",
+        "Il costo molto alto per raggiungere i soggetti",
+        "La bassa percentuale di risposta che producono",
+        "L'impossibilità di usare domande aperte"
+      ],
+      "why": "Nel campione finalizzato a uno scopo, ad esempio i rettori delle principali università, il ricercatore sceglie in base a un criterio. Il problema principale è un errore di giudizio nella selezione, che può influenzare i risultati. Inoltre quelle persone potrebbero non sapere ciò che serve alla maggioranza."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Campionamento di convenienza",
+      "q": "Come viene svolta la maggior parte delle ricerche di psicologia secondo McBurney?",
+      "opts": [
+        "Con campioni di convenienza, spesso studenti dei primi anni",
+        "Con campioni casuali stratificati su tutta la popolazione",
+        "Con campioni a più stadi come i sondaggi Gallup",
+        "Con campioni finalizzati a uno scopo di esperti"
+      ],
+      "why": "Il campionamento di convenienza seleziona un gruppo desiderabile e accessibile, come una scuola nella stessa città del ricercatore. Anche se non è casuale, si può voler generalizzare a casi simili. La maggior parte delle ricerche di psicologia usa campioni di convenienza: studenti dei primi anni di psicologia."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Campionamento probabilistico",
+      "q": "Cosa distingue un campione probabilistico dagli altri tipi?",
+      "opts": [
+        "Si conosce la probabilità di ognuno di finire nel campione",
+        "Include sempre tutta la popolazione di riferimento",
+        "È scelto dal ricercatore in base a un criterio preciso",
+        "È formato da chi si offre volontario per l'inchiesta"
+      ],
+      "why": "Nel campione probabilistico il ricercatore conosce la probabilità che ogni individuo ha di comparire nel campione. Gli altri tipi permettono solo valutazioni soggettive della validità. I campioni probabilistici permettono invece di applicare varie statistiche."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Selezione casuale",
+      "q": "Quando un processo di selezione è casuale in senso scientifico?",
+      "opts": [
+        "Ognuno ha la stessa probabilità di essere scelto, in modo indipendente",
+        "Il ricercatore sceglie senza pensarci le persone che incontra",
+        "Si prendono le prime persone disponibili nella lista",
+        "Si scelgono persone diverse tra loro per età e genere"
+      ],
+      "why": "Un processo è casuale se ogni membro della popolazione ha la stessa probabilità di essere scelto e la selezione di ciascuno è indipendente da quella degli altri. Il casuale scientifico è diverso dal casuale di tutti i giorni. Prendere le prime persone disponibili non è casuale."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Selezione casuale",
+      "q": "Alla festa si estrae un biglietto per coppia (John e Marsha insieme). Perché non è una selezione casuale?",
+      "opts": [
+        "La scelta di uno dipende da quella dell'altro",
+        "Le coppie non hanno la stessa probabilità di vincere",
+        "Il numero di coppie è troppo piccolo",
+        "I nomi dovrebbero essere estratti in ordine alfabetico"
+      ],
+      "why": "Ogni persona ha una probabilità su tre di vincere, ma se esce John esce anche Marsha. La selezione di Marsha dipende da quella di John, quindi manca l'indipendenza. Con un biglietto per ogni nome la selezione sarebbe casuale."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Quadro di riferimento",
+      "q": "Qual è il primo passo per prendere un campione probabilistico da una popolazione?",
+      "opts": [
+        "Definire la popolazione, cioè il quadro di riferimento",
+        "Scegliere il metodo di somministrazione",
+        "Stabilire la percentuale di risposta attesa",
+        "Scrivere le domande del questionario"
+      ],
+      "why": "Per prendere un campione probabilistico bisogna prima definire la popolazione, cioè il quadro di riferimento del campione. È il primo passo in tutte le procedure riassunte nel paragrafo 3.3. Poi si determina la grandezza del campione."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Campionamento stratificato",
+      "q": "Come funziona il campionamento casuale stratificato?",
+      "opts": [
+        "Divide la popolazione in sottogruppi ed estrae a caso da ciascuno",
+        "Estrae a caso alcuni gruppi interi e li studia tutti",
+        "Sceglie le persone più rappresentative di ogni strato",
+        "Seleziona prima le zone, poi le vie, poi gli indirizzi"
+      ],
+      "why": "Il campionamento stratificato tratta la popolazione come due o più sottopopolazioni separate e fa un campionamento casuale in ciascuna. Così le proporzioni, ad esempio di uomini e donne, corrispondono a quelle della popolazione. Estrarre gruppi interi è il campionamento a gruppi."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Campionamento stratificato",
+      "q": "Un corso ha 48 femmine e 32 maschi. Vuoi un quarto degli 80 studenti con le stesse proporzioni. Quanti ne prendi?",
+      "opts": [
+        "12 femmine e 8 maschi",
+        "10 femmine e 10 maschi",
+        "16 femmine e 4 maschi",
+        "8 femmine e 12 maschi"
+      ],
+      "why": "Un quarto di 80 è 20 studenti. Per mantenere le proporzioni si prende un quarto di ogni strato: 48 diviso 4 fa 12 femmine e 32 diviso 4 fa 8 maschi. Poi si estraggono a caso con la tavola dei numeri casuali dentro ciascuno strato."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Campionamento stratificato",
+      "q": "Un'università ha 1.156, 918, 748 e 578 studenti nei quattro anni. Con un campione stratificato proporzionale di 100, quanti del primo anno?",
+      "opts": [
+        "34",
+        "25",
+        "29",
+        "40"
+      ],
+      "why": "Gli studenti in tutto sono 3.400. Il primo anno è 1.156 su 3.400, cioè il 34%, quindi 34 studenti su 100. Con lo stesso calcolo gli altri anni darebbero 27, 22 e 17."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Supercampionamento",
+      "q": "A cosa serve il supercampionamento di un sottogruppo?",
+      "opts": [
+        "A stimare bene un gruppo poco numeroso nella popolazione",
+        "A ridurre il numero totale di persone da intervistare",
+        "A eliminare l'effetto intervistatore nelle interviste",
+        "A sostituire il campione casuale con uno arbitrario"
+      ],
+      "why": "Il supercampionamento include apposta un gruppo con una frequenza più alta che nella popolazione. Ad esempio si può includere il 50% di neri anche se sono il 10% della popolazione, per stimarne bene gli atteggiamenti. Il campionamento resta casuale dentro le sottopopolazioni."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Accuratezza dei campioni",
+      "q": "Con un campione casuale di 1.000 persone, con che approssimazione si stima l'atteggiamento della popolazione USA?",
+      "opts": [
+        "Più o meno 3,2%",
+        "Più o meno 10%",
+        "Più o meno 0,5%",
+        "Più o meno 25%"
+      ],
+      "why": "Secondo Weisberg e Bowen un campione casuale di 1.000 individui stima gli atteggiamenti degli Stati Uniti con un'approssimazione di più o meno 3,2%. Un campionamento a gruppi della stessa ampiezza arriva a circa più o meno 4%. I campioni casuali possono quindi essere molto accurati."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Campionamento a gruppi",
+      "q": "Non c'è un elenco degli studenti e scegli a caso un decimo dei corsi, studiando tutti gli iscritti. Che campionamento è?",
+      "opts": [
+        "A gruppi",
+        "Stratificato",
+        "Di convenienza",
+        "Finalizzato a uno scopo"
+      ],
+      "why": "È un campione a gruppi: si estraggono a caso gruppi interi, qui i corsi, invece degli individui. Gli studenti di uno stesso corso si somigliano di più, ma la facilità di ottenere il campione permette di studiare più persone. I corsi si possono anche stratificare, ad esempio in scientifici e umanistici."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Campionamento a più stadi",
+      "q": "Come funziona il campionamento a più stadi usato dai sondaggi Gallup?",
+      "opts": [
+        "Si estraggono codici postali, poi vie, poi indirizzi",
+        "Si chiamano numeri casuali finché si raggiunge il campione",
+        "Si scelgono le persone più rappresentative di ogni zona",
+        "Si intervistano tutti gli abitanti di pochi quartieri"
+      ],
+      "why": "Il campionamento a più stadi è una forma sofisticata di campionamento a gruppi. Prima si selezionano a caso alcuni codici postali, poi le vie, poi gli indirizzi. Ogni stadio può introdurre un errore, ma il metodo resta abbastanza accurato."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Tavole dei numeri casuali",
+      "q": "Da dove conviene iniziare a usare una tavola dei numeri casuali, secondo il testo?",
+      "opts": [
+        "Dall'inizio, usando ogni parte della tavola una sola volta",
+        "Sempre dallo stesso punto, per poter ripetere la ricerca",
+        "Dal numero che corrisponde alla grandezza del campione",
+        "Dall'ultima riga, risalendo verso l'alto"
+      ],
+      "why": "Il punto di partenza dovrebbe essere casuale, ma questo porterebbe a una regressione infinita. In pratica si può puntare il dito a occhi chiusi, oppure, meglio, partire dall'inizio della tavola. Il metodo preferibile è usare ogni parte della tavola una sola volta."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Condurre le interviste",
+      "q": "Secondo Kornhauser e Sheatsley, come dovrebbe comportarsi l'intervistatore di un'inchiesta?",
+      "opts": [
+        "Leggere le domande come sono scritte, senza riformularle",
+        "Riformulare le domande con parole sue se il soggetto è confuso",
+        "Esprimere la sua opinione per mettere a proprio agio",
+        "Saltare le domande che sembrano già risposte"
+      ],
+      "why": "L'intervistatore deve creare un'atmosfera amichevole ma professionale e restare nella traccia, come un reporter che non dà opinioni. Deve leggere le domande esattamente come sono scritte e nell'ordine, senza riformularle, altrimenti i soggetti ricevono questionari diversi. Se il soggetto è confuso, è più sicuro ripetere la domanda."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Condurre le interviste",
+      "q": "Un intervistato dice non so a una domanda di opinione. Cosa suggerisce il testo?",
+      "opts": [
+        "Dire che si vuole la sua opinione: nessuno sa davvero la risposta",
+        "Passare subito alla domanda successiva senza insistere oltre",
+        "Suggerirgli una delle risposte possibili per aiutarlo a decidere",
+        "Spiegargli la domanda con parole diverse da quelle già scritte"
+      ],
+      "why": "A volte le persone dicono non so perché non vogliono esporsi o sono incerte. Si può rispondere che si vorrebbe proprio la loro opinione, perché nessuno conosce davvero la risposta. Non bisogna mai mettere le parole in bocca al soggetto."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Condurre le interviste",
+      "q": "Quando vanno scritte le risposte durante un'intervista di inchiesta?",
+      "opts": [
+        "Parola per parola mentre l'intervista procede",
+        "Alla fine, riassumendo i punti principali",
+        "Il giorno dopo, riascoltando la registrazione",
+        "Solo quando l'intervistato dà risposte lunghe"
+      ],
+      "why": "Le risposte vanno scritte parola per parola mentre l'intervista procede, perché aspettando si rischia di dimenticarle o influenzarle. Le persone sopportano qualche pausa mentre si scrive. Poi il questionario va rivisto per cercare errori subito, prima di andarsene o riattaccare."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Leggere tra le righe",
+      "q": "Gli uomini che bevono vino rosso a cena hanno meno infarti. Perché non si può concludere che il vino li protegge?",
+      "opts": [
+        "Un altro fattore legato al bere vino potrebbe spiegare l'associazione",
+        "Il campione è troppo grande per dare risultati affidabili",
+        "Gli infarti non si possono misurare con un'inchiesta",
+        "Le donne non sono state incluse nello studio"
+      ],
+      "why": "È l'esercizio Leggere tra le righe del capitolo: un'associazione non dimostra che il vino riduca il rischio. Il testo invita a cercare un'altra spiegazione della riduzione delle malattie cardiache. Potrebbe esserci un altro fattore che accompagna l'abitudine di bere vino rosso a cena."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Funzioni dell'inchiesta",
+      "q": "Quale funzione primaria delle inchieste viene sottolineata all'inizio del capitolo?",
+      "opts": [
+        "Sfatare i miti",
+        "Manipolare le variabili",
+        "Sostituire l'osservazione",
+        "Misurare la personalità"
+      ],
+      "why": "Le inchieste servono a raccogliere opinioni, a valutare l'effetto di eventi sulla popolazione e a esaminare correlazioni tra le risposte. Il testo dice che una loro funzione primaria è sfatare i miti. Manipolare variabili è invece proprio dell'esperimento."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Funzioni dell'inchiesta",
+      "q": "Lilian Rubin intervista 160 donne con figli che hanno lasciato casa, per studiare la sindrome del nido vuoto. Cosa trova?",
+      "opts": [
+        "Quasi nessuna era depressa, anzi provavano sollievo",
+        "Quasi tutte mostravano una depressione marcata",
+        "Erano depresse solo quelle che non lavoravano",
+        "Provavano soprattutto ansia per il futuro dei figli"
+      ],
+      "why": "La sindrome del nido vuoto sarebbe una depressione delle madri quando i figli adulti lasciano casa. Rubin (1979) trovò che, praticamente senza eccezioni, quelle donne non erano depresse ma provavano un senso di sollievo. È l'esempio del testo di come le inchieste sfatino i miti."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Funzioni dell'inchiesta",
+      "q": "Cosa ha mostrato l'inchiesta internazionale di Lansford su madri e bambini di sei nazionalità?",
+      "opts": [
+        "Più punizioni fisiche, più ansia e aggressività nei bambini",
+        "Più punizioni fisiche, meno aggressività nei bambini",
+        "Nessun legame tra punizioni fisiche e comportamento",
+        "Un legame presente solo in alcune delle sei nazioni"
+      ],
+      "why": "L'inchiesta di Lansford e colleghi (2005) ha trovato che, in generale, all'aumentare delle punizioni fisiche aumentano ansia e aggressività nei bambini. Il testo la cita tra le inchieste sorprendenti, che rivelano un forte legame tra punizione fisica e violenza contro i bambini. Le inchieste permettono infatti di esaminare correlazioni tra le risposte."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 1,
+      "argomento": "Quadro di riferimento",
+      "q": "Come si chiama ogni individuo che rientra nel quadro di riferimento del campione?",
+      "opts": [
+        "Elemento",
+        "Strato",
+        "Gruppo",
+        "Caso"
+      ],
+      "why": "La popolazione con cui si lavora nella ricerca si chiama quadro di riferimento del campione. Ogni individuo che vi rientra è chiamato elemento. Da questo quadro si campiona un certo numero di elementi."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Quadro di riferimento",
+      "q": "Per studiare la popolazione di una contea si escludono le persone in prigione o in istituti psichiatrici. Che cosa si sta definendo?",
+      "opts": [
+        "Il quadro di riferimento del campione",
+        "Uno strato per il campionamento stratificato",
+        "Un gruppo per il campionamento a gruppi",
+        "Un campione finalizzato a uno scopo"
+      ],
+      "why": "Prima di campionare bisogna definire la popolazione per gli scopi dell'inchiesta, che può differire dalla popolazione vera. Ad esempio si può considerare solo chi compare nel registro ufficiale del corso a una certa data. Nell'esempio della contea di Allegheny il quadro di riferimento esclude chi è in prigione o in istituti psichiatrici."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Campionamento sistematico",
+      "q": "Perché prendere un nome ogni quattro da una lista di 80 studenti dà un campione probabilistico ma non casuale?",
+      "opts": [
+        "Alcuni hanno probabilità 100% di essere scelti, gli altri zero",
+        "Il 25% degli studenti non viene mai considerato nella lista",
+        "Gli studenti scelti non sono indipendenti dal ricercatore",
+        "La lista degli studenti non è in ordine alfabetico"
+      ],
+      "why": "Il campione sistematico è probabilistico perché il 25% degli studenti verrebbe selezionato. Ma chi sta nelle posizioni 1, 5, 9 eccetera ha probabilità del 100%, gli altri zero: manca l'uguale probabilità. Anche scegliendo a caso il punto di partenza non diventa casuale, perché la prima scelta determina tutte le successive."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Campionamento sistematico",
+      "q": "La lista alterna sempre un uomo e la sua compagna, e prendi un nome ogni dieci. Che problema c'è?",
+      "opts": [
+        "Selezioneresti solo uomini o solo donne",
+        "Selezioneresti troppe persone dalla lista",
+        "Selezioneresti solo le coppie più giovani",
+        "Nessun problema, il metodo resta casuale"
+      ],
+      "why": "I campioni sistematici vanno bene per ragioni pratiche, ma se la lista ha una struttura i risultati non saranno casuali. Con una lista di coppie in cui l'uomo è sempre seguito dalla compagna, un nome ogni dieci darebbe solo uomini o solo donne. Una lista in ordine alfabetico invece raramente crea questo problema."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Campionamento casuale semplice",
+      "q": "Quando si usa il campionamento casuale semplice?",
+      "opts": [
+        "Quando la popolazione è abbastanza omogenea sul tema",
+        "Quando la popolazione ha sottogruppi molto diversi",
+        "Quando non esiste un elenco dei membri della popolazione",
+        "Quando si vuole sovrarappresentare una minoranza"
+      ],
+      "why": "Il campionamento casuale semplice si usa quando la popolazione è relativamente omogenea rispetto alla questione studiata. Se ci sono sottogruppi che possono rispondere in modo diverso conviene il campionamento stratificato. Senza elenco si ricorre al campionamento a gruppi."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 3,
+      "argomento": "Campionamento casuale semplice",
+      "q": "Scegli 20 studenti su 80 con la tavola dei numeri casuali. Escono 31 per la seconda volta e poi 84. Cosa fai?",
+      "opts": [
+        "Li ignori entrambi e continui a leggere la tavola",
+        "Prendi due volte lo studente numero 31",
+        "Togli 80 da 84 e prendi lo studente numero 4",
+        "Ricominci la selezione da capo con un'altra tavola"
+      ],
+      "why": "Un numero ripetuto va ignorato, perché quella persona è già nel campione. Vanno ignorati anche i numeri fuori dalla gamma desiderata, come 84 o 96 quando gli studenti sono 80. Si continua finché non si hanno 20 numeri validi."
+    },
+    {
+      "capitolo": "Cap. 9 - Inchiesta",
+      "lvl": 2,
+      "argomento": "Campionamento stratificato",
+      "q": "In un'università con 55% di uomini e 45% di donne, quando conviene un campione casuale stratificato per sesso?",
+      "opts": [
+        "Quando si pensa che uomini e donne rispondano in modo diverso",
+        "Quando non esiste un elenco completo degli studenti",
+        "Quando si vogliono intervistare tutti gli studenti",
+        "Quando la popolazione è del tutto omogenea sul tema"
+      ],
+      "why": "Se una popolazione ha sottogruppi che possono dare risposte molto diverse, il campione casuale stratificato aumenta l'accuratezza. Con un campione casuale semplice la proporzione di maschi e femmine probabilmente non corrisponderebbe a quella della popolazione. Stratificando si è sicuri che corrisponda."
+    }
+  ]
+}

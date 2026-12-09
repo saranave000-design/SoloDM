@@ -1,0 +1,1699 @@
+{
+  "materia": "Psicologia del pensiero",
+  "modulo": 1,
+  "titolo_modulo": "Il pensiero, il ragionamento, la deduzione, l'induzione",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Definizione di pensiero",
+      "q": "Come viene definito il pensiero nel corso?",
+      "opts": [
+        "Processi cognitivi che elaborano informazioni per inferire, decidere, risolvere problemi",
+        "Processi sensoriali che registrano le informazioni provenienti dal mondo esterno",
+        "Processi automatici che traducono direttamente gli stimoli in risposte motorie",
+        "Processi di memoria che conservano le informazioni senza modificarle"
+      ],
+      "why": "Il pensiero è l'insieme dei processi che mettono in relazione le informazioni esterne e quelle in memoria per inferire nuove informazioni, decidere e risolvere problemi. La registrazione sensoriale riguarda la percezione, non il pensiero. Le risposte automatiche sono proprio ciò che il pensiero permette di superare. La sola conservazione delle informazioni è memoria, non elaborazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Pensiero tra percezione e azione",
+      "q": "Dove si colloca il pensiero secondo le slide?",
+      "opts": [
+        "Fra percezione e azione, guidando l'agire intenzionale",
+        "Prima della percezione, filtrando gli stimoli sensoriali",
+        "Dopo l'azione, valutandone solo le conseguenze",
+        "Al di fuori del rapporto tra percezione e azione"
+      ],
+      "why": "Il pensiero si colloca tra percezione e azione: guida l'agire intenzionale e permette risposte non automatiche, cioè pensate. Non filtra gli stimoli prima della percezione e non si limita a valutare a posteriori le conseguenze delle azioni."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Aristotele: percezione e pensiero",
+      "q": "Quali sono le due modalità di conoscenza del mondo secondo Aristotele?",
+      "opts": [
+        "Percezione (aisthesis) e pensiero (nous)",
+        "Deduzione (nous) e induzione (aisthesis)",
+        "Memoria (mneme) e percezione (aisthesis)",
+        "Ragione (logos) e opinione (doxa)"
+      ],
+      "why": "Aristotele distingue aisthesis, la percezione che raccoglie informazioni particolari legate ai sensi, e nous, il pensiero che si occupa di conoscenze universali e di ciò che non è direttamente osservabile. Deduzione e induzione sono tipi di ragionamento, non le due modalità di conoscenza. Logos e doxa sono termini filosofici diversi, non presentati nel corso in questo ruolo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Aristotele e la logica",
+      "q": "Per quale scopo Aristotele sviluppa la logica?",
+      "opts": [
+        "Stabilire i criteri di validità inferenziale tra i prodotti del pensiero",
+        "Dimostrare che la percezione è sempre più affidabile del pensiero",
+        "Descrivere come le persone ragionano effettivamente nella vita quotidiana",
+        "Misurare la probabilità che una conclusione induttiva sia vera"
+      ],
+      "why": "Poiché le conoscenze del pensiero non hanno la stessa garanzia di verità di quelle percepite, Aristotele sviluppa la logica per distinguere le conclusioni necessariamente vere da quelle che non lo sono. La logica è normativa, non descrive come le persone ragionano davvero. Non nasce per misurare probabilità induttive."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Pensiero nelle scuole psicologiche",
+      "q": "Che ruolo ha il pensiero per il comportamentismo?",
+      "opts": [
+        "Poco analizzabile, limitato al problem solving per prove ed errori",
+        "Centrale, come oggetto principale di studio della psicologia",
+        "Importante soprattutto nello studio del problem solving per insight",
+        "Vertice dell'attività umana, da studiare con l'introspezione"
+      ],
+      "why": "Per il comportamentismo il pensiero è poco analizzabile e si limita ad alcuni processi di problem solving risolvibili per prove ed errori. È invece centrale per il cognitivismo. L'importanza nel problem solving è attribuita alla Gestalt. Il pensiero come vertice dell'attività umana è la visione della filosofia."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Pensiero nelle scuole psicologiche",
+      "q": "Per quale approccio il pensiero è un tema centrale?",
+      "opts": [
+        "Il cognitivismo",
+        "Il comportamentismo",
+        "La psicoanalisi",
+        "Lo strutturalismo"
+      ],
+      "why": "Le slide indicano il pensiero come centrale per il cognitivismo. Il comportamentismo lo considera poco analizzabile. La Gestalt lo ritiene importante soprattutto per il problem solving. Psicoanalisi e strutturalismo non sono citati in questo schema."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Pensiero nelle scuole psicologiche",
+      "q": "Quale scuola dava importanza al pensiero soprattutto nel problem solving?",
+      "opts": [
+        "La Gestalt",
+        "Il comportamentismo",
+        "Il cognitivismo",
+        "La psicoanalisi"
+      ],
+      "why": "Per la Gestalt il pensiero è importante soprattutto nello studio del problem solving. Il comportamentismo lo riduce a prove ed errori, mentre per il cognitivismo è centrale in generale, non solo nel problem solving."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Costrutti teorici",
+      "q": "Perché i processi di pensiero sono definiti costrutti teorici?",
+      "opts": [
+        "Non sono osservabili: si inferiscono dai loro effetti osservabili",
+        "Sono osservabili solo con strumenti di neuroimmagine",
+        "Sono ipotesi filosofiche prive di riscontro empirico",
+        "Sono definiti per convenzione e non spiegano alcun effetto"
+      ],
+      "why": "I processi di pensiero non sono direttamente osservabili: la loro esistenza e caratteristiche vengono inferite dai loro effetti, che invece si osservano. Non sono ipotesi prive di riscontro, perché servono proprio a spiegare effetti osservati. Non dipendono dalla neuroimmagine."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Costrutti teorici",
+      "q": "Quale esempio di costrutto teorico in un'altra disciplina viene citato?",
+      "opts": [
+        "La forza di gravità in fisica",
+        "Il gene in biologia molecolare",
+        "Il prezzo di mercato in economia",
+        "La temperatura in chimica"
+      ],
+      "why": "Le slide citano la forza di gravità come esempio di costrutto teorico: non si osserva direttamente, ma serve a spiegare effetti osservati a partire da antecedenti osservati. Gli altri esempi non sono quelli usati nel corso."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Definizione di ragionamento",
+      "q": "Come viene definito il ragionamento?",
+      "opts": [
+        "Processi coinvolti nella costruzione o valutazione di inferenze",
+        "Processi coinvolti nel recupero di informazioni dalla memoria",
+        "Processi coinvolti nella scelta tra opzioni con esiti incerti",
+        "Processi coinvolti nella percezione di relazioni tra oggetti"
+      ],
+      "why": "Il ragionamento è l'insieme dei processi di pensiero coinvolti nel costruire o valutare inferenze, cioè sequenze di proposizioni in cui la conclusione è messa in relazione alle premesse. La scelta tra opzioni è decisione, il recupero è memoria, la percezione di relazioni è percezione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Definizione di ragionamento",
+      "q": "Quando un processo di pensiero è considerato ragionamento?",
+      "opts": [
+        "Quando il valore dato a un'informazione dipende dal valore di altre",
+        "Quando porta a una conclusione certa a partire da premesse vere",
+        "Quando viene espresso con parole come quindi o dunque",
+        "Quando riguarda informazioni nuove e non già possedute"
+      ],
+      "why": "Si parla di ragionamento quando il valore (verità, probabilità) assegnato a un'informazione dipende dal valore di altre informazioni possedute. La certezza della conclusione riguarda solo il ragionamento deduttivo. Gli indicatori inferenziali aiutano a riconoscere un argomento ma non sono necessari."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Struttura degli argomenti",
+      "q": "In un argomento, che cosa è la conclusione?",
+      "opts": [
+        "L'ultima proposizione, posta in relazione alle altre assunte come premesse",
+        "La proposizione più generale tra quelle presenti nel discorso",
+        "La proposizione che contiene sempre un indicatore inferenziale",
+        "La proposizione che risulta vera indipendentemente dalle premesse"
+      ],
+      "why": "Un argomento è una sequenza finita di proposizioni in cui l'ultima, la conclusione, è messa in relazione alle rimanenti, assunte come premesse. La conclusione non deve essere la più generale, non contiene per forza un indicatore e la sua verità dipende dalle premesse."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Indicatori inferenziali",
+      "q": "Che cosa sono gli indicatori inferenziali?",
+      "opts": [
+        "Parole che segnalano la presenza di premesse o conclusioni",
+        "Connettivi logici che collegano proposizioni atomiche",
+        "Simboli formali usati nelle tavole di verità",
+        "Parole che indicano la forza di un argomento induttivo"
+      ],
+      "why": "Gli indicatori inferenziali sono parole o espressioni, come infatti, poiché, quindi, dunque, che spesso rendono esplicita la presenza di un'argomentazione. Non sono connettivi logici: per esempio se è un connettivo, non un indicatore. La loro presenza non è comunque necessaria."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Indicatori inferenziali",
+      "q": "Quale di queste espressioni è un indicatore di premessa?",
+      "opts": [
+        "Dal momento che",
+        "Ne segue che",
+        "Di conseguenza",
+        "Ragion per cui"
+      ],
+      "why": "Dal momento che introduce una premessa, come poiché, siccome, dato che. Ne segue che, di conseguenza e ragion per cui sono invece indicatori di conclusione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Indicatori inferenziali",
+      "q": "Quale di queste espressioni è un indicatore di conclusione?",
+      "opts": [
+        "Pertanto",
+        "Siccome",
+        "Visto che",
+        "Assumendo che"
+      ],
+      "why": "Pertanto introduce una conclusione, come quindi, dunque, perciò. Siccome, visto che e assumendo che sono indicatori di premessa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Argomentazioni complesse",
+      "q": "Che cosa sono le premesse derivate?",
+      "opts": [
+        "Premesse ottenute come conclusioni di passaggi precedenti",
+        "Premesse lasciate implicite perché note a tutti",
+        "Premesse per cui non viene offerta alcuna motivazione",
+        "Premesse aggiunte che indeboliscono un argomento induttivo"
+      ],
+      "why": "In un'argomentazione complessa le premesse derivate, o conclusioni intermedie, sono ottenute come conclusioni da premesse precedenti. Quelle senza motivazione sono le premesse fondamentali o assunzioni. Le premesse lasciate sottintese sono asserzioni implicite."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Argomentazioni complesse",
+      "q": "Come si chiamano le premesse per cui non viene data alcuna motivazione?",
+      "opts": [
+        "Premesse fondamentali o assunzioni",
+        "Premesse derivate o conclusioni intermedie",
+        "Premesse implicite o sottintese",
+        "Premesse maggiori o universali"
+      ],
+      "why": "Le premesse di cui non si fornisce giustificazione sono dette premesse fondamentali o assunzioni. Le premesse derivate sono invece conclusioni intermedie di passaggi precedenti. Premessa maggiore è un termine dei sillogismi, non delle argomentazioni complesse."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Argomentazioni complesse",
+      "q": "Che cos'è un'argomentazione complessa?",
+      "opts": [
+        "Un'argomentazione che procede per stadi, usando conclusioni come premesse",
+        "Un'argomentazione con molte premesse tutte allo stesso livello",
+        "Un'argomentazione in cui alcune premesse restano implicite",
+        "Un'argomentazione che combina deduzione e induzione"
+      ],
+      "why": "Un'argomentazione è complessa quando procede per stadi: una conclusione viene poi usata come premessa per un'ulteriore conclusione, e così via. Avere molte premesse sullo stesso piano non la rende complessa. Le premesse implicite definiscono invece le argomentazioni implicite."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Principio di carità",
+      "q": "Che cosa afferma il principio di carità?",
+      "opts": [
+        "Si integra un argomento solo con ciò su cui il parlante sarebbe d'accordo",
+        "Si interpreta un argomento sempre nella sua versione più debole",
+        "Si accettano le premesse altrui come vere fino a prova contraria",
+        "Si aggiungono tutte le premesse utili a rendere valido l'argomento"
+      ],
+      "why": "Il principio di carità consente di aggiungere premesse o conclusioni implicite solo se servono a completare il pensiero del parlante, cioè se lui sarebbe sicuramente d'accordo. Non permette di arricchire troppo il discorso aggiungendo qualsiasi premessa utile, né riguarda l'accettazione delle premesse come vere."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Argomentazioni implicite",
+      "q": "Che cosa sono le argomentazioni implicite?",
+      "opts": [
+        "Argomentazioni incomplete in cui premesse o conclusione sono sottintese",
+        "Argomentazioni prive di indicatori inferenziali espliciti",
+        "Argomentazioni in cui la conclusione è già contenuta nelle premesse",
+        "Argomentazioni che procedono per più stadi successivi"
+      ],
+      "why": "Sono implicite le argomentazioni formulate in modo incompleto, in cui la conclusione o una o più premesse non vengono espresse. Sono comuni perché il contesto permette di tralasciare elementi noti. L'assenza di indicatori non le rende implicite, e procedere per stadi definisce le argomentazioni complesse."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Credenze",
+      "q": "Come vengono definite le credenze nel corso?",
+      "opts": [
+        "Rappresentazioni del mondo più o meno coerenti, basate su informazioni nuove e pregresse",
+        "Convinzioni religiose o sovrannaturali prive di prove sostanziali",
+        "Conclusioni certe ottenute applicando regole logiche formali",
+        "Percezioni dirette dello stato di cose presente nel mondo"
+      ],
+      "why": "Le credenze sono rappresentazioni o raffigurazioni del mondo, stati mentali più o meno coerenti e dettagliati che derivano da informazioni nuove e pregresse, e sono gli ingredienti dei ragionamenti. Avere fede è solo una delle accezioni del verbo credere nel linguaggio comune. Non sono conclusioni certe né percezioni dirette."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Credenze e approccio bayesiano",
+      "q": "Nell'approccio bayesiano, come si esprimono le credenze?",
+      "opts": [
+        "Con giudizi di probabilità sulla fiducia nelle ipotesi",
+        "Con valori di verità vero o falso sulle proposizioni",
+        "Con regole di inferenza valide e indipendenti dal contenuto",
+        "Con modelli mentali delle possibilità compatibili"
+      ],
+      "why": "Nell'approccio bayesiano le credenze si esprimono con giudizi di probabilità, che indicano quanta fiducia una persona ripone nelle ipotesi su un evento. I valori vero o falso riguardano le proposizioni in logica. Regole di inferenza e modelli mentali sono teorie del ragionamento deduttivo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Credere e pensare",
+      "q": "Secondo Heiphetz e colleghi (2021), quando gli adulti tendono a usare 'credo'?",
+      "opts": [
+        "Per credenze religiose o sovrannaturali",
+        "Per credenze sui fatti del mondo",
+        "Per conclusioni ottenute per deduzione",
+        "Per credenze molto probabili e verificate"
+      ],
+      "why": "Gli adulti tendono a usare penso per credenze sui fatti del mondo e credo per credenze religiose o sovrannaturali. Questo riflette le due accezioni di credere: ritenere vero o molto probabile qualcosa, oppure avere fede in assenza di prove."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Credere senza prove",
+      "q": "Quando credere senza prove diventa problematico secondo il corso?",
+      "opts": [
+        "Quando è inconsapevole, in nome di prove che in realtà non lo sono",
+        "Sempre, perché credere senza prove è irrazionale per definizione",
+        "Quando riguarda persone care o amici di lunga data",
+        "Quando la credenza riguarda eventi molto improbabili"
+      ],
+      "why": "Credere senza prove non è necessariamente irrazionale se è pienamente consapevole, come nel caso della fiducia in un amico accusato. Diventa problematico quando è inconsapevole, cioè quando ci si basa su prove che non sono tali o che valgono molto meno di quanto si pensi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Deduzione e induzione",
+      "q": "Qual è la definizione corretta di argomento deduttivo?",
+      "opts": [
+        "La verità delle premesse garantisce la verità della conclusione",
+        "Il ragionamento procede dal generale al particolare",
+        "Le premesse rendono la conclusione molto probabile",
+        "La conclusione aggiunge informazioni nuove alle premesse"
+      ],
+      "why": "In un argomento deduttivo la verità delle premesse garantisce quella della conclusione, e la falsità della conclusione comporta la falsità di almeno una premessa. La definizione dal generale al particolare è quella famosa ma imprecisa, perché esistono deduzioni anche dal generale al generale. Aggiungere informazione è tipico dell'induzione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Deduzione e induzione",
+      "q": "Qual è la definizione corretta di argomento induttivo?",
+      "opts": [
+        "La verità delle premesse non garantisce la verità della conclusione",
+        "Il ragionamento procede sempre dal particolare al generale",
+        "La conclusione è già contenuta implicitamente nelle premesse",
+        "La falsità della conclusione implica la falsità di una premessa"
+      ],
+      "why": "Negli argomenti induttivi le premesse vere non garantiscono la conclusione, e una conclusione falsa non implica premesse false. Dal particolare al generale è la definizione tradizionale ma imprecisa. Conclusione già contenuta nelle premesse e falsità che si trasmette alle premesse sono caratteristiche della deduzione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Banalità della deduzione",
+      "q": "Che cosa si intende per banalità del ragionamento deduttivo?",
+      "opts": [
+        "La conclusione esplicita ciò che è già presente nelle premesse",
+        "Le deduzioni sono facili e nessuno commette errori",
+        "Le premesse deduttive sono sempre vere e ovvie",
+        "La conclusione deduttiva è poco informativa perché incerta"
+      ],
+      "why": "Le inferenze deduttive esplicitano conclusioni già presenti nelle premesse, senza elementi di novità: in questo senso sono banali. Non significa che siano facili, tanto che le persone sbagliano spesso. La conclusione deduttiva è certa, non incerta, data la verità delle premesse."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Requisito dell'evidenza totale",
+      "q": "Che cosa richiede il requisito dell'evidenza totale?",
+      "opts": [
+        "Che le premesse includano tutta l'evidenza nota pertinente alla conclusione",
+        "Che la conclusione sia vera in tutti i modelli possibili delle premesse",
+        "Che tutte le premesse dell'argomento siano effettivamente vere",
+        "Che siano raccolti tutti i casi possibili prima di generalizzare"
+      ],
+      "why": "Nel ragionamento induttivo le premesse devono contenere tutta l'evidenza conosciuta pertinente alla conclusione. Che tutte le premesse siano vere definisce un'inferenza fondata. La verità in tutti i modelli è il criterio di validità della teoria dei modelli mentali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Fallacia dell'evidenza soppressa",
+      "q": "Quando si commette la fallacia dell'evidenza soppressa?",
+      "opts": [
+        "Quando si omette evidenza pertinente, soprattutto se contraria alla conclusione",
+        "Quando si nega l'antecedente di un condizionale per negarne il conseguente",
+        "Quando si confonde la validità di un argomento con la verità della conclusione",
+        "Quando si tralasciano premesse implicite che il parlante darebbe per scontate"
+      ],
+      "why": "La fallacia dell'evidenza soppressa riguarda gli argomenti induttivi che violano il requisito dell'evidenza totale, per errore o intenzionalmente, specie se l'evidenza omessa va contro la conclusione. Negare l'antecedente è una fallacia deduttiva. Confondere validità e verità è il belief bias."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Verità e validità",
+      "q": "Che cosa afferma il principio del terzo escluso?",
+      "opts": [
+        "Una proposizione è vera o falsa, senza altre possibilità",
+        "Una proposizione non può essere vera e falsa insieme",
+        "Una proposizione vera implica sé stessa",
+        "Da una contraddizione segue qualsiasi proposizione"
+      ],
+      "why": "Il terzo escluso dice che una proposizione o è vera o è falsa, senza una terza possibilità. Non poter essere vera e falsa insieme è il principio di non contraddizione. A implica A è il principio di identità. Da una contraddizione segue qualsiasi cosa è la legge di Lewis."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Verità e validità",
+      "q": "Quale di questi oggetti linguistici ha un valore di verità?",
+      "opts": [
+        "Una proposizione",
+        "Un comando",
+        "Una domanda",
+        "Un'esclamazione"
+      ],
+      "why": "Solo le proposizioni possono essere vere o false, a seconda che lo stato di cose descritto sia presente o no. Comandi, interrogazioni ed esclamazioni non hanno valore di verità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Verità e validità",
+      "q": "Gli argomenti possono essere veri o falsi?",
+      "opts": [
+        "No, possono solo essere deduttivamente validi o invalidi",
+        "Sì, sono veri se tutte le loro premesse sono vere",
+        "Sì, sono veri se la loro conclusione è vera",
+        "No, possono solo essere fondati o infondati"
+      ],
+      "why": "Gli argomenti sono fatti di proposizioni ma non sono proposizioni, quindi non sono veri o falsi: sono validi o invalidi. Fondato e infondato descrivono un'inferenza in base alla verità delle premesse, ma la valutazione propria dell'argomento è la validità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Fondatezza",
+      "q": "Quando un'inferenza si dice fondata?",
+      "opts": [
+        "Quando tutte le sue premesse sono vere",
+        "Quando la sua conclusione è vera",
+        "Quando è deduttivamente valida",
+        "Quando rispetta il requisito dell'evidenza totale"
+      ],
+      "why": "Un'inferenza è fondata quando tutte le premesse sono vere, infondata se almeno una premessa è falsa. La fondatezza è distinta dalla validità, che riguarda il legame tra premesse e conclusione. La verità della sola conclusione non basta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Nuove premesse",
+      "q": "Cosa accade aggiungendo nuove premesse a deduzioni e induzioni?",
+      "opts": [
+        "Le induttive si rafforzano o indeboliscono, le deduttive restano valide",
+        "Le deduttive possono diventare invalide, le induttive restano uguali",
+        "Entrambe possono rafforzarsi o indebolirsi allo stesso modo",
+        "Entrambe restano invariate, perché conta solo la forma"
+      ],
+      "why": "Le argomentazioni induttive sono vulnerabili a nuove evidenze: possono essere rinforzate o indebolite. Un'argomentazione deduttiva valida rimane valida qualunque premessa si aggiunga. Quindi solo le induttive cambiano forza."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Validità e verità",
+      "q": "Che relazione c'è tra validità di un argomento e verità della conclusione?",
+      "opts": [
+        "Possono essere dissociate: esistono argomenti validi con conclusione falsa",
+        "Un argomento valido ha sempre una conclusione vera",
+        "Un argomento con conclusione vera è sempre valido",
+        "Un argomento invalido ha sempre una conclusione falsa"
+      ],
+      "why": "Validità e verità fattuale della conclusione possono essere completamente dissociate: ci sono argomenti invalidi con conclusioni vere e argomenti validi con conclusioni false. Un argomento valido garantisce la conclusione solo se le premesse sono vere."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Validità e verità",
+      "q": "Se un argomento è valido e la sua conclusione è falsa, cosa si può dire?",
+      "opts": [
+        "Almeno una delle premesse è falsa",
+        "Tutte le premesse sono false",
+        "L'argomento in realtà è induttivo",
+        "Le premesse possono essere tutte vere"
+      ],
+      "why": "In un argomento valido la falsità della conclusione comporta necessariamente la falsità di almeno una premessa. Non serve che siano false tutte. Se le premesse fossero tutte vere, la conclusione dovrebbe essere vera."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Definizione aristotelica",
+      "q": "Perché la definizione 'dal generale al particolare' per la deduzione è imprecisa?",
+      "opts": [
+        "Esistono deduzioni dal generale al generale o dal particolare al generale",
+        "Le deduzioni procedono in realtà sempre dal particolare al generale",
+        "Anche le induzioni procedono solo dal generale al particolare",
+        "La deduzione non riguarda proposizioni generali o particolari"
+      ],
+      "why": "La definizione attribuita ad Aristotele non regge perché ci sono deduzioni dal generale al generale e perfino dal particolare al generale, e lo stesso vale per l'induzione. Il criterio corretto è se la verità delle premesse garantisce quella della conclusione."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Forza degli argomenti induttivi",
+      "q": "Che cosa compensa l'assenza di necessità negli argomenti induttivi?",
+      "opts": [
+        "La non banalità: la conclusione aggiunge informazione alle premesse",
+        "La validità logica, garantita anche senza necessità",
+        "La fondatezza, cioè la verità di tutte le premesse",
+        "L'invulnerabilità rispetto a nuove evidenze"
+      ],
+      "why": "Gli argomenti induttivi non sono logicamente validi, ma la loro conclusione accresce l'informazione semantica contenuta nelle premesse: è la loro non banalità. Non sono validi né invulnerabili, anzi possono essere indeboliti da nuove evidenze."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Forza degli argomenti induttivi",
+      "q": "Gli argomenti induttivi possono essere valutati come:",
+      "opts": [
+        "Più o meno forti, in base all'impatto delle premesse sulla conclusione",
+        "Validi o invalidi, in base alla loro forma logica",
+        "Veri o falsi, in base alla verità della conclusione",
+        "Fondati o infondati, in base al numero di premesse"
+      ],
+      "why": "Gli argomenti induttivi non sono logicamente validi, ma possono essere più o meno forti a seconda di quanto le premesse alzano o abbassano la credibilità della conclusione. Validità e invalidità sono criteri deduttivi, e gli argomenti non sono veri o falsi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Sherlock Holmes",
+      "q": "Perché le slide correggono la 'deduzione' di Sherlock Holmes in 'induzione'?",
+      "opts": [
+        "Le sue conclusioni sono plausibili ma non garantite dalle premesse",
+        "Le sue premesse sono generali e le conclusioni sempre particolari",
+        "Holmes usa regole formali come il modus ponens e il modus tollens",
+        "Le sue conclusioni sono già contenute nelle osservazioni fatte"
+      ],
+      "why": "Le inferenze di Holmes partono da indizi e arrivano a conclusioni plausibili ma non necessarie: le premesse non garantiscono la conclusione, quindi si tratta di induzione. La distinzione non dipende dal passaggio dal generale al particolare."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ruolo delle asserzioni",
+      "q": "Una stessa asserzione può essere premessa in un caso e conclusione in un altro?",
+      "opts": [
+        "Sì, il ruolo dipende dal contesto del discorso",
+        "No, il ruolo dipende solo dal contenuto dell'asserzione",
+        "No, le conclusioni sono sempre proposizioni generali",
+        "Sì, ma solo negli argomenti induttivi"
+      ],
+      "why": "La classificazione di un'asserzione come premessa o conclusione non è assoluta: dipende dal contesto, e la stessa asserzione può anche comparire in un discorso non argomentativo. L'esempio di Luca e il cinema lo mostra."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Paradosso di Huxley",
+      "q": "Perché la domanda del test di Medicina sul paradosso di Huxley è contestabile?",
+      "opts": [
+        "Non è chiaro che la conclusione segua con certezza, e 'deduttivo' è ambiguo",
+        "Il paradosso è chiaramente un modus ponens ma non è tra le risposte",
+        "Il paradosso è un'abduzione, ma la risposta ufficiale era deduzione",
+        "Il paradosso contiene una fallacia dell'evidenza soppressa"
+      ],
+      "why": "Non è chiaro se la conclusione segua con probabilità 1, e anche se fosse, valido non equivale a ragionamento logico deduttivo, che di solito indica validità in logica proposizionale o dei predicati. Per questo uno studente che facesse ricorso avrebbe ragione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Ruolo delle asserzioni",
+      "q": "In 'Luca non è a casa; infatti è andato al cinema', che ruolo ha 'è andato al cinema'?",
+      "opts": [
+        "Premessa, perché introdotta da 'infatti'",
+        "Conclusione, perché viene per ultima",
+        "Premessa implicita, perché non espressa",
+        "Conclusione intermedia di un'argomentazione complessa"
+      ],
+      "why": "Infatti è un indicatore di premessa: la frase giustifica perché Luca non è a casa, che diventa la conclusione. Con quindi al posto di infatti i ruoli si invertirebbero. L'ordine delle frasi non decide il ruolo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Riconoscere argomentazioni",
+      "q": "'Respirava, quindi era vivo.' Qual è la conclusione?",
+      "opts": [
+        "Era vivo",
+        "Respirava",
+        "Chi respira è vivo",
+        "Non c'è conclusione"
+      ],
+      "why": "È un'argomentazione: quindi segnala la conclusione era vivo, sostenuta dalla premessa respirava. Chi respira è vivo è una premessa implicita che si può aggiungere per completare l'argomento, non la conclusione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Riconoscere argomentazioni",
+      "q": "'Il palazzo era in un quartiere decadente, malmesso, pieno di topi.' È un argomento?",
+      "opts": [
+        "No, è una descrizione senza premesse né conclusione",
+        "Sì, la conclusione è che il palazzo era malmesso",
+        "Sì, è un argomento induttivo con premesse implicite",
+        "Sì, è un'argomentazione complessa per stadi"
+      ],
+      "why": "Il brano descrive il palazzo senza che una frase venga sostenuta dalle altre: tutte le asserzioni stanno sullo stesso piano. Non c'è quindi un'argomentazione, né induttiva né complessa."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Riconoscere argomentazioni",
+      "q": "'Vi sono persone oneste, alcune generose. Giovanni non è tra queste.' Perché non è un argomento?",
+      "opts": [
+        "Nessuna asserzione è giustificata in virtù delle altre",
+        "Manca un indicatore inferenziale come quindi",
+        "Le asserzioni sono false o non verificabili",
+        "Contiene un quantificatore come alcune"
+      ],
+      "why": "Il brano è solo una sequenza di proposizioni sullo stesso piano: nessuna viene asserita e giustificata grazie alle altre. L'assenza di indicatori non basta a escludere un argomento, e la verità delle frasi è irrilevante."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Argomentazioni implicite",
+      "q": "'I giocatori di scacchi sono intelligenti. Quindi Ada farà bene logica.' Qual è la premessa implicita?",
+      "opts": [
+        "Ada è una giocatrice di scacchi",
+        "Tutte le persone intelligenti studiano logica",
+        "Ada è una persona molto intelligente",
+        "Il corso di logica richiede intelligenza"
+      ],
+      "why": "Per completare il ragionamento serve che Ada sia una giocatrice di scacchi: è questa la premessa implicita indicata nelle slide. Ada è intelligente sarebbe una conclusione intermedia, non la premessa mancante. Le altre aggiunte arricchirebbero troppo il discorso."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Argomentazioni implicite",
+      "q": "'Se tu fossi mio amico, non mi parleresti alle spalle.' Qual è la conclusione implicita?",
+      "opts": [
+        "Era vivo (indicata da quindi)",
+        "Respirava (indicata da quindi)",
+        "Chi respira è vivo",
+        "Nessuna, è una descrizione"
+      ],
+      "why": "La frase è un condizionale, non un argomento, ma suggerisce la premessa implicita mi parli alle spalle e la conclusione non sei mio amico. Se è un connettivo, non un indicatore inferenziale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Argomentazioni complesse",
+      "q": "'Matteo va alla festa, quindi ci va Giulia. Così Giulia non verrà al cinema.' Conclusione intermedia?",
+      "opts": [
+        "Giulia andrà alla festa",
+        "Matteo ha detto che andrà alla festa",
+        "Giulia non potrà venire al cinema",
+        "Matteo non verrà al cinema con noi"
+      ],
+      "why": "Giulia andrà alla festa è conclusione del primo passaggio e premessa del secondo, quindi è una conclusione intermedia. Matteo ha detto che andrà alla festa è la premessa fondamentale. Giulia non verrà al cinema è la conclusione finale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Riconoscere argomentazioni",
+      "q": "'Da settimane la Juve non perde. Non perderà neanche domani.' Qual è la conclusione?",
+      "opts": [
+        "La Juve non perderà neanche domani",
+        "Da tante settimane la Juve non perde",
+        "La Juve è la squadra più forte",
+        "Non c'è conclusione, è una descrizione"
+      ],
+      "why": "È un argomento induttivo: dalla serie di partite senza sconfitte si conclude che la Juve non perderà domani. Da tante settimane la Juve non perde è la premessa. La conclusione non è garantita, perciò l'argomento è induttivo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Nuove premesse",
+      "q": "'Pochi russi parlano bene l'italiano; Sergei è russo.' Aggiungo che è uno studente in Italia. Che succede?",
+      "opts": [
+        "L'argomento si indebolisce molto",
+        "L'argomento diventa deduttivamente valido",
+        "L'argomento resta forte come prima",
+        "L'argomento diventa una fallacia formale"
+      ],
+      "why": "Le nuove premesse, Sergei studia in un'università italiana e di solito questi studenti parlano bene l'italiano, sono in conflitto con quelle iniziali. Un argomento induttivo forte diventa così molto debole, quasi una disconferma. Non diventa valido né fallace in senso formale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Verità e validità",
+      "q": "'Tutti i divi di Hollywood hanno un cane; Clooney è un divo; Clooney ha un cane.' Com'è?",
+      "opts": [
+        "Valido ma infondato, perché la prima premessa è falsa",
+        "Invalido, perché la conclusione è falsa",
+        "Valido e fondato, perché la forma è corretta",
+        "Invalido, perché la prima premessa è falsa"
+      ],
+      "why": "La forma è valida: se le premesse fossero vere, la conclusione lo sarebbe. Ma la prima premessa è falsa, quindi l'inferenza è infondata. Una premessa o una conclusione falsa non rende invalido un argomento."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Verità e validità",
+      "q": "'I pesci femmina depongono uova; Willy è un pesce femmina; Willy depone uova.' Tutto è falso. Com'è?",
+      "opts": [
+        "Valido, perché la conclusione segue dalle premesse",
+        "Invalido, perché tutte le proposizioni sono false",
+        "Induttivo, perché la conclusione è solo probabile",
+        "Invalido, perché il delfino non è un pesce"
+      ],
+      "why": "La validità dipende dal legame tra premesse e conclusione, non dalla loro verità: se le premesse fossero vere, la conclusione sarebbe necessariamente vera. L'esempio mostra che un argomento valido può avere premesse e conclusione tutte false."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Deduzione e induzione",
+      "q": "'x conosce la cassata e il tiramisù, quindi x è italiano.' Che argomento è?",
+      "opts": [
+        "Induttivo: le premesse rendono credibile ma non certa la conclusione",
+        "Deduttivo: la conclusione segue necessariamente dalle premesse",
+        "Deduttivo ma infondato, perché una premessa è falsa",
+        "Non è un argomento, perché manca una premessa generale"
+      ],
+      "why": "La conclusione non è conseguenza logica delle premesse, ma queste ne aumentano la credibilità: è un argomento induttivo, non banale. Diventerebbe deduttivo con la premessa se x conosce la ricetta del tiramisù, allora è italiano."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Deduzione e induzione",
+      "q": "'Il gatto 1, 2... n è senza coda; quindi tutti i gatti sono senza coda.' Perché è induttivo?",
+      "opts": [
+        "Le premesse vere non garantiscono la conclusione generale",
+        "Procede dal particolare al generale, come ogni induzione",
+        "La conclusione è falsa nel mondo reale",
+        "Le premesse sono troppo poche per essere valide"
+      ],
+      "why": "È induttivo perché, anche con tutte le premesse vere, la conclusione potrebbe essere falsa. Il passaggio dal particolare al generale non è il criterio corretto, e la falsità della conclusione nel mondo reale non definisce il tipo di argomento."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Logica",
+      "q": "Qual è l'oggetto della logica secondo il corso?",
+      "opts": [
+        "La forma degli argomenti deduttivi e i criteri per distinguerli validi",
+        "Il modo in cui le persone ragionano effettivamente nella vita quotidiana",
+        "La probabilità che la conclusione di un argomento induttivo sia vera",
+        "Il contenuto delle premesse e la loro corrispondenza con la realtà"
+      ],
+      "why": "La logica studia la forma degli argomenti deduttivi e stabilisce le regole che distinguono gli argomenti validi dagli invalidi. Descrivere come ragionano le persone è compito della psicologia del pensiero. La verità delle premesse e la forza induttiva non sono il suo oggetto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Logica proposizionale",
+      "q": "Che cos'è una proposizione atomica?",
+      "opts": [
+        "Una proposizione che non contiene a sua volta altre proposizioni",
+        "Una proposizione che è vera in ogni possibile circostanza",
+        "Una proposizione formata da due proposizioni unite da un connettivo",
+        "Una proposizione che contiene un quantificatore universale"
+      ],
+      "why": "Le proposizioni atomiche non contengono altre proposizioni e vengono combinate con i connettivi per formare proposizioni composte. Una proposizione sempre vera è una tautologia. Le proposizioni con quantificatori compaiono nei sillogismi categoriali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tavole di verità",
+      "q": "Da quante righe è composta una tavola di verità con n proposizioni atomiche?",
+      "opts": [
+        "2 elevato a n",
+        "n al quadrato",
+        "2 moltiplicato per n",
+        "4 moltiplicato per n"
+      ],
+      "why": "Ogni proposizione atomica può essere vera o falsa, quindi le combinazioni possibili sono 2 elevato a n. Con una proposizione si hanno 2 righe, con due 4, con tre 8."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Connettivi",
+      "q": "Quando è vera la congiunzione P∧Q?",
+      "opts": [
+        "Solo quando P e Q sono entrambe vere",
+        "Quando almeno una tra P e Q è vera",
+        "Quando P e Q hanno lo stesso valore di verità",
+        "Quando una e una sola tra P e Q è vera"
+      ],
+      "why": "La congiunzione è vera solo se entrambe le proposizioni sono vere; basta una falsa per renderla falsa. Almeno una vera descrive la disgiunzione inclusiva, una sola vera quella esclusiva, stesso valore il bicondizionale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Connettivi",
+      "q": "Quando è falsa la disgiunzione inclusiva P∨Q (vel)?",
+      "opts": [
+        "Solo quando P e Q sono entrambe false",
+        "Quando P e Q sono entrambe vere",
+        "Quando una sola tra P e Q è vera",
+        "Quando P è vera e Q è falsa"
+      ],
+      "why": "La disgiunzione inclusiva è vera se almeno una delle due è vera ed è falsa solo se entrambe sono false. Nel caso in cui sono entrambe vere è falsa la disgiunzione esclusiva, non quella inclusiva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Connettivi",
+      "q": "Quando è vera la disgiunzione esclusiva (aut) tra P e Q?",
+      "opts": [
+        "Quando una e una sola tra P e Q è vera",
+        "Quando almeno una tra P e Q è vera",
+        "Quando P e Q sono entrambe vere",
+        "Quando P e Q hanno lo stesso valore"
+      ],
+      "why": "L'aut è vera quando una sola delle due proposizioni è vera, falsa quando sono entrambe vere o entrambe false. Almeno una vera descrive il vel. Stesso valore descrive il bicondizionale, che è proprio la negazione dell'aut."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Connettivi",
+      "q": "Quando è falsa l'implicazione materiale P→Q?",
+      "opts": [
+        "Solo quando l'antecedente è vero e il conseguente è falso",
+        "Quando l'antecedente è falso e il conseguente è vero",
+        "Quando antecedente e conseguente sono entrambi falsi",
+        "Quando antecedente e conseguente hanno valori diversi"
+      ],
+      "why": "L'implicazione è sempre vera tranne quando P è vera e Q è falsa. Se l'antecedente è falso, l'implicazione è vera qualunque sia il conseguente. Valori diversi rendono falso il bicondizionale, non l'implicazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Connettivi",
+      "q": "Quando è vero il bicondizionale P↔Q?",
+      "opts": [
+        "Quando P e Q hanno lo stesso valore di verità",
+        "Quando almeno una tra P e Q è vera",
+        "Quando P è vera, qualunque sia Q",
+        "Quando una e una sola tra P e Q è vera"
+      ],
+      "why": "Il bicondizionale, se e solo se, è vero quando le due proposizioni sono entrambe vere o entrambe false. È falso quando hanno valori diversi, cioè proprio nei casi in cui è vera la disgiunzione esclusiva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Connettivi",
+      "q": "A cosa equivale la doppia negazione ¬¬P?",
+      "opts": [
+        "A P",
+        "A ¬P",
+        "A una contraddizione",
+        "A una tautologia"
+      ],
+      "why": "La negazione inverte il valore di verità, quindi negare due volte riporta al valore originario: Mario non ha gli occhi non azzurri equivale a Mario ha gli occhi azzurri. ¬¬P non è sempre vera né sempre falsa, dipende da P."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Equivalenza",
+      "q": "Quando due proposizioni sono logicamente equivalenti?",
+      "opts": [
+        "Quando hanno gli stessi valori di verità per le stesse combinazioni",
+        "Quando contengono le stesse proposizioni atomiche",
+        "Quando sono entrambe tautologie o contraddizioni",
+        "Quando una implica l'altra ma non viceversa"
+      ],
+      "why": "Due proposizioni sono equivalenti se in ogni riga della tavola di verità assumono lo stesso valore. Avere le stesse proposizioni atomiche non basta. Se l'implicazione vale in una sola direzione non sono equivalenti: serve che valga in entrambe."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tautologie e contraddizioni",
+      "q": "Che cos'è una tautologia?",
+      "opts": [
+        "Una proposizione sempre vera, qualunque sia il valore delle sue parti",
+        "Una proposizione sempre falsa, qualunque sia il valore delle sue parti",
+        "Una proposizione vera solo se tutte le sue parti sono vere",
+        "Una proposizione il cui valore dipende da quello delle sue parti"
+      ],
+      "why": "Una tautologia è vera per qualsiasi valore delle proposizioni che la compongono. Quella sempre falsa è una contraddizione. Quelle il cui valore dipende dalle parti sono le proposizioni vero-funzionalmente contingenti, cioè la maggior parte."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tautologie e contraddizioni",
+      "q": "Come si chiamano le proposizioni né tautologiche né contraddittorie?",
+      "opts": [
+        "Vero-funzionalmente contingenti",
+        "Logicamente equivalenti",
+        "Proposizioni atomiche",
+        "Deduttivamente valide"
+      ],
+      "why": "La maggior parte delle proposizioni può essere vera o falsa a seconda dei valori delle proposizioni atomiche: sono dette vero-funzionalmente contingenti. Atomiche indica proposizioni senza parti, equivalenti indica proposizioni con la stessa tavola."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Principi logici",
+      "q": "Quale principio esprime la tautologia ¬(A∧¬A)?",
+      "opts": [
+        "Non contraddizione",
+        "Terzo escluso",
+        "Identità",
+        "Legge di Lewis"
+      ],
+      "why": "¬(A∧¬A) dice che non può essere vera sia A sia non A: è il principio di non contraddizione. A∨¬A è il terzo escluso, A→A il principio di identità, (A∧¬A)→B la legge di Lewis."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Principi logici",
+      "q": "Quale tautologia esprime il principio del terzo escluso?",
+      "opts": [
+        "A∨¬A",
+        "A→A",
+        "¬(A∧¬A)",
+        "(A∧¬A)→B"
+      ],
+      "why": "A o non A: una proposizione è vera o falsa, non c'è una terza possibilità. A→A è il principio di identità, ¬(A∧¬A) quello di non contraddizione, (A∧¬A)→B l'ex falso quodlibet."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Principi logici",
+      "q": "Che cosa afferma la legge di Lewis (ex falso quodlibet)?",
+      "opts": [
+        "Da una contraddizione segue qualsiasi proposizione",
+        "Una proposizione vera implica sé stessa",
+        "Una proposizione non può essere vera e falsa insieme",
+        "Negare una congiunzione equivale a disgiungere le negazioni"
+      ],
+      "why": "La legge di Lewis, (A∧¬A)→B, dice che da premesse contraddittorie segue qualsiasi cosa. A→A è il principio di identità. Negare una congiunzione equivale a disgiungere le negazioni è una legge di De Morgan."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Leggi di De Morgan",
+      "q": "Secondo De Morgan, a cosa equivale ¬(A∧B)?",
+      "opts": [
+        "¬A∨¬B",
+        "¬A∧¬B",
+        "A∨B",
+        "¬A→B"
+      ],
+      "why": "La negazione di una congiunzione equivale alla disgiunzione delle negazioni: non è vero che A e B equivale a non A o non B. ¬A∧¬B equivale invece alla negazione della disgiunzione, ¬(A∨B), che è l'altra legge di De Morgan."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Validità",
+      "q": "Come si dimostra che un'inferenza non è valida?",
+      "opts": [
+        "Trovando un controesempio con premesse vere e conclusione falsa",
+        "Trovando un caso con premesse e conclusione tutte false",
+        "Mostrando che la conclusione è falsa nel mondo reale",
+        "Mostrando che almeno una delle premesse è falsa"
+      ],
+      "why": "Basta un controesempio, cioè un caso con tutte le premesse vere e la conclusione falsa. Premesse false rendono l'inferenza infondata ma non invalida. Al contrario, nessun numero di esempi a favore basta a dimostrare la validità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Regole di inferenza",
+      "q": "Che cosa sono le regole di inferenza?",
+      "opts": [
+        "Schemi formali che distinguono argomenti validi da invalidi",
+        "Strategie euristiche usate per giudicare la probabilità",
+        "Regole pragmatiche apprese con l'esperienza quotidiana",
+        "Indicatori che segnalano premesse e conclusioni"
+      ],
+      "why": "Le regole di inferenza sono schemi formali che permettono di riconoscere gli argomenti validi indipendentemente dal contenuto e dalla verità delle proposizioni. Gli indicatori inferenziali segnalano solo premesse e conclusioni. Gli schemi pragmatici sono un'altra cosa, legata alla familiarità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sillogismi",
+      "q": "Che cos'è un sillogismo?",
+      "opts": [
+        "Un'inferenza di tre proposizioni: due premesse e una conclusione",
+        "Un'inferenza con un numero qualsiasi di premesse universali",
+        "Un'inferenza in cui la conclusione è solo probabile",
+        "Un'inferenza composta da più stadi successivi"
+      ],
+      "why": "Sillogismo, dal greco ragionamento concatenato, è una forma di inferenza con tre proposizioni: due premesse e una conclusione. Un'inferenza a più stadi è un'argomentazione complessa. La conclusione probabile caratterizza l'induzione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sillogismi condizionali",
+      "q": "Qual è lo schema del modus ponens?",
+      "opts": [
+        "P→Q; P; quindi Q",
+        "P→Q; ¬Q; quindi ¬P",
+        "P→Q; Q; quindi P",
+        "P→Q; ¬P; quindi ¬Q"
+      ],
+      "why": "Il modus ponens afferma l'antecedente per concludere il conseguente ed è valido. P→Q, ¬Q, quindi ¬P è il modus tollens, anch'esso valido. Affermare il conseguente e negare l'antecedente sono fallacie."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sillogismi condizionali",
+      "q": "Qual è lo schema del modus tollens?",
+      "opts": [
+        "P→Q; ¬Q; quindi ¬P",
+        "P→Q; ¬P; quindi ¬Q",
+        "P→Q; P; quindi Q",
+        "P→Q; Q; quindi P"
+      ],
+      "why": "Il modus tollens nega il conseguente per concludere la negazione dell'antecedente ed è valido. P→Q, ¬P, quindi ¬Q è la fallacia della negazione dell'antecedente, che spesso viene confusa con il tollens."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Fallacie",
+      "q": "Quale schema corrisponde alla fallacia dell'affermazione del conseguente?",
+      "opts": [
+        "P→Q; Q; quindi P",
+        "P→Q; ¬P; quindi ¬Q",
+        "P→Q; P; quindi Q",
+        "P→Q; ¬Q; quindi ¬P"
+      ],
+      "why": "Affermare il conseguente significa concludere P da P→Q e Q, ed è invalido: il marciapiede può essere bagnato per altri motivi. P→Q, ¬P, quindi ¬Q è la negazione dell'antecedente. Gli altri due sono modus ponens e modus tollens."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sillogismi condizionali",
+      "q": "Quante combinazioni di premesse ci sono in un sillogismo condizionale?",
+      "opts": [
+        "4",
+        "2",
+        "8",
+        "16"
+      ],
+      "why": "La premessa maggiore è P→Q e la minore può essere P, ¬P, Q o ¬Q: le combinazioni sono quattro. Due sono valide, modus ponens e modus tollens, e due sono fallacie."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teorema di deduzione",
+      "q": "Che cosa afferma il teorema di deduzione?",
+      "opts": [
+        "Premesse congiunte che implicano la conclusione valida formano una tautologia",
+        "Ogni inferenza valida ha premesse vere e conclusione vera",
+        "Da premesse contraddittorie segue qualsiasi conclusione",
+        "Una conclusione è valida se vera in almeno un modello"
+      ],
+      "why": "Congiungendo le premesse di un'inferenza valida e facendo loro implicare la conclusione si ottiene sempre una tautologia. Da premesse contraddittorie segue qualsiasi cosa è l'ex falso quodlibet. La validità non richiede premesse vere."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sillogismi categoriali",
+      "q": "Che cosa caratterizza i sillogismi categoriali (aristotelici)?",
+      "opts": [
+        "Proposizioni con quantificatori sull'appartenenza a categorie",
+        "Una premessa maggiore in forma di condizionale se-allora",
+        "Premesse che riguardano relazioni spaziali tra oggetti",
+        "Conclusioni probabili tratte da casi particolari"
+      ],
+      "why": "Nei sillogismi categoriali le proposizioni contengono un quantificatore, universale o particolare, ed esprimono l'appartenenza di oggetti a insiemi, in forma affermativa o negativa. Il condizionale caratterizza i sillogismi condizionali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sillogismi categoriali",
+      "q": "Nei sillogismi categoriali, come va inteso 'alcuni'?",
+      "opts": [
+        "Almeno uno, senza escludere che siano tutti",
+        "Più di uno, ma non tutti",
+        "Una minoranza dei casi considerati",
+        "Esattamente uno dei casi considerati"
+      ],
+      "why": "In questo contesto alcuni significa esiste almeno un caso: non richiede la pluralità, perché potrebbe essere uno solo, e non esclude l'universalità, perché potrebbero essere tutti. L'uso quotidiano, alcuni ma non tutti, è diverso."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sillogismi categoriali",
+      "q": "Qual è il ruolo del termine medio in un sillogismo?",
+      "opts": [
+        "Compare in entrambe le premesse e connette gli altri termini",
+        "Funge da soggetto nella conclusione",
+        "Funge da predicato nella conclusione",
+        "Compare solo nella conclusione"
+      ],
+      "why": "Il termine medio compare in entrambe le premesse e permette di collegare gli altri due, ma non appare nella conclusione. Il termine minore è il soggetto della conclusione, il termine maggiore il predicato."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sillogismi categoriali",
+      "q": "Su cosa si basa la divisione dei sillogismi in quattro figure?",
+      "opts": [
+        "Sulla posizione del termine medio nelle due premesse",
+        "Sul tipo di quantificatore usato nella conclusione",
+        "Sul numero di premesse negative presenti",
+        "Sulla validità o invalidità del sillogismo"
+      ],
+      "why": "Le quattro figure dipendono da dove si trova il termine medio nelle due premesse. Le quattro forme delle proposizioni dipendono invece da quantificatore e qualità, affermativa o negativa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sillogismi categoriali",
+      "q": "Quante sono le possibili forme di sillogismo categoriale, e quante valide?",
+      "opts": [
+        "256 forme, di cui 24 valide",
+        "64 forme, di cui 15 valide",
+        "256 forme, di cui 64 valide",
+        "128 forme, di cui 24 valide"
+      ],
+      "why": "Le forme sono 4 per la premessa maggiore per 4 per la minore per 4 per la conclusione per 4 figure, cioè 256. Solo 24 sono valide, che scendono a 15 se non si assume l'assioma di Aristotele, cioè che i termini non siano vuoti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Belief bias",
+      "q": "Che cos'è il belief bias (effetto del contenuto) nei sillogismi?",
+      "opts": [
+        "Giudicare valido un argomento se la conclusione è conforme alle credenze",
+        "Cercare solo informazioni che confermano la propria ipotesi",
+        "Rappresentarsi solo i casi veri e non quelli falsi",
+        "Ragionare meglio con regole familiari che con regole astratte"
+      ],
+      "why": "Con il belief bias le persone confondono la validità dell'inferenza con la verità della conclusione e accettano più facilmente gli argomenti con conclusioni credibili. Rappresentarsi solo i casi veri è il principio di verità. Il ruolo della familiarità riguarda il compito di selezione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teoria della logica mentale",
+      "q": "Che cosa sostiene la teoria della logica mentale (Braine e O'Brien, Rips)?",
+      "opts": [
+        "Le persone hanno schemi di inferenza naturali validi e astratti",
+        "Le persone costruiscono modelli delle possibilità compatibili",
+        "Le persone usano algoritmi per smascherare gli imbroglioni",
+        "Le persone ragionano solo grazie alla familiarità del contenuto"
+      ],
+      "why": "Secondo la logica mentale tutti possiedono schemi di inferenza equivalenti a quelli della logica formale, validi e indipendenti dal contenuto. I modelli delle possibilità sono la teoria di Johnson-Laird. Gli algoritmi anti-imbroglio sono la teoria del contratto sociale di Cosmides."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teoria dei modelli mentali",
+      "q": "Che cosa sono i modelli mentali secondo Johnson-Laird?",
+      "opts": [
+        "Rappresentazioni delle possibilità compatibili con le premesse",
+        "Schemi astratti equivalenti alle regole della logica",
+        "Immagini visive dettagliate degli oggetti descritti",
+        "Credenze soggettive espresse come probabilità"
+      ],
+      "why": "I modelli mentali rappresentano le possibilità compatibili con le premesse, e ciascuno mostra cosa è vero in una di esse. Gli schemi astratti appartengono alla teoria della logica mentale. I modelli non coincidono con le immagini visive, perché possono contenere simboli astratti come la negazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teoria dei modelli mentali",
+      "q": "Quali sono le tre fasi del ragionamento secondo la teoria dei modelli mentali?",
+      "opts": [
+        "Costruire modelli, trarre una conclusione, cercare controesempi",
+        "Codificare in forma astratta, applicare regole, decodificare",
+        "Osservare casi, generalizzare, verificare con nuovi casi",
+        "Formulare ipotesi, raccogliere prove, aggiornare credenze"
+      ],
+      "why": "Si costruiscono modelli in base al significato delle premesse, si genera una conclusione provvisoria e poi la si controlla cercando controesempi. Codificare, applicare regole e decodificare sono i passaggi della teoria della logica mentale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teoria dei modelli mentali",
+      "q": "Che cosa afferma il principio di verità di Johnson-Laird?",
+      "opts": [
+        "Si costruiscono soprattutto modelli dei casi veri, trascurando i falsi",
+        "Si costruisce esplicitamente solo un numero limitato di modelli",
+        "Si accettano più spesso le conclusioni vere nel mondo reale",
+        "Si considera valida una conclusione vera in tutti i modelli"
+      ],
+      "why": "Il principio di verità dice che costruiamo soprattutto modelli di contingenze vere e trascuriamo quelle false. Costruire esplicitamente pochi modelli è il principio di parsimonia. Accettare conclusioni credibili è il belief bias."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teoria dei modelli mentali",
+      "q": "Che cosa afferma il principio di parsimonia nella teoria dei modelli mentali?",
+      "opts": [
+        "Solo alcuni modelli sono costruiti in modo esplicito, gli altri restano impliciti",
+        "Si costruiscono soprattutto modelli dei casi veri e non quelli falsi",
+        "Si sceglie sempre la conclusione più semplice tra quelle possibili",
+        "Si usano il minor numero possibile di regole di inferenza"
+      ],
+      "why": "Per limitare tempi e carico sulla memoria di lavoro, solo un certo numero di modelli viene costruito esplicitamente, mentre gli altri restano impliciti. Rappresentare i casi veri e non i falsi è invece il principio di verità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Contratto sociale",
+      "q": "Che cosa sostiene la teoria del contratto sociale di Cosmides (1989)?",
+      "opts": [
+        "La mente ha algoritmi su costi e benefici per scoprire imbroglioni",
+        "La mente applica regole logiche astratte a qualsiasi contenuto",
+        "La mente ragiona meglio con regole familiari dell'esperienza",
+        "La mente costruisce modelli delle possibilità vere"
+      ],
+      "why": "Secondo Cosmides la mente ha meccanismi innati e adattivi che ragionano su costi e benefici per smascherare imbroglioni e garantire la cooperazione. Se il compito di selezione viene posto in questi termini, le persone scelgono le carte giuste."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Reverberi et al. (2012)",
+      "q": "Che cosa hanno mostrato Reverberi e colleghi (2012)?",
+      "opts": [
+        "Il modus ponens può essere tratto anche implicitamente, senza consapevolezza",
+        "Il modus tollens viene tratto naturalmente dai bambini di tre anni",
+        "Le relazioni visive rallentano il ragionamento deduttivo",
+        "Le regole deontiche facilitano il compito di selezione"
+      ],
+      "why": "Con un numero presentato per 50 ms, non percepibile, i tempi di risposta mostravano che il modus ponens veniva tratto anche in modo implicito. È il modus ponens, non il tollens, che viene tratto con naturalezza già a tre anni. Le relazioni visive riguardano Knauff."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Knauff et al. (2003)",
+      "q": "Quali aree si attivano ragionando su premesse con relazioni visive (Knauff et al., 2003)?",
+      "opts": [
+        "Aree della corteccia visiva secondaria",
+        "Aree della corteccia motoria primaria",
+        "Aree del linguaggio nell'emisfero sinistro",
+        "Aree della corteccia prefrontale ventromediale"
+      ],
+      "why": "Knauff e colleghi hanno trovato che, quando le premesse riguardano relazioni visive, si attivano aree della corteccia visiva secondaria. Questa attivazione, che non sostiene l'inferenza, può interferire e ostacolarla."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modus ponens e modus tollens",
+      "q": "Perché il modus tollens è più difficile del ponens secondo i modelli mentali?",
+      "opts": [
+        "Richiede un modello negativo che per il principio di verità è raro",
+        "Richiede più passi di inferenza astratta nella logica mentale",
+        "Contiene un errore di forma che le persone non riconoscono",
+        "Richiede familiarità con il contenuto della regola"
+      ],
+      "why": "Il modus ponens si risolve dal modello iniziale P Q, che rappresenta casi veri. Il tollens richiede il modello ¬P ¬Q, con due negazioni, che per il principio di verità raramente viene costruito: così si conclude che non segue nulla. Il numero di passi è la spiegazione della logica mentale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Logica mentale vs modelli mentali",
+      "q": "Per le due teorie, da cosa dipende la difficoltà di un problema deduttivo?",
+      "opts": [
+        "Logica mentale: numero di passi; modelli mentali: numero di modelli",
+        "Logica mentale: numero di modelli; modelli mentali: numero di passi",
+        "Per entrambe: dalla familiarità del contenuto delle premesse",
+        "Per entrambe: dalla credibilità della conclusione"
+      ],
+      "why": "Secondo la logica mentale la difficoltà dipende dal numero di passi per arrivare alla conclusione, secondo i modelli mentali dal numero di modelli necessari a rappresentare le premesse. Lo studio di Schaeken mostra un risultato a favore dei modelli mentali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Critiche alla logica mentale",
+      "q": "Quali due fenomeni restano problematici per la teoria della logica mentale?",
+      "opts": [
+        "Gli errori frequenti e l'influenza del contenuto sulle inferenze",
+        "Il ragionamento implicito e il modus ponens nei bambini",
+        "Le differenze individuali e la vaghezza dei termini usati",
+        "L'attivazione delle aree visive e le inferenze transitive"
+      ],
+      "why": "La logica mentale non spiega perché si sbaglia spesso anche in compiti semplici, né perché il contenuto e la credibilità influenzino le inferenze, dato che gli schemi dovrebbero essere astratti. Il modus ponens implicito e nei bambini sono invece evidenze a suo favore."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Critiche alla logica mentale",
+      "q": "Come hanno risposto inizialmente i sostenitori della logica mentale agli errori?",
+      "opts": [
+        "Con fattori extra-logici come attenzione e limiti di memoria",
+        "Ammettendo che la logica mentale contiene regole invalide",
+        "Sostenendo che gli errori dipendono dai modelli impliciti",
+        "Negando che le persone commettano errori sistematici"
+      ],
+      "why": "Inizialmente hanno chiamato in causa fattori extra-logici che interferiscono con il compito: attenzione, memoria di lavoro, fraintendimenti pragmatici nella codifica. Le versioni più recenti ammettono che alcuni schemi, come il modus tollens, possano mancare."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Inferenze illusorie",
+      "q": "Perché le inferenze illusorie sono un problema per la teoria della logica mentale?",
+      "opts": [
+        "Le persone sbagliano sistematicamente ma capiscono subito l'errore",
+        "Le persone non riescono mai a risolvere problemi con condizionali",
+        "Le inferenze illusorie richiedono molti passi di ragionamento",
+        "Le inferenze illusorie dipendono dal contenuto delle premesse"
+      ],
+      "why": "Se la logica mentale contenesse regole per inferenze invalide, le persone dovrebbero faticare a capire perché sbagliano, invece lo capiscono senza difficoltà. La teoria dei modelli mentali spiega l'errore con il principio di verità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Compito di selezione",
+      "q": "Che cosa mostra il problema postale di Johnson-Laird e Legrenzi (1972)?",
+      "opts": [
+        "L'importanza della familiarità con la regola",
+        "L'esistenza di algoritmi per individuare imbroglioni",
+        "L'effetto delle regole deontiche e delle precauzioni",
+        "L'effetto di un intento comunicativo senza regole deontiche"
+      ],
+      "why": "Con una regola familiare, se una lettera è sigillata ha un francobollo da 50 lire, la maggioranza risolveva il compito: conta la familiarità, cioè gli schemi pragmatici. Gli imbroglioni sono la tesi di Cosmides, le regole deontiche il problema del vaccino, l'intento comunicativo la macchina rotta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Compito di selezione",
+      "q": "Cosa suggerisce il problema della macchina rotta (Sperber, Cara e Girotto, 1995)?",
+      "opts": [
+        "Forse non esiste un meccanismo specifico per le regole deontiche",
+        "Esiste un modulo innato per smascherare gli imbroglioni",
+        "La familiarità con la regola è necessaria per risolvere il compito",
+        "Le persone scelgono sempre le carte che confermano la regola"
+      ],
+      "why": "Nel problema della macchina rotta non c'è una regola deontica ma solo un intento comunicativo, eppure la maggioranza risponde correttamente. Questo suggerisce che non serva un meccanismo specifico per le regole deontiche, contro la tesi di Cosmides."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Compito di selezione",
+      "q": "Che conclusione si trae dal problema del vaccino inutile (Girotto et al., 2001)?",
+      "opts": [
+        "Un eventuale meccanismo deontico opera con quelli che interpretano il contesto",
+        "Le regole deontiche bastano da sole a far risolvere il compito",
+        "La familiarità con i vaccini spiega le risposte corrette",
+        "Le persone scelgono le carte per confermare la regola"
+      ],
+      "why": "Il problema del vaccino inutile viene risolto dalla maggioranza, e le slide concludono che, se esiste un meccanismo per le regole deontiche, agisce in sinergia con altri meccanismi che interpretano il contesto e il compito richiesto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Linguaggio naturale e logica",
+      "q": "Perché 'girò la chiave e il motore partì' perde significato tradotto con ∧?",
+      "opts": [
+        "∧ è commutativa e perde il nesso causale presente nella frase",
+        "∧ diventa una disgiunzione quando unisce due eventi",
+        "∧ è vera solo se una delle due proposizioni è vera",
+        "∧ richiede che le due proposizioni siano equivalenti"
+      ],
+      "why": "La frase esprime un nesso causale e temporale, mentre la congiunzione è commutativa: P∧Q equivale a Q∧P. La traduzione in logica proposizionale elimina ambiguità ma rinuncia a parte della ricchezza del linguaggio naturale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Linguaggio naturale e logica",
+      "q": "'Se domani sarà bello, Mario andrà in montagna.' Qual è spesso la traduzione più adatta?",
+      "opts": [
+        "Un bicondizionale",
+        "Un'implicazione materiale",
+        "Una congiunzione",
+        "Una disgiunzione esclusiva"
+      ],
+      "why": "Pur con il se allora, chi parla probabilmente intende che se il tempo non sarà bello Mario non andrà, cioè che andrà se e solo se sarà bello. Per questo la traduzione più appropriata è il bicondizionale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Equivalenza",
+      "q": "A quale proposizione composta equivale P↔Q?",
+      "opts": [
+        "(P→Q)∧(Q→P)",
+        "(P→Q)∨(Q→P)",
+        "(P∧Q)∨¬P",
+        "¬(P∧¬Q)"
+      ],
+      "why": "Il bicondizionale equivale alla congiunzione delle due implicazioni nei due sensi, come si vede confrontando le tavole di verità. ¬(P∧¬Q) equivale alla sola implicazione P→Q, non al bicondizionale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tautologie e contraddizioni",
+      "q": "Che relazione c'è tra contraddizioni e tautologie?",
+      "opts": [
+        "Una proposizione è contraddizione se e solo se la sua negazione è tautologia",
+        "Ogni contraddizione è anche una proposizione contingente",
+        "Una tautologia implicata da una contraddizione è falsa",
+        "Contraddizioni e tautologie hanno sempre la stessa tavola"
+      ],
+      "why": "Una proposizione è una contraddizione se e solo se la sua negazione è una tautologia: per questo le negazioni delle tautologie, come A∧¬A, sono contraddizioni. Le contraddizioni non sono contingenti, perché sono sempre false."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modelli mentali e immagini",
+      "q": "In cosa differiscono i modelli mentali dalle immagini visive?",
+      "opts": [
+        "I modelli possono contenere simboli astratti come la negazione",
+        "I modelli contengono più dettagli visivi delle immagini",
+        "Le immagini visive facilitano sempre il ragionamento",
+        "I modelli non hanno una struttura simile a quella del mondo"
+      ],
+      "why": "I modelli mentali sono iconici come le immagini, ma possono includere simboli per concetti astratti, come la negazione o lo status controfattuale. Le immagini visive non sempre aiutano il ragionamento e possono ostacolarlo con dettagli irrilevanti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Critiche ai modelli mentali",
+      "q": "Quale critica è stata rivolta alla teoria dei modelli mentali?",
+      "opts": [
+        "Una certa vaghezza nei termini usati dalla teoria",
+        "Non spiega le differenze di difficoltà tra inferenze",
+        "Non spiega l'effetto del contenuto sulle inferenze",
+        "Non spiega le differenze individuali nel ragionamento"
+      ],
+      "why": "Tra le critiche: vaghezza dei termini, poca precisione su come si stabilisce la verità dei casi, ruolo poco definito dei fattori pragmatici e difficile estensione ad altri ragionamenti. Difficoltà, contenuto e differenze individuali sono invece ciò che la teoria spiega bene."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Filosofi e logica",
+      "q": "Quali sono le due intuizioni opposte di Cartesio e Stuart Mill sul ragionamento?",
+      "opts": [
+        "Cartesio: la deduzione non sbaglia; Mill: le inferenze errate sono frequenti",
+        "Cartesio: le inferenze errate sono frequenti; Mill: la deduzione non sbaglia",
+        "Cartesio: l'esperienza è affidabile; Mill: lo è solo la logica formale",
+        "Entrambi: gli errori derivano solo da premesse false"
+      ],
+      "why": "Per Cartesio gli errori non derivano mai da cattive inferenze ma da esperienze mal comprese e giudizi infondati. Per Mill le inferenze sbagliate sono inevitabili e frequenti senza un intenso esercizio del pensiero."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fallacie",
+      "q": "'Se piove, il marciapiede è bagnato. È bagnato. Quindi piove.' Di che si tratta?",
+      "opts": [
+        "Modus tollens, valido",
+        "Negazione dell'antecedente, invalido",
+        "Affermazione del conseguente, invalido",
+        "Modus ponens, valido"
+      ],
+      "why": "Lo schema è P→Q, Q, quindi P: si afferma il conseguente per concludere l'antecedente, e non è valido perché il marciapiede può bagnarsi per altri motivi. Il modus ponens partirebbe invece dall'antecedente."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fallacie",
+      "q": "'Se c'è rossetto, l'assassino è donna. Non c'è rossetto. Quindi non è donna.' Cos'è?",
+      "opts": [
+        "Affermazione del conseguente mascherata",
+        "Negazione dell'antecedente mascherata",
+        "Modus ponens applicato correttamente",
+        "Modus tollens applicato correttamente"
+      ],
+      "why": "Lo schema è P→Q, ¬P, quindi ¬Q: si nega l'antecedente, e la conclusione non segue, perché una donna può uccidere senza lasciare rossetto. Il modus tollens negherebbe invece il conseguente."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Sillogismi condizionali",
+      "q": "'Se vado a Roma vedrò il Colosseo. Non vedrò il Colosseo. Quindi non vado a Roma.' Cos'è?",
+      "opts": [
+        "Modus tollens, valido",
+        "Negazione dell'antecedente, non valido",
+        "Affermazione del conseguente, non valido",
+        "Modus ponens, valido"
+      ],
+      "why": "Lo schema è P→Q, ¬Q, quindi ¬P: si nega il conseguente per negare l'antecedente, ed è il modus tollens, valido. Non va confuso con la negazione dell'antecedente, che parte da ¬P."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fallacie",
+      "q": "'Chi usa droghe pesanti ha usato le leggere; Tizio usa le leggere; userà le pesanti.' Cos'è?",
+      "opts": [
+        "Affermazione del conseguente, mascherata",
+        "Negazione dell'antecedente, mascherata",
+        "Modus ponens applicato correttamente",
+        "Modus tollens applicato correttamente"
+      ],
+      "why": "La regola è se pesanti allora leggere (P→Q): dal fatto che Tizio usa le leggere (Q) si conclude pesanti (P). È un'affermazione del conseguente mascherata, insidiosa perché sembra un ragionamento sensato."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fallacie",
+      "q": "'Se l'amuleto porta fortuna non mi capita nulla; non mi è capitato nulla; porta fortuna.' Errore?",
+      "opts": [
+        "Affermazione del conseguente",
+        "Negazione dell'antecedente",
+        "Belief bias sulla conclusione",
+        "Fallacia dell'evidenza soppressa"
+      ],
+      "why": "Lo schema è P→Q, Q, quindi P: dall'assenza di guai si conclude che l'amuleto funziona. Le slide citano questo esempio per mostrare come l'affermazione del conseguente possa mantenere le superstizioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Compito di selezione di Wason",
+      "q": "Regola: se c'è una vocale, dietro c'è un numero pari. Carte: A, B, 2, 7. Quali giri?",
+      "opts": [
+        "A e 7",
+        "A e 2",
+        "Solo A",
+        "A, 2 e 7"
+      ],
+      "why": "Bisogna girare P, la vocale A, e ¬Q, il numero dispari 7, perché solo queste carte possono violare la regola. Il 2 non serve: qualunque lettera ci sia dietro, la regola resta rispettata. Scegliere A e 2 riflette il bias di conferma."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Compito di selezione di Wason",
+      "q": "Nel compito di Wason astratto, perché molti scelgono A e 2?",
+      "opts": [
+        "Per bias di conferma: cercano casi che confermano la regola",
+        "Per belief bias: la conclusione sembra credibile",
+        "Per il principio di parsimonia: costruiscono pochi modelli",
+        "Per familiarità: la regola richiama esperienze note"
+      ],
+      "why": "Scegliendo P e Q le persone cercano conferme della regola invece di possibili violazioni: è il bias di conferma indicato nelle slide. La carta Q non può falsificare la regola, mentre ¬Q sì."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Compito di selezione di Wason",
+      "q": "Boro-Boro: se l'indigeno dà un bracciale, il turista manda una foto. Quali carte giri?",
+      "opts": [
+        "Kiku ha dato il bracciale e Nicola non ha mandato la foto",
+        "Kiku ha dato il bracciale e Vincenzo ha mandato la foto",
+        "Kapa non ha dato il bracciale e Nicola non ha mandato la foto",
+        "Solo Kiku, che ha dato il bracciale"
+      ],
+      "why": "Vanno controllati P, l'indigeno che ha dato il bracciale, e ¬Q, il turista che non ha mandato la foto: solo così si scopre chi ha violato l'accordo. Con questo contenuto la maggioranza risponde correttamente."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tavole di verità",
+      "q": "Quante righe ha la tavola di verità di ¬(A → (¬A → (B ∨ C)))?",
+      "opts": [
+        "8",
+        "6",
+        "4",
+        "16"
+      ],
+      "why": "Le proposizioni atomiche sono A, B e C, cioè 3, quindi la tavola ha 2 alla terza, 8 righe. Il numero di connettivi o di occorrenze di A non conta: contano solo le diverse proposizioni atomiche."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Connettivi",
+      "q": "P = 'Mario ha gli occhi azzurri' è falsa, Q è vera. Quanto vale P→Q?",
+      "opts": [
+        "Vera, perché l'antecedente è falso",
+        "Falsa, perché l'antecedente è falso",
+        "Indeterminata, manca un valore",
+        "Vera solo se Q è anche falsa"
+      ],
+      "why": "Un'implicazione con antecedente falso è sempre vera, qualunque sia il conseguente. È falsa solo con antecedente vero e conseguente falso."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tautologie e contraddizioni",
+      "q": "Che tipo di proposizione è A → (B → A)?",
+      "opts": [
+        "Una tautologia",
+        "Una contraddizione",
+        "Una proposizione contingente",
+        "Un bicondizionale"
+      ],
+      "why": "Per essere falsa, A dovrebbe essere vera e B→A falsa, ma B→A è falsa solo se A è falsa: impossibile. Quindi la proposizione è sempre vera, una tautologia."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Tautologie e contraddizioni",
+      "q": "Che tipo di proposizione è (A ↔ A) → (B ↔ ¬B)?",
+      "opts": [
+        "Una contraddizione",
+        "Una tautologia",
+        "Una proposizione contingente",
+        "Equivalente ad A→B"
+      ],
+      "why": "A↔A è sempre vera, mentre B↔¬B è sempre falsa perché B e ¬B hanno sempre valori diversi. Un'implicazione con antecedente vero e conseguente falso è falsa, quindi la proposizione è sempre falsa."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Sillogismi categoriali",
+      "q": "'Nessun felino ama il caldo; tutti i gatti sono felini; nessun gatto ama il caldo.' Com'è?",
+      "opts": [
+        "Valido: la conclusione segue",
+        "Non valido: esiste un controesempio",
+        "Non valido: la premessa è falsa",
+        "Valido solo con l'assioma di Aristotele"
+      ],
+      "why": "Schema: nessun Q è P, tutti gli R sono Q, quindi nessun R è P. Se tutti i gatti stanno dentro i felini e nessun felino ama il caldo, nessun gatto lo ama: è valido indipendentemente dalla verità delle premesse."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Sillogismi categoriali",
+      "q": "'Tutti i baristi sono socievoli; qualche universitario è socievole; qualche universitario è barista.'",
+      "opts": [
+        "Non valido: esiste un controesempio",
+        "Valido: la conclusione segue",
+        "Valido solo se i termini non sono vuoti",
+        "Non è un sillogismo categoriale"
+      ],
+      "why": "Schema: tutti i P sono Q, qualche R è Q, quindi qualche R è P. Gli universitari socievoli potrebbero non essere baristi: c'è un controesempio con premesse vere e conclusione falsa, quindi non è valido."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Sillogismi categoriali",
+      "q": "'Nessun ingegnere è coraggioso; qualche astronauta è ingegnere; qualche astronauta non è coraggioso.'",
+      "opts": [
+        "Valido: la conclusione segue",
+        "Non valido: esiste un controesempio",
+        "Valido solo con premesse vere",
+        "Non valido per belief bias"
+      ],
+      "why": "Schema: nessun Q è P, qualche R è Q, quindi qualche R non è P. Gli astronauti ingegneri non sono coraggiosi, quindi esiste almeno un astronauta non coraggioso: la conclusione segue necessariamente."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Sillogismi categoriali",
+      "q": "'Nessun avvocato è borsaiolo; tutti i borsaioli sono contabili.' Quale conclusione è valida?",
+      "opts": [
+        "Alcuni contabili non sono avvocati",
+        "Nessun avvocato è contabile",
+        "Nessun contabile è avvocato",
+        "Alcuni avvocati non sono contabili"
+      ],
+      "why": "I borsaioli sono contabili e non sono avvocati, quindi esistono contabili che non sono avvocati. Le altre conclusioni, scelte spesso dai partecipanti, non seguono: un avvocato potrebbe essere contabile senza essere borsaiolo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Belief bias",
+      "q": "'Francesi amanti del vino; alcuni amanti del vino buongustai; alcuni francesi buongustai.' Perché lo accettano?",
+      "opts": [
+        "È invalido ma la conclusione è credibile (belief bias)",
+        "È valido e la conclusione segue dalle premesse",
+        "È invalido e le persone lo rifiutano quasi sempre",
+        "È valido solo con l'assioma di Aristotele"
+      ],
+      "why": "La forma tutti gli A sono B, alcuni B sono C, quindi alcuni A sono C non è valida: lo stesso schema porta a alcuni francesi sono italiani. Con la conclusione credibile le persone accettano più spesso l'argomento: è il belief bias."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Inferenze illusorie",
+      "q": "Una sola è vera: 'se c'è un re c'è un asso'; 'se non c'è un re c'è un asso'. Cosa segue?",
+      "opts": [
+        "Nella mano non c'è un asso",
+        "Nella mano c'è un asso",
+        "Può esserci o non esserci un asso",
+        "Nella mano c'è un re"
+      ],
+      "why": "Uno dei due condizionali è falso, e un condizionale è falso solo con antecedente vero e conseguente falso: in entrambi i casi manca l'asso. La maggioranza risponde che c'è un asso, un'inferenza illusoria spiegata dal principio di verità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Inferenze illusorie",
+      "q": "Uno solo vero: 'se arancia allora banana', 'se ciliegia allora banana'. C'è arancia e banana. Coerente?",
+      "opts": [
+        "No, le premesse non possono essere vere insieme",
+        "Sì, le premesse possono essere vere insieme",
+        "Sì, ma solo se c'è anche una ciliegia",
+        "Non si può stabilire senza altre informazioni"
+      ],
+      "why": "Con arancia e banana il primo condizionale è vero, quindi il secondo deve essere falso: dovrebbe esserci una ciliegia senza banana, ma la banana c'è. Le premesse sono incoerenti, anche se la maggioranza risponde sì per il principio di verità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Ragionamento relazionale",
+      "q": "Nello studio di Schaeken et al. (1998), perché il problema Y è più difficile del X?",
+      "opts": [
+        "Richiede due modelli invece di uno, pur senza inferenze transitive",
+        "Richiede un'inferenza transitiva in più rispetto al problema X",
+        "Contiene premesse negative difficili da rappresentare",
+        "Le premesse sono in conflitto con le credenze dei partecipanti"
+      ],
+      "why": "Il problema X richiede un'inferenza transitiva ma ha un solo modello; Y non richiede inferenze transitive ma ha due modelli, perché è in parte indeterminato. Y è più difficile, come prevedono i modelli mentali e contro le previsioni della logica mentale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modelli mentali e immagini",
+      "q": "Knauff e Johnson-Laird: perché 'il cane è più pulito del gatto...' si risolve più lentamente?",
+      "opts": [
+        "Genera un'immagine visiva con dettagli irrilevanti ma non un modello spaziale",
+        "Genera sia un'immagine visiva sia un modello spaziale",
+        "Richiede un'inferenza transitiva assente nell'altro problema",
+        "La conclusione è poco credibile e attiva il belief bias"
+      ],
+      "why": "Le relazioni pulito e sporco evocano un'immagine visiva ricca di dettagli irrilevanti ma non un modello spaziale, e questo rallenta. Sopra e sotto generano facilmente anche un modello spaziale, e la risposta è più veloce. Entrambi richiedono un'inferenza transitiva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Abduzione",
+      "q": "Che cos'è un'abduzione?",
+      "opts": [
+        "Un'inferenza che dalle evidenze arriva all'ipotesi che meglio le spiega",
+        "Un'inferenza che dalla regola e dal caso ricava con certezza il risultato",
+        "Un'inferenza che generalizza una regola da casi particolari osservati",
+        "Un'inferenza che nega l'antecedente per negare il conseguente"
+      ],
+      "why": "L'abduzione parte da un insieme di evidenze e formula come conclusione un'ipotesi esplicativa, come la diagnosi di influenza a partire dai sintomi. Ricavare con certezza il risultato da regola e caso è deduzione. Generalizzare una regola dai casi è induzione in senso stretto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Abduzione",
+      "q": "Perché l'abduzione non è un tipo di inferenza contrapposto all'induzione?",
+      "opts": [
+        "Anche nell'abduzione le premesse vere non garantiscono la conclusione",
+        "Anche nell'abduzione la conclusione è già contenuta nelle premesse",
+        "Perché l'abduzione procede sempre dal particolare al generale",
+        "Perché l'abduzione è valida solo in presenza di una regola certa"
+      ],
+      "why": "Le abduzioni rientrano nella definizione di induzione: la verità delle premesse non garantisce la conclusione. Possono quindi essere considerate al più una forma particolare di induzione. La conclusione già contenuta nelle premesse è tipica della deduzione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Abduzione",
+      "q": "'Marco ha febbre, tosse, congestione, mal di testa e spossatezza; quindi ha l'influenza.' Che cos'è?",
+      "opts": [
+        "Un'abduzione: la diagnosi spiega i sintomi osservati",
+        "Una deduzione: i sintomi garantiscono l'influenza",
+        "Un'induzione descrittiva che generalizza dei dati",
+        "Un modus ponens con premessa maggiore implicita"
+      ],
+      "why": "La conclusione è un'ipotesi esplicativa: la diagnosi spiega la presenza dei sintomi. È un'abduzione, cioè un argomento induttivo esplicativo. Non è deduttivo, perché quei sintomi possono avere altre cause."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Deduzione, induzione, abduzione",
+      "q": "Regola: i malati di X muoiono in 5 giorni. Risultato: è morto in 5 giorni. Caso: era malato di X. Cos'è?",
+      "opts": [
+        "Un'abduzione",
+        "Una deduzione",
+        "Un'induzione",
+        "Un modus tollens"
+      ],
+      "why": "Dalla regola e dal risultato si risale al caso che lo spiega: è lo schema dell'abduzione. La deduzione va da regola e caso al risultato, l'induzione da caso e risultato alla regola."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Deduzione, induzione, abduzione",
+      "q": "Caso: è malato di X. Risultato: è morto in 5 giorni. Regola: i malati di X muoiono in 5 giorni. Cos'è?",
+      "opts": [
+        "Un'induzione",
+        "Una deduzione",
+        "Un'abduzione",
+        "Un sillogismo categoriale"
+      ],
+      "why": "Da caso e risultato si ricava la regola generale: è lo schema dell'induzione. La deduzione parte da regola e caso, l'abduzione da regola e risultato per inferire il caso."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Induzioni descrittive ed esplicative",
+      "q": "Che differenza c'è tra induzioni descrittive ed esplicative?",
+      "opts": [
+        "Le descrittive generalizzano regolarità, le esplicative danno spiegazioni",
+        "Le descrittive spiegano i dati, le esplicative li generalizzano",
+        "Le descrittive sono valide, le esplicative sono solo probabili",
+        "Le descrittive riguardano individui, le esplicative categorie"
+      ],
+      "why": "Le induzioni descrittive individuano regolarità senza esplicito contenuto teorico e servono a generalizzare dati. Le esplicative producono vere spiegazioni, non necessariamente scientifiche, come l'abduzione. Nessuna delle due è deduttivamente valida."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Forza degli argomenti induttivi",
+      "q": "Quale argomento dà più sostegno alla conclusione?",
+      "opts": [
+        "X è svedese, quindi X ha gli occhi azzurri",
+        "X ha gli occhi azzurri, quindi X è svedese",
+        "Sono equivalenti, hanno gli stessi termini",
+        "Nessuno, perché nessuno dei due è valido"
+      ],
+      "why": "Entrambi sono induttivi e non validi, ma con forza diversa: essere svedese sostiene abbastanza gli occhi azzurri, mentre avere gli occhi azzurri dà un sostegno modesto all'essere svedese, perché molti con occhi azzurri non lo sono."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Forme degli argomenti induttivi",
+      "q": "'A tutti i miei conoscenti inglesi piace la birra; a tutti gli inglesi piace la birra.' La conclusione è:",
+      "opts": [
+        "Universale, in un argomento induttivo",
+        "Particolare, in un argomento induttivo",
+        "Universale, in un argomento deduttivo",
+        "Particolare, in un argomento deduttivo"
+      ],
+      "why": "La conclusione riguarda tutti gli inglesi, quindi ha carattere universale. L'argomento è induttivo perché le premesse vere non la garantiscono. Gli esempi su un singolo individuo, come X è svedese, hanno invece conclusioni particolari."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Due domande sull'induzione",
+      "q": "Quali sono le due domande che si possono porre su un argomento induttivo?",
+      "opts": [
+        "La probabilità della conclusione e l'impatto delle premesse su di essa",
+        "La validità dell'argomento e la verità delle sue premesse",
+        "Il numero di premesse e la loro coerenza reciproca",
+        "La generalità della conclusione e la sua credibilità"
+      ],
+      "why": "Per gli argomenti deduttivi la domanda cruciale è la validità. Per quelli induttivi si chiede quanto è probabile la conclusione alla luce delle premesse, e quanto le premesse incidono sulla conclusione. Le risposte possono essere dissociate."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Due domande sull'induzione",
+      "q": "A quali tradizioni di ricerca hanno dato luogo le due domande sull'induzione?",
+      "opts": [
+        "Ragionamento probabilistico e conferma induttiva",
+        "Logica mentale e modelli mentali",
+        "Ragionamento deduttivo e abduttivo",
+        "Induzione categoriale e controfattuale"
+      ],
+      "why": "La domanda sulla probabilità della conclusione ha dato origine al ragionamento probabilistico, quella sull'impatto delle premesse alla conferma induttiva. Logica mentale e modelli mentali sono teorie del ragionamento deduttivo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Ragionamento induttivo e ipotesi",
+      "q": "Nel ciclo diagnostico descritto nelle slide, cosa succede se l'ipotesi supera il controllo?",
+      "opts": [
+        "Viene accettata, almeno provvisoriamente",
+        "Viene accettata come definitivamente vera",
+        "Viene trasformata in una regola deduttiva",
+        "Viene scartata e se ne formula un'altra"
+      ],
+      "why": "Dai segni e sintomi si formula un'ipotesi che li spiega, da cui si ricava una previsione controllabile con nuove informazioni, come test o trattamenti. Se il controllo è superato, l'ipotesi viene accettata solo provvisoriamente, perché l'induzione resta vulnerabile."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Fonti di disaccordo",
+      "q": "Quale di queste è una fonte di disaccordo su un argomento indicata nel corso?",
+      "opts": [
+        "Un problema di informazione, cioè dati mancanti",
+        "Un errore nella forma canonica dell'argomento",
+        "L'assenza di indicatori inferenziali nel testo",
+        "L'uso di quantificatori universali nelle premesse"
+      ],
+      "why": "Le fonti di disaccordo elencate sono: sulle premesse, sull'inferenza, un problema cognitivo nell'elaborarla e un problema di informazione, cioè mancano dati. Gli indicatori e i quantificatori riguardano la forma dell'argomento, non il disaccordo."
+    }
+  ]
+}

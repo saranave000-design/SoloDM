@@ -1,0 +1,499 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 6,
+  "titolo_modulo": "Valutazione: cosa, perché, quando, dove e con quali standard",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Usabilità",
+      "q": "Come definisce l'usabilità la norma ISO 9241?",
+      "opts": [
+        "Efficacia, efficienza e soddisfazione di utenti specifici in un contesto",
+        "Possibilità di uso da parte di tutti, incluse persone con disabilità",
+        "Assenza di rischi legati all'uso del prodotto",
+        "Gradevolezza estetica dell'interfaccia per l'utente"
+      ],
+      "why": "Secondo la ISO 9241 l'usabilità è la misura in cui un prodotto può essere usato da specifici utenti per raggiungere specifici obiettivi con efficacia, efficienza e soddisfazione in uno specifico contesto d'uso. L'uso da parte di tutti è l'accessibilità; l'assenza di rischi è la sicurezza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Accessibilità",
+      "q": "Cos'è l'accessibilità secondo le slide?",
+      "opts": [
+        "Possibilità d'uso per utenti diversi, anche disabili",
+        "Rapidità con cui si completa un compito",
+        "Assenza di rischi per salute e ambiente",
+        "Facilità di ricordare le modalità d'uso"
+      ],
+      "why": "L'accessibilità è la misura della possibilità di utilizzo del prodotto da parte di diversi tipi di utenti, comprese le persone con disabilità. È un prerequisito per l'uso. La rapidità riguarda l'efficienza, l'assenza di rischi la sicurezza, il ricordo la memorability."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Sicurezza",
+      "q": "Cosa misura la sicurezza (safety) di un prodotto?",
+      "opts": [
+        "L'assenza di rischi d'uso per tutti gli utenti",
+        "La protezione dei dati personali dell'utente",
+        "La facilità di apprendimento del prodotto",
+        "Il numero di utenti che usano il prodotto"
+      ],
+      "why": "La sicurezza misura l'assenza di rischi legati all'uso del prodotto e a possibili errori (per la salute, l'ambiente, economici) da parte di tutti i possibili utenti, compresi quelli che possono accedervi per caso, come i bambini. Riguarda le conseguenze, intenzionali o meno, dell'uso."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Cos'è la ISO",
+      "q": "Cos'è la ISO?",
+      "opts": [
+        "Un'organizzazione internazionale non governativa che sviluppa standard",
+        "Un ente governativo italiano che certifica i laboratori",
+        "Un questionario standard per misurare l'usabilità",
+        "Un laboratorio di usabilità con sede a Ginevra"
+      ],
+      "why": "La ISO (International Standards Organization) è un'organizzazione internazionale non governativa con sede a Ginevra che sviluppa standard internazionali, armonizzando le norme nazionali e definendo i requisiti su cui valutare prodotti, servizi e processi. L'ente italiano di accreditamento è Accredia."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Dimensioni dell'usabilità",
+      "q": "Quali sono le tre dimensioni dell'usabilità secondo la ISO 9241?",
+      "opts": [
+        "Efficacia, efficienza e soddisfazione",
+        "Accessibilità, sicurezza e usabilità",
+        "Affidabilità, validità e generalizzabilità",
+        "Learnability, memorability e comfort"
+      ],
+      "why": "Le tre dimensioni dell'usabilità sono efficacia (effectiveness), efficienza (efficiency) e soddisfazione (satisfaction). Accessibilità, sicurezza e usabilità sono i tre aspetti da valutare in un prodotto; affidabilità e validità sono gli standard di bontà della valutazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Efficacia",
+      "q": "Cosa comprende l'efficacia (effectiveness)?",
+      "opts": [
+        "Accuratezza e completezza nel raggiungere l'obiettivo",
+        "Tempo e sforzo spesi per raggiungere l'obiettivo",
+        "Piacevolezza e comfort nell'uso del prodotto",
+        "Facilità di imparare e ricordare l'uso"
+      ],
+      "why": "L'efficacia comprende l'accuratezza, cioè numero di errori e possibilità di individuarli e correggerli, e la completezza del raggiungimento dell'obiettivo, compresa la flessibilità del prodotto. Tempo e sforzo riguardano l'efficienza; piacevolezza e comfort la soddisfazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Efficienza",
+      "q": "Cosa riguarda l'efficienza (efficiency)?",
+      "opts": [
+        "Le risorse spese in rapporto all'accuratezza e completezza ottenute",
+        "Il numero di errori e la possibilità di correggerli",
+        "La fiducia e l'accettabilità del prodotto",
+        "L'uso da parte di persone con disabilità"
+      ],
+      "why": "L'efficienza riguarda le risorse richieste, come tempo e sforzo cognitivo, in relazione ad accuratezza e completezza, una volta apprese le modalità d'uso. Include anche learnability e memorability. Il numero di errori riguarda l'efficacia."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Soddisfazione",
+      "q": "Quali aspetti fanno parte della soddisfazione secondo la ISO/IEC 25010?",
+      "opts": [
+        "Utilità percepita, fiducia, piacevolezza e comfort",
+        "Accuratezza, completezza e flessibilità",
+        "Tempo, sforzo cognitivo e memorabilità",
+        "Accessibilità, sicurezza e affidabilità"
+      ],
+      "why": "La soddisfazione riguarda le opinioni degli utenti: usefulness (utilità percepita), trust/acceptability (fiducia e accettabilità, inclusa la percezione di sicurezza), pleasure (piacevolezza) e comfort. Accuratezza e completezza sono efficacia; tempo e sforzo sono efficienza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Learnability e memorability",
+      "q": "Cosa si intende per memorability?",
+      "opts": [
+        "La facilità di ricordare l'uso dopo un periodo di inutilizzo",
+        "La facilità di imparare l'uso al primo incontro",
+        "La capacità del prodotto di memorizzare i dati",
+        "Il numero di voci di menu che l'utente ricorda"
+      ],
+      "why": "La memorability è la facilità con cui l'utente, tornando al prodotto dopo un periodo di non utilizzo, ristabilisce la sua competenza. La facilità di imparare al primo incontro è la learnability. Entrambe rientrano nell'efficienza nelle slide."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Quando valutare",
+      "q": "Cos'è la valutazione formativa?",
+      "opts": [
+        "Quella fatta durante la progettazione per migliorarla",
+        "Quella fatta sul prodotto finale per verificarne la qualità",
+        "Quella fatta da esperti senza coinvolgere utenti",
+        "Quella fatta sui dati raccolti dal web a posteriori"
+      ],
+      "why": "La valutazione formativa si svolge durante il processo di progettazione e sviluppo, per fornire informazioni utili a migliorarlo. Quella riassuntiva (summative) si fa su un prototipo avanzato o sul prodotto finale. L'ispezione e le web analytics sono tipi di valutazione, non momenti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Quando valutare",
+      "q": "Cos'è la valutazione riassuntiva (summative)?",
+      "opts": [
+        "Quella su prototipo avanzato o prodotto finale per verificarne la qualità",
+        "Quella fatta all'inizio per raccogliere i bisogni degli utenti",
+        "Quella fatta durante la progettazione per migliorarla",
+        "Quella che riassume le opinioni di un solo utente"
+      ],
+      "why": "La valutazione riassuntiva si fa su un prototipo avanzato o sul prodotto finale, per verificarne la qualità, confrontarla eventualmente con altri prodotti e individuare problemi. Quella durante la progettazione è la formativa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Dove valutare",
+      "q": "Cos'è un living lab, nel senso usato a lezione?",
+      "opts": [
+        "Un compromesso: dati raccolti in ambienti o dispositivi smart",
+        "Un laboratorio di usabilità con specchio unidirezionale",
+        "Un'osservazione dei bambini mentre giocano a casa",
+        "Un gruppo di esperti che ispeziona l'interfaccia"
+      ],
+      "why": "Il living lab è un compromesso tra ambienti controllati e naturali: si raccolgono dati in ambienti smart, come ecosistemi IoT per anziani, o con dispositivi smart che inviano dati d'uso al produttore. Il termine indica anche reti di innovazione in cui le persone collaborano."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Affidabilità",
+      "q": "A cosa si riferisce l'affidabilità di un metodo di valutazione?",
+      "opts": [
+        "Alla sua coerenza nel produrre gli stessi risultati",
+        "Alla sua capacità di misurare ciò che vuole misurare",
+        "Alla possibilità di generalizzare i risultati",
+        "Alla sicurezza dei dati raccolti"
+      ],
+      "why": "L'affidabilità si riferisce alla coerenza del metodo: nel tempo (test-retest), tra le sue parti (coerenza interna) e tra valutatori diversi. Misurare davvero ciò che si vuole misurare è la validità. Generalizzare i risultati riguarda la validità esterna."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Validità",
+      "q": "A cosa si riferisce la validità di un metodo di valutazione?",
+      "opts": [
+        "All'accuratezza con cui misura ciò che intende misurare",
+        "Alla coerenza dei risultati nel tempo",
+        "Alla coerenza tra valutatori diversi",
+        "Alla velocità con cui si ottengono i risultati"
+      ],
+      "why": "La validità dello strumento si riferisce all'accuratezza con cui il metodo valuta ciò che intende valutare. Comprende validità di facciata, di costrutto, di contenuto e di criterio. La coerenza nel tempo o tra valutatori è affidabilità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Validità della ricerca",
+      "q": "Cos'è la validità esterna?",
+      "opts": [
+        "Quanto i risultati si possono generalizzare ad altre situazioni",
+        "Quanto un effetto si può attribuire alla variabile studiata",
+        "Quanto lo strumento sembra misurare ciò che vuole",
+        "Quanto due valutatori concordano tra loro"
+      ],
+      "why": "La validità esterna riguarda quanto i risultati di uno studio possono essere applicati ad altre situazioni, gruppi o eventi. Attribuire con sicurezza l'effetto alla variabile studiata è la validità interna; sembrare misurare ciò che si vuole è la validità di facciata."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Tipi di valutazione",
+      "q": "Quali sono i tipi di valutazione presentati nel corso?",
+      "opts": [
+        "Ispezione, analisi dei dati degli utenti, modelli",
+        "Formativa, riassuntiva, living lab",
+        "Affidabilità, validità, generalizzabilità",
+        "Efficacia, efficienza, soddisfazione"
+      ],
+      "why": "I tipi di valutazione sono: ispezione, svolta da esperti senza utenti; analisi dei dati degli utenti, cioè user testing e web analytics; modelli, che predicono la prestazione. Formativa e riassuntiva riguardano il quando; efficacia, efficienza e soddisfazione il cosa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Usabilità, accessibilità, sicurezza",
+      "q": "Come si collocano usabilità, accessibilità e sicurezza rispetto all'uso del prodotto?",
+      "opts": [
+        "Ottimizzazione, prerequisiti e conseguenze dell'uso",
+        "Prerequisiti, conseguenze e ottimizzazione dell'uso",
+        "Conseguenze, ottimizzazione e prerequisiti dell'uso",
+        "Sono tre sinonimi dello stesso concetto"
+      ],
+      "why": "Nelle slide l'accessibilità riguarda i prerequisiti per l'uso, l'usabilità la sua ottimizzazione e la sicurezza le conseguenze, intenzionali o meno, dell'uso. Sono tre aspetti distinti da valutare."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Efficacia ed efficienza",
+      "q": "Che differenza c'è tra efficacia ed efficienza?",
+      "opts": [
+        "Efficacia: se e quanto bene si raggiunge l'obiettivo; efficienza: a che costo",
+        "Efficacia: a che costo; efficienza: se si raggiunge l'obiettivo",
+        "Sono sinonimi nella norma ISO 9241",
+        "Efficacia riguarda gli esperti, efficienza gli utenti"
+      ],
+      "why": "L'efficacia riguarda l'accuratezza e la completezza con cui l'obiettivo viene raggiunto. L'efficienza riguarda le risorse, come tempo e sforzo, spese per raggiungerlo. La docente avverte che confonderle è un errore frequente all'esame."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Componenti dell'usabilità",
+      "q": "Perché l'importanza delle componenti dell'usabilità cambia tra applicazioni diverse?",
+      "opts": [
+        "Perché obiettivi e conseguenze degli errori sono diversi",
+        "Perché la norma ISO cambia per ogni prodotto",
+        "Perché la soddisfazione conta solo nei videogiochi",
+        "Perché l'efficacia conta solo nei siti web"
+      ],
+      "why": "Diverse applicazioni richiedono di valutare cose diverse: in un videogioco conta molto la piacevolezza, mentre nel controllo del traffico aereo o dei semafori conta soprattutto l'accuratezza, perché non si può fare undo e cancellare gli effetti di un errore. La norma resta la stessa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Perché valutare",
+      "q": "Quale di questi è un motivo per valutare indicato nelle slide?",
+      "opts": [
+        "Fare scelte di design informate, non basate su gusti personali",
+        "Dimostrare che il designer ha sempre ragione",
+        "Evitare di coinvolgere gli utenti nel progetto",
+        "Ridurre il numero di funzioni del prodotto"
+      ],
+      "why": "Valutare permette di focalizzarsi sui reali problemi e bisogni degli utenti, rilevare e risolvere i difetti del prodotto e fare scelte di design informate, evitando discussioni basate su opinioni personali o su ciò che piace o non piace. A parità di prezzo vince il prodotto più usabile."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Certificazione",
+      "q": "Che ruolo hanno Accredia ed enti come ErgoCert?",
+      "opts": [
+        "Accredia accredita i certificatori; ErgoCert certifica requisiti ergonomici",
+        "ErgoCert accredita i certificatori; Accredia certifica i prodotti",
+        "Entrambi scrivono le norme ISO",
+        "Entrambi sono laboratori universitari di usabilità"
+      ],
+      "why": "Accredia è l'ente unico nazionale di accreditamento: attesta competenza e imparzialità degli organismi di certificazione e dei laboratori. Organismi come ErgoCert certificano che i prodotti soddisfino requisiti ergonomici contenuti negli standard ISO, compresi usabilità e UX."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Dove valutare",
+      "q": "Quale vantaggio ha l'ambiente naturale rispetto al laboratorio, secondo l'esempio dei bambini?",
+      "opts": [
+        "I partecipanti cercano meno di compiacere chi osserva",
+        "Garantisce un controllo maggiore delle variabili",
+        "Permette di misurare i tempi con più precisione",
+        "Elimina la necessità di avere dei partecipanti"
+      ],
+      "why": "Per valutare se un gioco piace ai bambini è meglio osservarli nel loro contesto usuale di gioco: in laboratorio potrebbero cercare di compiacere l'osservatore. Il laboratorio offre invece più controllo e misure più precise."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Affidabilità",
+      "q": "Quali sono i tre tipi di affidabilità presentati?",
+      "opts": [
+        "Test-retest, coerenza interna, tra valutatori",
+        "Facciata, costrutto, contenuto",
+        "Interna, esterna, di criterio",
+        "Concorrente, predittiva, convergente"
+      ],
+      "why": "L'affidabilità comprende: test-retest (stabilità nel tempo), coerenza interna (coerenza tra le parti di uno strumento multi-item) e affidabilità tra valutatori. Facciata, costrutto e contenuto sono tipi di validità dello strumento; interna ed esterna riguardano la validità della ricerca."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Affidabilità",
+      "q": "Perché un metodo affidabile è importante?",
+      "opts": [
+        "Riduce il peso di errori e fluttuazioni casuali",
+        "Garantisce che misuri proprio ciò che si vuole",
+        "Permette di generalizzare a ogni popolazione",
+        "Rende inutile ripetere la valutazione"
+      ],
+      "why": "Se il metodo è affidabile, ci sono meno possibilità che il risultato ottenuto sia dovuto a errori di valutazione o fluttuazioni casuali. Ma affidabile non significa valido: uno strumento può essere coerente e misurare la cosa sbagliata."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Affidabilità",
+      "q": "Quali metodi tendono a essere più affidabili, secondo le slide?",
+      "opts": [
+        "L'esperimento controllato in laboratorio più dell'intervista",
+        "L'intervista più dell'esperimento in laboratorio",
+        "L'intervista a un solo utente più di quella a molti",
+        "Tutti i metodi hanno la stessa affidabilità"
+      ],
+      "why": "Metodi diversi hanno gradi diversi di affidabilità: l'esperimento controllato in laboratorio è in genere più affidabile dell'intervista. Anche l'intervista però deve ambire a una certa affidabilità, ad esempio intervistando più utenti e non uno solo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Validità",
+      "q": "Che differenza c'è tra validità di costrutto e di contenuto?",
+      "opts": [
+        "Costrutto: misura davvero ciò che vuole; contenuto: ne misura tutti gli aspetti",
+        "Costrutto: ne misura tutti gli aspetti; contenuto: misura davvero ciò che vuole",
+        "Costrutto: sembra misurare; contenuto: predice un criterio",
+        "Sono due nomi della validità di facciata"
+      ],
+      "why": "La validità di costrutto riguarda se lo strumento misura realmente ciò che intende misurare; quella di contenuto se ne misura tutti gli aspetti. Per esempio, per l'usabilità un metodo che misura solo la soddisfazione non ha validità di contenuto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Validità",
+      "q": "Che differenza c'è tra validità di criterio concorrente e predittiva?",
+      "opts": [
+        "Concorrente: criterio misurato insieme; predittiva: misurato dopo",
+        "Concorrente: criterio misurato dopo; predittiva: misurato insieme",
+        "Concorrente riguarda gli esperti, predittiva gli utenti",
+        "Concorrente riguarda la facciata, predittiva il contenuto"
+      ],
+      "why": "Nella validità concorrente le valutazioni dello strumento sono raccolte insieme alla variabile criterio, per esempio distinguono chi ha già acquistato la versione Pro. Nella predittiva sono raccolte prima e permettono di prevedere chi la acquisterà."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Validità della ricerca",
+      "q": "Cos'è la validità interna di uno studio?",
+      "opts": [
+        "Poter attribuire l'effetto proprio alla variabile studiata",
+        "La possibilità di applicare i risultati ad altri gruppi",
+        "La coerenza tra le domande di un questionario",
+        "La corrispondenza tra due strumenti simili tra loro"
+      ],
+      "why": "La validità interna è il grado di sicurezza con cui attribuiamo l'effetto osservato, per esempio più soddisfazione, alla variabile che ci interessa, come la nuova grafica, invece che ad altre variabili, come utenti diversi o più stanchi. Generalizzare riguarda la validità esterna."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Tipi di valutazione",
+      "q": "Che differenza c'è tra user testing e web analytics?",
+      "opts": [
+        "Testing pianificato a priori; analytics su dati web a posteriori",
+        "Il testing usa esperti; le analytics usano gli utenti",
+        "Il testing predice la prestazione; le analytics la misurano",
+        "Non c'è differenza: sono due nomi dello stesso metodo"
+      ],
+      "why": "Lo user testing è una ricerca empirica pianificata a priori, dal vivo o da remoto, con osservazione o esperimento. Le web analytics analizzano a posteriori dati raccolti nel web. Gli esperti senza utenti fanno l'ispezione; la predizione è il compito dei modelli."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Dimensioni dell'usabilità",
+      "q": "Misuri quanti utenti completano un acquisto e quanti errori fanno. Quale dimensione stai valutando?",
+      "opts": [
+        "Efficacia",
+        "Efficienza",
+        "Soddisfazione",
+        "Accessibilità"
+      ],
+      "why": "Completamento dell'obiettivo ed errori riguardano l'efficacia: accuratezza e completezza. L'efficienza guarderebbe a tempo e sforzo; la soddisfazione alle opinioni degli utenti; l'accessibilità alla possibilità di uso da parte di tutti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Dimensioni dell'usabilità",
+      "q": "Misuri quanti secondi servono a utenti esperti per completare un ordine. Quale dimensione valuti?",
+      "opts": [
+        "Efficienza",
+        "Efficacia",
+        "Soddisfazione",
+        "Sicurezza"
+      ],
+      "why": "Il tempo impiegato una volta appreso l'uso è una misura delle risorse spese, quindi di efficienza. L'efficacia riguarderebbe se l'ordine viene completato correttamente; la soddisfazione cosa ne pensano gli utenti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Dimensioni dell'usabilità",
+      "q": "Chiedi agli utenti se l'app sembra loro utile, sicura e piacevole. Quale dimensione valuti?",
+      "opts": [
+        "Soddisfazione",
+        "Efficacia",
+        "Efficienza",
+        "Validità"
+      ],
+      "why": "Utilità percepita, fiducia (anche percezione di sicurezza) e piacevolezza sono aspetti della soddisfazione, cioè le opinioni degli utenti. Efficacia ed efficienza si misurano sulla prestazione, non sulle opinioni. La validità è un requisito dello strumento di valutazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Sicurezza",
+      "q": "Un prodotto per adulti può essere aperto per errore da un bambino con rischi per la salute. Quale aspetto riguarda?",
+      "opts": [
+        "Sicurezza",
+        "Usabilità",
+        "Accessibilità",
+        "Learnability"
+      ],
+      "why": "La sicurezza considera i rischi per tutti i possibili utenti che possono entrare in contatto con il prodotto, anche quelli per cui non è pensato, come i bambini. L'accessibilità riguarda la possibilità di uso da parte di diversi utenti, non i rischi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Quando valutare",
+      "q": "Testi dei wireframe di un'app ancora in sviluppo per decidere come modificarli. Che valutazione è?",
+      "opts": [
+        "Formativa",
+        "Riassuntiva",
+        "Predittiva",
+        "Concorrente"
+      ],
+      "why": "Una valutazione fatta durante la progettazione, con lo scopo di migliorarla, è formativa. La riassuntiva si fa su prototipo avanzato o prodotto finale. Predittiva e concorrente sono tipi di validità di criterio, non momenti di valutazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Dove valutare",
+      "q": "Un forno smart invia al produttore dati su come viene usato a casa. Che contesto di valutazione è?",
+      "opts": [
+        "Living lab",
+        "Laboratorio di usabilità",
+        "Ispezione euristica",
+        "Cognitive walkthrough"
+      ],
+      "why": "I dispositivi smart che inviano al produttore dati d'uso raccolti nell'ambiente quotidiano sono un esempio di living lab, compromesso tra ambiente controllato e naturale. L'esempio delle slide è proprio quello degli elettrodomestici wireless. Ispezione e walkthrough sono metodi con esperti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Affidabilità",
+      "q": "Due valutatori usano lo stesso metodo sulla stessa app e trovano problemi molto diversi. Quale requisito manca?",
+      "opts": [
+        "Affidabilità tra valutatori",
+        "Validità di facciata",
+        "Validità esterna",
+        "Affidabilità test-retest"
+      ],
+      "why": "Se il metodo fosse affidabile, un altro valutatore che segue la stessa procedura dovrebbe ottenere gli stessi risultati. Qui manca l'affidabilità tra valutatori. Il test-retest riguarda la stabilità nel tempo, non tra persone."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Affidabilità",
+      "q": "In un questionario sulla soddisfazione, le domande sullo stesso aspetto danno risposte incoerenti. Cosa manca?",
+      "opts": [
+        "Coerenza interna",
+        "Affidabilità test-retest",
+        "Validità predittiva",
+        "Validità esterna"
+      ],
+      "why": "La coerenza interna riguarda strumenti multi-item: le domande che misurano lo stesso costrutto dovrebbero dare risultati coerenti tra loro. Il test-retest riguarda la stabilità nel tempo; validità predittiva ed esterna sono altri requisiti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Validità",
+      "q": "Vuoi misurare l'efficienza ma il metodo registra solo il numero di errori. Quale validità manca?",
+      "opts": [
+        "Validità di costrutto",
+        "Validità di facciata",
+        "Affidabilità tra valutatori",
+        "Validità esterna"
+      ],
+      "why": "È l'esempio delle slide: se l'obiettivo è misurare l'efficienza, cioè quanto tempo serve, un metodo che registra solo gli errori non misura realmente ciò che dovrebbe. Manca la validità di costrutto. Gli errori riguardano l'efficacia."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Validità",
+      "q": "Vuoi valutare l'usabilità ma misuri solo la soddisfazione. Quale validità manca?",
+      "opts": [
+        "Validità di contenuto",
+        "Validità di criterio",
+        "Coerenza interna",
+        "Validità interna"
+      ],
+      "why": "L'usabilità comprende efficacia, efficienza e soddisfazione. Un metodo che misura solo una delle tre non copre tutti gli aspetti del costrutto: manca la validità di contenuto. È l'esempio riportato nelle slide."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Validità della ricerca",
+      "q": "Dopo una nuova grafica la soddisfazione aumenta, ma gli utenti testati prima e dopo erano diversi. Cosa è a rischio?",
+      "opts": [
+        "La validità interna",
+        "La validità esterna",
+        "La validità di facciata",
+        "La coerenza interna"
+      ],
+      "why": "Se gli utenti prima e dopo erano diversi, l'aumento di soddisfazione potrebbe dipendere da loro e non dalla grafica: non si può attribuire con sicurezza l'effetto alla variabile studiata. È un problema di validità interna, proprio l'esempio delle slide."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Validità della ricerca",
+      "q": "Testi un'app solo con studenti di informatica e vuoi applicare i risultati agli anziani. Cosa è a rischio?",
+      "opts": [
+        "La validità esterna",
+        "La validità interna",
+        "L'affidabilità test-retest",
+        "La validità di costrutto"
+      ],
+      "why": "La validità esterna riguarda la possibilità di generalizzare i risultati ad altri gruppi e situazioni. Risultati ottenuti con studenti di informatica potrebbero non valere per gli anziani. La validità interna riguarda invece le cause dell'effetto dentro lo studio."
+    }
+  ]
+}

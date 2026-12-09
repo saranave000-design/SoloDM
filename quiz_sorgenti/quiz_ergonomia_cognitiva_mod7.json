@@ -1,0 +1,523 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 7,
+  "titolo_modulo": "Ispezione: valutazione euristica e cognitive walkthrough",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Ispezione",
+      "q": "Cosa caratterizza i metodi di ispezione?",
+      "opts": [
+        "Esperti esaminano l'interfaccia senza coinvolgere utenti",
+        "Utenti reali usano l'interfaccia in laboratorio",
+        "Dati di navigazione analizzati a posteriori",
+        "Modelli matematici predicono la prestazione"
+      ],
+      "why": "Nell'ispezione non si coinvolgono gli utenti: esperti, spesso i ricercatori stessi, che conoscono il design dell'interazione e i bisogni degli utenti esaminano l'interfaccia simulando il comportamento degli utenti tipici. Si usa quando gli utenti non sono disponibili o manca il tempo. Sono metodi qualitativi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Ispezione",
+      "q": "Quali sono i due principali metodi di ispezione presentati?",
+      "opts": [
+        "Valutazione euristica e cognitive walkthrough",
+        "User testing e web analytics",
+        "Metodo osservazionale e sperimentale",
+        "Questionari SUS e interviste"
+      ],
+      "why": "I principali metodi di ispezione per l'interaction design sono la valutazione euristica e il cognitive walkthrough. User testing e web analytics sono metodi di analisi dei dati degli utenti; osservazione ed esperimento fanno parte dello user testing."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Valutazione euristica",
+      "q": "Chi ha sviluppato la valutazione euristica?",
+      "opts": [
+        "Jakob Nielsen",
+        "Donald Norman",
+        "Paul Fitts",
+        "Richard Simon"
+      ],
+      "why": "La valutazione euristica è stata sviluppata da Jakob Nielsen. Il set originale di euristiche è stato ricavato empiricamente dall'analisi di 249 problemi di usabilità (1994) ed è stato poi rivisto nel 2014 e nel 2020. Norman è citato per i modelli mentali, Fitts per la sua legge, Simon per l'effetto omonimo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Valutazione euristica",
+      "q": "Come è stato ottenuto il set originale delle euristiche di Nielsen?",
+      "opts": [
+        "Dall'analisi empirica di 249 problemi di usabilità",
+        "Da esperimenti di laboratorio sui tempi di reazione",
+        "Da un sondaggio su migliaia di utenti",
+        "Dalle norme ISO 9241 sull'usabilità"
+      ],
+      "why": "Il set originale delle euristiche è stato derivato empiricamente dall'analisi di 249 problemi di usabilità (Nielsen, 1994), e poi rivisto. Non deriva dalle norme ISO né da esperimenti sui tempi di reazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica 1",
+      "q": "Cosa chiede l'euristica visibilità dello stato del sistema?",
+      "opts": [
+        "Tenere l'utente informato su cosa succede, con feedback tempestivi",
+        "Usare il linguaggio e le convenzioni dell'utente",
+        "Dare sempre una via d'uscita dalle azioni indesiderate",
+        "Seguire le convenzioni del prodotto e del settore"
+      ],
+      "why": "La prima euristica chiede che il sistema tenga sempre informati gli utenti su cosa sta succedendo, con feedback entro un tempo ragionevole: effetti dell'azione, cosa fa ora il sistema, dove si trova l'utente. Le altre opzioni descrivono le euristiche 2, 3 e 4."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica 1",
+      "q": "Cosa sono le breadcrumbs?",
+      "opts": [
+        "Uno schema che mostra la posizione dell'utente nel sito",
+        "Scorciatoie da tastiera per utenti esperti",
+        "Messaggi di errore in rosso",
+        "Suggerimenti di ricerca automatici"
+      ],
+      "why": "Le breadcrumbs sono uno schema di navigazione che rivela la posizione dell'utente in un sito o app, ad esempio Home > Prodotti > Joysticks, e come tornare indietro. Servono alla visibilità dello stato del sistema. Le scorciatoie riguardano la flessibilità, i suggerimenti la prevenzione degli errori."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica 2",
+      "q": "Cosa chiede l'euristica corrispondenza tra sistema e mondo reale?",
+      "opts": [
+        "Usare parole, icone e concetti familiari all'utente",
+        "Mostrare sempre l'avanzamento dei processi",
+        "Ridurre le informazioni non necessarie",
+        "Offrire scorciatoie agli utenti esperti"
+      ],
+      "why": "La seconda euristica chiede che il design parli la lingua degli utenti a cui è rivolto, con vocabolario linguistico e non linguistico familiare invece di gergo specialistico, e che rispetti le convenzioni del mondo reale con un ordine naturale e logico. Le altre opzioni sono altre euristiche."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica 3",
+      "q": "Cosa chiede l'euristica libertà e controllo all'utente?",
+      "opts": [
+        "Una chiara via d'uscita, come undo e redo",
+        "Una conferma prima di ogni singolo click",
+        "Un tutorial iniziale da seguire per forza",
+        "Un unico percorso possibile per ogni compito"
+      ],
+      "why": "La terza euristica chiede che gli utenti abbiano sempre un'uscita di emergenza chiaramente visibile per abbandonare un'azione indesiderata senza un lungo processo: undo e redo, possibilità di saltare passaggi non necessari e di tornare alla home o ai passi precedenti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica 4",
+      "q": "Cosa distingue coerenza interna e coerenza esterna nell'euristica coerenza e standard?",
+      "opts": [
+        "Interna: dentro il prodotto; esterna: rispetto ad altri prodotti",
+        "Interna: rispetto ad altri prodotti; esterna: dentro il prodotto",
+        "Interna: tra valutatori; esterna: nel tempo",
+        "Interna: tra item; esterna: tra utenti"
+      ],
+      "why": "La coerenza interna riguarda il prodotto o la famiglia di prodotti, per esempio usare un colore sempre per lo stesso scopo. La coerenza esterna riguarda le convenzioni di altri prodotti del settore, che formano le aspettative degli utenti. Non vanno confuse con l'affidabilità e la coerenza interna dei questionari."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica 5",
+      "q": "Cos'è uno slip?",
+      "opts": [
+        "Un'azione errata non intenzionale, da disattenzione",
+        "Un'azione voluta basata su un modello mentale sbagliato",
+        "Un falso problema trovato dall'esperto",
+        "Un errore di battitura nei messaggi del sistema"
+      ],
+      "why": "Lo slip (scivolata, lapsus) è un'azione errata non intenzionale, commessa quando non si è pienamente concentrati: per esempio si innesca una routine simile, si scambia il sapone con il dentifricio, si scrive 12 invece di 21. L'azione voluta ma basata su un modello mentale sbagliato è un mistake."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica 5",
+      "q": "Cos'è un mistake?",
+      "opts": [
+        "Un'azione voluta ma basata su un modello mentale errato",
+        "Un'azione non intenzionale dovuta a distrazione",
+        "Un errore del sistema non segnalato all'utente",
+        "Un problema reale non trovato dall'ispezione"
+      ],
+      "why": "Il mistake, o errore cognitivo, è un'azione errata intenzionale: l'utente aveva pianificato proprio quell'azione, ma con un altro obiettivo, perché il suo modello mentale del funzionamento del sistema è sbagliato. Per esempio clicca un widget pensando che regoli il volume, ma regola la luminosità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica 6",
+      "q": "Perché riconoscere è più facile che rievocare?",
+      "opts": [
+        "Perché l'elemento presentato fa da indizio per il ricordo",
+        "Perché la rievocazione non usa la memoria",
+        "Perché riconoscere richiede più tempo",
+        "Perché si rievocano solo informazioni nuove"
+      ],
+      "why": "Riconoscere significa identificare l'elemento tra altri o decidere se è quello giusto; rievocare significa produrlo da sé. Riconoscere è più facile perché la presentazione dell'elemento fornisce un cue, un indizio, per il ricordo: come scegliere Lisbona tra quattro città invece di ricordare la capitale del Portogallo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica 7",
+      "q": "Cosa sono gli acceleratori nell'euristica flessibilità ed efficienza d'uso?",
+      "opts": [
+        "Opzioni come le scorciatoie da tastiera che velocizzano l'uso",
+        "Animazioni che rendono l'interfaccia più fluida",
+        "Pulsanti più grandi per le operazioni frequenti",
+        "Menu ampi e poco profondi"
+      ],
+      "why": "Gli acceleratori sono opzioni o azioni, come le scorciatoie da tastiera, che velocizzano l'interazione per gli esperti: per esempio Ctrl+C invece di tasto destro e Copia. Così il sistema si adatta a utenti di livelli diversi, senza rallentare gli esperti e senza obbligare i novizi a conoscere tutto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica 8",
+      "q": "Cosa chiede l'euristica estetica e design minimalista?",
+      "opts": [
+        "Alto rapporto segnale-rumore, niente superfluo",
+        "Un'interfaccia senza colori e senza immagini",
+        "Il minor numero possibile di pagine nel sito",
+        "Un'estetica identica a quella dei concorrenti"
+      ],
+      "why": "L'ottava euristica chiede un alto rapporto tra segnale, cioè l'informazione rilevante, e rumore. Le informazioni irrilevanti competono con quelle rilevanti e ne riducono la salienza. Lo scopo è comunicare, non decorare: i dettagli vanno in pagine secondarie e i pulsanti raggruppati in modo razionale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Euristica 9",
+      "q": "Come dovrebbero essere i messaggi di errore secondo l'euristica 9?",
+      "opts": [
+        "Semplici, visibili, precisi, con una soluzione",
+        "Brevi codici numerici pensati per i tecnici",
+        "Nascosti, per non disturbare l'utente",
+        "Identici per tutti i tipi di errore"
+      ],
+      "why": "Secondo l'euristica aiuto nel riconoscimento, diagnosi e correzione degli errori, i messaggi devono usare un linguaggio semplice e noto all'utente (niente codici o gergo tecnico), avere caratteristiche visive che li rendano riconoscibili, come il rosso, indicare con precisione il problema e suggerire una soluzione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Fasi della valutazione euristica",
+      "q": "Quali sono le tre fasi della valutazione euristica?",
+      "opts": [
+        "Briefing, periodo di valutazione, debriefing",
+        "Pianificazione, esperimento, analisi statistica",
+        "Selezione utenti, test, questionario",
+        "Ispezione, walkthrough, report finale"
+      ],
+      "why": "Nel briefing i ricercatori vengono informati sull'obiettivo, con uno script uguale per tutti. Nel periodo di valutazione (1-2 ore) navigano in modo indipendente almeno due volte nell'interfaccia. Nel debriefing si riuniscono con il designer per elencare problemi e soluzioni, eventualmente con un rapporto di usabilità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Numero di valutatori",
+      "q": "Quanti problemi di usabilità trovano in genere 5 valutatori esperti, secondo Nielsen?",
+      "opts": [
+        "Fino al 75% dei problemi totali",
+        "Tutti i problemi presenti",
+        "Circa il 25% dei problemi",
+        "Circa il 50% dei problemi"
+      ],
+      "why": "Secondo Nielsen (1994) cinque valutatori possono identificare fino al 75% dei problemi di usabilità totali. Spesso se ne usano meno per mancanza di risorse, il che è meno problematico se sono esperti e ben informati sul prodotto e sugli utenti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Cognitive walkthrough",
+      "q": "Cosa valuta principalmente il cognitive walkthrough?",
+      "opts": [
+        "Quanto è facile da imparare per un nuovo utente",
+        "La soddisfazione di utenti già esperti",
+        "La velocità di utenti molto allenati",
+        "La sicurezza del prodotto per i bambini"
+      ],
+      "why": "Il cognitive walkthrough (Wharton et al., 1994) valuta l'apprendibilità di un sistema dal punto di vista di un nuovo utente. Un gruppo di revisori esamina ogni fase di un compito simulando quel punto di vista, a volte definito tramite personas, e risponde a domande stabilite in anticipo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Cognitive walkthrough",
+      "q": "Quali ruoli ci sono nel team di un cognitive walkthrough?",
+      "opts": [
+        "Un facilitatore, i valutatori e un registratore",
+        "Un moderatore e un gruppo di utenti reali",
+        "Un designer e un solo esperto di dominio",
+        "Uno sperimentatore e un gruppo di controllo"
+      ],
+      "why": "Un membro fa da facilitatore ed esegue il compito; tutti i partecipanti fanno da valutatori, interpretando come un certo utente percepirebbe l'interfaccia; un altro membro fa da registratore e documenta le risposte e il probabile successo o fallimento. Non ci sono utenti reali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Valutazione euristica",
+      "q": "Perché le euristiche sono utili sia per valutare sia per progettare?",
+      "opts": [
+        "Sono principi che dovrebbero guidare anche la progettazione",
+        "Sono norme di legge obbligatorie per i prodotti",
+        "Sono formule per calcolare i tempi di risposta",
+        "Sono questionari che gli utenti compilano"
+      ],
+      "why": "Le euristiche sono principi di usabilità: usati per ispezionare servono a trovare problemi, ma sono anche i principi che dovrebbero guidare la progettazione. Per questo la valutazione euristica si usa soprattutto come valutazione formativa, durante il design."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Euristica 1 e feedback",
+      "q": "Quale legame c'è tra l'euristica visibilità dello stato del sistema e i principi di progettazione dei controlli?",
+      "opts": [
+        "Riprende il principio del feedback sempre visibile",
+        "Riprende la legge di Hick-Hyman sui menu",
+        "Riprende lo speed-accuracy tradeoff",
+        "Riprende la compatibilità tra piani ortogonali"
+      ],
+      "why": "La visibilità dello stato del sistema chiede feedback tempestivi sugli effetti delle azioni e su cosa fa il sistema: è lo stesso principio, visto nella progettazione, di mostrare sempre il feedback dell'azione. Interazioni prevedibili creano anche fiducia nel prodotto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Euristica 2 e compatibilità",
+      "q": "Quale legame c'è tra l'euristica corrispondenza con il mondo reale e la compatibilità S-R?",
+      "opts": [
+        "Rispettare modello mentale e convenzioni dell'utente",
+        "Riguardano entrambe solo la posizione dei pulsanti",
+        "Chiedono entrambe di ridurre le alternative",
+        "Nessuno: riguardano ambiti del tutto diversi"
+      ],
+      "why": "Nelle slide l'euristica 2 è definita corrispondenza (compatibilità) del sistema con il mondo reale: chiede di usare concetti familiari e rispettare le convenzioni, con un ordine naturale e logico. È la stessa idea della compatibilità S-R, che dipende dal modello mentale dell'utente."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Euristica 4",
+      "q": "Quando, secondo le slide, è accettabile violare uno standard?",
+      "opts": [
+        "Solo se c'è un vero valore aggiunto",
+        "Ogni volta che il designer lo preferisce",
+        "Mai, in nessun caso",
+        "Solo nei prodotti per utenti esperti"
+      ],
+      "why": "Il design dovrebbe seguire le convenzioni del prodotto e del settore, e gli standard vanno violati solo se c'è un vero valore aggiunto. La mancanza di coerenza aumenta il carico cognitivo, perché obbliga gli utenti a imparare qualcosa di nuovo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Euristica 5",
+      "q": "Quali strategie servono soprattutto a prevenire gli slip?",
+      "opts": [
+        "Mettere vincoli e offrire suggerimenti",
+        "Comprendere il modello mentale dell'utente",
+        "Comunicare le affordance degli oggetti",
+        "Permettere l'anteprima del risultato finale"
+      ],
+      "why": "Per gli slip si suggerisce di mettere vincoli, come impedire una data di check-out prima del check-in, e offrire suggerimenti, come opzioni preimpostate o suggerimenti di ricerca. Comprendere il modello mentale, comunicare affordance e permettere l'anteprima servono soprattutto contro i mistake."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Euristica 5",
+      "q": "Quali strategie servono soprattutto a prevenire i mistake?",
+      "opts": [
+        "Capire il modello mentale, rispettare convenzioni, comunicare affordance",
+        "Mettere vincoli sulle date e offrire valori preimpostati",
+        "Usare messaggi di errore con codici tecnici",
+        "Aumentare il numero di passaggi per ogni azione"
+      ],
+      "why": "I mistake nascono da un modello mentale sbagliato. Per prevenirli bisogna capire il modello mentale degli utenti, anche solo osservandoli; rispettare le convenzioni di design; comunicare le affordance, cioè come si usano gli oggetti; permettere un'anteprima del risultato. I vincoli servono soprattutto contro gli slip."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Euristica 5",
+      "q": "Quali strategie di prevenzione valgono per tutti i tipi di errore?",
+      "opts": [
+        "Meno carico di memoria, conferme, undo, avvisi",
+        "Solo mettere vincoli sui campi da compilare",
+        "Solo spiegare tutto in un tutorial iniziale",
+        "Solo usare colori diversi per ogni pulsante"
+      ],
+      "why": "Per tutti gli errori le slide indicano: evitare carichi per la memoria di lavoro tra un passaggio e l'altro, chiedere sempre conferma prima di azioni distruttive, permettere undo e redo, dare avvisi prima che l'errore avvenga, con messaggi che spiegano il problema e come risolverlo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Affordance",
+      "q": "Cosa significa comunicare l'affordance di un oggetto dell'interfaccia?",
+      "opts": [
+        "Far capire dal suo aspetto come va usato",
+        "Indicare quanto costa usare quella funzione",
+        "Spiegare a parole la storia dell'oggetto",
+        "Renderlo uguale a tutti gli altri elementi"
+      ],
+      "why": "Il design degli oggetti dovrebbe comunicare come vanno usati: per esempio i pulsanti cliccabili hanno ombre che li fanno sembrare in rilievo, i campi da riempire sembrano vuoti. Se l'affordance non è chiara, gli utenti non capiscono come usare il controllo e sbagliano."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Euristica 7",
+      "q": "Perché la flessibilità d'uso è utile sia ai novizi sia agli esperti?",
+      "opts": [
+        "I novizi usano la modalità base, gli esperti gli acceleratori",
+        "I novizi usano le scorciatoie, gli esperti i menu",
+        "Tutti devono imparare ogni funzione del sistema",
+        "Gli esperti non usano mai la modalità base"
+      ],
+      "why": "La flessibilità permette di svolgere lo stesso processo in modi diversi: i novizi riescono a fare ciò che serve con la modalità base senza conoscere ogni funzione, mentre gli esperti non vengono rallentati e usano acceleratori come le scorciatoie da tastiera."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Euristica 10",
+      "q": "Come dovrebbe essere la documentazione di supporto secondo l'euristica 10?",
+      "opts": [
+        "Facile da cercare, concisa e con i passaggi specifici",
+        "Lunga e completa, da leggere prima dell'uso",
+        "Disponibile solo su richiesta al servizio clienti",
+        "Uguale per tutti i prodotti del settore"
+      ],
+      "why": "Idealmente il sistema non dovrebbe aver bisogno di spiegazioni, ma se serve documentazione deve essere facile da cercare, presentata nel contesto giusto quando l'utente la chiede, concisa e focalizzata sull'attività, con i passaggi specifici da eseguire."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Esperienza dei valutatori",
+      "q": "Cosa riportano Gamberini, Chittaro e Paternò (2012) sull'esperienza dei valutatori?",
+      "opts": [
+        "Esperti di usabilità trovano il doppio, esperti anche del dominio il triplo",
+        "Esperti e inesperti trovano gli stessi problemi",
+        "Esperti del dominio trovano meno problemi degli inesperti",
+        "Gli inesperti trovano il doppio dei problemi"
+      ],
+      "why": "A parità di numero di valutatori, quelli esperti di usabilità rilevano circa il doppio dei problemi rispetto agli inesperti, e quelli esperti sia di usabilità sia del dominio circa il triplo. Per questo l'esperienza dei valutatori è cruciale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Limiti della valutazione euristica",
+      "q": "Quali sono i principali limiti della valutazione euristica?",
+      "opts": [
+        "Possono sfuggire problemi ed emergerne di falsi",
+        "Richiede sempre centinaia di utenti reali",
+        "Si può usare solo sul prodotto finito",
+        "Non può essere svolta da più valutatori"
+      ],
+      "why": "Le euristiche orientano l'attenzione su certe questioni facendone ignorare altre, quindi la scelta delle euristiche è critica. Problemi cruciali possono essere omessi (Karat, 1994) e possono emergere falsi problemi. Per ogni problema reale se ne trova circa un altro falso, e mezzo problema reale non viene trovato."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Limiti della valutazione euristica",
+      "q": "Come si possono ridurre i limiti della valutazione euristica?",
+      "opts": [
+        "Usare più valutatori e affiancarla allo user testing",
+        "Usarla al posto dello user testing",
+        "Usare un solo valutatore molto esperto",
+        "Usare più euristiche possibile, oltre 30"
+      ],
+      "why": "Si consiglia di avere diversi valutatori, per ridurre l'impatto della conoscenza del singolo, e di usare la valutazione euristica insieme ad altri metodi, in particolare lo user testing. Non può sostituire la valutazione con utenti reali. Le euristiche sono in genere tra 5 e 10."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Euristica e walkthrough",
+      "q": "Cosa distingue il cognitive walkthrough dalla valutazione euristica?",
+      "opts": [
+        "Segue passo passo un compito con domande fisse",
+        "Coinvolge sempre utenti reali in laboratorio",
+        "Si basa sulle dieci euristiche di Nielsen",
+        "Si usa solo dopo il rilascio del prodotto"
+      ],
+      "why": "Entrambi sono ispezioni senza utenti, ma il cognitive walkthrough è altamente strutturato: esamina ogni singolo passaggio di un compito simulando un nuovo utente e rispondendo a quattro domande stabilite. La valutazione euristica invece usa una lista di principi generali per valutare gli elementi dell'interfaccia."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Euristica 1",
+      "q": "Un form non va avanti ma non dice quale campo è sbagliato. Quale euristica è violata in primo luogo?",
+      "opts": [
+        "Visibilità dello stato del sistema",
+        "Estetica e design minimalista",
+        "Flessibilità ed efficienza d'uso",
+        "Documentazione di supporto"
+      ],
+      "why": "È l'esempio delle slide: il risultato della compilazione del form non è chiaro, la pagina non prosegue e non si capisce dove sia il dato mancante. Manca il feedback sullo stato del sistema. Anche l'euristica 9 sui messaggi di errore è coinvolta, ma il problema primario è la mancanza di informazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Euristica 2",
+      "q": "Un'app per anziani usa termini come cache e token nei menu. Quale euristica è violata?",
+      "opts": [
+        "Corrispondenza tra sistema e mondo reale",
+        "Libertà e controllo all'utente",
+        "Riconoscimento piuttosto che rievocazione",
+        "Coerenza e standard"
+      ],
+      "why": "Il design dovrebbe parlare la lingua degli utenti specifici, con parole e concetti a loro familiari invece del gergo specialistico: ciò che è familiare per il progettista può non esserlo per loro. Termini tecnici in un'app per anziani violano la corrispondenza con il mondo reale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Euristica 3",
+      "q": "Un'app fa partire una lunga animazione che non si può saltare. Quale euristica è violata?",
+      "opts": [
+        "Libertà e controllo all'utente",
+        "Visibilità dello stato del sistema",
+        "Prevenzione dell'errore",
+        "Aiuto nella diagnosi degli errori"
+      ],
+      "why": "Tra gli aspetti della libertà e controllo c'è la possibilità di saltare passaggi non necessari, e le slide citano proprio le lunghe animazioni. L'utente dovrebbe sempre poter uscire o andare avanti senza dover attraversare un processo lungo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Euristica 4",
+      "q": "In un sito il blu indica i pulsanti cliccabili, ma in alcune pagine è usato per titoli statici. Cosa è violato?",
+      "opts": [
+        "La coerenza interna",
+        "La coerenza esterna",
+        "La corrispondenza con il mondo reale",
+        "Il design minimalista"
+      ],
+      "why": "Se un colore è usato per segnalare i pulsanti d'azione, usarlo per titoli statici rompe la convenzione interna al prodotto: l'utente non può più usarlo per trovare gli elementi cliccabili. È una violazione della coerenza interna; quella esterna riguarda il confronto con altri prodotti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Euristica 5",
+      "q": "Scrivi 21 invece di 12 nella quantità di un ordine per distrazione. Che tipo di errore è e come lo preveniresti?",
+      "opts": [
+        "Uno slip; con vincoli o suggerimenti",
+        "Un mistake; capendo il modello mentale",
+        "Uno slip; con un tutorial più lungo",
+        "Un mistake; con messaggi di errore in rosso"
+      ],
+      "why": "Scambiare due cifre senza volerlo è un'azione errata non intenzionale, cioè uno slip, come l'esempio 12 contro 21 delle slide. Si previene con vincoli, valori preimpostati o suggerimenti. Il mistake sarebbe un'azione voluta basata su un modello mentale sbagliato."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Euristica 5",
+      "q": "Un utente scorre verso l'alto pensando di alzare il volume, ma quel controllo va scorso a destra. Che errore è?",
+      "opts": [
+        "Un mistake, da modello mentale errato",
+        "Uno slip, dovuto a disattenzione",
+        "Un falso problema emerso dall'ispezione",
+        "Un errore di pura esecuzione motoria"
+      ],
+      "why": "L'utente ha pianificato proprio quell'azione, ma il suo modello mentale di come funziona il controllo è sbagliato: è un mistake. Le slide citano esempi simili, come scorrere verso l'alto invece che a destra. Si previene comprendendo il modello mentale e rispettando le convenzioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Euristica 6",
+      "q": "Un'app chiede di digitare a memoria il codice di una funzione invece di sceglierla da una lista. Quale euristica viola?",
+      "opts": [
+        "Riconoscimento piuttosto che rievocazione",
+        "Flessibilità ed efficienza d'uso",
+        "Visibilità dello stato del sistema",
+        "Estetica e design minimalista"
+      ],
+      "why": "Obbligare l'utente a produrre l'informazione dalla memoria è rievocazione; farla scegliere da una lista è riconoscimento, più facile perché l'elemento presentato fa da indizio. L'euristica 6 chiede di preferire la scelta tra opzioni e di offrire aiuto nel contesto."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fasi della valutazione euristica",
+      "q": "Durante il periodo di valutazione euristica, cosa dovrebbe fare ciascun valutatore?",
+      "opts": [
+        "Navigare in modo indipendente almeno due volte nell'interfaccia",
+        "Osservare utenti reali mentre usano il prodotto",
+        "Discutere subito con gli altri valutatori",
+        "Compilare un questionario di soddisfazione"
+      ],
+      "why": "Ciascun valutatore naviga in modo indipendente, per 1-2 ore, almeno due volte: una per farsi un'idea del flusso e dello scopo, e una per ispezionare gli elementi alla luce delle euristiche con un obiettivo specifico, come acquistare un biglietto. Il confronto con gli altri avviene nel debriefing."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Cognitive walkthrough",
+      "q": "Nel walkthrough ti chiedi se l'utente vedrà il pulsante giusto per procedere. Quale delle quattro domande è?",
+      "opts": [
+        "Gli utenti noteranno che l'azione corretta è disponibile?",
+        "Gli utenti cercheranno di ottenere il risultato di questa fase?",
+        "Gli utenti assoceranno l'azione al risultato voluto?",
+        "Gli utenti vedranno che hanno fatto progressi?"
+      ],
+      "why": "La seconda domanda del cognitive walkthrough chiede se l'utente noterà che l'azione corretta è disponibile, cioè se l'elemento interattivo è visibile o facile da trovare. La prima riguarda la comprensione dell'obiettivo, la terza l'associazione azione-risultato, la quarta il feedback."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Cognitive walkthrough",
+      "q": "Dopo il click, l'utente non riceve alcun segnale che l'operazione sia riuscita. Quale domanda del walkthrough fallisce?",
+      "opts": [
+        "Gli utenti vedranno che hanno fatto progressi verso l'obiettivo?",
+        "Gli utenti noteranno che l'azione corretta è disponibile?",
+        "Gli utenti cercheranno di ottenere il risultato di questa fase?",
+        "Gli utenti assoceranno l'azione al risultato voluto?"
+      ],
+      "why": "La quarta domanda chiede se, dopo l'azione, gli utenti vedranno che stanno progredendo verso l'obiettivo, cioè se ricevono un feedback adeguato che conferma che l'azione era corretta. Senza alcun segnale questa condizione non è soddisfatta."
+    }
+  ]
+}

@@ -1,0 +1,679 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 8,
+  "titolo_modulo": "Come si sviluppa la motivazione: le teorie di processo",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Le quattro fasi",
+      "q": "Quali sono le quattro fasi dell'azione motivata secondo Hertel e Wittchen (2008)?",
+      "opts": [
+        "Scelta, pianificazione, esecuzione, valutazione",
+        "Bisogno, desiderio, azione, ricompensa",
+        "Direzione, intensità, persistenza, feedback",
+        "Analisi, progettazione, formazione, verifica"
+      ],
+      "why": "Le quattro fasi sequenziali e ricorsive sono scelta, pianificazione degli obiettivi, esecuzione e controllo, valutazione degli esiti. L'esito dell'ultima diventa input della prima nel ciclo successivo. Direzione, intensità e persistenza sono invece le componenti della motivazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Le quattro fasi",
+      "q": "Quale teoria corrisponde alla fase di pianificazione degli obiettivi?",
+      "opts": [
+        "Goal setting di Locke e Latham",
+        "Modello VIE di Vroom",
+        "Teoria dell'equità di Adams",
+        "Teoria dell'autodeterminazione"
+      ],
+      "why": "Alla pianificazione corrisponde il goal setting. Alla scelta corrispondono il modello VIE e la goal orientation, all'esecuzione l'autoregolazione, alla valutazione l'equità di Adams e la giustizia organizzativa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Le quattro fasi",
+      "q": "Quale processo mentale caratterizza la fase di scelta?",
+      "opts": [
+        "Deliberativo",
+        "Implementativo",
+        "Operativo",
+        "Valutativo"
+      ],
+      "why": "Nella scelta il processo è deliberativo: si decide uno scopo in base a preferenze e aspettative. La pianificazione è implementativa, l'esecuzione operativa, la valutazione valutativa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modello VIE",
+      "q": "Qual è la formula della motivazione secondo Vroom?",
+      "opts": [
+        "Valenza × strumentalità × aspettativa",
+        "Valenza + strumentalità + aspettativa",
+        "Bisogno × obiettivo × feedback",
+        "Sforzo − ricompensa + equità"
+      ],
+      "why": "Per Vroom motivazione = valenza × strumentalità × aspettativa. Il prodotto è il punto chiave: se anche un solo fattore è zero, la motivazione è nulla. Una somma non avrebbe questa proprietà."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modello VIE",
+      "q": "«Preferenza, desiderabilità, attrattività di un risultato». A quale componente di Vroom si riferisce?",
+      "opts": [
+        "Valenza",
+        "Strumentalità",
+        "Aspettativa",
+        "Goal commitment"
+      ],
+      "why": "La valenza è preferenza, desiderabilità e attrattività di un risultato, cioè l'importanza attribuita all'esito. La strumentalità è la probabilità che all'azione seguano conseguenze positive, l'aspettativa quanto lo sforzo porterà alla prestazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modello VIE",
+      "q": "Nel modello di Vroom, che cosa si intende per aspettativa?",
+      "opts": [
+        "Quanto lo sforzo si tradurrà nella prestazione desiderata",
+        "Quanto è attraente il risultato da raggiungere",
+        "La probabilità che alla prestazione seguano premi",
+        "Il confronto tra ciò che si dà e ciò che si riceve"
+      ],
+      "why": "L'aspettativa è quanto lo sforzo porterà alla prestazione desiderata, legata alla self-efficacy. L'attrattività del risultato è la valenza, la probabilità di premi la strumentalità, il confronto dare-ricevere è l'equità di Adams."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modello VIE",
+      "q": "Nel modello di Vroom, che cosa si intende per strumentalità?",
+      "opts": [
+        "La probabilità che all'azione seguano conseguenze positive",
+        "La convinzione che l'impegno porti alla prestazione",
+        "L'importanza che si dà a un certo risultato",
+        "La capacità di usare bene gli strumenti di lavoro"
+      ],
+      "why": "La strumentalità è la probabilità percepita che, compiuta l'azione, arrivino conseguenze positive, estrinseche o di soddisfacimento dei bisogni. Per esempio credere che trovare lavoro porti denaro e nuove relazioni."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Goal orientation",
+      "q": "Che cos'è la goal orientation?",
+      "opts": [
+        "Credenze stabili sullo stile con cui si orientano gli scopi",
+        "Una tecnica per fissare obiettivi SMART in azienda",
+        "Una regola per valutare se i premi sono equi tra colleghi",
+        "Il confronto tra la propria prestazione e quella altrui"
+      ],
+      "why": "La goal orientation è un sistema di credenze relativamente stabile sullo stile con cui ciascuno orienta i propri scopi. L'accento è disposizionale, a differenza del modello VIE. Gli obiettivi SMART appartengono al management by objectives."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Goal orientation",
+      "q": "Quali sono i tre orientamenti della goal orientation?",
+      "opts": [
+        "Apprendimento, performance, evitamento",
+        "Intrinseco, estrinseco, amotivazione",
+        "Individuale, di gruppo, organizzativo",
+        "Valenza, strumentalità, aspettativa"
+      ],
+      "why": "Gli orientamenti sono all'apprendimento (scoperta, sfida), alla performance (mostrare la propria capacità) e all'evitamento della performance (scopi non sfidanti per non essere valutati)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Goal setting",
+      "q": "Secondo il goal setting, quali caratteristiche hanno gli obiettivi motivanti?",
+      "opts": [
+        "Specifici, sfidanti, misurabili",
+        "Generici, facili e flessibili nel tempo",
+        "Vaghi, ambiziosi e senza scadenza",
+        "Imposti dall'alto e non discutibili"
+      ],
+      "why": "Gli obiettivi motivanti sono specifici (chiari, non generici), sfidanti ma raggiungibili (difficoltà commisurata alla persona) e misurabili. Già la sola presenza di un obiettivo può motivare."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Goal setting",
+      "q": "Quale di queste NON è una caratteristica degli obiettivi motivanti?",
+      "opts": [
+        "Attendibili",
+        "Specifici",
+        "Raggiungibili",
+        "Misurabili"
+      ],
+      "why": "È la domanda Wooclap: gli obiettivi devono essere specifici, misurabili, attivabili, raggiungibili e temporizzabili. «Attendibili» non fa parte delle caratteristiche."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Goal setting",
+      "q": "Quali processi cognitivi attivano gli obiettivi specifici e sfidanti?",
+      "opts": [
+        "Focalizzazione, intensità, persistenza, strategie",
+        "Monitoraggio, autovalutazione, reazione interna",
+        "Scelta, investimento, azione, valutazione",
+        "Attenzione, memoria, linguaggio, percezione"
+      ],
+      "why": "Obiettivi chiari e sfidanti attivano focalizzazione, intensità dello sforzo, persistenza e ideazione di strategie d'azione. Monitoraggio, autovalutazione e reazione interna sono invece le attività dell'autoregolazione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Goal setting",
+      "q": "Che cosa si intende per goal commitment?",
+      "opts": [
+        "Sentirsi obbligati a perseguire un obiettivo di valore",
+        "Firmare un contratto che stabilisce gli obiettivi",
+        "Ricevere un premio al raggiungimento dell'obiettivo",
+        "Accettare un obiettivo imposto per paura di sanzioni"
+      ],
+      "why": "Il goal commitment è sentirsi intrinsecamente obbligati a perseguire un obiettivo, anche davanti agli ostacoli, perché lo si considera di valore e coerente con i propri scopi. Nasce dalla partecipazione e dalla legittimazione di chi fissa gli obiettivi, non dalla paura."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Goal setting",
+      "q": "Che cosa significa l'acronimo SMART nel management by objectives?",
+      "opts": [
+        "Specifici, Misurabili, Attivabili, Raggiungibili, Temporizzabili",
+        "Semplici, Motivanti, Ambiziosi, Realistici, Tempestivi e Utili",
+        "Sfidanti, Monitorati, Accettati, Retribuiti e Tracciabili",
+        "Strategici, Mirati, Attendibili, Rapidi, Tecnici e Chiari"
+      ],
+      "why": "Gli obiettivi SMART sono Specifici, Misurabili, Attivabili (perseguiti con azioni concrete), Raggiungibili (basati su risorse disponibili) e Temporizzabili (con scadenze chiare). Il management by objectives è di Drucker (1954)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Goal setting",
+      "q": "Che cos'è la balanced scorecard (Kaplan e Norton, 1992)?",
+      "opts": [
+        "Uno strumento che traduce la strategia in misure",
+        "Un questionario sulla giustizia organizzativa percepita",
+        "Un modello per misurare la personalità dei manager",
+        "Una scala per valutare la soddisfazione dei clienti"
+      ],
+      "why": "La balanced scorecard traduce missione e strategia aziendale in un insieme completo di misure della prestazione, integrando obiettivi individuali, di reparto, di divisione e dell'organizzazione. È un'applicazione del goal setting."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Autoregolazione",
+      "q": "Quali attività include l'autoregolazione?",
+      "opts": [
+        "Monitoraggio, autovalutazione, reazione",
+        "Focalizzazione, intensità, persistenza",
+        "Scelta, pianificazione, valutazione",
+        "Valenza, strumentalità, aspettativa"
+      ],
+      "why": "L'autoregolazione comprende monitoraggio (raccogliere informazioni sul proprio procedere), autovalutazione (confronto con standard tramite feedback) e reazione interna (emozioni, autogratificazione, aggiustamenti)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Autoregolazione",
+      "q": "Che cosa si intende per allocazione delle risorse?",
+      "opts": [
+        "Decidere quanta energia e tempo dare a ogni piano",
+        "Distribuire il budget aziendale tra i reparti",
+        "Assegnare i dipendenti ai diversi turni di lavoro",
+        "Dividere i premi in base ai risultati ottenuti"
+      ],
+      "why": "Per orientare l'azione le persone devono allocare risorse scarse: quanto tempo, energia cognitiva, attenzione, sforzo fisico e perseveranza dedicare a diversi piani, in che direzione e per quanto tempo. Non si tratta di budget o turni aziendali."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Autoregolazione",
+      "q": "Che cosa si intende per proattività negli studi motivazionali?",
+      "opts": [
+        "Comportamenti autonomi orientati al cambiamento",
+        "Reazioni rapide alle richieste del proprio capo",
+        "Rispetto rigoroso delle procedure aziendali",
+        "Accettazione passiva degli obiettivi assegnati"
+      ],
+      "why": "La proattività è la tendenza a mettere in atto comportamenti generati in modo autonomo, senza pressioni esterne, orientati al futuro e al cambiamento. Reagire alle richieste o accettare passivamente è il contrario."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Teoria dell'equità",
+      "q": "Su che cosa si costruisce il sentimento di iniquità nella teoria di Adams?",
+      "opts": [
+        "Sul confronto sociale",
+        "Sul contratto scritto",
+        "Sulla personalità",
+        "Sul livello di stipendio assoluto"
+      ],
+      "why": "La teoria dell'equità si basa sul confronto sociale: il rapporto tra ciò che si dà e ciò che si riceve viene confrontato con altri significativi in situazioni simili o con un'immagine ideale. Non è un bilancio contabile assoluto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Giustizia organizzativa",
+      "q": "Quali forme distingue la teoria della giustizia organizzativa?",
+      "opts": [
+        "Distributiva, procedurale, interpersonale",
+        "Retributiva, contrattuale, sociale",
+        "Formale, informale, gerarchica",
+        "Individuale, di gruppo, organizzativa"
+      ],
+      "why": "La giustizia organizzativa (Greenberg e Colquitt, 2005) distingue giustizia distributiva, procedurale e interpersonale; lo strumento delle slide aggiunge quella informativa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Contratto psicologico",
+      "q": "Che cos'è il contratto psicologico?",
+      "opts": [
+        "Le credenze sugli obblighi reciproci non scritti",
+        "Il contratto di lavoro firmato al momento dell'assunzione",
+        "Un accordo scritto firmato con lo psicologo aziendale",
+        "Le regole formali del sistema premiante"
+      ],
+      "why": "Il contratto psicologico (Rousseau) è il sistema di credenze sugli obblighi reciproci, non scritti, tra lavoratore e organizzazione. Non è il contratto formale né un accordo scritto."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Contratto psicologico",
+      "q": "Che cosa si intende per downsizing?",
+      "opts": [
+        "Una ristrutturazione con riduzione del personale",
+        "Una riduzione degli obiettivi di produzione",
+        "Un passaggio a contratti part-time per tutti",
+        "Una riduzione degli spazi degli uffici"
+      ],
+      "why": "Il downsizing è una ristrutturazione aziendale con riduzione del personale per aumentare l'efficienza. Sui sopravvissuti produce calo della motivazione, stress, insicurezza e rottura del contratto psicologico."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modello VIE",
+      "q": "Perché nel modello di Vroom basta un fattore a zero per annullare la motivazione?",
+      "opts": [
+        "Perché i tre fattori si moltiplicano",
+        "Perché i fattori si sommano",
+        "Perché conta solo l'aspettativa",
+        "Perché la valenza prevale sugli altri"
+      ],
+      "why": "La formula è moltiplicativa: se anche uno solo tra valenza, strumentalità e aspettativa è zero, il prodotto è zero. I tre livelli modulano l'intensità ma devono essere tutti presenti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Modello VIE",
+      "q": "Con quale costrutto del capitolo 5 è legata l'aspettativa di Vroom?",
+      "opts": [
+        "Con la self-efficacy",
+        "Con l'estroversione",
+        "Con la stabilità relativa",
+        "Con il locus of control esterno"
+      ],
+      "why": "L'aspettativa riguarda le condizioni percepite di realizzabilità di un piano, cioè quanto si crede che il proprio sforzo porterà alla prestazione: è legata alla self-efficacy."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Goal orientation",
+      "q": "Che differenza c'è tra goal orientation e modello VIE?",
+      "opts": [
+        "Una guarda alla persona, l'altro alla situazione",
+        "Il VIE è disposizionale, la goal orientation situazionale",
+        "Riguardano fasi diverse: pianificazione e valutazione",
+        "Non c'è differenza: sono la stessa teoria"
+      ],
+      "why": "Entrambe appartengono alla fase di scelta, ma la goal orientation pone l'accento sulla persona (credenze stabili), mentre il VIE sul calcolo legato alla situazione. Per questo formazione e feedback andrebbero calibrati sull'orientamento di ciascuno."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Goal setting",
+      "q": "Quali condizioni di contesto fanno funzionare davvero gli obiettivi?",
+      "opts": [
+        "Accettazione e condivisione, feedback, self-efficacy",
+        "Premi alti, scadenze strette, controllo continuo",
+        "Obiettivi facili, nessun feedback, autonomia totale",
+        "Obiettivi segreti, valutazione annuale, sanzioni"
+      ],
+      "why": "Le tre condizioni sono accettazione e condivisione da parte del lavoratore (goal commitment), feedback su quantità e qualità del lavoro e self-efficacy, che fa rispondere meglio agli obiettivi sfidanti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Goal setting",
+      "q": "Come si ottiene il goal commitment?",
+      "opts": [
+        "Con partecipazione e fonti legittime",
+        "Con premi in denaro molto elevati",
+        "Con obiettivi facili da raggiungere",
+        "Con controlli frequenti e sanzioni"
+      ],
+      "why": "Il goal commitment nasce dalla partecipazione attiva alla definizione dei piani e dalla legittimazione di chi fissa gli obiettivi, una fonte attendibile, non arbitraria e giusta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Goal setting",
+      "q": "Quale limite del goal setting viene sottolineato a lezione?",
+      "opts": [
+        "I compiti immateriali sono difficili da misurare",
+        "Non ha alcuna conferma empirica solida",
+        "Funziona solo con obiettivi molto facili",
+        "Riduce sempre la motivazione intrinseca dei lavoratori"
+      ],
+      "why": "La teoria ha molte conferme, ma le slide chiudono con una domanda: e i compiti immateriali come relazione, cura e creatività? Sono difficili da tradurre in obiettivi misurabili, e il misurabile rischia di oscurare ciò che conta. Inoltre non funziona ovunque se introdotta male."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Autoregolazione",
+      "q": "Perché l'autoregolazione conta sempre di più nel lavoro di oggi?",
+      "opts": [
+        "Perché aumentano discrezionalità e autonomia",
+        "Perché aumenta il controllo esterno dei capi reparto",
+        "Perché i compiti diventano più semplici",
+        "Perché diminuisce il bisogno di obiettivi"
+      ],
+      "why": "Con più discrezionalità e autonomia c'è meno controllo esterno, quindi serve più controllo interno: è l'autoregolazione a mantenere il comportamento orientato allo scopo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Autoregolazione",
+      "q": "Che ruolo ha la self-efficacy nel processo di autoregolazione?",
+      "opts": [
+        "È insieme risorsa ed esito del processo",
+        "È solo una risorsa iniziale che non cambia",
+        "È soltanto un esito finale del processo",
+        "Non ha alcun ruolo nell'autoregolazione"
+      ],
+      "why": "La self-efficacy è insieme risorsa ed esito: favorisce obiettivi sfidanti e senso di controllo, ma è rimessa alla prova da successi e fallimenti. Da questo doppio ruolo nasce una spirale virtuosa o viziosa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Teoria dell'equità",
+      "q": "Quali principi sono all'opera nella teoria dell'equità?",
+      "opts": [
+        "Strumentale, sociale e morale",
+        "Distributivo, procedurale e informativo",
+        "Intrinseco, estrinseco e introiettato",
+        "Cognitivo, affettivo e comportamentale"
+      ],
+      "why": "I tre principi sono strumentale («voglio quanto mi spetta»), sociale («mi aspetto quanto è dato a simili a me») e morale («voglio essere trattato in modo giusto»). Distributiva, procedurale e informativa sono forme di giustizia organizzativa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Teoria dell'equità",
+      "q": "Come reagisce una persona che percepisce iniquità secondo Adams?",
+      "opts": [
+        "Si attiva per ristabilire l'equilibrio",
+        "Aumenta sempre l'impegno nel lavoro",
+        "Non cambia nulla nel suo comportamento",
+        "Chiede subito una promozione"
+      ],
+      "why": "Quando il bilancio pende la persona si attiva per ristabilirlo: modificando input o risultati, cambiando i riferimenti del confronto, rivalutando il bilancio o abbandonando. Aumentare l'impegno non è la reazione tipica a un'iniquità sfavorevole."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Giustizia organizzativa",
+      "q": "Che differenza c'è tra teoria dell'equità e teoria della giustizia organizzativa?",
+      "opts": [
+        "La seconda allarga lo sguardo dall'individuo all'organizzazione",
+        "La prima riguarda l'organizzazione, la seconda l'individuo",
+        "Sono identiche, cambiano solo gli autori",
+        "La prima riguarda solo lo stipendio"
+      ],
+      "why": "La giustizia organizzativa allarga lo sguardo dall'individuo al contesto organizzativo degli scambi: come vengono distribuite le risorse influenza fiducia e coinvolgimento. Adams guarda al confronto individuale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Giustizia organizzativa",
+      "q": "Quale dimensione aggiunge lo strumento di misura presentato nelle slide?",
+      "opts": [
+        "La giustizia informativa",
+        "La giustizia retributiva",
+        "La giustizia morale",
+        "La giustizia sociale"
+      ],
+      "why": "Oltre a distributiva, procedurale e interpersonale, lo strumento aggiunge la giustizia informativa: sincerità, spiegazioni esaurienti sulle procedure, dettagli comunicati in tempo utile."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Giustizia organizzativa",
+      "q": "Che cosa insegna il caso del sistema premiante basato sui KPI?",
+      "opts": [
+        "Un sistema corretto non motiva se non pare giusto",
+        "Un sistema basato sui KPI motiva sempre tutti i dipendenti",
+        "Contano solo i premi distribuiti, non le regole",
+        "I manager lo percepiscono come il meno chiaro"
+      ],
+      "why": "Tutti sapevano che il sistema esisteva, ma pochi lo ritenevano chiaro e per gli amministrativi l'equità era zero. Un sistema formalmente corretto non motiva se non è percepito come chiaro e giusto. I manager, più coinvolti, lo conoscevano meglio."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Contratto psicologico",
+      "q": "Che cosa succede quando il contratto psicologico non viene rispettato?",
+      "opts": [
+        "Disagio, sfiducia e calo del rendimento",
+        "Aumento della fiducia nell'organizzazione",
+        "Maggiori comportamenti di cittadinanza organizzativa",
+        "Nessun effetto, perché non è scritto"
+      ],
+      "why": "La violazione genera disagio emotivo, atteggiamenti negativi come sfiducia e cinismo, meno comportamenti di cittadinanza, calo del rendimento e turnover. Il fatto che non sia scritto non lo rende meno importante."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Contratto psicologico",
+      "q": "Che cosa caratterizza un contratto psicologico transizionale?",
+      "opts": [
+        "Fasi di passaggio e crisi, con alta incertezza",
+        "Lungo termine basato su fiducia e lealtà",
+        "Scambio immediato di salario per prestazione",
+        "Mix equilibrato di aspetti diversi"
+      ],
+      "why": "Il contratto transizionale riguarda fasi di passaggio e crisi con alta incertezza. Quello relazionale è di lungo termine e fondato su fiducia, il transazionale è uno scambio immediato, il bilanciato è misto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Contratto psicologico",
+      "q": "Quali effetti ha il downsizing sui lavoratori che restano?",
+      "opts": [
+        "Calo di motivazione, stress e insicurezza",
+        "Più motivazione grazie alla minore concorrenza interna",
+        "Nessun effetto, riguarda solo chi esce",
+        "Più soddisfazione per il carico ridotto"
+      ],
+      "why": "Oltre ai benefici attesi, il downsizing produce effetti collaterali sui sopravvissuti: calo della motivazione, stress, insicurezza, rottura del contratto psicologico e della fiducia."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Le quattro fasi",
+      "q": "Decido di superare un esame, fisso i capitoli settimanali, studio controllando i progressi, prendo 17 e rivedo il metodo. Che cosa descrive?",
+      "opts": [
+        "Le quattro fasi dell'azione motivata",
+        "Il modello VIE di Vroom applicato allo studio",
+        "Le tre attività dell'autoregolazione",
+        "Le strategie per ridurre l'iniquità"
+      ],
+      "why": "È l'esempio degli appunti: scelta, pianificazione, esecuzione e valutazione. Il voto finale alimenta il ciclo successivo, perché le fasi sono ricorsive."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modello VIE",
+      "q": "Luca vuole molto quel lavoro e sa che lo pagherebbe bene, ma è convinto che non lo assumeranno mai. Cosa prevede Vroom?",
+      "opts": [
+        "Motivazione nulla, perché l'aspettativa è zero",
+        "Motivazione alta, perché la valenza è alta",
+        "Motivazione media, compensata dalla strumentalità",
+        "Motivazione alta, perché lo stipendio conta di più"
+      ],
+      "why": "Valenza e strumentalità sono alte, ma l'aspettativa che lo sforzo porti al risultato è nulla: nella formula moltiplicativa la motivazione è zero, e Luca non si attiverà."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Modello VIE",
+      "q": "Sara sa che studiando passerà l'esame, ma pensa che il titolo non le servirà a nulla. Quale fattore di Vroom è basso?",
+      "opts": [
+        "La strumentalità",
+        "L'aspettativa",
+        "La valenza",
+        "Il goal commitment"
+      ],
+      "why": "Sara crede che l'impegno porti alla prestazione (aspettativa alta), ma non che la prestazione porti conseguenze positive: è bassa la strumentalità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Goal orientation",
+      "q": "Un dipendente dice: «Cerco spesso occasioni per sviluppare nuove abilità». Quale orientamento?",
+      "opts": [
+        "All'apprendimento",
+        "Alla performance",
+        "All'evitamento della performance",
+        "Estrinseco"
+      ],
+      "why": "Cercare occasioni di sviluppare abilità e conoscenze è l'item dell'orientamento all'apprendimento, vicino alla motivazione intrinseca. Quello alla performance cerca di dimostrare la propria capacità agli altri."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Goal orientation",
+      "q": "Una collega dice: «Preferisco evitare situazioni in cui potrei fare brutta figura». Quale orientamento?",
+      "opts": [
+        "All'evitamento della performance",
+        "Alla dimostrazione di sé",
+        "All'apprendimento continuo",
+        "All'autodeterminazione"
+      ],
+      "why": "Evitare situazioni in cui si rischiano prestazioni scadenti è l'orientamento all'evitamento della performance: scopi non sfidanti per non esporsi a valutazioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Goal orientation",
+      "q": "Un venditore cerca di capire cosa serve per dimostrare al capo quanto vale. Quale orientamento?",
+      "opts": [
+        "Alla performance",
+        "All'apprendimento",
+        "All'evitamento della performance",
+        "Alla relazione"
+      ],
+      "why": "Mostrare la propria capacità ed essere valutati bene secondo standard esterni è l'orientamento alla performance, con scopi normativi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Goal setting",
+      "q": "Un capo dice: «Fate del vostro meglio». Che cosa direbbe il goal setting?",
+      "opts": [
+        "L'obiettivo è troppo generico per motivare",
+        "È l'obiettivo ideale perché lascia libertà",
+        "Va bene se il capo è molto stimato",
+        "Va bene se ci sono premi in denaro"
+      ],
+      "why": "Secondo Locke e Latham gli obiettivi motivanti devono essere specifici e misurabili: «fate del vostro meglio» è generico e non permette di valutarne il conseguimento."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Goal setting",
+      "q": "«Aumentare le vendite del 10% entro giugno, con un piano di azioni e le risorse attuali». Che obiettivo è?",
+      "opts": [
+        "Un obiettivo SMART",
+        "Un obiettivo troppo generico",
+        "Un obiettivo di evitamento",
+        "Un obiettivo solo strumentale"
+      ],
+      "why": "È specifico, misurabile (10%), attivabile (piano di azioni), raggiungibile (risorse disponibili) e temporizzabile (entro giugno): un obiettivo SMART del management by objectives."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Autoregolazione",
+      "q": "Uno studente confronta il voto della simulazione con quello della volta prima. Quale attività di autoregolazione?",
+      "opts": [
+        "Autovalutazione",
+        "Monitoraggio",
+        "Reazione interna",
+        "Allocazione delle risorse"
+      ],
+      "why": "Confrontare la propria prestazione con standard personali o prestazioni precedenti è autovalutazione. Il monitoraggio raccoglie informazioni, la reazione interna sono le risposte emotive e gli aggiustamenti che seguono."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Autoregolazione",
+      "q": "Dopo un brutto voto una studentessa si sente frustrata e decide di cambiare metodo di studio. Quale attività?",
+      "opts": [
+        "Reazione interna",
+        "Monitoraggio",
+        "Autovalutazione",
+        "Goal commitment"
+      ],
+      "why": "Le risposte emotive, l'autogratificazione o autopunizione e gli aggiustamenti del comportamento sono la reazione interna, che segue monitoraggio e autovalutazione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Teoria dell'equità",
+      "q": "Uno studente pensa di aver preso un voto ingiusto e decide di studiare meno la prossima volta. Quale strategia?",
+      "opts": [
+        "Modifica di input o risultati",
+        "Modifica dei riferimenti",
+        "Modifica del bilancio risorse/risultati",
+        "Abbandono"
+      ],
+      "why": "Ridurre l'impegno è modificare gli input, una delle strategie per ristabilire l'equità. Copiare sarebbe un modo per aumentare i risultati, nella stessa strategia."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Teoria dell'equità",
+      "q": "Uno studente dice: «Il mio collega ha preso 27, ma a quasi tutti è andata male». Quale strategia?",
+      "opts": [
+        "Modifica dei riferimenti",
+        "Modifica di input o risultati",
+        "Modifica del bilancio risorse/risultati",
+        "Abbandono"
+      ],
+      "why": "Cambiare le persone con cui confrontarsi, guardando a chi è andato male invece che al collega con 27, è la modifica dei riferimenti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Teoria dell'equità",
+      "q": "Dopo un voto basso uno studente pensa: «Forse non avevo studiato così tanto». Quale strategia?",
+      "opts": [
+        "Modifica del bilancio risorse/risultati",
+        "Modifica dei riferimenti del confronto",
+        "Modifica di input o risultati",
+        "Abbandono dell'organizzazione"
+      ],
+      "why": "Rivalutare il valore del proprio sforzo o del risultato, senza cambiare né l'impegno né il confronto, è la modifica del bilancio risorse/risultati."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Giustizia organizzativa",
+      "q": "Un dipendente dice: «Ho potuto esprimere il mio punto di vista e fare appello». Di quale giustizia parla?",
+      "opts": [
+        "Procedurale",
+        "Distributiva",
+        "Interpersonale",
+        "Informativa"
+      ],
+      "why": "Poter esprimere la propria opinione e fare appello, con procedure coerenti e senza pregiudizi, riguarda la giustizia procedurale. La distributiva riguarda il risultato, l'interpersonale il rispetto, l'informativa le spiegazioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Giustizia organizzativa",
+      "q": "«Il responsabile mi ha spiegato le procedure in modo esauriente e in tempo utile». Quale giustizia?",
+      "opts": [
+        "Informativa",
+        "Procedurale",
+        "Interpersonale",
+        "Distributiva"
+      ],
+      "why": "Sincerità, spiegazioni esaurienti e dettagli comunicati in tempo utile sono gli item della giustizia informativa, la quarta dimensione dello strumento presentato nelle slide."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Giustizia organizzativa",
+      "q": "«Il premio che ho ricevuto riflette il mio contributo ed è proporzionato al carico di lavoro». Quale giustizia?",
+      "opts": [
+        "Distributiva",
+        "Procedurale",
+        "Informativa",
+        "Interpersonale"
+      ],
+      "why": "Che il risultato rifletta sforzo, carico e contributo è la giustizia distributiva: i benefici sono distribuiti in modo equo e conforme alle attese."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Giustizia organizzativa",
+      "q": "A un esame lo studente dice: «Le modalità erano note e i criteri di calcolo espliciti». A quale giustizia corrisponde?",
+      "opts": [
+        "Procedurale",
+        "Distributiva",
+        "Interpersonale",
+        "Strumentale"
+      ],
+      "why": "Nell'esercizio in aula, regole chiare e applicate bene, come modalità note e criteri espliciti, corrispondono alla correttezza delle procedure. La coerenza tra impegno e voto sarebbe l'equità del risultato."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Contratto psicologico",
+      "q": "Un'azienda in crisi chiede sacrifici temporanei promettendo il rilancio. Che tipo di contratto psicologico è?",
+      "opts": [
+        "Transizionale",
+        "Relazionale",
+        "Transazionale",
+        "Bilanciato"
+      ],
+      "why": "Le situazioni di passaggio vissute per far fronte a crisi economiche, con alta incertezza, riguardano il contratto transizionale."
+    }
+  ]
+}

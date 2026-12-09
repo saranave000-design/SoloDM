@@ -1,0 +1,1242 @@
+{
+  "materia": "Metodologia della ricerca qualitativa",
+  "modulo": 2,
+  "titolo_modulo": "Della Porta, L'intervista qualitativa (cap. 1, 4, 6)",
+  "domande": [
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 1,
+      "argomento": "Ruolo dell'intervista qualitativa",
+      "q": "Secondo Della Porta, a cosa serve soprattutto l'intervista qualitativa nella ricerca empirica?",
+      "opts": [
+        "Ad accumulare conoscenze utili ad affrontare problemi reali",
+        "A verificare teorie astratte con misure standardizzate",
+        "A calcolare la diffusione di un fenomeno nella popolazione",
+        "A sostituire del tutto l'osservazione partecipante"
+      ],
+      "why": "L'autrice dice che l'intervista qualitativa aiuta più ad accumulare conoscenze utili per problemi reali che a verificare teorie astratte. Ha un ruolo centrale sia come metodo principale sia dentro strategie di triangolazione. Misurare la diffusione di un fenomeno è un obiettivo tipico della ricerca quantitativa."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Regole della ricerca qualitativa",
+      "q": "Tra quali due estremi oscilla, secondo il testo, l'approccio alla ricerca qualitativa?",
+      "opts": [
+        "Rifiuto delle regole e imitazione delle regole quantitative",
+        "Uso esclusivo di interviste e uso esclusivo di osservazione",
+        "Approccio deduttivo puro e approccio statistico più rigido",
+        "Adesione al positivismo e adesione all'approccio umanista"
+      ],
+      "why": "Mentre la ricerca quantitativa ha sviluppato standard condivisi, quella qualitativa oscilla tra due estremi. Da una parte nega le regole in nome della creatività, dall'altra imita le regole quantitative in nome di una presunta scientificità. Il manuale nasce proprio per colmare la mancanza di indicazioni d'uso."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 1,
+      "argomento": "Definizione del metodo qualitativo",
+      "q": "Perché il metodo qualitativo viene spesso considerato una categoria residuale?",
+      "opts": [
+        "Perché è definito dal suo non essere metodo quantitativo",
+        "Perché si usa solo quando mancano fondi per i sondaggi",
+        "Perché è nato dopo il metodo quantitativo e lo completa",
+        "Perché si applica solo ai casi rimasti fuori dal campione"
+      ],
+      "why": "Il metodo qualitativo è molto composito e viene spesso definito per negazione, come ciò che non è quantitativo (Silverman 2006). Per questo si parla di metodi qualitativi al plurale. Grahame osserva che questa definizione è vera ma poco significativa: serve qualcosa di più di una negazione."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 1,
+      "argomento": "Definizione del metodo qualitativo",
+      "q": "Quali tecniche rientrano tra i metodi qualitativi, intesi come espansione del metodo etnografico?",
+      "opts": [
+        "Osservazione partecipante, interviste in profondità, analisi di documenti",
+        "Sondaggi telefonici, questionari postali, esperimenti di laboratorio",
+        "Scale Likert, test psicometrici, analisi fattoriale",
+        "Campionamento casuale, regressione, analisi della varianza"
+      ],
+      "why": "Il testo elenca osservazione partecipante, interviste in profondità, analisi di documenti, studio di caso e perfino costruzione di modelli analitici. Sono tecniche diverse, unite dall'approfondimento di pochi casi. Sondaggi, scale ed esperimenti appartengono invece alla tradizione quantitativa."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 1,
+      "argomento": "Metodo, metodologia, epistemologia, ontologia",
+      "q": "Che cosa si intende per metodologia nel testo di Della Porta?",
+      "opts": [
+        "La strategia che collega la scelta del metodo allo scopo della ricerca",
+        "I mezzi concreti usati per raccogliere le informazioni sul campo",
+        "La teoria su come possiamo conoscere la realtà sociale",
+        "La riflessione sull'esistenza di un mondo oggettivamente conoscibile"
+      ],
+      "why": "Il metodo riguarda i mezzi di raccolta delle informazioni, la metodologia l'approccio generale che collega il metodo allo scopo della ricerca. L'epistemologia è la teoria della conoscenza, cioè come possiamo conoscere la realtà. L'ontologia, a un livello ancora più astratto, riflette sull'esistenza di un mondo oggettivamente conoscibile."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Metodo, metodologia, epistemologia, ontologia",
+      "q": "Di cosa si occupa l'ontologia, a differenza dell'epistemologia?",
+      "opts": [
+        "Dell'esistenza di un mondo oggettivamente conoscibile",
+        "Di come possiamo conoscere la realtà che studiamo",
+        "Della strategia che guida la scelta del metodo",
+        "Delle tecniche per raccogliere e analizzare i dati"
+      ],
+      "why": "L'epistemologia si occupa di come possiamo conoscere la realtà. L'ontologia si pone a un livello più astratto: chiede se esista un mondo oggettivamente conoscibile, cosa difesa dai positivisti e messa in dubbio dagli interpretativisti. Riguarda quindi il rapporto tra concetti e fenomeni reali."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 3,
+      "argomento": "Metodo, metodologia, epistemologia, ontologia",
+      "q": "L'etnometodologia giustifica l'uso del metodo etnografico e si fonda sull'interazionismo simbolico. Cos'è quest'ultimo?",
+      "opts": [
+        "La prospettiva teorica, cioè la base filosofica della metodologia",
+        "Il metodo di raccolta dei dati usato sul campo",
+        "L'ontologia che nega l'esistenza della realtà sociale",
+        "La tecnica di analisi delle interviste trascritte"
+      ],
+      "why": "Nell'esempio di Della Porta l'etnometodologia è la metodologia che giustifica il metodo etnografico. L'interazionismo simbolico è la prospettiva teorica, cioè la base filosofica su cui la metodologia si fonda. La metodologia è poi risonante con un'epistemologia, come il costruttivismo."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Approcci nelle scienze sociali",
+      "q": "Quali quattro approcci distingue la tabella 1.1 combinando ontologia, epistemologia e metodologia?",
+      "opts": [
+        "Positivista, post-positivista, interpretativista e umanista",
+        "Positivista, costruttivista, emozionalista e narrativo",
+        "Realista, neopositivista, narrativo e interpretativista",
+        "Quantitativo, qualitativo, misto e partecipativo"
+      ],
+      "why": "La tabella 1.1, da Della Porta e Keating, distingue approcci positivisti, post-positivisti, interpretativisti e umanisti. Positivista, emozionalista e costruttivista sono invece i tre approcci all'intervista del capitolo 4. Realista, neopositivista e narrativo riguardano le storie di vita."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Stereotipi su qualitativo e quantitativo",
+      "q": "Secondo gli stereotipi della tabella 1.2, come sarebbe la ricerca qualitativa?",
+      "opts": [
+        "Soft, soggettiva, processuale e ideografica",
+        "Hard, oggettiva, statica e nomotetica",
+        "Soft, libera da valori, astratta e nomotetica",
+        "Hard, impegnata, processuale e ideografica"
+      ],
+      "why": "Gli stereotipi (Halfpenny) presentano la ricerca qualitativa come soft, soggettiva, impegnata, speculativa e radicata nell'empiria. La realtà sociale vi appare processuale e costruita dagli attori e lo scopo è ideografico. La ricerca quantitativa sarebbe invece hard, oggettiva, libera da valori, statica e nomotetica."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 1,
+      "argomento": "Stereotipi su qualitativo e quantitativo",
+      "q": "Cosa significa che la ricerca qualitativa punta a una conoscenza ideografica?",
+      "opts": [
+        "Mira a una conoscenza specifica del caso, non generale",
+        "Mira a scoprire leggi generali valide ovunque",
+        "Mira a disegnare mappe concettuali dei dati",
+        "Mira a verificare ipotesi con procedure deduttive"
+      ],
+      "why": "Nello stereotipo, la ricerca quantitativa cerca una conoscenza nomotetica, cioè generale, e quella qualitativa una conoscenza ideografica, cioè specifica. Il testo però avverte che sono stereotipi. Molti ricercatori combinano scetticismo sulle leggi generali e speranza che i casi particolari servano a capirne altri."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Qualitativo e quantitativo: una frattura?",
+      "q": "Cosa pensa l'autrice dell'idea che la scelta tra metodi segua da precise posizioni ontologiche ed epistemologiche?",
+      "opts": [
+        "È palesemente falsa: tra i livelli non c'è un legame così determinato",
+        "È corretta: ogni epistemologia impone un solo metodo possibile",
+        "È corretta solo per la ricerca quantitativa, non per quella qualitativa",
+        "È falsa perché i metodi qualitativi non hanno basi epistemologiche"
+      ],
+      "why": "Della Porta ritiene fuorviante la visione manichea di una frattura tra due poli. Le connessioni tra metodi, metodologie, epistemologie e ontologie esistono ma non sono deterministiche. È palesemente falso che la scelta tra metodi quantitativi e qualitativi sia guidata da questioni ontologiche ed epistemologiche più profonde."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 3,
+      "argomento": "Qualitativo e quantitativo: una frattura?",
+      "q": "La fisica usa due concezioni diverse della luce e fa comunque buona scienza. Cosa vuole mostrare questo esempio?",
+      "opts": [
+        "Che non serve un bagaglio del tutto coerente di ontologie ed epistemologie",
+        "Che le scienze sociali devono imitare le scienze naturali in tutto",
+        "Che le teorie sono valide solo se riflettono fedelmente il mondo",
+        "Che la scienza procede solo per deduzioni da premesse generali"
+      ],
+      "why": "L'esempio, da Keating e Della Porta, critica la tesi che le scienze sociali debbano avere un bagaglio coerente di ontologie ed epistemologie. Le scienze naturali stesse procedono a lungo senza accordo su elementi fondamentali. Si può fare buona scienza anche senza aver risolto quei conflitti."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Becker e Bryman",
+      "q": "Come presenta Howard Becker la ricerca quantitativa e quella qualitativa?",
+      "opts": [
+        "Due stili di lavoro con accenti diversi, che si implicano a vicenda",
+        "Due paradigmi con assunti epistemologici opposti e inconciliabili",
+        "Due fasi successive della stessa ricerca, prima l'una poi l'altra",
+        "Due metodi uguali che differiscono solo per il numero di casi"
+      ],
+      "why": "Becker nega che esistano assunti epistemologici specifici e contrapposti. Parla di due stili di lavoro: uno accentua la comprensione di casi specifici, l'altro le leggi generali dell'interazione sociale. I due stili si implicano: ogni studio di caso poggia su una legge generale e ogni legge presuppone casi che la mostrano."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 3,
+      "argomento": "Becker e Bryman",
+      "q": "Un problema di ricerca richiede di combinare metodi qualitativi e quantitativi. Cosa direbbe Bryman?",
+      "opts": [
+        "Non c'è motivo di evitarlo, salvo tempo, denaro e preferenze personali",
+        "Va evitato, perché i due metodi hanno epistemologie incompatibili",
+        "È possibile solo se si parte sempre dal metodo quantitativo",
+        "È possibile solo se lo decide il committente della ricerca"
+      ],
+      "why": "Per Bryman, anche se un ricercatore può preferire un metodo, quando il problema invita a combinarli non c'è motivo di evitarlo. Restano solo le ragioni ovvie di tempo, denaro e preferenze. Il testo aggiunge che le strategie miste non sono avversate in principio, anche se nella pratica si usano poco."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 1,
+      "argomento": "Disegno di ricerca",
+      "q": "Quali compiti include il disegno di una ricerca secondo il testo?",
+      "opts": [
+        "Selezione del problema e dei casi, riferimenti teorici, concetti e metodi",
+        "Trascrizione, codifica, analisi del contenuto e scrittura del rapporto",
+        "Reclutamento, consenso informato, registrazione e restituzione",
+        "Ipotesi, campionamento casuale, test statistici e generalizzazione"
+      ],
+      "why": "I compiti indicati sono selezione del problema, definizione e riferimenti teorici, selezione dei casi, concettualizzazione e scelta dei metodi. Valgono per entrambi i metodi, ma vengono affrontati in modo in parte diverso. La definizione di disegno di ricerca è di King, Keohane e Verba."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Disegno di ricerca qualitativo e quantitativo",
+      "q": "Secondo la tabella 1.3, come sono i concetti nella ricerca qualitativa rispetto a quella quantitativa?",
+      "opts": [
+        "Orientativi, mentre nella quantitativa sono operazionalizzati",
+        "Operazionalizzati, mentre nella quantitativa sono orientativi",
+        "Definiti a priori, come nella ricerca quantitativa",
+        "Assenti, perché la ricerca qualitativa non usa concetti"
+      ],
+      "why": "Nella ricerca quantitativa i concetti sono operazionalizzati prima della raccolta dati, in un disegno rigido e confirmatorio. Nella qualitativa sono orientativi e vengono costruiti nel corso della ricerca, in un disegno flessibile. La relazione tra teoria e ricerca è emergente."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Selezione dei casi",
+      "q": "Cosa mira a ottenere la selezione dei casi nella ricerca qualitativa?",
+      "opts": [
+        "Criticità e accesso, con una rappresentatività sostanziale",
+        "Rappresentatività statistica della popolazione di riferimento",
+        "Indipendenza dei casi, per poterli trattare come variabili",
+        "Il maggior numero possibile di casi anonimi e confrontabili"
+      ],
+      "why": "Nella ricerca qualitativa la selezione dei casi non mira alla rappresentatività statistica ma alla criticità (e all'accesso). La tabella 1.3 parla di rappresentatività sostanziale e casi paradigmatici. L'indipendenza dei casi e l'aggregazione in variabili sono tipiche della ricerca quantitativa."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 3,
+      "argomento": "Tema della ricerca",
+      "q": "Un ricercatore qualitativo rimanda il più possibile la definizione del tema centrale. Cosa ne dice il testo?",
+      "opts": [
+        "È coerente: molti qualitativi lo sviluppano in interazione con il campo",
+        "È un errore: il tema va fissato prima, come nella ricerca quantitativa",
+        "È accettabile solo per le storie di vita, non per le interviste",
+        "È possibile solo se il tema nasce da un problema teorico preciso"
+      ],
+      "why": "Molti studiosi qualitativi ritengono che la definizione del tema centrale vada ritardata il più possibile, sviluppandola in stretta interazione con il lavoro sul campo. La ricerca qualitativa tende infatti a partire da un problema empirico più che teorico. Nella quantitativa teorie e concetti preesistono invece all'analisi."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Lavoro sul campo e analisi",
+      "q": "Secondo la tabella 1.4, come si analizzano i dati nella ricerca qualitativa?",
+      "opts": [
+        "In modo informale, interpretando, per comprendere i significati",
+        "In modo formale, contando, per verificare relazioni causali",
+        "Con indici di correlazione, per stabilire effetti causali",
+        "Con procedure libere dal contesto, per generalizzare"
+      ],
+      "why": "Nella ricerca qualitativa i dati sono parole, ricchi e approfonditi, e si analizzano in modo informale interpretando. L'obiettivo è la comprensione, l'attenzione va alla classificazione e al significato, legato al contesto. La presentazione privilegia la narrazione densa, non gli indici di correlazione."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 1,
+      "argomento": "Lavoro sul campo e analisi",
+      "q": "Come vede la tradizione qualitativa l'empatia verso le persone studiate?",
+      "opts": [
+        "Non solo inevitabile, ma anche auspicabile",
+        "Un errore da evitare con la massima neutralità",
+        "Accettabile solo nella fase di analisi dei dati",
+        "Utile solo nelle interviste di gruppo"
+      ],
+      "why": "Molti ricercatori qualitativi ritengono necessario avvicinarsi ai soggetti per vedere il mondo con i loro occhi. Una certa empatia è considerata inevitabile e anche auspicabile. Nella ricerca quantitativa il ricercatore è invece distante, un outsider."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 1,
+      "argomento": "Definizione di intervista",
+      "q": "Come viene definita l'intervista nel capitolo 1?",
+      "opts": [
+        "Una conversazione particolare, strutturata e guidata dal ricercatore",
+        "Un questionario con risposte chiuse letto ad alta voce",
+        "Uno scambio libero in cui entrambi propongono argomenti",
+        "Una raccolta di documenti scritti prodotti dall'intervistato"
+      ],
+      "why": "L'intervista è un tipo particolare di conversazione, strutturata e guidata dal ricercatore per stimolare informazioni. È una tecnica per accedere alle osservazioni degli altri. Rispetto a una conversazione normale, chi intervista ha la responsabilità di indirizzare verso i temi della ricerca."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Intervista e conversazione",
+      "q": "Cosa distingue l'intervista qualitativa da una normale conversazione?",
+      "opts": [
+        "L'intervistatore guida verso i temi e di solito non dà la sua opinione",
+        "L'intervistatore e l'intervistato propongono temi a turno",
+        "L'intervistatore segue domande chiuse in un ordine fisso",
+        "L'intervistatore esprime spesso le sue opinioni per stimolare"
+      ],
+      "why": "In una conversazione normale ognuno esprime pensieri e può proporre argomenti. Nell'intervista qualitativa chi risponde dà informazioni e chi intervista indirizza verso i temi della ricerca. L'intervistatore giudica quando una risposta basta e di solito non offre la propria opinione, pur segnalando interesse."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 1,
+      "argomento": "Intervista qualitativa e quantitativa",
+      "q": "Secondo Weiss, cosa caratterizza le interviste qualitative?",
+      "opts": [
+        "Sacrificano l'uniformità delle domande per informazioni più ricche",
+        "Mantengono la stessa formulazione delle domande per tutti",
+        "Usano solo domande chiuse per confrontare le risposte",
+        "Evitano qualsiasi traccia per lasciare libera la conversazione"
+      ],
+      "why": "Weiss definisce qualitative le interviste che sacrificano l'uniformità delle domande per sviluppare informazioni più esaurienti. La distinzione con le quantitative riguarda proprio l'importanza data all'uniformità. Anche le interviste qualitative però si basano di solito su una traccia."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Ruolo attivo delle parti",
+      "q": "Cosa intendono Holstein e Gubrium quando dicono che entrambe le parti sono necessariamente attive?",
+      "opts": [
+        "Il significato si costruisce durante l'incontro, non è solo trasportato",
+        "Intervistatore e intervistato si scambiano i ruoli a metà intervista",
+        "Entrambi devono prendere appunti durante la conversazione",
+        "L'intervistato deve preparare le risposte prima dell'incontro"
+      ],
+      "why": "Per Holstein e Gubrium il significato non emerge solo grazie a domande appropriate. Non è semplicemente trasportato dalle risposte, ma viene assemblato attivamente durante l'incontro. Per questo intervistatore e intervistato sono entrambi attivi."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Usi dell'intervista qualitativa",
+      "q": "Per quali oggetti di studio l'intervista qualitativa è particolarmente adatta?",
+      "opts": [
+        "Gruppi marginali con poche fonti scritte e significati soggettivi",
+        "Fenomeni da misurare su campioni molto ampi e rappresentativi",
+        "Comportamenti da contare con griglie di osservazione strutturate",
+        "Ipotesi da verificare con esperimenti controllati in laboratorio"
+      ],
+      "why": "Le interviste qualitative sono adatte a gruppi e fenomeni marginali, per cui mancano fonti scritte, e permettono di reagire alla selettività delle fonti. Servono anche a studiare i significati attribuiti al mondo, la costruzione di identità, le emozioni e i processi sociali. Misurare fenomeni su grandi campioni è compito dei sondaggi."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 1,
+      "argomento": "Usi dell'intervista qualitativa",
+      "q": "Rispetto ai sondaggi di opinione, come viene considerata l'intervista qualitativa in termini di costi?",
+      "opts": [
+        "Relativamente economica in tempo e risorse",
+        "Molto più costosa in tempo e in denaro",
+        "Uguale, perché richiede gli stessi strumenti",
+        "Gratuita, perché non richiede trascrizioni"
+      ],
+      "why": "Il testo dice che le interviste qualitative sono considerate una tecnica relativamente economica, almeno rispetto ai sondaggi di opinione. Dal punto di vista teorico, la loro natura aperta permette anche di generare nuove ipotesi. Richiedono comunque riflessione rigorosa sul disegno di ricerca."
+    },
+    {
+      "capitolo": "Cap. 1 - L'intervista qualitativa: una introduzione",
+      "lvl": 2,
+      "argomento": "Valutare la ricerca qualitativa",
+      "q": "Come va giudicata la qualità della ricerca qualitativa secondo l'autrice?",
+      "opts": [
+        "Dalla buona conduzione delle diverse tappe della ricerca",
+        "Con gli stessi criteri di affidabilità dei sondaggi",
+        "Solo in base al numero di interviste raccolte sul campo",
+        "Dalla capacità di generalizzare a tutta la popolazione"
+      ],
+      "why": "La ricerca qualitativa non va giudicata con gli stessi criteri di quella quantitativa. Va comunque valutata per la sua qualità, che dipende in parte dalla buona conduzione delle diverse tappe. Le sue regole sono solo in parte parallele e richiedono più interpretazione e riflessività del ricercatore."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 1,
+      "argomento": "Questionario e traccia",
+      "q": "Qual è lo strumento tipico dell'intervista qualitativa, a differenza del questionario quantitativo?",
+      "opts": [
+        "Una traccia con temi generali e sottotemi, in ordine variabile",
+        "Un elenco di domande con risposte predefinite in ordine fisso",
+        "Una griglia di osservazione con categorie di comportamento",
+        "Una scala di atteggiamento da compilare individualmente"
+      ],
+      "why": "Il questionario contiene domande e risposte predefinite in ordine prestabilito, con un intervistatore distaccato e neutrale. L'intervista qualitativa usa una traccia con temi generali e sottotemi, di solito in ordine variabile (Weiss). Per questo è legata alla capacità di conversare, in parte dote innata e in parte mestiere."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 1,
+      "argomento": "Tre approcci all'intervista",
+      "q": "Quali tre approcci all'intervista qualitativa distingue Silverman?",
+      "opts": [
+        "Positivista, emozionalista e costruttivista",
+        "Positivista, post-positivista e umanista",
+        "Neopositivista, realista e narrativo",
+        "Strutturato, semistrutturato e libero"
+      ],
+      "why": "Silverman distingue l'approccio positivista, che vede le interviste come fonte di informazioni su avvenimenti reali, quello emozionalista, che le vede come espressione di esperienze autentiche, e quello costruttivista, che le vede come prodotto dell'interazione. Neopositivista, realista e narrativo sono le prospettive sulle storie di vita. Positivista, post-positivista e umanista vengono dalla tabella 1.1."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Approccio positivista",
+      "q": "Nell'approccio positivista all'intervista, qual è il problema principale?",
+      "opts": [
+        "Il rapporto tra le risposte e la verità dei fatti",
+        "L'accesso all'intimità del vissuto in poco tempo",
+        "La costruzione del significato durante l'incontro",
+        "La difficoltà di trascrivere le emozioni espresse"
+      ],
+      "why": "Il positivismo ha fiducia in una verità oggettiva da estrarre con l'intervista. Il problema è quindi il rapporto tra risposte e verità, perché le persone spesso deviano dai fatti, deliberatamente o no. I racconti retrospettivi sono particolarmente inaffidabili (Kitzinger)."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 3,
+      "argomento": "Approccio positivista",
+      "q": "Un intervistatore positivista riceve una risposta che lo sorprende. Cosa dovrebbe fare secondo le linee guida citate?",
+      "opts": [
+        "Non mostrare sorpresa e proseguire con la domanda come scritta",
+        "Chiedere subito una spiegazione con una domanda improvvisata",
+        "Esprimere la propria opinione per verificare la risposta",
+        "Riformulare la domanda con parole diverse e più semplici"
+      ],
+      "why": "Nell'approccio positivista si preferiscono tracce molto standardizzate. L'intervistatore pone ogni domanda come è scritta e nell'ordine della traccia. Non manifesta sorpresa o disapprovazione, non improvvisa domande, non spiega né suggerisce risposte e non rivela la propria opinione (Fontana e Frey, Silverman)."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Approccio emozionalista",
+      "q": "Cosa cerca di cogliere l'approccio emozionalista all'intervista?",
+      "opts": [
+        "Significati ed emozioni, in una conversazione aperta e alla pari",
+        "Fatti oggettivi, con domande uguali per tutti gli intervistati",
+        "Il modo in cui il significato si costruisce nell'interazione",
+        "Le frequenze delle opinioni in un campione rappresentativo"
+      ],
+      "why": "Per gli emozionalisti le interviste devono cogliere significati ed emozioni esistenti, ad esempio quali sentimenti facilitano la violenza politica. Serve un'atmosfera di conversazione aperta, con intervistato e intervistatore più alla pari e uno schema flessibile. La costruzione del significato nell'interazione è invece il focus dei costruttivisti."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Approccio emozionalista",
+      "q": "Quali ostacoli incontra l'intervista nell'approccio emozionalista (Denzin)?",
+      "opts": [
+        "Differenza di ruoli, autorappresentazione e volatilità dell'interazione",
+        "Racconti retrospettivi inaffidabili e risposte che deviano dai fatti",
+        "Troppa standardizzazione delle domande e dell'ordine",
+        "Mancanza di una traccia e di temi da affrontare"
+      ],
+      "why": "Il problema è accedere all'intimità del vissuto nel breve spazio di un'intervista. Ostacolano una conversazione aperta la differenza di ruoli, l'autorappresentazione e la volatilità dell'interazione. Per questo status relativo e contesto dell'intervista sono scelte delicate."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Approccio costruttivista",
+      "q": "Come considera le interviste la prospettiva costruttivista?",
+      "opts": [
+        "Eventi sociali in cui il significato si costruisce nell'interazione",
+        "Strumenti per rivelare una realtà oggettiva nascosta dietro le parole",
+        "Espressioni di esperienze autentiche già presenti nell'intervistato",
+        "Misure standardizzate da confrontare tra intervistati"
+      ],
+      "why": "Per i costruttivisti le interviste sono eventi sociali, non rivelatori di una realtà oggettiva. L'obiettivo non è scoprire una realtà nascosta ma cogliere come i fatti vengono interpretati dai soggetti. Le domande aperte permettono di usare parole proprie e sollevare temi non previsti dalla traccia."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 3,
+      "argomento": "Approcci all'intervista",
+      "q": "Una ricerca chiede: quali sensazioni ed emozioni nascono durante un'azione di protesta? Quale approccio si riconosce?",
+      "opts": [
+        "Emozionalista",
+        "Positivista",
+        "Costruttivista",
+        "Neopositivista"
+      ],
+      "why": "È uno degli esempi di domanda di ricerca dell'approccio emozionalista, centrato su significati ed emozioni esistenti. Una domanda positivista sarebbe ad esempio: in quali condizioni si sviluppa la violenza politica? Il costruttivista guarderebbe a come il significato della protesta si costruisce nell'interazione."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Storie di vita",
+      "q": "Quali tre prospettive sulle storie di vita vengono distinte?",
+      "opts": [
+        "Neopositivista, realista e narrativa",
+        "Positivista, emozionalista e costruttivista",
+        "Interpretativista, umanista e post-positivista",
+        "Strutturata, semistrutturata e non strutturata"
+      ],
+      "why": "Le prospettive neopositiviste testano deduttivamente ipotesi con interviste semistrutturate. Quelle realiste seguono il procedere induttivo della grounded theory, con modi meno direttivi. Quelle narrative puntano allo sviluppo del punto di vista dell'intervistato in uno sforzo collaborativo."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 3,
+      "argomento": "Storie di vita",
+      "q": "In una storia di vita l'intervistatore è molto attivo e la contaminazione è al centro dell'analisi. Che modello è?",
+      "opts": [
+        "Narrativo",
+        "Realista",
+        "Neopositivista",
+        "Positivista"
+      ],
+      "why": "Nel modello narrativo il fulcro è l'interazione: la contaminazione è al centro dell'analisi e l'intervistatore è più attivo. L'obiettivo non è ricostruire una realtà oggettiva, ma contribuire a una delle tante narrazioni possibili (Miller). Nei modelli realista e neopositivista le distorsioni vanno invece minimizzate e controllate."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Storie di vita",
+      "q": "Come inizia l'intervista nel modello realista rispetto a quello neopositivista?",
+      "opts": [
+        "Realista con una domanda neutrale e ampia, neopositivista con un'introduzione curata",
+        "Realista con un'introduzione curata, neopositivista con una domanda ampia",
+        "Entrambi con domande chiuse sui dati socio-anagrafici",
+        "Entrambi lasciando parlare liberamente senza domande"
+      ],
+      "why": "Nel modello realista si comincia con una domanda neutrale e ampia. In quello neopositivista con una dichiarazione introduttiva elaborata con attenzione. Nel modello narrativo, invece, il fulcro è l'interazione stessa."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Preparazione della traccia",
+      "q": "Perché anche nella ricerca qualitativa serve una certa teoria e conoscenza del campo prima della traccia?",
+      "opts": [
+        "Per non perdersi nella ricchezza dei materiali disponibili",
+        "Per poter operazionalizzare tutte le variabili prima di iniziare",
+        "Per evitare di dover fare interviste pilota",
+        "Per garantire risposte uguali da tutti gli intervistati"
+      ],
+      "why": "La preparazione della traccia richiede una rassegna degli studi e della conoscenza del campo. Pur con un disegno meno rigido, serve per non perdersi nella ricchezza dei materiali. La traccia scritta permette di controllare che tutti i temi teoricamente interessanti siano toccati, lasciando spazio all'imprevisto."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 1,
+      "argomento": "Contenuto della traccia",
+      "q": "Quali sono le tre parti di una traccia di intervista secondo McCracken?",
+      "opts": [
+        "Informazioni di base, domande sostantive, stimoli pianificati",
+        "Domande di apertura, di transizione, chiave e domande finali",
+        "Ipotesi da verificare, variabili e indicatori operativi",
+        "Presentazione, consenso informato e ringraziamenti finali"
+      ],
+      "why": "La traccia contiene informazioni di base, come età, sesso e professione, domande sostantive, spesso grand tour questions, e stimoli pianificati. Le informazioni di base aiutano a collocare l'intervistato in un contesto più ampio. Apertura, transizione e domande finali sono invece la classificazione delle domande nei focus group."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 1,
+      "argomento": "Contenuto della traccia",
+      "q": "Cosa sono le grand tour questions?",
+      "opts": [
+        "Domande generali poste in modo non direttivo",
+        "Domande chiuse sui dati socio-biografici",
+        "Domande che chiedono di ordinare per importanza",
+        "Domande che riassumono tutta l'intervista alla fine"
+      ],
+      "why": "Le grand tour questions sono domande molto generali, poste in modo non direttivo. Lasciano spazio al linguaggio degli intervistati, che raccontano gli eventi con i loro termini. Fanno parte delle domande sostantive della traccia."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Stimoli pianificati",
+      "q": "Quale di questi è uno stimolo mobile?",
+      "opts": [
+        "Sollevare il sopracciglio o ripetere una parola chiedendone il senso",
+        "Chiedere di descrivere situazioni specifiche legate al tema",
+        "Chiedere di ordinare alcuni termini per importanza",
+        "Chiedere di commentare un'immagine o una vignetta"
+      ],
+      "why": "Gli stimoli mobili sfruttano le caratteristiche del linguaggio di tutti i giorni, come sollevare il sopracciglio o ripetere una parola chiedendone il significato. Chiedere di descrivere situazioni specifiche è rievocazione di eventi. Ordinare termini è un esercizio di classificazione, commentare vignette un esercizio di focalizzazione."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 3,
+      "argomento": "Stimoli pianificati",
+      "q": "L'intervistatore dice: alcune persone pensano invece che... Che tipo di stimolo usa?",
+      "opts": [
+        "Uno stimolo di confronto per chiarire contrasti o anomalie",
+        "Uno stimolo mobile basato sul linguaggio quotidiano",
+        "Una domanda categorizzante su situazioni o attività",
+        "Una rievocazione di eventi con richiesta di descrizione"
+      ],
+      "why": "Gli stimoli di confronto riguardano contrasti tra concetti o significati, come chiedere che differenza c'è tra due cose. Per chiarire anomalie si possono chiedere approfondimenti dicendo che alcune persone pensano invece altro. Le domande categorizzanti chiedono invece di classificare situazioni o attività."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 1,
+      "argomento": "Stimoli pianificati",
+      "q": "Cosa significa la tecnica del fare finta di non sapere?",
+      "opts": [
+        "Chiedere spiegazioni su eventi come se non li si conoscesse",
+        "Non leggere la letteratura prima di andare sul campo di ricerca",
+        "Evitare di presentarsi come ricercatore all'intervistato",
+        "Non rivelare lo scopo della ricerca fino alla fine dell'incontro"
+      ],
+      "why": "Fare finta di non sapere è uno degli stimoli pianificati: si chiedono spiegazioni su eventi particolari. Così l'intervistato è spinto a raccontare e spiegare con le sue parole. Non riguarda nascondere lo scopo o la propria identità di ricercatore."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Elaborazione della traccia",
+      "q": "In che ordine si procede nell'elaborare la traccia di intervista?",
+      "opts": [
+        "Elencare i temi, ordinarli in modo gerarchico, trasformarli in domande",
+        "Scrivere le domande, raggrupparle per tema, eliminare i temi inutili",
+        "Fare le interviste pilota, poi elencare i temi emersi, poi le domande",
+        "Ordinare le domande per difficoltà, poi assegnarle ai temi"
+      ],
+      "why": "Prima si elencano i temi rilevanti su cui orientare la conversazione. Poi i temi vengono organizzati in modo gerarchico. Infine si trasformano in domande o stimoli, e le interviste pilota servono dopo a testare la traccia."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Formulazione delle domande",
+      "q": "Cosa dice Weiss sulle domande magiche?",
+      "opts": [
+        "Non esistono: è buona la domanda che porta facilmente al materiale",
+        "Esistono, e vanno cercate nelle banche dati dei grandi sondaggi",
+        "Sono quelle più lunghe e dettagliate che si riesca a formulare",
+        "Sono quelle che contengono già dentro di sé la risposta attesa"
+      ],
+      "why": "Per Weiss non esistono domande magiche. Ogni domanda è buona se indirizza chi risponde verso il materiale necessario, in un modo che renda facile produrlo. A volte la domanda migliore è breve e chiede solo più dettagli o di colmare un vuoto."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 1,
+      "argomento": "Formulazione delle domande",
+      "q": "Quali attenzioni linguistiche si raccomandano nella formulazione delle domande?",
+      "opts": [
+        "Linguaggio piano e comprensibile ed evitare il doppio negativo",
+        "Linguaggio tecnico e preciso per sembrare più autorevoli",
+        "Domande lunghe con più sottodomande collegate",
+        "Termini vaghi per non influenzare la risposta"
+      ],
+      "why": "Anche se un intervistato che non vuole rispondere non collabora per come è posta la domanda, ci sono attenzioni utili. Si raccomandano linguaggio piano e comprensibile e di evitare il doppio negativo. Kaufmann ricorda che esistono domande mal costruite, banali o pompose che producono silenzio e disagio."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 3,
+      "argomento": "Temi delicati",
+      "q": "Nella ricerca sulla polizia, come si avviava una conversazione su un tema delicato?",
+      "opts": [
+        "Chiedendo di commentare un testo scritto, come le note del 1969",
+        "Chiedendo subito un giudizio personale sui colleghi",
+        "Ponendo domande chiuse con risposte già previste",
+        "Facendo compilare un questionario prima dell'intervista"
+      ],
+      "why": "Il testo dice che una conversazione delicata può partire da una richiesta di commento su un testo scritto. Nella ricerca di Della Porta e Reiter si chiedeva di spiegare un brano delle Note sui servizi di ordine pubblico del 1969. Seguivano stimoli aggiuntivi su come si traducessero in concreto quelle indicazioni."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Ordine delle domande",
+      "q": "Dove vanno di solito le informazioni demografiche in un'intervista qualitativa, e perché?",
+      "opts": [
+        "Alla fine, perché il loro formato chiuso scoraggia la conversazione",
+        "All'inizio, perché rompono il ghiaccio e mettono a proprio agio",
+        "A metà, per spezzare le domande difficili",
+        "In un questionario separato da inviare prima"
+      ],
+      "why": "Le informazioni demografiche vengono normalmente tenute per la fine, perché il loro formato chiuso scoraggia la conversazione. All'inizio si spiega lo scopo e si cerca di tranquillizzare l'intervistato. Poi si concentra presto l'attenzione sul tema centrale."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 1,
+      "argomento": "Ordine delle domande",
+      "q": "Secondo lo schema 4.2, come vanno ordinate le domande?",
+      "opts": [
+        "Prima ciò che è interessante, difficili in mezzo, noiose alla fine",
+        "Prima le difficili, poi le interessanti, alla fine le noiose",
+        "Prima le noiose, in mezzo le interessanti, alla fine le difficili",
+        "In ordine casuale, diverso per ogni intervistato"
+      ],
+      "why": "Lo schema 4.2 indica di iniziare con ciò che è interessante, mettere le domande difficili in mezzo e quelle noiose alla fine. Di solito si aspetta di aver stabilito un buon rapporto prima di affrontare le questioni difficili. Le informazioni demografiche, chiuse, stanno alla fine."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Fine dell'intervista",
+      "q": "Come si suggerisce di concludere un'intervista qualitativa?",
+      "opts": [
+        "Non chiudere ma sospendere, perché può servire risentire l'intervistato",
+        "Chiudere con un riassunto definitivo e un ringraziamento formale",
+        "Chiudere chiedendo un giudizio sull'intervistatore",
+        "Chiudere con le domande più difficili e delicate"
+      ],
+      "why": "Alla fine si suggerisce di non chiudere ma di sospendere la conversazione. Può infatti emergere l'interesse a risentire l'intervistato su alcuni punti. Il capitolo 6 aggiunge di terminare, quando possibile, con un argomento rilassante."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 3,
+      "argomento": "Storie di vita",
+      "q": "Fai una storia di vita su militanti politici. Come conviene ordinare i temi della traccia?",
+      "opts": [
+        "In ordine cronologico, dalla famiglia d'origine alla fine",
+        "Dal tema più delicato a quello più neutro e rilassante",
+        "In ordine alfabetico dei sottotemi scritti nella traccia",
+        "Partendo dalla conclusione dell'esperienza e andando a ritroso"
+      ],
+      "why": "Nelle storie di vita l'ordine delle domande tende a facilitare una ricostruzione cronologica del percorso. Nella ricerca dell'Istituto Cattaneo la traccia di sei pagine andava dalla famiglia d'origine fino alla conclusione dell'esperienza nel gruppo clandestino. Anche in interviste poco strutturate, la traccia aiuta a controllare che i temi centrali siano toccati."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 1,
+      "argomento": "Durata dell'intervista",
+      "q": "Quanto dovrebbe durare al massimo un focus group secondo Della Porta?",
+      "opts": [
+        "90 minuti",
+        "30 minuti",
+        "3 ore",
+        "Mezza giornata"
+      ],
+      "why": "Il testo dice che un focus group non dovrebbe durare più di 90 minuti, per evitare che i partecipanti se ne vadano poco a poco. Le storie di vita possono invece durare anche alcuni giorni. Un'intervista oltre un paio d'ore diventa comunque faticosa per le oscillazioni dell'attenzione."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Durata dell'intervista",
+      "q": "Come si riduce la durata di un'intervista concentrandosi sul contributo unico dell'intervistato?",
+      "opts": [
+        "Raccogliendo prima le informazioni già disponibili nei documenti",
+        "Facendo domande più veloci e interrompendo i racconti lunghi",
+        "Eliminando le domande sostantive e tenendo quelle di base",
+        "Registrando solo le parti più interessanti della conversazione"
+      ],
+      "why": "È raccomandabile preparare bene le interviste raccogliendo prima le informazioni disponibili nei documenti scritti. Così ci si concentra su ciò che solo l'intervistato può dare. Lo schema 4.2 aggiunge di tagliare le domande non necessarie."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Registrazione",
+      "q": "Come vanno trattate le parti dell'intervista dette off the record?",
+      "opts": [
+        "Non vanno usate senza il consenso esplicito dell'intervistato",
+        "Vanno sempre trascritte e citate come il resto",
+        "Vanno cancellate subito dalla registrazione",
+        "Possono essere usate se l'intervistato resta anonimo"
+      ],
+      "why": "Le parti off the record non vanno usate senza il consenso esplicito dell'intervistato. Spesso però aiutano a capire meglio ciò che è stato detto nel resto dell'intervista. In generale è utile registrare, per una trascrizione verbatim."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Registrazione",
+      "q": "Perché nei focus group è particolarmente importante la videoregistrazione?",
+      "opts": [
+        "Perché permette di rilevare il linguaggio del corpo",
+        "Perché sostituisce del tutto la trascrizione",
+        "Perché è obbligatoria per legge",
+        "Perché rende inutile la presenza del moderatore"
+      ],
+      "why": "Nei focus group la videoregistrazione è particolarmente importante perché rileva il linguaggio del corpo. Spesso al moderatore si affianca anche un osservatore che annota le espressioni non verbali. Non sostituisce la trascrizione né il moderatore."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Interviste pilota",
+      "q": "A cosa servono le interviste pilota?",
+      "opts": [
+        "A trovare difficoltà di formulazione e la lunghezza ottimale",
+        "A selezionare gli intervistati più rappresentativi del gruppo",
+        "A raccogliere i dati principali su cui si baserà la ricerca",
+        "A verificare statisticamente le ipotesi formulate all'inizio"
+      ],
+      "why": "Dopo aver abbozzato e ordinato le domande, si prova la traccia con interviste pilota. Servono a rilevare difficoltà di formulazione e ad avvicinarsi a una lunghezza ottimale. Se i cambiamenti sono notevoli si fa una nuova intervista di prova."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 3,
+      "argomento": "Interviste pilota",
+      "q": "Vuoi sapere che significato hanno alcune parole della traccia nell'ambiente studiato. Cosa chiedi a un partner esterno?",
+      "opts": [
+        "Di spiegare le domande, non di rispondere",
+        "Di rispondere a tutte le domande della traccia",
+        "Di condurre lui l'intervista al posto tuo",
+        "Di riscrivere la traccia con parole sue"
+      ],
+      "why": "Il testo suggerisce di controllare il significato attribuito a certe parole nell'ambiente da analizzare. In questi casi al partner esterno non si chiede di rispondere alle domande, ma di spiegarle. Così si capisce se le parole vengono intese come previsto."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Focus group: excursus",
+      "q": "Secondo Bloor et al., qual è l'obiettivo delle domande nei focus group?",
+      "opts": [
+        "Stimolare la discussione e capire significati e norme del gruppo",
+        "Raccogliere le risposte del gruppo a domande predeterminate",
+        "Ottenere un consenso finale da presentare al committente",
+        "Confrontare le risposte individuali con un questionario"
+      ],
+      "why": "Nelle interviste di gruppo si pone una sequenza di domande predeterminate. Nei focus group le domande possono esserci, ma l'obiettivo non è soprattutto raccogliere le risposte del gruppo. Si vuole stimolare la discussione e capire significati e norme che stanno dietro alle risposte."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Focus group: excursus",
+      "q": "Quando funziona meglio un'intervista di gruppo poco strutturata?",
+      "opts": [
+        "Quando i partecipanti sono interessati all'argomento",
+        "Quando i partecipanti non si conoscono affatto",
+        "Quando il moderatore ha poca esperienza",
+        "Quando il tema è molto tecnico e specialistico"
+      ],
+      "why": "I focus group vanno da forme quasi autogestite a forme molto strutturate. Il testo nota che l'intervista di gruppo meno strutturata funziona soprattutto quando i partecipanti sono interessati all'argomento. In ogni caso il moderatore deve limitare i suoi interventi senza interrompere il flusso."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 1,
+      "argomento": "Focus group: excursus",
+      "q": "Come si aprivano le discussioni nella ricerca sui forum sociali?",
+      "opts": [
+        "Con la domanda: cos'è secondo voi e per voi questo movimento?",
+        "Con un questionario sulle opinioni politiche dei partecipanti",
+        "Con la visione di un video sugli scontri di piazza",
+        "Con la presentazione di ciascuno e della sua organizzazione"
+      ],
+      "why": "Le sei discussioni sui forum sociali si aprivano sempre con la domanda: cos'è secondo voi e per voi questo movimento? Così emergevano subito le caratteristiche considerate più importanti. Le altre domande, non sempre nello stesso ordine, approfondivano temi specifici."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Facilitatore professionale",
+      "q": "Cosa deve fare il facilitatore di un focus group secondo il testo?",
+      "opts": [
+        "Evitare che alcuni dominino, incoraggiare i timidi e coprire tutti i temi",
+        "Controllare rigidamente il gruppo e decidere chi parla e quando",
+        "Esprimere le sue opinioni per animare la discussione",
+        "Spingere i partecipanti a rivelare temi delicati"
+      ],
+      "why": "Il facilitatore deve mantenere un equilibrio tra ascolto e intervento, senza controllare il gruppo. Evita che alcuni dominino, incoraggia i più timorosi e controlla che tutti i temi vengano affrontati. Deve anche evitare rivelazioni su temi delicati, soprattutto nei gruppi reali."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 2,
+      "argomento": "Touraine e Melucci",
+      "q": "Che differenza c'era tra i gruppi di Touraine e quelli di Melucci?",
+      "opts": [
+        "Touraine: attivisti di aree diverse; Melucci: gruppi realmente esistenti",
+        "Touraine: gruppi realmente esistenti; Melucci: attivisti di aree diverse",
+        "Touraine: un solo incontro; Melucci: molti incontri ripetuti",
+        "Touraine: gruppi molto grandi; Melucci: interviste individuali"
+      ],
+      "why": "In entrambe le ricerche piccoli gruppi si sono incontrati più volte nel tempo. Nella ricerca di Touraine i gruppi erano formati da attivisti di aree diverse del movimento. Melucci aveva invece selezionato gruppi realmente esistenti, con un incontro finale tra rappresentanti."
+    },
+    {
+      "capitolo": "Cap. 4 - Cosa chiedere? La traccia per l'intervista",
+      "lvl": 3,
+      "argomento": "Touraine e Melucci",
+      "q": "A un gruppo viene chiesto di definirsi (chi siamo), poi gli si mostra una definizione data dall'esterno. Quale ricerca?",
+      "opts": [
+        "Quella di Melucci sui movimenti a Milano",
+        "Quella di Touraine sui movimenti in Francia",
+        "Quella sui forum sociali di Della Porta",
+        "Quella sulla polizia di Della Porta e Reiter"
+      ],
+      "why": "Nella ricerca di Melucci c'erano due situazioni stimolo: chi siamo, in cui il gruppo si definiva, e una definizione proveniente dall'esterno. Dopo ogni passaggio c'era una sessione di feedback con parti del video come stimolo. Le sedie erano a semicerchio e due osservatori annotavano le interazioni."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 1,
+      "argomento": "Lavoro sul campo",
+      "q": "Come viene considerata nella ricerca qualitativa l'idea di un ricercatore impersonale, simile a una macchina?",
+      "opts": [
+        "Una chimera: l'intervista è un processo sociale irripetibile",
+        "Un ideale da raggiungere con una buona formazione specifica",
+        "Il modello da seguire nelle interviste in profondità",
+        "Una garanzia di validità per i dati raccolti sul campo"
+      ],
+      "why": "La citazione di Jones in apertura dice che il ricercatore impersonale è una chimera. L'intervista è un processo sociale complicato e mutevole tra due esseri umani, che non si può replicare uguale. Conta che il ricercatore scelga le sue azioni con consapevolezza."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 1,
+      "argomento": "Ingresso sul campo",
+      "q": "Come si prepara di solito la fase di ricerca sul campo?",
+      "opts": [
+        "Raccogliendo informazioni da documenti, stampa, ricerche e testimoni",
+        "Andando sul campo senza alcuna informazione, per non avere pregiudizi",
+        "Mandando un questionario a tutta la comunità studiata",
+        "Chiedendo a un'agenzia di selezionare gli intervistati"
+      ],
+      "why": "La ricerca sul campo si prepara con una raccolta accurata di informazioni sul contesto. Sono utili documentazione ufficiale e ufficiosa, stampa, ricerche precedenti e conversazioni informali con testimoni privilegiati. Lo schema 6.1 parla di imparare dai documenti."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Informatori",
+      "q": "Qual è il rischio degli informatori secondo lo schema 6.1?",
+      "opts": [
+        "Venire identificati con una delle parti in gioco",
+        "Dare informazioni troppo generali sul contesto",
+        "Rifiutarsi di presentare il ricercatore agli altri",
+        "Chiedere un compenso economico per collaborare"
+      ],
+      "why": "Gli informatori sono importanti per la conoscenza di base. Il rischio è però che il ricercatore venga identificato con una delle parti. Per questo il gate-keeper ideale gode della fiducia della comunità ed è poco coinvolto nei conflitti."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Approccio al campo",
+      "q": "Quale atteggiamento verso il campo raccomanda lo schema 6.1?",
+      "opts": [
+        "Interessato ma non impegnato, informato ma senza ostentazione",
+        "Impegnato con una parte, per guadagnarsi la fiducia",
+        "Distaccato e indifferente, per non influenzare nessuno",
+        "Ignaro del contesto, per non avere pregiudizi"
+      ],
+      "why": "Lo schema 6.1 indica un approccio interessato ma non impegnato e informato ma senza ostentazione. Schierarsi con una fazione riduce la disponibilità dell'altra. Essere informati aiuta, ma mostrarlo troppo può creare distanza."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Questioni etiche",
+      "q": "Quali indicazioni etiche dà lo schema 6.1 per l'ingresso sul campo?",
+      "opts": [
+        "Non mentire, non forzare dati non necessari, tutelare l'anonimato",
+        "Mentire se serve, chiedere tutto il possibile, usare i nomi veri",
+        "Rivelare tutto subito, evitare temi personali, citare per nome",
+        "Tacere lo scopo, registrare di nascosto, anonimizzare dopo"
+      ],
+      "why": "Le indicazioni etiche sono: non mentire e non rivelare troppo, e non insistere per informazioni sensibili, pericolose o personali non necessarie. Va protetto l'anonimato, anche perché i nomi tendono a personalizzare una storia. Nessuna delle indicazioni giustifica la registrazione nascosta."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 1,
+      "argomento": "Gate-keeper",
+      "q": "Che ruolo ha il gate-keeper nella ricerca sul campo?",
+      "opts": [
+        "Introduce il ricercatore nell'ambiente e crea fiducia",
+        "Controlla che il ricercatore rispetti il consenso informato",
+        "Trascrive le interviste e prepara il materiale per l'analisi",
+        "Fa le interviste al posto del ricercatore nelle zone difficili"
+      ],
+      "why": "Il gate-keeper, o intermediario, introduce il ricercatore nell'ambiente, crea fiducia e dà informazioni utili per scegliere chi intervistare. Più l'osservazione è approfondita, più serve questo rapporto. Il gate-keeper deve godere lui stesso della fiducia della comunità."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Inversione di status",
+      "q": "Cosa si intende per inversione di status nella fase iniziale della ricerca etnografica?",
+      "opts": [
+        "Lo scienziato è osservato dai nativi, che ne valutano l'affidabilità",
+        "L'intervistato diventa intervistatore e pone domande al ricercatore",
+        "Il gate-keeper prende il posto del ricercatore dentro la comunità",
+        "Il ricercatore diventa un membro a pieno titolo del gruppo studiato"
+      ],
+      "why": "Entrando sul campo il ricercatore genera aspettative nei gate-keeper e nella comunità. Soprattutto all'inizio, lo scienziato osservatore viene attentamente osservato dai nativi, che valutano la sua affidabilità. Whyte racconta che le persone si costruivano spiegazioni proprie su di lui."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 3,
+      "argomento": "Whyte a Cornerville",
+      "q": "Whyte racconta che la sua accettazione a Cornerville dipendeva soprattutto da cosa?",
+      "opts": [
+        "Dalle relazioni personali sviluppate, più che dalle spiegazioni date",
+        "Dalla lettera di presentazione dell'università",
+        "Dalla promessa di scrivere un libro favorevole al quartiere",
+        "Dal fatto di parlare esattamente come gli abitanti"
+      ],
+      "why": "Whyte capì che la sua accettazione dipendeva dalle relazioni personali più che da qualsiasi spiegazione. Se le persone lo giudicavano bene, allora anche il suo progetto andava bene. Doc, il gate-keeper, faceva da mediatore di fiducia."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 3,
+      "argomento": "Whyte a Cornerville",
+      "q": "Whyte si mette a usare oscenità come gli abitanti e Doc gli dice: non sembri tu. Qual è la lezione?",
+      "opts": [
+        "Non serve essere uguali: basta un interesse positivo per loro",
+        "Bisogna imitare meglio il loro linguaggio per essere accettati",
+        "Bisogna evitare qualsiasi conversazione informale con loro",
+        "Bisogna lasciare il campo appena il ricercatore viene notato"
+      ],
+      "why": "L'episodio mostra che un'eccessiva tendenza all'integrazione può suonare falsa. Le persone non si aspettavano che Whyte fosse come loro ed erano contente che fosse diverso. Bastava che mostrasse un interesse positivo nei loro confronti."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Insider e outsider",
+      "q": "Che equilibrio si raccomanda tra posizione di insider e di outsider?",
+      "opts": [
+        "Una via di mezzo tra troppa estraneità e troppa familiarità",
+        "Massima estraneità, per evitare ogni distorsione",
+        "Massima familiarità, fino a schierarsi con una parte",
+        "Prima familiarità totale, poi estraneità totale"
+      ],
+      "why": "Una certa empatia è inevitabile, ma vale la raccomandazione di non identificarsi troppo con le persone studiate (Lichterman). È rischioso allinearsi con una fazione. Si raccomanda una via di mezzo, perché sia l'estraneità sia la familiarità eccessive distorcono (Walsh)."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 1,
+      "argomento": "Insider e outsider",
+      "q": "Come descrive Whyte il cambiamento del suo ruolo durante la permanenza a Cornerville?",
+      "opts": [
+        "Da osservatore non partecipante a partecipante non osservatore",
+        "Da partecipante attivo a osservatore del tutto esterno al gruppo",
+        "Da intervistatore esterno a gate-keeper della comunità",
+        "Da ospite gradito a persona allontanata dal quartiere"
+      ],
+      "why": "È normale che il ricercatore diventi via via più interno alla realtà che studia. Più dura la permanenza, più tende a trasformarsi da osservatore a partecipante. Whyte racconta di aver cominciato come osservatore non partecipante e di essere diventato quasi un partecipante non osservatore."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 1,
+      "argomento": "Compiti dell'intervistatore",
+      "q": "Quali compiti vengono riconosciuti all'intervistatore secondo Losito?",
+      "opts": [
+        "Informare, rassicurare, legittimare la ricerca e spiegarla",
+        "Registrare, trascrivere, codificare e pubblicare i dati raccolti",
+        "Selezionare, pagare, formare e valutare gli intervistati",
+        "Osservare, contare, misurare e confrontare le risposte date"
+      ],
+      "why": "All'intervistatore spettano compiti complessi: informare su finalità e modalità della ricerca, rassicurare l'intervistato, legittimare la ricerca e spiegarne il significato. Gli intervistati restano comunque partecipanti attivi. Il grado di intervento va valutato caso per caso."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Interazione intervistato-intervistatore",
+      "q": "Da cosa dipende il grado di intervento del ricercatore nell'intervista?",
+      "opts": [
+        "Da epistemologia, oggetto di ricerca e carattere dell'intervistato",
+        "Solo dalla durata prevista per l'intervista e dal luogo scelto",
+        "Solo dal numero di domande inserite nella traccia di intervista",
+        "Dalle richieste del committente e dal budget della ricerca"
+      ],
+      "why": "Il bilanciamento dell'intervento va valutato caso per caso. Dipende dalle preferenze epistemologiche, dall'oggetto della ricerca e dal carattere dell'intervistato, timido o arrogante, formale o informale (Schatzman e Strauss). Il processo interattivo è particolarmente rilevante nelle storie di vita."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Prospettive sull'interazione",
+      "q": "Nella prospettiva positivista, come vede l'intervista Baker?",
+      "opts": [
+        "Si estrae un'informazione già esistente nell'intervistato",
+        "L'intervista produce dati che prima non esistevano affatto",
+        "Le risposte sono resoconti narrativi, non cronache dei fatti",
+        "Le domande sono parte centrale dei dati da analizzare"
+      ],
+      "why": "Nella prospettiva positivista si assume che esista un'informazione, come credenze o conoscenze, da estrarre dagli intervistati. L'intervistatore si pone come collega, amico o confessore perché l'intervistato parli sinceramente. Si tiene l'interazione sotto controllo per avere dati comparabili, evitando di esprimere opinioni."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Prospettive sull'interazione",
+      "q": "Nella prospettiva interpretativista, come vengono trattate le risposte all'intervista?",
+      "opts": [
+        "Come resoconti narrativi, non come cronache dei fatti",
+        "Come cronache fedeli dei fatti accaduti",
+        "Come misure da confrontare tra intervistati",
+        "Come informazioni da estrarre senza contaminazioni"
+      ],
+      "why": "Per l'interpretativismo l'intervista è un prodotto interattivo: i dati non si raccolgono ma si producono. Gli intervistati usano risorse culturali e si adeguano a categorie, ad esempio parlando come madre o come attivista. Le domande fanno parte dei dati e le risposte sono resoconti narrativi (Baker)."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 3,
+      "argomento": "Prospettive sull'interazione",
+      "q": "Una donna risponde in modo diverso se intervistata come madre o come attivista. Quale prospettiva lo spiega meglio?",
+      "opts": [
+        "Interpretativista: si adegua all'identificazione categoriale proposta",
+        "Positivista: una delle due risposte è falsa e va scartata",
+        "Positivista: l'intervistatore ha sbagliato la formulazione",
+        "Nessuna: è solo un errore casuale di misura"
+      ],
+      "why": "Nella prospettiva interpretativista gli intervistati attivano giudizi morali e si adeguano all'identificazione categoriale proposta da chi li intervista. Parlare come madre o come attivista è diverso, e questo fa parte dei dati. L'intervista è un evento interattivo in cui ci si rifà a come parlano i membri di una categoria."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 1,
+      "argomento": "Fiducia e ascolto",
+      "q": "Secondo McCracken, cosa deve dimostrare l'intervistatore nei primi minuti?",
+      "opts": [
+        "Di essere benevolo, accogliente, curioso ma non inquisitorio",
+        "Di essere esperto e di conoscere già le risposte",
+        "Di essere neutrale e del tutto distaccato",
+        "Di avere fretta di arrivare alle domande chiave"
+      ],
+      "why": "Le fasi iniziali sono cruciali per creare fiducia. Nei primi minuti l'intervistatore deve mostrarsi benevolo, accogliente, curioso ma non inquisitorio, pronto ad ascoltare con interesse. Aiutano un'introduzione chiara e qualche minuto di chiacchierata aperta."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Fiducia e ascolto",
+      "q": "Secondo Kaufmann, chi è il protagonista dell'intervista?",
+      "opts": [
+        "L'informatore, che ha un sapere prezioso che l'altro non ha",
+        "L'intervistatore, che guida il gioco e decide i temi da trattare",
+        "Il committente, che ha definito obiettivi e tempi della ricerca",
+        "La traccia, che va seguita fedelmente in ogni suo dettaglio"
+      ],
+      "why": "Pur restando attivo e conducendo il gioco, il ricercatore deve essere modesto e discreto. Il protagonista è l'informatore, che deve capirlo dall'ascolto attento e dall'interesse dell'intervistatore. Deve sentire di possedere un sapere prezioso che l'intervistatore non ha."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 3,
+      "argomento": "Fiducia e ascolto",
+      "q": "Durante l'intervista ti accorgi di discutere con l'intervistato e di interromperlo. Cosa direbbe Weiss?",
+      "opts": [
+        "Che qualcosa sta andando storto: l'intervista è una collaborazione",
+        "Che va bene, perché serve a mettere alla prova le sue idee",
+        "Che va bene, se lo scopo è convincerlo della tua opinione",
+        "Che bisogna prendere il controllo con più fermezza"
+      ],
+      "why": "Per Weiss la prima regola è che se l'intervistato ha qualcosa da dire deve poterlo dire. Discutere, interromperlo o finirgli le frasi indica che qualcosa va storto. Non bisogna mai combattere per il controllo: l'intervista è una collaborazione."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Fiducia e ascolto",
+      "q": "Nell'approccio naturalista, a cosa presta attenzione chi ascolta (Schatzman e Strauss)?",
+      "opts": [
+        "Agli essere e ai perché espressi dagli intervistati",
+        "Alla frequenza con cui ricorrono certe parole",
+        "Alla durata delle pause tra le risposte",
+        "Alla correttezza grammaticale delle frasi"
+      ],
+      "why": "Nell'approccio naturalista conta saper ascoltare senza imporre le proprie categorie. L'ascoltatore presta attenzione agli essere, che rivelano come le persone designano cose ed eventi. Presta attenzione anche ai perché, che rivelano le relazioni, le cause e la logica del loro pensiero."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Conduzione dell'intervista",
+      "q": "Nella ricerca qualitativa, che effetto ha la neutralità secondo il testo?",
+      "opts": [
+        "Ostacola la conversazione: serve un impegno attivo e visibile",
+        "Facilita la conversazione e va mantenuta sempre",
+        "È indispensabile per avere dati comparabili",
+        "Non ha alcun effetto sulla qualità delle risposte"
+      ],
+      "why": "Nelle interviste quantitative si raccomandano neutralità e distanza. Nella ricerca qualitativa si sottolinea invece l'empatia: in questa prospettiva la neutralità ostacola la conversazione. Blee e Taylor dicono che le interviste semistrutturate richiedono un impegno attivo e visibile del ricercatore."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 1,
+      "argomento": "Suggerimenti per condurre",
+      "q": "Quale di questi è un suggerimento generale per condurre un'intervista (Miller)?",
+      "opts": [
+        "Non avere paura delle pause",
+        "Porre due domande alla volta",
+        "Interrompere le storie troppo lunghe",
+        "Terminare con l'argomento più difficile"
+      ],
+      "why": "I suggerimenti di Miller sono: evitare due domande insieme, preparare versioni delle domande delicate e non interrompere una storia. Inoltre non avere paura delle pause, perché esistono pause piene di significato, e badare alla coerenza delle risposte. Si termina con un argomento rilassante."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 3,
+      "argomento": "Strategie per guidare la conversazione",
+      "q": "L'intervistatore mette l'intervistato di fronte a un punto di vista opposto al suo. Che strategia usa?",
+      "opts": [
+        "Giocare all'avvocato del diavolo",
+        "Presentare una questione ipotetica",
+        "Chiedere di definire una situazione ideale",
+        "Offrire un'interpretazione da commentare"
+      ],
+      "why": "Giocare all'avvocato del diavolo significa confrontare l'intervistato con punti di vista estremi o opposti al suo. Le altre strategie sono offrire interpretazioni da commentare, porre questioni ipotetiche e chiedere di definire una situazione ideale. Se l'intervistato evita un tema, lo si può affrontare in modo più obliquo."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Intervistati che divagano",
+      "q": "Cosa fare con un intervistato che salta da un argomento all'altro come la puntina di un grammofono?",
+      "opts": [
+        "Riportarlo gentilmente all'argomento, evitando che domini",
+        "Lasciarlo parlare senza mai intervenire",
+        "Interrompere l'intervista e fissarne un'altra",
+        "Passare a domande chiuse per tutto il resto"
+      ],
+      "why": "Alcuni intervistati saltano da un tema all'altro (McCracken) e vanno riportati gentilmente all'argomento. L'abilità sta nell'evitare che uno dei due domini la conversazione. A volte bisogna intervenire in modo deciso, ad esempio con un gesto delle mani."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 3,
+      "argomento": "Intervista che va male",
+      "q": "L'intervistato dà risposte brevi e aspetta la domanda successiva. Cosa segnala, secondo Weiss?",
+      "opts": [
+        "Che l'intervista va male: ha preso la forma di un questionario",
+        "Che l'intervistato è molto collaborativo e preciso",
+        "Che la traccia è ben costruita e funziona",
+        "Che si è raggiunta la saturazione dei dati"
+      ],
+      "why": "Weiss descrive così un'intervista che va male: nessuno è rilassato, l'intervistatore non è in sintonia e le domande sono maldestre. L'intervista assume la forma di un questionario: domanda, risposta breve, attesa della domanda successiva. Bisogna essere sensibili a questi segnali."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Stili",
+      "q": "Perché è utile bilanciare formalità e informalità con l'intervistato?",
+      "opts": [
+        "La formalità lo fa vedere come scienziato, l'informalità meno freddo",
+        "La formalità crea distanza utile, l'informalità serve solo alla fine",
+        "La formalità serve con gli anziani, l'informalità con i più giovani",
+        "La formalità rende i dati comparabili, l'informalità li rende ricchi"
+      ],
+      "why": "Una certa formalità nell'abbigliamento e nel parlare aiuta a collocare l'intervistatore come scienziato, che fa domande per curiosità professionale e manterrà la confidenzialità. Un po' di informalità rassicura che non sia freddo e indifferente. L'ideale è rompere la gerarchia senza cadere in un'equivalenza dei ruoli."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Stili",
+      "q": "Cosa succede, secondo Kaufmann, se l'intervistatore legge le domande come un questionario?",
+      "opts": [
+        "L'intervistato fa lo stesso, con risposte brevi e superficiali",
+        "L'intervistato si sente più tranquillo e inizia a parlare di più",
+        "Le risposte diventano più precise e più facili da comparare",
+        "L'intervistato prende il controllo della conversazione"
+      ],
+      "why": "Per Kaufmann lo stile orale è decisivo. Se l'intervistatore elenca le domande con tono mesto o le legge come un questionario, l'intervistato fa lo stesso. Risponde con frasi brevi e pensieri superficiali, senza impegnarsi personalmente."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 3,
+      "argomento": "Luoghi",
+      "q": "Vuoi parlare di temi privati con un intervistato. Quale luogo è di solito più adatto?",
+      "opts": [
+        "L'abitazione dell'intervistato, se tranquilla",
+        "Un bar affollato, per un clima informale",
+        "L'ufficio del ricercatore, per un clima professionale",
+        "Un luogo pubblico, per non creare imbarazzo"
+      ],
+      "why": "Il luogo influenza il contenuto: i temi privati si affrontano più facilmente a casa dell'intervistato che in un ufficio o in un bar. Le interviste in carcere avevano un tono più controllato. In generale la conversazione è più rilassata in un luogo gradito all'intervistato e tranquillo."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 3,
+      "argomento": "Luoghi",
+      "q": "Arrivi per un'intervista e trovi altre persone presenti. Cosa viene talvolta suggerito?",
+      "opts": [
+        "Coinvolgerle, rendendo esplicito il loro intervento",
+        "Rimandare sempre l'intervista a un altro giorno",
+        "Fingere che non ci siano e proseguire come previsto",
+        "Chiedere loro di uscire dalla stanza prima di iniziare"
+      ],
+      "why": "Quando altre persone sono presenti si suggerisce talvolta di coinvolgerle, così il loro intervento diventa esplicito (Weiss). A Napoli un'intervista a un attivista si è trasformata in intervista di gruppo con una decina di persone. Il luogo determina anche la probabilità di queste presenze."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 2,
+      "argomento": "Retribuzione",
+      "q": "Serve pagare gli intervistati per convincerli a partecipare a un'intervista in profondità?",
+      "opts": [
+        "Di solito no, anzi può essere controproducente",
+        "Sì, sempre, altrimenti nessuno accetta di partecipare",
+        "Sì, ma solo con un compenso economico molto alto",
+        "No, perché è vietato da tutti i codici etici"
+      ],
+      "why": "Le retribuzioni economiche di solito non servono e possono essere controproducenti. Partecipare a un'intervista in profondità tende a essere gratificante: si vive una socialità insolita con qualcuno che ascolta attentamente. Weiss paragona l'intervistatore a un terapista che incoraggia a sviluppare pensieri ed emozioni."
+    },
+    {
+      "capitolo": "Cap. 6 - Il lavoro sul campo",
+      "lvl": 1,
+      "argomento": "Osservazione partecipante",
+      "q": "Come definisce Goffman l'osservazione partecipante?",
+      "opts": [
+        "Ottenere dati sottoponendo sé stessi alle contingenze di un gruppo",
+        "Osservare un gruppo dall'esterno senza farsi mai notare",
+        "Intervistare a lungo un solo membro rappresentativo del gruppo",
+        "Registrare il gruppo con una videocamera nascosta"
+      ],
+      "why": "Per Goffman è una tecnica per ottenere dati sottoponendo il proprio corpo, la personalità e la situazione sociale alle contingenze di un gruppo. Così si può stare vicino alle persone mentre rispondono a ciò che la vita fa loro. Le interviste qualitative sono una tecnica fondamentale della ricerca etnografica, insieme all'osservazione partecipante."
+    }
+  ]
+}

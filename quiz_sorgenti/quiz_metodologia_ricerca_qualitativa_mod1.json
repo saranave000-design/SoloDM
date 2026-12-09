@@ -1,0 +1,1281 @@
+{
+  "materia": "Metodologia della ricerca qualitativa",
+  "modulo": 1,
+  "titolo_modulo": "Albanesi, I focus group (cap. 2, 3, 4)",
+  "domande": [
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Usi del focus group nel disegno di ricerca",
+      "q": "Secondo Krueger (1994), a cosa possono servire i focus group in una ricerca?",
+      "opts": [
+        "Sia a generare ipotesi di ricerca sia a verificarle",
+        "Solo a generare ipotesi, mai a verificarle",
+        "Solo a verificare ipotesi già formulate in precedenza",
+        "Solo a valutare programmi di intervento e servizi"
+      ],
+      "why": "Krueger sostiene che il focus group può servire sia per generare ipotesi sia per verificarle. La valutazione di programmi è uno degli usi più specifici citati da Stewart e Shamdasani, non l'unico. Ridurlo alla sola fase esplorativa è un'idea diffusa ma che il testo supera."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Focus group come strumento complementare",
+      "q": "Secondo Bloor et al. (2002), quale di questi è un uso del focus group nella fase iniziale di una ricerca?",
+      "opts": [
+        "Controllare che i termini di un questionario siano capiti in modo univoco",
+        "Restituire i risultati di una ricerca estensiva a soggetti simili al campione",
+        "Valutare un progetto di intervento o di ricerca-azione già concluso",
+        "Raccogliere dati aggiuntivi per approfondire risultati preliminari"
+      ],
+      "why": "Nella fase iniziale il focus group serve a ottenere dati sul contesto, sui codici linguistici di un gruppo, a verificare che gli strumenti quantitativi siano comprensibili e a costruire scale. Restituire i risultati e valutare un progetto sono usi della fase conclusiva. Approfondire risultati preliminari appartiene invece alla fase intermedia."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Triangolazione dei dati",
+      "q": "Come definisce Cicognani (2002) la triangolazione dei dati?",
+      "opts": [
+        "Uso sequenziale o congiunto di metodi diversi sullo stesso oggetto",
+        "Confronto tra tre gruppi con caratteristiche socio-anagrafiche diverse",
+        "Codifica dello stesso materiale da parte di tre giudici indipendenti",
+        "Realizzazione di tre focus group sullo stesso tema in giorni diversi"
+      ],
+      "why": "Per Cicognani la triangolazione è l'adozione sequenziale o congiunta di metodi diversi, per rendere giustizia alla complessità dell'oggetto di studio. Non riguarda il numero tre: il nome non indica tre gruppi o tre giudici. L'accordo tra giudici indipendenti è un'altra cosa, legata alla validità del sistema di categorie nell'analisi del contenuto."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 3,
+      "argomento": "Triangolazione simultanea e sequenziale",
+      "q": "Fai interviste in profondità sulla paura della criminalità e alla fine dai una scala d'ansia a pochi soggetti. Cos'è?",
+      "opts": [
+        "Triangolazione simultanea, utile soprattutto a descrivere meglio il campione",
+        "Triangolazione sequenziale, utile a verificare ipotesi emerse dalle interviste",
+        "Focus group a più stadi, utile a dividere un tema ampio in più incontri",
+        "Studio quantitativo autonomo, utile a generalizzare i risultati ottenuti"
+      ],
+      "why": "È l'esempio del testo di triangolazione simultanea: i dati della scala arricchiscono la descrizione del campione. Difficilmente possono diventare uno studio autonomo, soprattutto con pochi soggetti. La triangolazione sequenziale si ha invece quando da uno studio qualitativo nascono ipotesi poi verificate con strumenti strutturati, o viceversa."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Studi esplorativi",
+      "q": "Cosa permettono di rilevare i focus group intesi come modo per operazionalizzare l'intersoggettività?",
+      "opts": [
+        "Le rappresentazioni sociali e le descrizioni della realtà condivise",
+        "I tratti stabili di personalità dei singoli partecipanti",
+        "La frequenza esatta di un comportamento nella popolazione",
+        "Le opinioni individuali indipendenti dall'influenza del gruppo"
+      ],
+      "why": "Il testo dice che con i focus group si possono rilevare empiricamente le descrizioni ordinarie della realtà condivise da più attori. Per questo sono adatti a studiare le rappresentazioni sociali, che si generano negli scambi comunicativi. Non danno frequenze nella popolazione e le opinioni che emergono sono sempre anche prodotto del gruppo."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Focus group e misura del consenso",
+      "q": "Secondo Sim (1998), cosa conviene usare quando serve un consenso formale per prendere decisioni?",
+      "opts": [
+        "La tecnica Delphi o il gruppo nominale, meno esposti alla pressione del gruppo",
+        "Il focus group, perché il confronto rende il consenso più autentico",
+        "Una serie di focus group a più stadi con gli stessi partecipanti",
+        "Una scala Likert compilata e poi discussa insieme in gruppo"
+      ],
+      "why": "Sim ritiene il focus group poco adatto a misurare un consenso richiesto formalmente per decidere. Consiglia la tecnica Delphi o il gruppo nominale, dove i partecipanti subiscono meno la pressione del gruppo. Il focus group può rilevare il grado di consenso come giudizio articolato, ma non come misura decisionale."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Numero di focus group",
+      "q": "In una ricerca esplorativa in cui il focus group è l'unica tecnica, quanti gruppi andrebbero fatti (Morgan)?",
+      "opts": [
+        "Almeno tre, oltre a quello esplorativo preliminare",
+        "Uno solo, purché ben condotto e registrato",
+        "Due: uno pilota e uno definitivo da analizzare",
+        "Almeno dieci, per raggiungere la saturazione"
+      ],
+      "why": "Se il focus group è la sola tecnica, il disegno deve raccogliere più posizioni possibili. Per questo non si consiglia mai un unico focus group oltre a quello preliminare: secondo Morgan ne servono almeno tre. Krueger aggiunge che il numero va comunque deciso in base all'eterogeneità dei partecipanti."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Numero di focus group",
+      "q": "Secondo Krueger (1994), da cosa dipende il numero di focus group da realizzare?",
+      "opts": [
+        "Dall'eterogeneità dei partecipanti rispetto all'oggetto di indagine",
+        "Dal budget messo a disposizione dal committente della ricerca",
+        "Dal numero di moderatori esperti disponibili nell'équipe",
+        "Dalla lunghezza della griglia di conduzione preparata"
+      ],
+      "why": "Krueger sostiene che il numero dipende dal livello di eterogeneità dei partecipanti rispetto all'oggetto e che difficilmente si può fissare a priori. Se esperienze e conoscenze variano molto, come negli atteggiamenti su temi sociali, servono più gruppi. Per un piccolo cambiamento organizzativo reversibile ne bastano un paio."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Focus group esplorativo preliminare",
+      "q": "Il focus group esplorativo preliminare va incluso nell'analisi dei dati?",
+      "opts": [
+        "Di solito no, salvo griglia quasi invariata e risultati simili",
+        "Sempre sì, perché è il gruppo più spontaneo e meno guidato",
+        "Mai, in nessun caso, perché serve solo a testare la griglia",
+        "Solo se è stato condotto da un moderatore diverso dagli altri"
+      ],
+      "why": "In genere i focus group preliminari non si includono nell'analisi. L'indicazione può essere disattesa se la griglia non cambia molto e i risultati sono simili a quelli della ricerca vera e propria (Grover e Nangle). Quindi non è una regola assoluta in nessuna delle due direzioni."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Verifica dell'interpretazione",
+      "q": "Cosa suggerisce Trinchero (1997) per controllare l'interpretazione del materiale raccolto?",
+      "opts": [
+        "Una seconda sessione con gli stessi partecipanti della prima",
+        "Un secondo focus group con partecipanti del tutto diversi",
+        "Una codifica fatta da due giudici che lavorano separati",
+        "Un questionario individuale dato a fine sessione"
+      ],
+      "why": "Trinchero propone una seconda sessione con gli stessi intervistati della prima. Serve a verificare che il gruppo di ricerca abbia interpretato bene il materiale, chiarire punti problematici o prendere atto di posizioni discordanti. Le altre opzioni sono strategie diverse, non quella indicata dall'autore."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Focus group a più stadi",
+      "q": "Cosa sono i focus group a più stadi?",
+      "opts": [
+        "Più incontri con lo stesso gruppo su aspetti diversi di un tema",
+        "Più gruppi diversi che discutono lo stesso tema in giorni diversi",
+        "Un incontro che passa dalle domande di apertura a quelle chiave",
+        "Gruppi che discutono prima in piccoli sottogruppi e poi insieme"
+      ],
+      "why": "Nei focus group a più stadi si programmano più incontri con le stesse persone, dividendo un argomento ampio o complesso tra le sessioni. Vanno usati solo se la motivazione dei partecipanti garantisce la presenza continua. Servono anche a studiare processi decisionali nel tempo."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 3,
+      "argomento": "Focus group a più stadi",
+      "q": "Devi studiare un tema ampio con gruppi di adolescenti che si vedono spesso e sono motivati. Che scelta ha senso?",
+      "opts": [
+        "Fare due sessioni con lo stesso gruppo, ognuna su un aspetto",
+        "Fare un unico incontro molto lungo con tutti i ragazzi insieme",
+        "Rinunciare ai gruppi reali e reclutare solo perfetti estranei",
+        "Sostituire il focus group con un questionario a campione"
+      ],
+      "why": "È il caso della ricerca di Guiducci e Albanesi a Riccione: sei gruppi di adolescenti hanno partecipato a due sessioni, una sulle paure e una sulle risorse della comunità. Il fatto che fossero gruppi reali, abituati a vedersi, ha reso fattibili due incontri ravvicinati. I focus group a più stadi richiedono proprio motivazione e presenza costante."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Più gruppi con un solo incontro",
+      "q": "Perché di solito si fanno più gruppi diversi con un solo incontro ciascuno?",
+      "opts": [
+        "Per ampliare le posizioni e neutralizzare gruppi freddi o con dominanti",
+        "Per ottenere un campione statisticamente rappresentativo della popolazione",
+        "Per poter confrontare gli stessi partecipanti in momenti diversi",
+        "Per ridurre i costi rispetto a un solo gruppo con più incontri"
+      ],
+      "why": "Fare più gruppi amplia il ventaglio di posizioni e la validità dei dati. Serve anche a neutralizzare casi sfortunati, come gruppi particolarmente freddi o con figure dominanti e provocatorie (Krueger). Il focus group non punta alla rappresentatività statistica, e seguire le stesse persone nel tempo è tipico dei focus group a più stadi."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Validità ecologica",
+      "q": "Cosa si intende per validità ecologica di una ricerca?",
+      "opts": [
+        "La capacità di produrre risultati rilevanti per la vita quotidiana",
+        "La capacità di generalizzare i risultati a tutta la popolazione",
+        "Il grado di accordo tra due codificatori indipendenti",
+        "La stabilità dei risultati se la ricerca viene ripetuta"
+      ],
+      "why": "Il testo definisce la validità ecologica come la capacità di produrre risultati rilevanti per la vita quotidiana delle persone. L'integrazione tra metodi qualitativi e quantitativi è usata spesso proprio per aumentarla. Generalizzabilità e accordo tra giudici sono concetti diversi."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Costruzione di scale e questionari",
+      "q": "Nella costruzione di una scala, cosa distingue l'approccio top down da quello bottom up?",
+      "opts": [
+        "Il top down parte da modelli teorici, il bottom up dalle conoscenze dei non esperti",
+        "Il top down parte dai partecipanti, il bottom up dai giudizi degli esperti",
+        "Il top down usa solo focus group, il bottom up solo questionari a campione",
+        "Il top down serve a codificare i dati, il bottom up a raccoglierli sul campo"
+      ],
+      "why": "Nel top down i modelli teorici guidano le aree tematiche e gli item, poi gli esperti scelgono le domande. Il bottom up si basa sulle conoscenze dei non esperti ed è utile per temi molto specifici o senza modelli di riferimento. I focus group possono servire in entrambi, per esempio per tradurre il linguaggio degli esperti in termini accessibili."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 3,
+      "argomento": "Costruzione di scale e questionari",
+      "q": "Sei focus group servono a trovare i temi di un questionario poi spedito a 3.000 iscritti di un partito. Che approccio è?",
+      "opts": [
+        "Bottom up, basato sulle conoscenze dei non esperti",
+        "Top down, guidato da un modello teorico già definito",
+        "Triangolazione simultanea a fine intervista individuale",
+        "Valutazione di processo di un progetto di salute"
+      ],
+      "why": "È la ricerca del Centro studi dei DS di Ravenna. I focus group hanno individuato le aree tematiche e l'analisi del contenuto ha portato a un questionario in sette aree. Il testo la porta come esempio di approccio bottom up, perché parte da ciò che emerge dai partecipanti e non da un modello teorico."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Focus group dopo un questionario",
+      "q": "Corrao propone il focus group quando i dati di un questionario non sono chiari. Cosa ne pensa l'autrice del libro?",
+      "opts": [
+        "È solo in parte sostenibile: servirebbe un nuovo progetto di ricerca",
+        "È pienamente condivisibile e va fatto in ogni ricerca quantitativa",
+        "È sbagliato perché il focus group non va mai unito ai questionari",
+        "È utile solo se il focus group usa gli stessi partecipanti del questionario"
+      ],
+      "why": "L'autrice ritiene la proposta di Corrao solo parzialmente sostenibile, per ragioni metodologiche. Se i risultati non sono chiari, il ricercatore dovrebbe esaminare i limiti del lavoro e formulare ipotesi alternative da verificare in un nuovo progetto. Non si dovrebbe usare il focus group per salvare la credibilità delle proprie speculazioni."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 3,
+      "argomento": "Focus group come valutazione",
+      "q": "Tsiboukli e Wolff fanno focus group con operatori formati da un training in comunità terapeutica. Cosa valutano?",
+      "opts": [
+        "L'efficacia percepita del corso e la soddisfazione degli utenti",
+        "L'effetto del training sui tassi di ricaduta dei pazienti",
+        "Le rappresentazioni sociali della tossicodipendenza in Grecia",
+        "Il livello di consenso formale per approvare il programma"
+      ],
+      "why": "I focus group sono stati usati per valutare l'efficacia percepita del corso e la soddisfazione, quindi la qualità complessiva del progetto formativo. È emerso che il training esperienziale è utile ma chiarisce poco ruoli e responsabilità. Gli operatori volevano più integrazione tra teoria, metodo ed esperienza."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Focus group come valutazione",
+      "q": "Perché Conners e Franklin preferiscono il focus group al questionario per valutare i servizi?",
+      "opts": [
+        "I questionari danno informazioni troppo sintetiche per riprogrammare",
+        "I focus group costano meno e richiedono meno risorse dei questionari",
+        "I questionari non si possono usare con utenti di servizi sanitari",
+        "I focus group danno dati generalizzabili a tutta l'utenza"
+      ],
+      "why": "Secondo Conners e Franklin i questionari strutturati danno informazioni troppo sintetiche per essere utili a riprogrammare le attività. Aggiungono che se l'intervento usa già il gruppo, valutarlo in gruppo aumenta coinvolgimento e continuità. Il testo nota anzi che i focus group richiedono più risorse di un questionario."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Focus group come metodologia partecipativa",
+      "q": "Secondo l'autrice, i focus group bastano a sostenere la partecipazione dei cittadini nello sviluppo di comunità?",
+      "opts": [
+        "No, sui tempi lunghi servono molteplici strumenti, non solo focus group",
+        "Sì, qualche sessione ben pianificata basta a mantenere il coinvolgimento",
+        "No, perché i focus group non vanno mai usati nella ricerca-azione",
+        "Sì, purché i partecipanti siano pagati per ogni incontro"
+      ],
+      "why": "L'autrice riconosce che molti progetti usano i focus group come strumento di partecipazione. Però sostenere il coinvolgimento sui tempi medio-lunghi dello sviluppo di comunità richiede molti strumenti, non poche sessioni di gruppo. Un progetto di ricerca-azione può comunque partire anche dai focus group."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Confini del focus group",
+      "q": "Perché i focus group del Piano strategico di Jesi sono definiti un po' sui generis?",
+      "opts": [
+        "Circa 30 partecipanti e sessioni di 3-4 ore, con interventi preparati",
+        "Erano condotti senza moderatore e senza alcuna registrazione",
+        "Coinvolgevano solo esperti esterni e nessun cittadino del luogo",
+        "Erano fatti online e con un questionario individuale finale"
+      ],
+      "why": "A Jesi ogni sessione aveva circa 30 persone e durava 3-4 ore, valori insolitamente alti. Era inusuale anche chiedere ai partecipanti di preparare in anticipo il loro intervento. Dai resoconti non si capisce quanto il confronto sia servito a produrre dati, quindi non si può dire se fossero davvero focus group."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Definizione di focus group",
+      "q": "Come viene definito il focus group alla fine del paragrafo 2.1?",
+      "opts": [
+        "Intervista di gruppo che produce dati con una discussione pianificata e un conduttore",
+        "Riunione di lavoro in cui un gruppo di esperti prende una decisione comune",
+        "Insieme di interviste individuali fatte allo stesso gruppo di persone",
+        "Assemblea pubblica in cui i cittadini presentano proposte già preparate"
+      ],
+      "why": "Il focus group è un tipo particolare di intervista di gruppo che produce dati su un argomento con una discussione attentamente pianificata. Si svolge con un conduttore che stimola il gruppo ad approfondire, in un clima facilitante. Assemblee e gruppi di lavoro hanno confini sfumati con il focus group, ma non sono la stessa cosa."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Campionamento",
+      "q": "In una ricerca con focus group, di cosa può essere rappresentativo il campione?",
+      "opts": [
+        "Di un particolare vissuto o di una determinata esperienza",
+        "Della popolazione generale, se il campione è casuale",
+        "Della popolazione, purché i gruppi siano almeno tre",
+        "Di nulla, perché nel focus group non si campiona"
+      ],
+      "why": "Il campione di un focus group non può rappresentare una popolazione in senso statistico. Può invece rappresentare un particolare vissuto o un'esperienza. Questo non vuol dire che non si campioni: si usano comunque criteri espliciti, come la selezione casuale da liste o la stratificazione."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Omogeneità ed eterogeneità",
+      "q": "Qual è la sintesi del testo su omogeneità ed eterogeneità del gruppo?",
+      "opts": [
+        "Omogeneità per un linguaggio comune, eterogeneità per favorire il confronto",
+        "Massima omogeneità, perché le differenze portano sempre al conflitto",
+        "Massima eterogeneità, perché la somiglianza non produce dati utili",
+        "Omogeneità solo per il genere, eterogeneità per età e status sociale"
+      ],
+      "why": "Serve abbastanza omogeneità per condividere un linguaggio e creare una relazione di scambio, mantenendo l'eterogeneità che favorisce il dibattito. Troppa somiglianza porta al conformismo, troppa differenza al conflitto aperto, come nell'esempio della tribuna politica. Per età e status, anzi, si consiglia l'omogeneità."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Omogeneità ed eterogeneità",
+      "q": "Per quali variabili si consiglia in generale l'omogeneità interna al gruppo (Corrao)?",
+      "opts": [
+        "Età e status socio-economico",
+        "Opinioni politiche e religiose",
+        "Livello di esperienza sul tema",
+        "Provenienza geografica e lingua"
+      ],
+      "why": "Le indicazioni generali sono: omogeneità per età e status socio-economico, omogeneità di genere quando la presenza di uomini e donne può inibire, e approccio misto per confrontare culture diverse. Non tutti devono avere lo stesso livello di esperienza o lo stesso punto di vista. Su lingua e territorio il testo dà indicazioni pratiche, non questa regola."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 3,
+      "argomento": "Omogeneità ed eterogeneità",
+      "q": "Morgan studia la vedovanza. Ha senso separare i gruppi per età e sesso?",
+      "opts": [
+        "No, l'esperienza crea tale comunanza che separarli è eccessivo",
+        "Sì, età e sesso vanno sempre separati in ogni focus group",
+        "Sì, ma solo per età, perché il genere non conta mai",
+        "No, perché nei focus group si cercano gruppi eterogenei"
+      ],
+      "why": "Morgan ha trovato che la vedovanza crea una tale comunanza di esperienza che distinguere per generazione o sesso è una precauzione eccessiva. Le indicazioni di massima vanno quindi calibrate sull'oggetto di ricerca. Non sono regole fisse da applicare sempre."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 3,
+      "argomento": "Composizione del gruppo",
+      "q": "In un gruppo solo una persona si distingue dagli altri per una variabile saliente. Cosa dice il testo?",
+      "opts": [
+        "Va evitato: non è etico e non crea vere opportunità di confronto",
+        "Va bene: una voce diversa rende il confronto più ricco",
+        "Va bene solo se il conduttore la coinvolge più degli altri",
+        "Va evitato solo se la variabile è di tipo socio-anagrafico"
+      ],
+      "why": "Mettere una persona in condizione di minoranza palese non è etico e non crea confronto, che è ciò che rende peculiare il focus group. Il testo dice che la situazione va evitata sia per variabili socio-anagrafiche sia di altro tipo. La consapevolezza di essere diversi può inibire o far emergere aggressività."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Segmentazione",
+      "q": "In cosa consiste la segmentazione nella composizione dei focus group?",
+      "opts": [
+        "Omogeneità dentro ogni gruppo ed eterogeneità tra i gruppi",
+        "Eterogeneità dentro ogni gruppo e omogeneità tra i gruppi",
+        "Dividere una sessione lunga in segmenti di domande",
+        "Selezionare a caso i partecipanti da una lista"
+      ],
+      "why": "La segmentazione usa l'omogeneità intragruppo e l'eterogeneità intergruppo: i gruppi differiscono per una variabile, ma dentro ogni gruppo le persone sono simili. Somiglia alla stratificazione delle ricerche campionarie (Knodel). Non garantisce però la generalizzabilità e rende la ricerca costosa."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Estraneità",
+      "q": "Per quali due ragioni si tende a preferire partecipanti che non si conoscono?",
+      "opts": [
+        "Tutela della privacy e minore tendenza a conformarsi",
+        "Discussione più rapida e uso di un gergo comune",
+        "Minori costi di reclutamento e maggiore puntualità",
+        "Maggiore rappresentatività e più facile codifica"
+      ],
+      "why": "La prima ragione è la privacy: con estranei che non si rivedranno è più facile esprimersi liberamente. La seconda è il conformismo, più forte quando chi ci ascolta è significativo per noi. Conoscersi può invece velocizzare la discussione e far usare un gergo locale, ma questi sono effetti del conoscersi."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 3,
+      "argomento": "Gruppi reali",
+      "q": "Fai un focus group con un gruppo reale di adolescenti che si frequentano ogni giorno. Cosa deve fare il conduttore?",
+      "opts": [
+        "Fare domande di specificazione e usare a tratti uno stile più direttivo",
+        "Lasciare la discussione del tutto libera per non sembrare intrusivo",
+        "Separare gli amici in gruppi diversi prima di iniziare la sessione",
+        "Usare solo domande chiuse per evitare che parlino tra loro"
+      ],
+      "why": "Con i gruppi reali il conduttore deve essere pronto a domande di specificazione, attento all'intrusività, e a uno stile a tratti più direttivo. Serve ad arginare fenomeni come gergo, informazioni date per scontate e sottogruppi, segnalati da Zammuner. Separare il gruppo vanificherebbe lo scopo della ricerca."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 3,
+      "argomento": "Status e ruoli",
+      "q": "Metti nello stesso focus group il primario e gli infermieri del reparto. Qual è il rischio principale?",
+      "opts": [
+        "Acquiescenza: gli infermieri non si sentono liberi di criticare",
+        "Conflitto aperto: gli infermieri attaccano subito il primario",
+        "Conformismo dovuto al fatto che nessuno si conosce",
+        "Nessun rischio, perché sono colleghi dello stesso reparto"
+      ],
+      "why": "Con asimmetrie di ruolo è facile che al primario venga lasciato più spazio e che non sia contraddetto. Gli infermieri difficilmente esprimeranno critiche alle scelte della direzione, quindi c'è un rischio di acquiescenza. Il rischio si riduce se il gruppo funziona come una squadra."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 3,
+      "argomento": "Status e ruoli",
+      "q": "A scuola l'insegnante vuole assistere al focus group e il dirigente vuole le trascrizioni. Cosa fare?",
+      "opts": [
+        "Chiedere all'insegnante di non restare e dare al dirigente un rapporto anonimo",
+        "Far restare l'insegnante in silenzio e dare al dirigente tutte le trascrizioni",
+        "Annullare il focus group e sostituirlo con interviste individuali",
+        "Far restare l'insegnante come co-conduttore e non dare nulla al dirigente"
+      ],
+      "why": "Il conduttore dovrebbe invitare l'insegnante a non rimanere, spiegando che la sua presenza può alterare dinamiche e contenuti. Al dirigente si garantisce un rapporto di ricerca da cui non si possa risalire a chi ha detto cosa. Così si tutela la riservatezza dei partecipanti."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Reclutamento",
+      "q": "Cos'è il campionamento a palla di neve (snowball)?",
+      "opts": [
+        "Ogni persona contattata ne segnala altre adatte alla ricerca",
+        "Si contattano le persone in posizioni multiple di un numero",
+        "Si usano occasioni d'incontro già previste per altri scopi",
+        "Si pubblicano annunci su giornali e quotidiani locali"
+      ],
+      "why": "Nel campionamento a palla di neve si chiede a ogni persona di segnalarne altre potenzialmente adatte, con il passaparola. Sfruttare occasioni d'incontro già esistenti è invece la strategia piggyback. Scegliere posizioni multiple di un numero da una lista è un criterio di selezione casuale."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Reclutamento",
+      "q": "Come si riducono i bias quando si reclutano partecipanti tramite nomi segnalati da altri?",
+      "opts": [
+        "Usando fonti multiple e diversificando gli informatori nei gruppi",
+        "Usando un solo informatore affidabile per tutti i gruppi",
+        "Pubblicando un annuncio con incentivi economici",
+        "Affidando tutto il reclutamento a un'agenzia"
+      ],
+      "why": "Segnalazioni e passaparola creano facilmente bias di reclutamento. L'unica strategia indicata è usare fonti multiple e comporre i gruppi in modo che contengano soggetti segnalati da informatori diversi. In alternativa ogni gruppo viene da un solo informatore, ma gli informatori variano tra i gruppi."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Setting",
+      "q": "Cos'è la strategia piggyback descritta da Krueger?",
+      "opts": [
+        "Sfruttare occasioni d'incontro previste per altri scopi",
+        "Chiedere a ogni partecipante di portare un amico",
+        "Tenere due focus group uno dopo l'altro nella stessa sede",
+        "Far osservare il gruppo da dietro uno specchio"
+      ],
+      "why": "Il piggyback consiste nello sfruttare incontri programmati per altri scopi e, se le persone sono disponibili, fare il focus group seduta stante. Nel testo è servito per fare focus group sulla sicurezza urbana persino in un parco. Le sedi improvvisate sono accessibili ma poco confortevoli."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Setting",
+      "q": "Quali sono i due criteri principali per scegliere il luogo del focus group?",
+      "opts": [
+        "Accessibilità e comfort",
+        "Neutralità e anonimato",
+        "Silenzio e illuminazione",
+        "Prestigio e centralità"
+      ],
+      "why": "Il testo indica accessibilità e comfort come i due criteri di cui tener conto. Il compromesso tra i due dipende da partecipanti e tema: un parco è accessibile ma poco confortevole. Acustica e luce sono requisiti della stanza, non i due criteri generali."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Reclutamento",
+      "q": "Visto che qualcuno spesso non si presenta, cosa si fa di solito?",
+      "opts": [
+        "Si invita un paio di persone in più del numero ottimale",
+        "Si invita esattamente il numero ottimale, mai di più",
+        "Si prepara una lista di riserva da chiamare lo stesso giorno",
+        "Si fa comunque il gruppo anche con due o tre persone"
+      ],
+      "why": "Di solito si invitano un paio di persone in più. Troppi partecipanti complicano la gestione, ma è preferibile a un gruppo troppo piccolo, dove è più difficile tenere aperta la discussione. Serve anche un secondo contatto uno o due giorni prima per confermare."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Preparazione del setting",
+      "q": "Come andrebbe disposto il setting secondo il testo?",
+      "opts": [
+        "Sedie in cerchio, conduttore in piedi un po' arretrato, assistente in disparte",
+        "Sedie in file, conduttore seduto davanti, assistente accanto al conduttore",
+        "Tavolo a ferro di cavallo, conduttore al centro, assistente fuori stanza",
+        "Sedie in cerchio, conduttore seduto nel gruppo, assistente dietro uno specchio"
+      ],
+      "why": "Le sedie vanno in cerchio perché tutti possano vedersi. Il conduttore in genere sta in piedi, leggermente arretrato, per vedere tutto il gruppo e usare la lavagna a fogli mobili. L'assistente occupa una posizione marginale da cui osservare e prendere appunti."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Domande con perché",
+      "q": "Perché bisogna fare attenzione alle domande che iniziano con perché?",
+      "opts": [
+        "Spingono a risposte socialmente desiderabili e possono sembrare intrusive",
+        "Sono domande chiuse che ammettono solo un sì o un no come risposta",
+        "Suggeriscono la risposta perché contengono già un esempio concreto",
+        "Fanno riflettere troppo a lungo e rallentano la discussione"
+      ],
+      "why": "Secondo Lazarsfeld, con il perché le persone rispondono in base all'influenza percepita di chi chiede o alla desiderabilità sociale. Essendo diretta, la domanda può sembrare intrusiva e venire liquidata in fretta. Così o servono altre domande o la conversazione si chiude in modo difensivo."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 3,
+      "argomento": "Formulazione delle domande",
+      "q": "Quale domanda è migliore per un focus group sugli spot di automobili?",
+      "opts": [
+        "Cosa vi colpisce in uno spot di automobili? Fatemi degli esempi",
+        "Qual è lo spot di automobili dell'ultimo anno che vi è piaciuto di più?",
+        "Perché vi piacciono gli spot di automobili che vedete in televisione?",
+        "Siete d'accordo che gli spot di automobili sono troppo aggressivi?"
+      ],
+      "why": "La prima domanda indica un elemento preciso su cui riflettere, cioè ciò che cattura l'attenzione, e chiede esempi concreti. Quella sull'ultimo anno impone un limite temporale irrilevante e non dà spunti. Il perché rischia risposte sbrigative e l'ultima suggerisce la risposta."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Strumenti di conduzione",
+      "q": "Qual è la differenza tra topic guide e questioning route?",
+      "opts": [
+        "La topic guide è un elenco di temi, la questioning route è una griglia di domande",
+        "La topic guide è una griglia di domande, la questioning route un elenco di temi",
+        "La topic guide si usa senza moderatore, la questioning route con due moderatori",
+        "La topic guide serve all'analisi, la questioning route al reclutamento"
+      ],
+      "why": "La topic guide (Knodel) è una lista di argomenti e il conduttore costruisce le domande sul momento. La questioning route (Morgan e Krueger) è la classica griglia strutturata di domande. La tabella di Zammuner mostra lo stesso tema esplorato nei due modi."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Funneling",
+      "q": "In cosa consiste la tecnica del funneling?",
+      "opts": [
+        "Andare dal generale allo specifico, con i temi centrali in fase avanzata",
+        "Partire dai temi centrali per poi allargare a quelli più generali",
+        "Mettere le domande più importanti nella fase conclusiva della sessione",
+        "Fare le stesse domande a tutti i gruppi nello stesso ordine"
+      ],
+      "why": "Con il funneling gli stimoli si propongono in ordine di importanza e gli aspetti centrali arrivano in una fase avanzata, ma non conclusiva. Krueger suggerisce domande generali prima delle specifiche, aspetti positivi e negativi, e categorie dei partecipanti prima di quelle esterne. Fare le stesse domande a tutti è il vantaggio della griglia strutturata."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Livelli di strutturazione",
+      "q": "Tra gli approcci descritti da Corrao, cosa caratterizza i gruppi autogestiti?",
+      "opts": [
+        "Non c'è moderatore e il gruppo gestisce da sé la discussione",
+        "Il moderatore segue una questioning route molto strutturata",
+        "Il moderatore usa stimoli standardizzati all'inizio e alla fine",
+        "Il moderatore segue una traccia con i punti da discutere"
+      ],
+      "why": "Nei gruppi autogestiti il moderatore non c'è e la responsabilità della discussione è tutta del gruppo. Il testo li considera molto rischiosi, adatti solo a partecipanti molto motivati e abituati a lavorare insieme. I gruppi semistrutturati usano la questioning route, quelli standardizzati stimoli strutturati."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Livelli di strutturazione",
+      "q": "Qual è il rischio di una griglia troppo strutturata?",
+      "opts": [
+        "Una discussione in gruppo e non di gruppo, centrata sul conduttore",
+        "Una discussione che va spesso fuori tema e non produce dati utili",
+        "Una maggiore difficoltà nel confrontare tra loro i diversi gruppi",
+        "Una minore sicurezza per i moderatori con poca esperienza"
+      ],
+      "why": "Un eccesso di struttura trasforma il focus group in una discussione in gruppo e non di gruppo. Il conduttore diventa l'interlocutore principale di ciascuno e soffoca il gruppo come entità dinamica. Una griglia strutturata facilita invece il confronto tra gruppi e rassicura i moderatori meno esperti."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Tipi di domande",
+      "q": "Quali domande servono a rompere il ghiaccio, ad esempio chiedendo a tutti di presentarsi?",
+      "opts": [
+        "Le domande di apertura",
+        "Le domande di introduzione",
+        "Le domande di transizione",
+        "Le domande finali"
+      ],
+      "why": "Le domande di apertura hanno risposte veloci, servono a creare un clima disteso e a far emergere ciò che i partecipanti hanno in comune. Spesso si chiede solo di dire il nome e qualcosa di sé. Le domande di introduzione invece fanno già entrare nel tema, in modo soft."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 3,
+      "argomento": "Tipi di domande",
+      "q": "All'inizio il conduttore chiede di scrivere tre parole associate al tema. Che tipo di domanda è?",
+      "opts": [
+        "Una domanda di introduzione",
+        "Una domanda di apertura",
+        "Una domanda chiave",
+        "Una domanda di transizione"
+      ],
+      "why": "Le domande di introduzione portano nel tema in modo soft e spesso sono sostituite da esercizi individuali o associazioni di parole. Danno modo di riflettere da soli prima di discutere. Le domande di apertura servono solo a rompere il ghiaccio, anche su temi non legati alla ricerca."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 2,
+      "argomento": "Tipi di domande",
+      "q": "Cosa distingue le domande di transizione dalle domande chiave?",
+      "opts": [
+        "Le transizioni preparano alle chiave, che raccolgono le informazioni cercate",
+        "Le transizioni chiudono la sessione, le chiave la aprono rompendo il ghiaccio",
+        "Le transizioni richiedono più tempo, le chiave si risolvono rapidamente",
+        "Le transizioni usano il probing, le chiave sono solo domande chiuse"
+      ],
+      "why": "Le domande di transizione permettono il passaggio alle domande chiave: i partecipanti scoprono cosa pensano gli altri e allargano la riflessione. Le domande chiave sono quelle per cui si è fatta la ricerca e richiedono più tempo e più probing. Le domande finali servono a sintesi e restituzione."
+    },
+    {
+      "capitolo": "Cap. 2 - La pianificazione del focus group",
+      "lvl": 1,
+      "argomento": "Pianificazione: tempi",
+      "q": "Quanto tempo va previsto per trascrivere un focus group (tabella 6)?",
+      "opts": [
+        "Almeno il triplo del tempo di registrazione",
+        "Più o meno lo stesso tempo della registrazione",
+        "Almeno dieci volte il tempo di registrazione",
+        "La metà del tempo, se ci sono gli appunti"
+      ],
+      "why": "La checklist della tabella 6 dice di prevedere almeno il triplo del tempo di registrazione, se questa è chiara. Gli appunti presi durante la sessione rendono la trascrizione più veloce e accurata. Meglio farla subito dopo la sessione."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 1,
+      "argomento": "Ruolo del conduttore",
+      "q": "Cosa distingue il focus group dalle altre tecniche di intervista di gruppo?",
+      "opts": [
+        "L'uso intenzionale del confronto tra partecipanti per produrre dati",
+        "La presenza di un conduttore che pone le domande a turno a ciascuno",
+        "L'uso di una griglia di domande strutturata e uguale per tutti i gruppi",
+        "La registrazione audio integrale di tutta la discussione di gruppo"
+      ],
+      "why": "Ciò che distingue il focus group è l'uso intenzionale del confronto tra i partecipanti per produrre dati. Per questo il conduttore lavora su più fronti: stimola i processi di gruppo ma resta un intervistatore. Fare domande a turno a ciascuno lo trasformerebbe in un'intervista seriale."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 1,
+      "argomento": "Abilità del conduttore",
+      "q": "Quali sono le due abilità principali richieste al conduttore?",
+      "opts": [
+        "Capacità di osservazione e capacità di ascolto",
+        "Capacità di sintesi e capacità di scrittura",
+        "Capacità di codifica e capacità di analisi",
+        "Capacità di persuasione e capacità di controllo"
+      ],
+      "why": "Il testo indica osservazione e ascolto come le due abilità da coniugare. Osservare significa leggere movimenti, viso, postura e fare scanning del gruppo. Ascoltare significa cogliere contenuti e aspetti non verbali del parlato, sospendendo il giudizio."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 1,
+      "argomento": "Capacità di osservazione",
+      "q": "Cosa si intende per scanning del gruppo?",
+      "opts": [
+        "Tenere lo sguardo sull'intero gruppo, badando anche a ciascuno",
+        "Scorrere la griglia per controllare che non manchi nessuna domanda",
+        "Registrare con una griglia chi parla con chi durante la sessione",
+        "Leggere le trascrizioni per individuare i temi ricorrenti"
+      ],
+      "why": "Lo scanning è l'abilità del conduttore di mantenere lo sguardo sul gruppo nella sua interezza, facendo attenzione a ogni componente. Serve a capire attenzione e interesse e quando dare la parola a qualcuno. Registrare chi parla con chi è compito dell'assistente."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 2,
+      "argomento": "Gesti simbolici e di adattamento",
+      "q": "Qual è la differenza tra gesti simbolici e gesti di adattamento (Ekman e Friesen)?",
+      "opts": [
+        "I simbolici hanno un significato preciso, quelli di adattamento regolano la tensione",
+        "I simbolici regolano la tensione, quelli di adattamento hanno un senso preciso",
+        "I simbolici sono inconsapevoli, quelli di adattamento sempre intenzionali",
+        "I simbolici riguardano il viso, quelli di adattamento solo la voce"
+      ],
+      "why": "I gesti simbolici, come il pollice verso, hanno un significato specifico e spesso rafforzano le parole. I gesti di adattamento rispondono al bisogno di regolare la tensione interna e si rivolgono a oggetti o al proprio corpo. Di solito sono inviati senza consapevolezza."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 3,
+      "argomento": "Gesti di adattamento",
+      "q": "Un partecipante giocherella con la penna mentre gli altri parlano. Come lo interpreti?",
+      "opts": [
+        "Guardando viso, postura e contesto prima di dargli un significato",
+        "Come segno sicuro di noia, da segnalare subito al gruppo",
+        "Come segno sicuro di disaccordo con chi sta parlando",
+        "Ignorandolo, perché i gesti non danno informazioni utili"
+      ],
+      "why": "Un gesto di adattamento può esprimere tensione positiva o negativa e da solo non basta a interpretarlo. Se lo sguardo vaga distratto, probabilmente si annoia. Se guarda chi parla, forse sta seguendo e il tema lo tocca da vicino. Il senso dei gesti si capisce dal contesto."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 1,
+      "argomento": "Contatto visivo",
+      "q": "Come usa lo sguardo chi parla in una conversazione a due (Zani)?",
+      "opts": [
+        "Lo distoglie dopo aver iniziato la frase e torna a guardare alla fine",
+        "Guarda fisso l'interlocutore per tutta la durata della frase",
+        "Evita sempre lo sguardo per non mettere a disagio l'altro",
+        "Guarda l'altro solo all'inizio, per chiedere il turno di parola"
+      ],
+      "why": "Chi parla distoglie lo sguardo dopo l'inizio della frase e lo riporta sull'interlocutore alla fine. Così riduce il rischio di essere interrotto e segnala che ha finito e aspetta un feedback. È parte della sincronia dell'interazione descritta da Condon e Ogston."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 2,
+      "argomento": "Capacità di ascolto",
+      "q": "Secondo Argyle, quali segnali vocali servono a regolare la conversazione?",
+      "opts": [
+        "Aspetti prosodici, sincronici e di disturbo",
+        "Rumori emotivi come il riso e il pianto",
+        "Tono e timbro, cioè la qualità della voce",
+        "Gesti simbolici e gesti di adattamento"
+      ],
+      "why": "Argyle distingue aspetti non legati al parlare, come rumori emotivi, segnali paralinguistici e qualità della voce, dai segnali che regolano la conversazione. Questi ultimi sono prosodici (il tono che sale per una domanda), sincronici (i turni) e di disturbo (l'uhm di disaccordo). I gesti sono comunicazione corporea, non vocale."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 2,
+      "argomento": "Comportamento non verbale del conduttore",
+      "q": "Cosa consiglia Krueger sul comportamento non verbale del conduttore?",
+      "opts": [
+        "Evitare continui cenni di assenso e usare cenni neutri, come la mano",
+        "Annuire spesso con il capo per incoraggiare chi sta parlando",
+        "Restare del tutto immobile per non influenzare i partecipanti",
+        "Guardare solo chi parla per mostrargli il massimo interesse"
+      ],
+      "why": "Krueger suggerisce di usare intenzionalmente i gesti che favoriscono la conversazione e controllare quelli che sembrano giudicanti. Meglio evitare i continui cenni di assenso e preferire gesti neutri, come un cenno della mano che invita a continuare. Aiuta anche una postura protesa verso chi parla."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 1,
+      "argomento": "Stili di conduzione",
+      "q": "Lo stile del novizio illuminato, se usato in modo rigido, come rischia di essere percepito?",
+      "opts": [
+        "Come il finto tonto",
+        "Come il saccente",
+        "Come il controllore del traffico",
+        "Come l'intervistatore seriale"
+      ],
+      "why": "Il novizio illuminato dà l'impressione di sapere meno dei partecipanti e chiede spiegazioni, ma se rigido sembra un finto tonto. Il saccente è il rischio dell'esperto, il controllore del traffico quello dell'arbitro. L'intervistatore seriale è il rischio del ricercatore di saggezza."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 2,
+      "argomento": "Stili di conduzione",
+      "q": "Quale abbinamento tra stile di conduzione e suo rischio è corretto (tabella 7)?",
+      "opts": [
+        "Provocatore e polemico",
+        "Esperto e finto tonto",
+        "Arbitro e compagnone",
+        "Amichevole e scrivano"
+      ],
+      "why": "Il provocatore è combattivo e chiede giustificazioni, e se rigido diventa il polemico. L'esperto rischia di diventare il saccente, l'arbitro il controllore del traffico. L'amichevole rischia di sembrare il compagnone, lo scrittore lo scrivano."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 2,
+      "argomento": "Livelli di controllo",
+      "q": "Cosa rischia un conduttore che esercita un controllo ampio sul gruppo?",
+      "opts": [
+        "Di trasformare il focus group in un'intervista seriale",
+        "Di non ottenere i dati per cui il gruppo è stato convocato",
+        "Di lasciare che il gruppo vada sempre fuori tema",
+        "Di dare troppo spazio al partecipante dominante"
+      ],
+      "why": "Corrao distingue controllo marginale, limitato e ampio. Troppo controllo rischia di trasformare il focus group in un'intervista seriale. Un controllo marginale espone invece al rischio di non ottenere i dati per cui il gruppo è stato fatto."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 2,
+      "argomento": "Livelli di controllo",
+      "q": "Come dovrebbe variare il controllo del conduttore nelle fasi della sessione?",
+      "opts": [
+        "Più attivo all'inizio, moderato al centro, di nuovo alto in chiusura",
+        "Basso all'inizio, alto durante la discussione centrale, basso alla fine",
+        "Sempre uguale dall'inizio alla fine, per coerenza con il gruppo",
+        "Alto solo all'inizio, poi il gruppo si gestisce del tutto da solo"
+      ],
+      "why": "All'inizio il conduttore deve essere più attivo, nella fase centrale esercita un controllo moderato e lascia fluire la discussione. In chiusura recupera il controllo per fare una sintesi efficace. Il livello di controllo dipende anche da motivazione e reclutamento."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 3,
+      "argomento": "Livelli di controllo",
+      "q": "Hai reclutato un gruppo con il piggyback e i partecipanti hanno fretta di andarsene. Cosa fai?",
+      "opts": [
+        "Aumento il controllo e adotto uno stile più direttivo",
+        "Riduco il controllo per non metterli ulteriormente a disagio",
+        "Lascio che il gruppo si autogestisca senza conduttore",
+        "Interrompo la sessione e la rimando a un altro giorno"
+      ],
+      "why": "Con motivazione bassa, ad esempio per dovere istituzionale o per fretta come nei gruppi piggyback, un forte controllo può essere l'unico modo per raccogliere dati. Il bisogno di controllo cresce con le difficoltà di reclutamento e la scarsa pianificazione. Esserne consapevoli aiuta il conduttore a prepararsi."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 2,
+      "argomento": "Apertura della sessione",
+      "q": "Perché Krueger sconsiglia di chiedere in apertura È tutto chiaro? o Ci sono domande?",
+      "opts": [
+        "Si rischia l'inversione dei ruoli e di perdere il controllo",
+        "I partecipanti si sentono trattati come poco intelligenti",
+        "Fa perdere troppo tempo prima delle domande chiave",
+        "Si viola la riservatezza promessa ai partecipanti"
+      ],
+      "why": "Lasciare che i ruoli di intervistato e intervistatore si invertano apre spazi di discussione non pertinenti. Inoltre può rendere difficile al conduttore riprendere il controllo della situazione. L'introduzione deve comunque essere breve e coerente con quanto detto nel reclutamento."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 1,
+      "argomento": "Regole del focus group",
+      "q": "Quale condizione va posta come non negoziabile all'inizio del focus group?",
+      "opts": [
+        "La registrazione della conversazione",
+        "La presenza di un osservatore esterno",
+        "L'obbligo di intervenire almeno una volta",
+        "Il divieto di esprimere disaccordo"
+      ],
+      "why": "La registrazione dovrebbe essere una condizione non negoziabile e va spiegata anche se gli strumenti non si vedono. Di solito i partecipanti la accettano e poi la dimenticano. Il disaccordo è invece libero, nel rispetto degli altri."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 1,
+      "argomento": "Contenuti della fase di apertura",
+      "q": "Quali contenuti sono obbligatori in apertura secondo Krueger (tabella 8)?",
+      "opts": [
+        "Registrazione, anonimato dei dati sensibili, committente e scopo",
+        "Presentazione del conduttore, durata della sessione e regole sui telefoni",
+        "Chi può ascoltare le registrazioni e come useranno i resoconti",
+        "Informazioni logistiche sulla sede ed enfasi sulla confidenzialità"
+      ],
+      "why": "Sono obbligatori: la discussione sarà registrata, i dati sensibili saranno anonimi, chi è il committente e qual è lo scopo. Presentazione del conduttore e durata sono di uso frequente. Le regole sui telefoni sono di uso occasionale e la logistica di uso sporadico."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 3,
+      "argomento": "Rifiuto della registrazione",
+      "q": "Un gruppo rifiuta categoricamente di essere registrato. Cosa è stato fatto nella ricerca di Albanesi e Cavazza?",
+      "opts": [
+        "L'assistente è passato da osservatore a trascrittore",
+        "Il focus group è stato annullato e rimandato",
+        "Si è registrato lo stesso senza dirlo al gruppo",
+        "Il conduttore ha preso appunti al posto dell'assistente"
+      ],
+      "why": "Nella ricerca su giovani e istituzioni, un gruppo di orientamento anarchico ha rifiutato la registrazione per timore di essere strumentalizzato. L'unica soluzione è stata cambiare il compito dell'assistente da osservatore a trascrittore. Registrare di nascosto violerebbe l'obbligo di spiegare la registrazione."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 1,
+      "argomento": "Tecniche di probing",
+      "q": "Per quale tipo di gruppo è particolarmente adatto il probing non verbale?",
+      "opts": [
+        "Un gruppo che funziona bene e sa autoregolarsi",
+        "Un gruppo poco motivato e con fretta di finire",
+        "Un gruppo con un partecipante molto dominante",
+        "Un gruppo che lavora bene ma approfondisce poco"
+      ],
+      "why": "Il probing non verbale usa in modo consapevole gesti e comportamento per stimolare la conversazione in modo non direttivo. È adatto a un gruppo che funziona bene, si autoregola e approfondisce. Se il gruppo funziona ma esplora poco i contenuti, servono domande aggiuntive (probing verbale)."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 1,
+      "argomento": "Tecniche di probing",
+      "q": "Ho capito bene se dico che...? Che tipo di domanda aggiuntiva è?",
+      "opts": [
+        "Una domanda interpretativa",
+        "Una domanda di specificazione",
+        "Una domanda di follow up",
+        "Una domanda di probing"
+      ],
+      "why": "Ho capito bene se dico che è l'esempio di domanda interpretativa. E quindi che ha fatto dopo? è di specificazione, Su questo vi viene in mente altro? è di probing. Il follow up collega fatti o problemi a opinioni, cause o soluzioni."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 2,
+      "argomento": "Tecniche di probing",
+      "q": "Quale di questi comportamenti il conduttore dovrebbe evitare?",
+      "opts": [
+        "Riempire subito i silenzi",
+        "Fare domande di specificazione",
+        "Riformulare con le stesse parole",
+        "Chiedere ulteriori informazioni"
+      ],
+      "why": "Il testo chiede di evitare di riempire subito i silenzi, perché le pause segnano il passaggio da un tema all'altro. Vanno evitate anche le interpretazioni personali e l'attenzione ai soli partecipanti più interessanti. Riformulare, specificare e chiedere altre informazioni sono strategie utili, da dosare."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 1,
+      "argomento": "Partecipanti difficili",
+      "q": "Secondo Krueger, quale partecipante difficile danneggia più i ricercatori che il gruppo?",
+      "opts": [
+        "Il disattento",
+        "Il dominante",
+        "L'ostacolante",
+        "Il vago"
+      ],
+      "why": "Il disattento è distratto, interviene solo se sollecitato e non sempre a tono: danneggia soprattutto i ricercatori. Il dominante, l'ostacolante e il vago mancano invece di rispetto verso le opinioni altrui. Il timido silenzioso è l'altra eccezione, perché non toglie spazio a nessuno."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 3,
+      "argomento": "Partecipanti difficili",
+      "q": "Un partecipante parla di continuo e prende ogni occasione per dire la sua. Come intervieni?",
+      "opts": [
+        "Distolgo lo sguardo quando finisce e dico che voglio sentire anche gli altri",
+        "Lo guardo con attenzione e annuisco per farlo finire più velocemente",
+        "Gli chiedo di uscire subito dalla stanza alla prima occasione",
+        "Lo lascio parlare, perché fermarlo rovinerebbe il clima del gruppo"
+      ],
+      "why": "Con i partecipanti difficili si evita di creare altre occasioni di parola, ad esempio distogliendo lo sguardo appena finiscono. Si valorizza il loro contributo ma si dice di voler sentire anche gli altri, con interventi assertivi. Allontanare qualcuno è un'eccezione, di solito per l'ostacolante."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 1,
+      "argomento": "Ruolo dell'assistente",
+      "q": "Cosa fa l'assistente dopo il focus group (tabella 10)?",
+      "opts": [
+        "Fa il debriefing con il conduttore",
+        "Prepara il setting e i materiali",
+        "Accoglie i partecipanti all'arrivo",
+        "Conduce la restituzione finale"
+      ],
+      "why": "Dopo la sessione l'assistente fa il debriefing con il conduttore: segnala ciò che gli sembra più importante e può dare feedback sullo stile. Preparare il setting e accogliere sono compiti del prima. Il riassunto finale può affidarglielo il conduttore solo se concordato."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 2,
+      "argomento": "Ruolo dell'assistente",
+      "q": "Krueger vuole che l'assistente annoti la discussione parola per parola. Cosa ne pensa l'autrice?",
+      "opts": [
+        "È improbabile: meglio annotare temi, accordo e frasi significative",
+        "È giusto: solo così la registrazione diventa del tutto inutile",
+        "È sbagliato: l'assistente non deve prendere nessun appunto scritto",
+        "È giusto, ma solo per le domande di apertura e quelle finali"
+      ],
+      "why": "L'autrice ritiene improbabile che l'assistente possa scrivere tutto. Può piuttosto annotare i temi salienti, come vengono trattati, una statistica approssimativa dell'accordo, espressioni particolari e frasi significative alla lettera. Osserva anche il non verbale, ad esempio incongruenze, noia e alleanze."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 2,
+      "argomento": "Strumenti dell'assistente",
+      "q": "Perché la Interaction Process Analysis di Bales non si usa quasi mai nei focus group?",
+      "opts": [
+        "Per ragioni economiche e pratiche, e per l'attenzione ai contenuti",
+        "Perché è uno strumento troppo recente e ancora poco conosciuto",
+        "Perché si applica solo alle interviste individuali, non ai gruppi",
+        "Perché viola la privacy dei partecipanti al focus group"
+      ],
+      "why": "La IPA esiste da oltre cinquant'anni e serve a sistematizzare chi fa cosa nell'interazione di gruppo. Se ne trova pochissima traccia per motivi economici e pratici, legati al mito del focus group veloce ed economico. Inoltre i ricercatori guardano più ai contenuti che ai processi, analizzati semmai a posteriori."
+    },
+    {
+      "capitolo": "Cap. 3 - Le figure professionali: ruoli e compiti",
+      "lvl": 2,
+      "argomento": "Conduttore e assistente",
+      "q": "Come dovrebbero dividersi i ruoli conduttore e assistente durante la sessione?",
+      "opts": [
+        "Di solito con ruoli distinti, per non confondere i partecipanti",
+        "Sempre in co-conduzione, alternandosi nel porre le domande",
+        "L'assistente deve commentare spesso le risposte dei partecipanti",
+        "L'assistente giudica il conduttore e lo corregge davanti al gruppo"
+      ],
+      "why": "Se c'è vera cooperazione il conduttore può invitare l'assistente ad aggiungere qualcosa, di solito domande e non commenti. In genere però è preferibile che i ruoli restino distinti per non confondere i partecipanti. Il conduttore deve vedere l'assistente come un alleato, non come un giudice."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 1,
+      "argomento": "Quantitativo o qualitativo",
+      "q": "Secondo Ricolfi, su quali due miti si fonda l'opposizione tra ricerca quantitativa e qualitativa?",
+      "opts": [
+        "Oggettività e adeguatezza",
+        "Validità e attendibilità",
+        "Induzione e deduzione",
+        "Soggettività e complessità"
+      ],
+      "why": "Ricolfi ritiene artificiosa l'opposizione perché fondata sui miti di oggettività e adeguatezza. Al primo aderisce chi si identifica con le scienze esatte, al secondo chi vuole rendere conto della complessità e del punto di vista degli osservati. Per chi usa i focus group il mito dell'oggettività è particolarmente inadeguato."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 1,
+      "argomento": "Principi di analisi",
+      "q": "Cosa significa che l'analisi deve essere verificabile (Krueger)?",
+      "opts": [
+        "Ogni fase è documentata e il percorso è ricostruibile (audit trail)",
+        "Due giudici indipendenti devono codificare tutto il materiale",
+        "I risultati devono essere confermati da un questionario successivo",
+        "Il committente deve approvare ogni fase prima di andare avanti"
+      ],
+      "why": "Verificabile vuol dire che l'analisi non si basa su impressioni: ogni fase è documentata. Con documenti e dati grezzi dovrebbe essere possibile ricostruire il percorso del ricercatore, cioè l'audit trail. L'accordo tra giudici è una procedura dell'analisi quantitativa del contenuto."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 2,
+      "argomento": "Principi di analisi",
+      "q": "Quando dovrebbe cominciare l'analisi dei dati di un focus group?",
+      "opts": [
+        "Simultaneamente alla raccolta dei dati",
+        "Solo dopo aver trascritto tutti i gruppi",
+        "Dopo il rapporto per il committente",
+        "Dopo una pausa, per avere più distacco"
+      ],
+      "why": "Krueger dice che l'analisi dovrebbe iniziare insieme alla raccolta dei dati. Rimandarla è controproducente: le impressioni del conduttore non durano e sono indizi utili per orientare l'analisi. L'analisi richiede tempo quanto, o più, di pianificazione e realizzazione."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 2,
+      "argomento": "Principi di analisi",
+      "q": "Come si mettono alla prova le interpretazioni secondo i principi di Krueger?",
+      "opts": [
+        "Cercando spiegazioni alternative, partendo dai casi negativi",
+        "Calcolando le frequenze delle opinioni più espresse",
+        "Chiedendo al committente di approvare le conclusioni",
+        "Codificando solo i passaggi coerenti con l'ipotesi"
+      ],
+      "why": "Chi analizza deve essere cauto e considerare spiegazioni alternative. Si parte dai casi negativi, cioè quelli che contrastano con i pattern più regolari. Cercare solo i passaggi che confermano l'ipotesi va nella direzione opposta."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 1,
+      "argomento": "Principi di analisi",
+      "q": "In che senso l'analisi dei focus group è un processo comparativo?",
+      "opts": [
+        "Si confrontano i dati dentro i gruppi e tra i gruppi",
+        "Si confrontano i dati con quelli di un questionario",
+        "Si confrontano conduttore e assistente tra loro",
+        "Si confronta il gruppo con la popolazione generale"
+      ],
+      "why": "Per Krueger il ricercatore confronta i dati sia dentro i gruppi sia tra i gruppi. Così genera un sistema di codifica e trova regolarità. L'ultimo principio riguarda invece l'adeguatezza dell'analisi al contesto della ricerca."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 2,
+      "argomento": "Metodi di analisi veloci",
+      "q": "Cosa caratterizza l'analisi basata sulla memoria (tabella 11)?",
+      "opts": [
+        "Niente audioregistrazione e analisi fatta da chi era presente",
+        "Uso delle note dell'assistente con l'audio solo per verifica",
+        "Trascrizione integrale analizzata da due giudici indipendenti",
+        "Trascrizione abbreviata che fa risparmiare circa metà del tempo"
+      ],
+      "why": "Nell'analisi basata sulla memoria non si fa la registrazione e l'analisi deve farla una figura presente. Spesso il committente osserva il gruppo da dietro uno specchio unidirezionale. Nell'analisi basata sulle note, invece, l'audio c'è ma serve solo a verificare e integrare."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 1,
+      "argomento": "Trascrizione abbreviata",
+      "q": "Quanto tempo fa risparmiare l'analisi basata su registrazioni e appunti rispetto alla trascrizione integrale?",
+      "opts": [
+        "Circa il 50%",
+        "Circa il 10%",
+        "Circa il 90%",
+        "Circa il 25%"
+      ],
+      "why": "La trascrizione abbreviata, fatta da registrazioni e appunti, fa risparmiare circa il 50% del tempo. Va considerata negli studi multimetodo dove il focus group è esplorativo. Gli approcci veloci però non sono mai la prima opzione consigliata."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 2,
+      "argomento": "Approccio quantitativo",
+      "q": "Che critica fa Asbury a chi ricava dati quantitativi individuali dai focus group?",
+      "opts": [
+        "Le opinioni sono anche prodotto del contesto sociale del gruppo",
+        "I focus group hanno troppi partecipanti per fare statistiche",
+        "Le frequenze non dicono nulla sulla natura delle opinioni",
+        "La codifica quantitativa richiede software troppo costosi"
+      ],
+      "why": "Asbury ritiene scorretto prendere le opinioni espresse in un focus group dimenticando che sono anche prodotto di quel contesto sociale. Critica quindi gli studi che ricavano informazioni quantitative individuali da un processo di gruppo. Basch, al contrario, propone indicatori della forza di un'opinione."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 2,
+      "argomento": "Approccio quantitativo",
+      "q": "Secondo Sim, perché la convergenza di opinioni in un focus group è spesso un falso positivo?",
+      "opts": [
+        "Per conformismo e acquiescenza: chi dissente spesso tace",
+        "Perché il conduttore tende a riassumere solo l'accordo",
+        "Perché i gruppi omogenei la pensano davvero allo stesso modo",
+        "Perché le registrazioni perdono le voci più deboli"
+      ],
+      "why": "Per Sim è più probabile che chi è in disaccordo non lo dica, ad esempio per timidezza, che il contrario. Per questo la convergenza è più spesso un falso positivo della divergenza. I focus group sono buoni per conoscere natura e varietà delle opinioni, meno la loro forza."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 1,
+      "argomento": "Analisi del contenuto",
+      "q": "Secondo Berelson (1952), cos'è l'analisi del contenuto?",
+      "opts": [
+        "Descrizione obiettiva, sistematica e quantitativa del contenuto manifesto",
+        "Interpretazione dei significati impliciti del discorso dei partecipanti",
+        "Studio delle dinamiche di interazione tra i membri di un gruppo",
+        "Ricostruzione narrativa dell'esperienza vissuta dai partecipanti"
+      ],
+      "why": "Berelson definisce l'analisi del contenuto come tecnica per la descrizione obiettiva, sistematica e quantitativa del contenuto manifesto della comunicazione. Nasce per codificare le risposte aperte ai questionari. L'interpretazione dei significati impliciti è propria dell'analisi concettuale qualitativa."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 2,
+      "argomento": "Analisi del contenuto",
+      "q": "Nelle fasi dell'analisi del contenuto, come si verifica la validità del sistema di categorie?",
+      "opts": [
+        "Due giudici indipendenti lo applicano a parte del materiale",
+        "Lo si fa approvare ai partecipanti in una seconda sessione",
+        "Lo si confronta con i risultati di un questionario",
+        "Lo si applica a tutto il materiale con un software lessicale"
+      ],
+      "why": "Le fasi sono: unità di analisi, classificazione in categorie, costruzione del sistema di categorie, verifica e quantificazione. La validità si verifica facendo applicare il sistema da due giudici indipendenti a una parte del testo e risolvendo le ambiguità. Le categorie devono essere esaustive, mutuamente esclusive e con criteri univoci."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 3,
+      "argomento": "Analisi del contenuto",
+      "q": "Annese e Mininni studiano i talk show con 4 focus group e due codificatori indipendenti. Quale unità di analisi usano?",
+      "opts": [
+        "Il turno conversazionale",
+        "L'intera sessione di gruppo",
+        "La singola parola del testo",
+        "Il singolo partecipante"
+      ],
+      "why": "Annese e Mininni hanno scelto il turno conversazionale e usato NUD.IST con categorie gerarchiche e percentuali. I due ricercatori hanno concordato nel 74% dei casi. È emerso che il coinvolgimento è la motivazione prevalente, con fruizione critica negli occupati e referenziale negli altri."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 2,
+      "argomento": "Approccio qualitativo",
+      "q": "Cosa distingue l'approccio qualitativo all'analisi da quello quantitativo?",
+      "opts": [
+        "Valorizza la soggettività e mira a generare ipotesi o teorie",
+        "Neutralizza la soggettività e mira a verificare ipotesi",
+        "Si basa sul calcolo delle frequenze delle categorie emerse",
+        "Usa solo software di analisi lessicale e statistica"
+      ],
+      "why": "L'approccio qualitativo valorizza la soggettività come risorsa per capire i dati. Più che verificare ipotesi, punta a generarle. Altre caratteristiche sono l'attenzione al punto di vista dei partecipanti, al contesto, alla complessità dell'oggetto e la circolarità del processo."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 3,
+      "argomento": "Approccio qualitativo",
+      "q": "Grover e Nangle usano l'accordo tra giudici ma poi scrivono molti adolescenti dicono, senza numeri. Cosa ne dice il testo?",
+      "opts": [
+        "Mescolare criteri quantitativi e qualitativi produce sloppy science",
+        "È il modo migliore per unire rigore statistico e profondità",
+        "È un esempio corretto di analisi del discorso secondo Van Dijk",
+        "È corretto perché l'accordo tra giudici basta a dare rigore"
+      ],
+      "why": "Lo studio introduce elementi dell'analisi quantitativa, come l'accordo tra giudici, ma non arriva a quantificare. Le quantità restano vaghe e le citazioni segnalano i casi estremi. Il testo lo usa per mostrare che mescolare criteri diversi produce ricerche poco rigorose, la sloppy science di Morse."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 3,
+      "argomento": "Approccio qualitativo",
+      "q": "Nicolson e Anderson studiano la bronchite cronica. Perché l'analisi concettuale l'ha fatta quasi tutta un solo ricercatore?",
+      "opts": [
+        "Perché la fase interpretativa dipende dalla prospettiva di chi analizza",
+        "Perché il secondo ricercatore non era d'accordo con le categorie",
+        "Perché un software ha già fatto la codifica delle categorie",
+        "Perché i focus group erano troppo pochi per due ricercatori"
+      ],
+      "why": "Le categorie tematiche le hanno costruite due ricercatori insieme, in modo consensuale e non indipendente. L'analisi concettuale invece è stata fatta quasi da uno solo, perché l'interpretazione dipende dalla prospettiva e dalle capacità di ciascuno. Si è concentrata sul legame tra autostima e adattamento alla malattia."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 2,
+      "argomento": "Analisi del discorso",
+      "q": "Secondo Van Dijk, cosa sono i topics di un discorso?",
+      "opts": [
+        "L'idea principale che riassume il senso di una sequenza di frasi",
+        "Le singole parole che compaiono più spesso nel testo",
+        "Le domande della griglia proposte dal conduttore",
+        "I turni conversazionali usati come unità di analisi"
+      ],
+      "why": "I topics sono l'idea più importante che riassume in poche parole il significato di una sequenza di frasi. Sono l'essenza di ogni episodio, gli danno coerenza globale e hanno un alto livello di astrazione. Vengono suggeriti e negoziati tra i partecipanti, per questo il focus group è adatto a studiarli."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 3,
+      "argomento": "Analisi del discorso",
+      "q": "Villano analizza come gli adolescenti parlano degli immigrati. Quale categoria di argomenti è risultata più numerosa?",
+      "opts": [
+        "I problemi sociali, come crimine, droga e insicurezza",
+        "Il lavoro e le attività svolte dagli immigrati",
+        "I diritti e i doveri, come casa e benefici sociali",
+        "L'educazione e le politiche per i bambini immigrati"
+      ],
+      "why": "Applicando il modello di Van Dijk, sono risultati numerosissimi gli argomenti sui problemi sociali: crimine, droga e insicurezza urbana. Pochi gli accenni a lavoro e diritti degli immigrati, mentre ci sono pareri sulle politiche di controllo. Le fonti erano soprattutto i media e compariva la metafora dell'invasione."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 1,
+      "argomento": "Software",
+      "q": "A cosa servono software come ALCESTE e TALTAC?",
+      "opts": [
+        "All'analisi lessicale e statistica del testo",
+        "Alla codifica e al recupero di segmenti di testo",
+        "Alla costruzione di teorie con nodi ad albero",
+        "Alla trascrizione automatica delle registrazioni"
+      ],
+      "why": "ALCESTE e TALTAC fanno analisi lessicale e statistica: contano le occorrenze delle parole e permettono analisi delle corrispondenze. Secondo Bolasco danno una categorizzazione oggettiva senza dover costruire griglie di codifica. Codifica e recupero sono funzioni di ATLAS.ti, la struttura ad albero è tipica di NUD.IST."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 2,
+      "argomento": "Software",
+      "q": "Qual è una differenza tra ATLAS.ti e NUD.IST?",
+      "opts": [
+        "ATLAS.ti codifica anche audio e video, NUD.IST quasi solo testo con nodi ad albero",
+        "ATLAS.ti fa analisi lessicale statistica, NUD.IST solo trascrizione automatica",
+        "ATLAS.ti si usa per i questionari, NUD.IST solo per le interviste individuali",
+        "ATLAS.ti analizza le dinamiche di gruppo, NUD.IST solo i contenuti"
+      ],
+      "why": "ATLAS.ti sviluppa soprattutto code and retrieve e permette di codificare anche materiale audio e video. NUD.IST lavora quasi solo su testo e organizza le categorie come nodi di un albero gerarchico collegati da relazioni. Nessuno dei due è adatto a cogliere le dinamiche di gruppo."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 2,
+      "argomento": "Software",
+      "q": "Qual è il limite principale dei software per analizzare i focus group?",
+      "opts": [
+        "Non sono adeguati a cogliere gli aspetti dinamici dell'interazione",
+        "Non riescono a gestire un numero elevato di categorie",
+        "Non permettono di fare analisi del contenuto tematico",
+        "Non si possono usare su trascrizioni in lingua italiana"
+      ],
+      "why": "Nessun software è ritenuto adeguato per gli aspetti dinamici dell'interazione sociale. Catterall e Maclaran hanno trovato NUD.IST efficace per il contenuto, ma sono tornati a carta e matita per le dinamiche del gruppo. I software gestiscono invece moltissime categorie e aiutano un'analisi tematica sistematica."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 2,
+      "argomento": "Software",
+      "q": "Quale rischio dell'uso dei software segnalano Coffey, Holbrook e Atkinson?",
+      "opts": [
+        "Leggere solo i segmenti codificati senza tornare al contesto",
+        "Dover rinunciare del tutto alla codifica fatta manualmente",
+        "Perdere le registrazioni originali dei focus group",
+        "Rendere l'analisi troppo lenta rispetto a quella manuale"
+      ],
+      "why": "Il rischio è che il ricercatore legga le trascrizioni intere solo all'inizio e poi lavori sui segmenti raccolti nelle categorie, senza tornare ai dati nel contesto. Segnalano anche che il software può forzare l'analisi in strutture gerarchiche. Il rischio però esiste anche con il taglia e incolla manuale."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 1,
+      "argomento": "Rapporto di ricerca",
+      "q": "Quali sono i due obiettivi principali del rapporto di ricerca?",
+      "opts": [
+        "Comunicare i risultati e descrivere il processo della ricerca",
+        "Convincere il committente e reclutare nuovi partecipanti",
+        "Pubblicare le trascrizioni e anonimizzare i dati raccolti",
+        "Riassumere la letteratura e proporre nuove ipotesi"
+      ],
+      "why": "Il rapporto deve comunicare i risultati e descrivere il processo della ricerca, e può gettare le basi per altri studi. Il modo di scriverlo cambia in base al destinatario, ad esempio comunità scientifica o committente. In ambito accademico il rapporto conclusivo è sempre richiesto."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 1,
+      "argomento": "Restituzione ai partecipanti",
+      "q": "Quanto dovrebbe essere lungo il memorandum diffuso a tutta la comunità (Krueger)?",
+      "opts": [
+        "Non più di un paio di pagine",
+        "Circa dieci pagine",
+        "Quanto il rapporto completo",
+        "Almeno una ventina di pagine"
+      ],
+      "why": "La relazione scritta per i partecipanti è di circa dieci pagine, una versione breve del rapporto al committente. Krueger la chiama memorandum. Se va diffusa a tutta la comunità, anche a chi non ha partecipato, non dovrebbe superare un paio di pagine."
+    },
+    {
+      "capitolo": "Cap. 4 - L'analisi dei dati",
+      "lvl": 2,
+      "argomento": "Restituzione ai partecipanti",
+      "q": "Cosa raccomanda il testo per la presentazione orale dei risultati?",
+      "opts": [
+        "Arrivare presto ai risultati, prima i principali e poi i secondari",
+        "Riprendere esattamente lo schema della relazione scritta",
+        "Presentare prima il metodo nei dettagli e poi i risultati",
+        "Leggere le citazioni dei partecipanti in ordine cronologico"
+      ],
+      "why": "Secondo Krueger lo schema della relazione scritta non sempre si adatta a quella orale. Chi presenta deve conoscere tempo e pubblico, che può includere chi non ha partecipato. In genere deve arrivare ai risultati abbastanza in fretta, prima quelli principali e poi i secondari."
+    }
+  ]
+}

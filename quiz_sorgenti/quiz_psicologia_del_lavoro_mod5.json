@@ -1,0 +1,775 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 5,
+  "titolo_modulo": "Personalità e autoefficacia",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "I tratti di personalità",
+      "q": "Come definisce McAdams (1995) un tratto di personalità?",
+      "opts": [
+        "Una configurazione stabile di comportamenti, emozioni e cognizioni",
+        "Una reazione emotiva passeggera a una situazione specifica",
+        "Una convinzione sulle proprie capacità in un contesto preciso",
+        "Un'abilità appresa con la pratica e l'esperienza lavorativa"
+      ],
+      "why": "Un tratto è una configurazione relativamente stabile di comportamenti, emozioni e cognizioni, relativamente indipendente dal contesto. Una convinzione sulle proprie capacità in un contesto è la self-efficacy, che è malleabile. Le abilità apprese sono le skills."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello Big Five",
+      "q": "Da quali due tradizioni di ricerca nasce il modello Big Five?",
+      "opts": [
+        "La psicolessicale e la fattorialista",
+        "La psicoanalitica e la comportamentista",
+        "La clinica e la sperimentale",
+        "L'evoluzionistica e le neuroscienze"
+      ],
+      "why": "Il modello è il punto di incontro tra la tradizione psicolessicale, per cui le differenze importanti si sedimentano negli aggettivi della lingua, e quella fattorialista, che ricava i tratti dall'analisi fattoriale dei questionari di autovalutazione. Le letture evoluzionistiche di Buss e Goldberg spiegano perché i tratti sono cinque, ma non sono le tradizioni d'origine."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello Big Five",
+      "q": "Quale tratto dei Big Five riguarda organizzazione, perseveranza e spinta verso lo scopo?",
+      "opts": [
+        "Coscienziosità",
+        "Estroversione",
+        "Amicalità",
+        "Apertura all'esperienza"
+      ],
+      "why": "La coscienziosità valuta organizzazione, perseveranza e spinta verso lo scopo: punteggi alti indicano persone organizzate, affidabili, puntuali, scrupolose e ambiziose. L'estroversione riguarda relazioni e attività, l'amicalità l'orientamento interpersonale, l'apertura la ricerca di esperienze."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello Big Five",
+      "q": "Quale tratto dei Big Five va dalla compassione all'antagonismo?",
+      "opts": [
+        "Amicalità",
+        "Estroversione",
+        "Stabilità emotiva",
+        "Coscienziosità"
+      ],
+      "why": "L'amicalità o gradevolezza riguarda l'orientamento interpersonale, dalla compassione all'antagonismo: chi ha punteggi alti è gentile, fiducioso, leale e altruista; chi li ha bassi è cinico, sospettoso e manipolatore."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello Big Five",
+      "q": "Quale tratto riguarda la ricerca attiva di esperienze e il piacere per il non familiare?",
+      "opts": [
+        "Apertura all'esperienza",
+        "Estroversione",
+        "Coscienziosità",
+        "Stabilità emotiva"
+      ],
+      "why": "L'apertura all'esperienza valuta ricerca attiva di esperienze, tolleranza e piacere per il non familiare: punteggi alti indicano persone curiose, creative e anticonformiste, bassi persone conformiste e tradizionali. L'estroversione riguarda invece il bisogno di stimoli sociali e l'energia."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello Big Five",
+      "q": "Quale tratto valuta qualità e intensità delle relazioni, livello di attività e capacità di provare gioia?",
+      "opts": [
+        "Estroversione",
+        "Amicalità",
+        "Apertura all'esperienza",
+        "Stabilità emotiva"
+      ],
+      "why": "L'estroversione o energia valuta qualità e intensità delle relazioni, livello di attività, bisogno di stimoli e capacità di provare gioia: chi ha punteggi alti è socievole, attivo, loquace e dominante. L'amicalità riguarda invece compassione e fiducia."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il modello Big Five",
+      "q": "Quale tratto è l'opposto del nevroticismo?",
+      "opts": [
+        "La stabilità emotiva",
+        "La coscienziosità",
+        "L'amicalità",
+        "L'estroversione"
+      ],
+      "why": "La stabilità emotiva è il polo opposto del nevroticismo: riguarda adattamento contro instabilità emotiva e predisposizione allo stress. Chi ha punteggi bassi è preoccupato, nervoso e ansioso; chi li ha alti è calmo e sicuro."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Critiche e sviluppi",
+      "q": "Da quali tratti è formato il meta-tratto Alpha, o Stabilità?",
+      "opts": [
+        "Stabilità emotiva, amicalità e coscienziosità",
+        "Estroversione e apertura all'esperienza",
+        "Coscienziosità ed estroversione",
+        "Estroversione, stabilità emotiva e apertura"
+      ],
+      "why": "Il meta-tratto Alpha o Stabilità comprende stabilità emotiva, amicalità e coscienziosità: adattamento attraverso equilibrio personale e socializzazione. Estroversione e apertura formano il meta-tratto Beta o Plasticità. È una domanda d'esame ricorrente."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Critiche e sviluppi",
+      "q": "Da quali tratti è formato il meta-tratto Beta, o Plasticità?",
+      "opts": [
+        "Estroversione e apertura all'esperienza",
+        "Stabilità emotiva, amicalità e coscienziosità",
+        "Amicalità e apertura all'esperienza",
+        "Coscienziosità e stabilità emotiva"
+      ],
+      "why": "Il meta-tratto Beta o Plasticità comprende estroversione e apertura: adattamento attraverso esplorazione, modifica dell'ambiente e crescita personale. È legato alla dopamina, mentre Alpha (stabilità emotiva, amicalità, coscienziosità) è legato alla serotonina."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Critiche e sviluppi",
+      "q": "Che cos'è il Fattore Generale di Personalità (GFP)?",
+      "opts": [
+        "Una buona personalità adattiva, in cima alla gerarchia",
+        "Il fattore che misura l'intelligenza generale",
+        "Il punteggio medio dei cinque tratti di una persona",
+        "Il livello più basso della gerarchia, sotto le facet"
+      ],
+      "why": "Alcuni autori, non senza controversie, collocano in cima alla gerarchia un Fattore Generale di Personalità: la buona personalità, adattiva in molti contesti, con comportamenti socialmente desiderabili (Rushton e Irwing, 2011). Non misura l'intelligenza e sta in cima, non in fondo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Basi biologiche",
+      "q": "Quanto dipende dai fattori genetici l'espressione dei Big Five?",
+      "opts": [
+        "Per circa il 40–60%",
+        "Per meno del 10%",
+        "Per circa il 90%",
+        "Per niente, conta solo l'ambiente"
+      ],
+      "why": "L'espressione dei Big Five dipende per il 40–60% da fattori genetici, e gli studi sui gemelli di Polderman et al. indicano un'ereditabilità media del 49%. L'ambiente che conta è quello unico, non condiviso in famiglia."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Basi biologiche",
+      "q": "A quale neurotrasmettitore sono legati i tratti del meta-tratto Beta?",
+      "opts": [
+        "Dopamina",
+        "Serotonina",
+        "Noradrenalina",
+        "Cortisolo"
+      ],
+      "why": "I tratti Beta, estroversione e apertura, si legano alla dopamina: esplorazione, apertura e sensibilità alla ricompensa. I tratti Alpha si legano alla serotonina, con effetto inibitorio e regolativo. Il cortisolo è un ormone dello stress, non un neurotrasmettitore."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Stabilità e cambiamento",
+      "q": "Che cos'è la continuità omotipica?",
+      "opts": [
+        "La stessa espressione comportamentale nel tempo",
+        "Lo stesso tratto espresso con comportamenti diversi",
+        "La conservazione dell'ordine di rango tra persone",
+        "Il cambiamento della media di un tratto nel tempo"
+      ],
+      "why": "La continuità omotipica è la stessa espressione comportamentale nel tempo. Lo stesso tratto espresso con comportamenti diversi è la stabilità eterotipica. L'ordine di rango è la stabilità relativa, il cambiamento della media la stabilità assoluta. È una domanda dell'esame del 15/12/2025."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Stabilità e cambiamento",
+      "q": "Che cosa rappresenta la stabilità relativa di un tratto?",
+      "opts": [
+        "La conservazione dell'ordine di rango tra le persone",
+        "Il cambiamento del punteggio medio nel tempo",
+        "La stessa espressione del tratto nel tempo",
+        "Lo stesso tratto con comportamenti diversi"
+      ],
+      "why": "La stabilità relativa riguarda la graduatoria, cioè la posizione rispetto agli altri: è una differenza interindividuale. Il cambiamento della media è la stabilità assoluta, che riguarda differenze intraindividuali. In età adulta la stabilità relativa è sostanziale, intorno a .70."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Stabilità e cambiamento",
+      "q": "Che cosa afferma il principio della maturità?",
+      "opts": [
+        "Con i ruoli adulti si diventa più coscienziosi e stabili",
+        "Con l'età si diventa più estroversi e aperti alle novità",
+        "Con l'età i tratti restano identici fino alla vecchiaia",
+        "Con i ruoli adulti si diventa più nevrotici e ansiosi"
+      ],
+      "why": "Il principio della maturità dice che assumendo ruoli sociali adulti come lavoro e famiglia si diventa più coscienziosi, emotivamente stabili e amicali. L'apertura invece cala dopo l'età adulta, e i tratti non restano identici: cambia la media."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Limiti e alternative",
+      "q": "Che cosa aggiunge il modello HEXACO rispetto ai Big Five?",
+      "opts": [
+        "L'onestà-umiltà",
+        "La creatività",
+        "L'intelligenza emotiva",
+        "L'autoefficacia"
+      ],
+      "why": "HEXACO (Ashton e Lee, 2007) aggiunge Honesty-humility. Secondo Thielmann et al. l'onestà-umiltà è un fattore davvero nuovo, e l'emotività non coincide con il nevroticismo. Per DeYoung invece il modello soprattutto divide l'amicalità in due."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Misurare la personalità",
+      "q": "A che cosa serve la scala Lie in un questionario di personalità?",
+      "opts": [
+        "A rilevare un'immagine di sé artificiosa",
+        "A misurare quanto si mente nella vita quotidiana",
+        "A controllare il livello di intelligenza di chi risponde",
+        "A confrontare auto- ed etero-valutazione"
+      ],
+      "why": "La scala Lie serve a gestire la desiderabilità sociale: punteggi molto alti indicano un'immagine di sé artificiosamente positiva, molto bassi una artificiosamente negativa. Nel Big Five Questionnaire esistono una lie egoistica e una lie moralistica."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Personalità e contesto",
+      "q": "Che cosa si intende per forza della situazione?",
+      "opts": [
+        "Il grado di vincoli situazionali presenti in un ambiente",
+        "L'intensità con cui un tratto si esprime in una persona",
+        "La pressione dei colleghi su chi lavora",
+        "La difficoltà oggettiva di un compito"
+      ],
+      "why": "La forza della situazione è il grado in cui in un ambiente sono presenti vincoli situazionali (Meyer et al., 2010): chiarezza di ruolo, coerenza delle responsabilità, vincoli alla libertà d'azione, gravi conseguenze in caso di errore. In una situazione forte regole e strutture dicono cosa fare."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Personalità e contesto",
+      "q": "Che cos'è l'attivazione del tratto (Tett e Burnett, 2003)?",
+      "opts": [
+        "Esprimere un tratto davanti a segnali che lo richiamano",
+        "Il cambiamento di un tratto con il passare dell'età adulta",
+        "La misura di un tratto con un test situazionale apposito",
+        "La componente genetica che attiva un tratto alla nascita"
+      ],
+      "why": "L'attivazione del tratto è il processo attraverso cui gli individui esprimono i loro tratti quando sono esposti a segnali situazionali rilevanti per il tratto: un tratto predice meglio quando il lavoro lo chiama in causa. È l'interazionismo specifico, mentre la forza della situazione è quello generale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Self-efficacy",
+      "q": "Come definisce Bandura la self-efficacy?",
+      "opts": [
+        "Convinzioni di saper eseguire le azioni per un risultato",
+        "Valutazione globale del proprio valore come persona",
+        "Convinzione che gli eventi dipendano da forze esterne",
+        "Tratto stabile che rende fiduciosi in ogni situazione"
+      ],
+      "why": "La self-efficacy è l'insieme delle convinzioni nelle proprie capacità di organizzare ed eseguire il corso di azioni necessario per raggiungere uno specifico risultato. La valutazione globale del proprio valore è l'autostima, la convinzione su cosa controlla gli eventi è il locus of control. Non è un tratto stabile."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Self-efficacy",
+      "q": "Quale è la fonte principale dell'autoefficacia secondo Bandura?",
+      "opts": [
+        "Le esperienze di padronanza",
+        "L'esperienza vicaria",
+        "La persuasione verbale",
+        "Gli stati fisiologici e affettivi"
+      ],
+      "why": "Le esperienze di padronanza, cioè i successi o fallimenti diretti, sono la fonte principale. Le altre fonti sono l'esperienza vicaria (vedere un pari che riesce), la persuasione verbale (feedback) e gli stati fisiologici e affettivi (l'arousal come informazione)."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Self-efficacy",
+      "q": "Quali sono le capacità di base da cui dipendono le convinzioni di self-efficacy?",
+      "opts": [
+        "Autoregolazione, simbolizzazione, anticipazione, autoriflessione, imitazione",
+        "Autostima, ottimismo, speranza, resilienza, proattività e coping attivo",
+        "Competenza, autonomia, relazione, motivazione, feedback e autostima",
+        "Coscienziosità, apertura, amicalità, estroversione, stabilità emotiva"
+      ],
+      "why": "Le cinque capacità di base sono autoregolazione, simbolizzazione, anticipazione, autoriflessione e apprendimento per imitazione. Ottimismo, speranza e resilienza sono componenti del capitale psicologico, competenza e autonomia bisogni della SDT, l'ultima opzione elenca i Big Five."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Self-efficacy",
+      "q": "Che cosa descrive il determinismo reciproco triadico?",
+      "opts": [
+        "Persona, comportamento e ambiente si influenzano a vicenda",
+        "Geni, ambiente e cultura determinano i tratti",
+        "Tratti, motivazioni e valori guidano le scelte",
+        "Capo, colleghi e clienti influenzano la prestazione"
+      ],
+      "why": "Nella teoria social-cognitiva persona (fattori cognitivi, affettivi e biologici), comportamento e ambiente si influenzano a vicenda. È la base dell'agentività: la persona non è determinata da forze interne o esterne ma trasforma attivamente il proprio ambiente."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello Big Five",
+      "q": "Quale affermazione sul modello Big Five NON è corretta?",
+      "opts": [
+        "I tratti si sono dimostrati fortemente ortogonali tra loro",
+        "Unisce la tradizione lessicale e quella dei questionari",
+        "Ogni tratto ha un orientamento bipolare",
+        "C'è convergenza tra auto- ed etero-valutazioni"
+      ],
+      "why": "I cinque fattori dovrebbero essere indipendenti, ma l'ortogonalità si è rivelata un artefatto statistico: stabilità emotiva ed estroversione correlano .34, amicalità e coscienziosità .40, e da queste correlazioni emergono i meta-tratti. Le altre affermazioni sono vere."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il modello Big Five",
+      "q": "Secondo Connelly e Ones (2010), da cosa dipende la convergenza tra auto- ed etero-valutazione?",
+      "opts": [
+        "Da quanto l'osservatore conosce la persona",
+        "Dall'età della persona valutata",
+        "Dal numero di item del questionario",
+        "Dal genere di chi valuta"
+      ],
+      "why": "La convergenza dipende da quanto l'osservatore ci conosce: è massima con i familiari (fino a .61), minore con gli amici, bassa con i colleghi e minima con gli estranei."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Critiche e sviluppi",
+      "q": "Che cosa sono i domini individuati da DeYoung et al. (2007)?",
+      "opts": [
+        "Due sotto-aspetti per tratto, come ordine e industriosità",
+        "I due meta-tratti Alpha e Beta in cima alla gerarchia",
+        "Le singole risposte agli item del questionario NEO-PI-R",
+        "I quattro profili di personalità trovati da Gerlach"
+      ],
+      "why": "Sotto i Big Five c'è il livello dei domini, due per tratto: per la coscienziosità industriosità e ordine, per l'estroversione entusiasmo e assertività, per l'amicalità compassione ed educazione, per la stabilità ritiro e volatilità, per l'apertura intelletto e apertura. Sotto ancora ci sono facet e item."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Basi biologiche",
+      "q": "Che cosa mostrano gli studi sui gemelli di Polderman et al. (2015)?",
+      "opts": [
+        "Ereditabilità media del 49%, poco peso della famiglia",
+        "Ereditabilità quasi nulla e forte peso della famiglia d'origine",
+        "Ereditabilità del 90% per tutti i tratti studiati",
+        "Nessuna differenza tra gemelli mono- e dizigoti"
+      ],
+      "why": "Su 14,5 milioni di coppie di gemelli l'ereditabilità media è del 49%, e nell'84% delle analisi la somiglianza dipende da effetti genetici additivi senza un contributo sostanziale dell'ambiente condiviso. Ciò non esclude che esperienze diverse rendano ogni gemello diverso."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Basi biologiche",
+      "q": "Che cosa ha trovato Rohrer et al. (2015) sull'ordine di nascita?",
+      "opts": [
+        "Nessun effetto apprezzabile sulla personalità",
+        "I primogeniti sono più coscienziosi e dominanti",
+        "Gli ultimogeniti sono più socievoli e aperti",
+        "I figli unici sono più nevrotici degli altri"
+      ],
+      "why": "Su tre grandi coorti le curve sono piatte: l'ordine di nascita non ha effetti apprezzabili sulla personalità, se non un leggero calo dell'intelletto. Le ipotesi di Sulloway sulle nicchie familiari, primogeniti dominanti e ultimogeniti socievoli, non sono confermate."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Stabilità e cambiamento",
+      "q": "Secondo Roberts et al. (2006), come cambiano i tratti in media con l'età?",
+      "opts": [
+        "Coscienziosità e amicalità crescono, l'apertura poi cala",
+        "Tutti i tratti calano in modo simile dopo i trent'anni",
+        "Estroversione e apertura crescono per tutta la vita",
+        "I tratti restano invariati in media per tutta la vita"
+      ],
+      "why": "La coscienziosità cresce in età adulta, l'amicalità per tutta la vita, la stabilità emotiva cresce con un leggero calo finale, l'apertura cala dopo l'età adulta. Nell'estroversione la dominanza sociale sale, la vitalità sociale resta stabile o cala."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Stabilità e cambiamento",
+      "q": "Quando pesano di più i geni e quando l'ambiente unico sulla personalità?",
+      "opts": [
+        "I geni da adolescenti, l'ambiente unico da adulti",
+        "I geni in età adulta, l'ambiente nell'infanzia",
+        "I geni e l'ambiente pesano uguale a ogni età",
+        "L'ambiente familiare condiviso pesa di più in ogni fase"
+      ],
+      "why": "I geni pesano di più nell'adolescenza, l'ambiente unico dalla prima età adulta. L'ambiente familiare condiviso, al contrario, ha un ruolo poco sostanziale secondo gli studi sui gemelli."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Personalità e performance",
+      "q": "Qual è il miglior predittore trasversale della performance lavorativa tra i Big Five?",
+      "opts": [
+        "La coscienziosità",
+        "L'estroversione",
+        "La stabilità emotiva",
+        "L'apertura all'esperienza"
+      ],
+      "why": "La coscienziosità è il miglior predittore trasversale (r ≈ .20–.31), stabile al variare di misure, compiti e professioni: i coscienziosi investono più energie e sviluppano più conoscenza del lavoro. L'apertura è il predittore più debole."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Personalità e performance",
+      "q": "Quale tratto è il miglior predittore del lavoro di gruppo?",
+      "opts": [
+        "L'amicalità",
+        "L'estroversione",
+        "L'apertura all'esperienza",
+        "La stabilità emotiva"
+      ],
+      "why": "L'amicalità predice nel lavoro di gruppo e nei ruoli interpersonali, con la correlazione più alta con il teamwork (.34). Attenzione al quiz: dire che il miglior predittore del teamwork è l'estroversione è l'affermazione sbagliata."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Personalità e performance",
+      "q": "In quali lavori predice di più l'estroversione?",
+      "opts": [
+        "Nei lavori relazionali, come vendite e management",
+        "Nei lavori tecnici, come ingegneria e sviluppo software",
+        "Nei lavori ripetitivi della catena di montaggio",
+        "In tutti i lavori allo stesso modo"
+      ],
+      "why": "L'estroversione predice solo nei lavori relazionali, come vendite e management, oltre che l'apprendimento nella formazione e il successo di carriera. Ingegneri e sviluppatori sono anzi tra le occupazioni con estroversione più bassa."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Personalità e performance",
+      "q": "Che cosa predice soprattutto l'apertura all'esperienza?",
+      "opts": [
+        "L'apprendimento nella formazione",
+        "La performance nelle vendite",
+        "La riduzione del turnover",
+        "La performance nel teamwork"
+      ],
+      "why": "L'apertura è il predittore più debole della performance, ma predice l'apprendimento e la ricettività alla formazione. Le vendite sono predette da coscienziosità ed estroversione, il lavoro di gruppo dall'amicalità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Personalità e performance",
+      "q": "Quale meta-tratto predice meglio la performance secondo Vecchione (2012)?",
+      "opts": [
+        "Alpha",
+        "Beta",
+        "Il GFP",
+        "Nessuno dei meta-tratti"
+      ],
+      "why": "Alpha predice bene vendite e valutazioni dei superiori anche controllando per i Big Five, Beta non predice, il GFP predice in modo modesto. È l'altra opzione falsa della domanda Wooclap: dire che Beta è il miglior predittore è sbagliato."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Personalità e performance",
+      "q": "Secondo Alderotti et al. (2022), quali tratti predicono negativamente i guadagni?",
+      "opts": [
+        "Amicalità e nevroticismo",
+        "Coscienziosità ed estroversione",
+        "Apertura e coscienziosità",
+        "Estroversione e apertura"
+      ],
+      "why": "Coscienziosità, estroversione e apertura predicono positivamente i guadagni, mentre amicalità e nevroticismo li predicono negativamente. L'effetto resta anche controllando per abilità cognitive, istruzione, genere e paese."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Personalità e contesto",
+      "q": "In quali situazioni i tratti di personalità predicono meglio la performance?",
+      "opts": [
+        "Nelle situazioni deboli, poco strutturate",
+        "Nelle situazioni forti, con regole chiare",
+        "Nelle situazioni con gravi conseguenze degli errori",
+        "In tutte le situazioni allo stesso modo"
+      ],
+      "why": "I tratti predicono meglio nelle situazioni deboli, dove i ruoli sono poco strutturati e c'è molta discrezionalità. Nelle situazioni forti regole e strutture dicono chiaramente cosa fare e lasciano poco spazio alla personalità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Personalità e contesto",
+      "q": "Che cosa mostra Judge e Zapata (2015) considerando il contesto?",
+      "opts": [
+        "Le correlazioni tratti-performance salgono molto",
+        "Le correlazioni tratti-performance spariscono",
+        "La coscienziosità smette di predire",
+        "Il contesto conta solo per l'estroversione"
+      ],
+      "why": "Considerando il contesto le correlazioni salgono molto: per l'amicalità da .06 a .31, per l'estroversione da .11 a .29, per l'apertura da .04 a .16. Le situazioni deboli rafforzano tutti i tratti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Limiti e alternative",
+      "q": "Che differenza c'è tra approccio centrato sulle variabili e sulle persone?",
+      "opts": [
+        "Relazioni tra variabili contro profili di persone",
+        "Interviste contro questionari standardizzati",
+        "Gruppi di persone contro singoli individui",
+        "Nessuna: sono nomi dello stesso approccio"
+      ],
+      "why": "L'approccio centrato sulle variabili studia come le variabili si relazionano tra loro (chi ha più interesse prova meno stress?). Quello centrato sulle persone cerca gruppi con combinazioni simili, cioè profili, come fanno Gerlach et al. con i quattro tipi di personalità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Limiti e alternative",
+      "q": "Quali profili di personalità hanno trovato Gerlach et al. (2018) su 1,5 milioni di persone?",
+      "opts": [
+        "Average, self-centred, reserved, role model",
+        "Alpha, beta, gamma, delta",
+        "Introverso, estroverso, ambiverso, nevrotico",
+        "Leader, follower, isolato, ribelle"
+      ],
+      "why": "Con l'approccio centrato sulle persone emergono almeno quattro profili: average (medi), self-centred (alta estroversione, bassa apertura, amicalità e coscienziosità), reserved (bassi apertura e nevroticismo) e role model, la buona personalità."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Self-efficacy",
+      "q": "Quali affermazioni sulla self-efficacy sono sbagliate?",
+      "opts": [
+        "Che sia analoga al locus of control e generale",
+        "Che sia specifica per contesto e malleabile nel tempo",
+        "Che si alimenti soprattutto con esperienze di padronanza",
+        "Che predica la performance lavorativa delle persone"
+      ],
+      "why": "I due errori da quiz sono dire che la self-efficacy è analoga al locus of control e che è indipendente dal contesto. Autostima e locus of control sono generali e simili a tratti, la self-efficacy è specifica e malleabile. Le altre affermazioni sono corrette."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Self-efficacy",
+      "q": "Su quali classi di processi agisce l'autoefficacia?",
+      "opts": [
+        "Cognitivi, motivazionali, emotivi e decisionali",
+        "Genetici, ormonali, nervosi e muscolari",
+        "Sociali, culturali, economici e politici",
+        "Percettivi, mnestici, linguistici e motori"
+      ],
+      "why": "L'autoefficacia agisce su processi cognitivi (più flessibilità), motivazionali (obiettivi più difficili, perseveranza), emotivi (più resistenza allo stress) e decisionali (scelte più appropriate)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Self-efficacy",
+      "q": "Qual è la relazione tra self-efficacy e performance secondo Stajkovic e Luthans (1998)?",
+      "opts": [
+        "r = .38, più forte per compiti semplici e in laboratorio",
+        "r = .38, più forte per compiti complessi e sul campo",
+        "Nessuna relazione significativa",
+        "r = −.33, perché aumenta il burnout"
+      ],
+      "why": "La relazione è r = .38, più forte per compiti semplici e in laboratorio che sul campo. Il −.33 è la relazione tra self-efficacy e burnout trovata da Shoji et al. (2015), che è negativa: più autoefficacia, meno burnout."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Self-efficacy",
+      "q": "Che cosa sostiene l'ipotesi dell'overconfidence di Vancouver?",
+      "opts": [
+        "Chi si sente molto efficace può investire meno risorse",
+        "Chi si sente poco efficace rende sempre di più",
+        "L'autoefficacia non cambia mai nel tempo",
+        "L'overconfidence migliora sempre la performance"
+      ],
+      "why": "Negli studi longitudinali circa un terzo dei risultati è negativo: chi si sente molto efficace sopravvaluta le proprie capacità, sottovaluta il compito e investe meno risorse. Alcuni risultati sono inversi, cioè la performance predice l'autoefficacia. Bandura ha contestato questi studi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Self-efficacy",
+      "q": "Che differenza c'è tra autoefficacia e autostima?",
+      "opts": [
+        "La prima è specifica e malleabile, la seconda stabile",
+        "La prima è generale, la seconda specifica per compito",
+        "Nessuna: sono due nomi dello stesso costrutto",
+        "L'autostima si costruisce con le quattro fonti di Bandura"
+      ],
+      "why": "Autostima e locus of control sono generali e simili a tratti, stabili e difficili da cambiare. La self-efficacy è specifica per contesto e malleabile, più uno stato che un tratto, e si può costruire con le quattro fonti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Self-efficacy",
+      "q": "Qual è il predittore più forte del successo scolastico secondo Caprara et al. (2010)?",
+      "opts": [
+        "La self-efficacy",
+        "L'intelligenza",
+        "La coscienziosità",
+        "L'apertura all'esperienza"
+      ],
+      "why": "Negli studi trasversali la self-efficacy è il predittore più forte del successo scolastico, seguita dall'intelligenza, mentre i tratti non risultano significativi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il modello Big Five",
+      "q": "Un collega è descritto come «curioso, creativo, originale e anticonformista». Quale tratto ha alto?",
+      "opts": [
+        "Apertura",
+        "Estroversione",
+        "Coscienziosità",
+        "Amicalità"
+      ],
+      "why": "Curioso, creativo, originale e anticonformista sono gli aggettivi dei punteggi alti di apertura all'esperienza. Chi ha apertura bassa è conformista, concreto e tradizionale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il modello Big Five",
+      "q": "Una persona è «preoccupata, nervosa, insicura e ansiosa». Che punteggio ha e in quale tratto?",
+      "opts": [
+        "Basso nella stabilità emotiva",
+        "Basso nell'estroversione",
+        "Basso nella coscienziosità",
+        "Alto nell'amicalità"
+      ],
+      "why": "Preoccupato, nervoso, insicuro e ansioso descrivono punteggi bassi di stabilità emotiva, cioè alto nevroticismo. Bassa estroversione indicherebbe una persona riservata e tranquilla, bassa coscienziosità una persona inaffidabile e negligente."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Il modello Big Five",
+      "q": "Un item dice: «Porto a termine i miei piani». Quale tratto misura?",
+      "opts": [
+        "Coscienziosità",
+        "Estroversione",
+        "Apertura all'esperienza",
+        "Stabilità emotiva"
+      ],
+      "why": "Portare a termine i piani riguarda organizzazione, perseveranza e spinta verso lo scopo, quindi la coscienziosità. Gli altri item delle slide: «faccio amicizia facilmente» per l'estroversione, «mi piace la poesia» per l'apertura, «ho frequenti sbalzi d'umore» per la stabilità emotiva."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Misurare la personalità",
+      "q": "In un test situazionale scegli di rivedere e adattare ogni presentazione senza trascurare i report. Quale tratto emerge?",
+      "opts": [
+        "Alta coscienziosità",
+        "Alta apertura all'esperienza",
+        "Alta estroversione",
+        "Bassa stabilità emotiva"
+      ],
+      "why": "È il test di Schröder et al. (2021) che traduce l'item «sono sempre preparato» in uno scenario: la risposta A, rivedere e adattare ogni volta, indica la massima coscienziosità; la E, non prepararsi affatto, la minima."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Misurare la personalità",
+      "q": "Un candidato risponde «sì» a «non ho mai detto una bugia». Che cosa segnala?",
+      "opts": [
+        "Un punteggio alto di lie moralistica",
+        "Un punteggio alto di lie egoistica",
+        "Un'alta amicalità",
+        "Un'alta stabilità emotiva"
+      ],
+      "why": "«Non ho mai detto una bugia» è un item di lie moralistica del Big Five Questionnaire. «Ho sempre risolto immediatamente ogni problema» sarebbe un item di lie egoistica. Punteggi molto alti indicano un'immagine di sé artificiosamente positiva."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Stabilità e cambiamento",
+      "q": "Da bambino il timido cercava la mamma, da adulto evita lo sguardo. Quale tipo di stabilità?",
+      "opts": [
+        "Stabilità eterotipica",
+        "Continuità omotipica",
+        "Stabilità relativa",
+        "Stabilità assoluta"
+      ],
+      "why": "Lo stesso tratto, la timidezza, si esprime con comportamenti diversi nelle diverse età: è la stabilità eterotipica. La continuità omotipica sarebbe lo stesso comportamento nel tempo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Stabilità e cambiamento",
+      "q": "Dieci persone salgono tutte in coscienziosità in vent'anni, ma la classifica resta quasi uguale. Che cosa mostra?",
+      "opts": [
+        "Cambiamento assoluto e alta stabilità relativa",
+        "Stabilità assoluta e bassa stabilità relativa",
+        "Nessun cambiamento di alcun tipo",
+        "Bassa stabilità sia relativa sia assoluta"
+      ],
+      "why": "È l'esempio delle slide: la media sale (+3,5), quindi c'è cambiamento assoluto, ma l'ordine di rango resta quasi uguale, quindi alta stabilità relativa. È come con l'intelligenza: chi era davanti di solito resta davanti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Personalità e contesto",
+      "q": "Un'agenzia cerca creativi per progetti innovativi. Secondo l'attivazione del tratto, quale tratto si accende?",
+      "opts": [
+        "L'apertura all'esperienza",
+        "La coscienziosità",
+        "L'amicalità",
+        "La stabilità emotiva"
+      ],
+      "why": "Secondo l'attivazione del tratto, l'apertura si lega a indipendenza e innovazione e si accende con l'innovazione (.33). La coscienziosità si lega a indipendenza e dettagli, amicalità e stabilità emotiva a skill sociali e utenti sgradevoli."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Personalità e contesto",
+      "q": "Un lavoro richiede grande attenzione ai dettagli e molta indipendenza. Quale tratto viene chiamato in causa?",
+      "opts": [
+        "La coscienziosità",
+        "L'estroversione",
+        "L'amicalità",
+        "La stabilità emotiva"
+      ],
+      "why": "Le ipotesi di Judge e Zapata legano la coscienziosità a indipendenza e attenzione ai dettagli. L'estroversione si lega a skill sociali, utenti sgradevoli e competizione, l'amicalità a skill sociali con bassa competizione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Personalità e contesto",
+      "q": "Chirurgo e bibliotecario: in quale lavoro la situazione è più forte e la personalità predice meno?",
+      "opts": [
+        "Il chirurgo, per le gravi conseguenze degli errori",
+        "Il bibliotecario, perché ha più regole",
+        "Sono uguali, perché sono entrambi lavori qualificati",
+        "Il chirurgo, perché ha più libertà decisionale"
+      ],
+      "why": "Più gravi sono le conseguenze dell'errore, più la situazione è forte: chirurgo alto, bibliotecario basso. In una situazione forte regole e vincoli dicono cosa fare e i tratti contano meno. La libertà decisionale rende anzi una situazione più debole."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Personalità e contesto",
+      "q": "Un poeta e un macchinista ferroviario: in quale lavoro la personalità conta di più?",
+      "opts": [
+        "Il poeta, perché il lavoro è poco strutturato",
+        "Il macchinista, perché il lavoro è molto strutturato",
+        "Il macchinista, per le gravi conseguenze degli errori",
+        "Contano allo stesso modo in entrambi i lavori"
+      ],
+      "why": "Sul piano del processo, più il lavoro è non strutturato, libero e vario, più la situazione è debole e i tratti predicono. Il poeta ha un lavoro poco strutturato, il macchinista molto. Le conseguenze degli errori rendono il lavoro del macchinista ancora più forte."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Personalità e performance",
+      "q": "Un'azienda deve selezionare venditori. Quali tratti conviene guardare soprattutto?",
+      "opts": [
+        "Coscienziosità ed estroversione",
+        "Apertura e amicalità",
+        "Amicalità e stabilità emotiva",
+        "Apertura e stabilità emotiva"
+      ],
+      "why": "Per le vendite le correlazioni più alte sono della coscienziosità (.25) e poi dell'estroversione (.09), che predice nei lavori relazionali. Amicalità (.01) e apertura (−.03) non predicono le vendite."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Self-efficacy",
+      "q": "Giulia ha capito l'articolo ma dice: «Davanti alla classe mi bloccherò». Qual è il problema?",
+      "opts": [
+        "Bassa autoefficacia nel parlare in pubblico",
+        "Mancanza di competenza sui contenuti dell'articolo",
+        "Un basso punteggio nel tratto di coscienziosità",
+        "Un'autostima globale molto bassa e stabile"
+      ],
+      "why": "Giulia ha capito l'articolo e lo spiega bene ai compagni: il problema non è la competenza ma l'autoefficacia specifica per parlare in pubblico, che la porta a evitare il compito. Non si tratta di un tratto né di autostima globale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Self-efficacy",
+      "q": "Per aiutare Giulia, le si fa presentare prima una parte breve, poi via via più lunga. Su quale fonte si agisce?",
+      "opts": [
+        "Esperienze di padronanza",
+        "Esperienza vicaria",
+        "Persuasione verbale",
+        "Stati fisiologici e affettivi"
+      ],
+      "why": "Piccole esposizioni graduali che diventino successi diretti sono esperienze di padronanza, la fonte principale dell'autoefficacia. Vedere un compagno che ci riesce sarebbe esperienza vicaria, un feedback incoraggiante persuasione verbale."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Self-efficacy",
+      "q": "Giulia guarda una compagna simile a lei che presenta con successo. Quale fonte di autoefficacia è?",
+      "opts": [
+        "Esperienza vicaria",
+        "Esperienza di padronanza",
+        "Persuasione verbale",
+        "Stati fisiologici e affettivi"
+      ],
+      "why": "Vedere un pari che riesce, soprattutto se simile a sé, è l'esperienza vicaria, elaborata da simbolizzazione e imitazione. La padronanza richiede un successo diretto, la persuasione verbale un feedback da qualcuno."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Self-efficacy",
+      "q": "Il capo, molto stimato, dice a un neoassunto: «Sono sicuro che ce la farai». Quale fonte di autoefficacia è?",
+      "opts": [
+        "Persuasione verbale",
+        "Esperienza vicaria",
+        "Esperienza di padronanza",
+        "Stati fisiologici e affettivi"
+      ],
+      "why": "Un feedback positivo è persuasione verbale, che pesa di più se chi lo dà è autorevole. Non è esperienza vicaria, perché non si osserva un modello, né padronanza, perché non c'è ancora un successo diretto."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Self-efficacy",
+      "q": "Prima dell'esame una studentessa sente il cuore battere forte e conclude: «Non ce la farò». Quale fonte agisce?",
+      "opts": [
+        "Stati fisiologici e affettivi",
+        "Persuasione verbale",
+        "Esperienza vicaria",
+        "Esperienza di padronanza"
+      ],
+      "why": "L'arousal associato a un comportamento diventa un'informazione su di esso: sono gli stati fisiologici e affettivi. Strategie per leggere e gestire l'ansia agiscono proprio su questa fonte."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Self-efficacy",
+      "q": "«Quanto si sente in grado di mantenere la disciplina in ogni classe?» è una misura di self-efficacy:",
+      "opts": [
+        "Specifica, che coglie meglio lo stato",
+        "Generale, che si comporta come un tratto",
+        "Di autostima globale",
+        "Di locus of control interno"
+      ],
+      "why": "Una misura specifica legata a un compito preciso coglie meglio lo stato di autoefficacia. Una misura generale, come «di solito posso trovare soluzioni diverse ai problemi del lavoro», si comporta quasi come un tratto."
+    }
+  ]
+}

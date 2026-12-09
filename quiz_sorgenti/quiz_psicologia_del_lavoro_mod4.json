@@ -1,0 +1,607 @@
+{
+  "materia": "Psicologia del lavoro",
+  "modulo": 4,
+  "titolo_modulo": "Analizzare il lavoro: la Job Analysis",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Che cos'è l'analisi del lavoro",
+      "q": "Come si definisce l'analisi del lavoro (job analysis)?",
+      "opts": [
+        "Raccogliere e valutare le informazioni per svolgere un lavoro",
+        "Valutare le prestazioni di un singolo dipendente dell'ufficio",
+        "Leggere il mansionario formale previsto dal contratto",
+        "Selezionare i candidati più adatti a una posizione aperta"
+      ],
+      "why": "La job analysis è il processo di raccolta e valutazione delle informazioni necessarie a svolgere un lavoro: responsabilità, compiti, attività reali e requisiti. Non è la valutazione di un singolo dipendente né la selezione, che anzi usano i suoi risultati. Limitarsi al mansionario ignora lo scarto tra lavoro prescritto e reale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Perché analizzare il lavoro oggi",
+      "q": "Quali effetti hanno le trasformazioni continue del lavoro, che rendono utile analizzarlo?",
+      "opts": [
+        "Cambiano i profili, ne nascono di nuovi, cambia il modo di lavorare",
+        "Spariscono tutti i profili tradizionali e restano solo i nuovi",
+        "I mansionari restano validi per molti decenni",
+        "I profili diventano uguali in tutti i settori"
+      ],
+      "why": "Le trasformazioni cambiano i profili tradizionali (come il cassiere di banca), fanno nascere profili nuovi (data scientist, social media manager) e cambiano i modi di impostare, eseguire e valutare il lavoro. Non spariscono tutti i profili tradizionali e i mansionari invecchiano in fretta."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Che cos'è l'analisi del lavoro",
+      "q": "Che cosa si intende per valore strategico dell'analisi del lavoro?",
+      "opts": [
+        "Capire quali compiti resteranno e quali cambieranno",
+        "Ridurre il personale tagliando le mansioni inutili",
+        "Fissare per sempre le qualifiche formali dei ruoli",
+        "Controllare che i lavoratori seguano il mansionario"
+      ],
+      "why": "La funzione strategica fa emergere i compiti che si svolgeranno anche in futuro e quelli che stanno cambiando, permettendo un uso flessibile del capitale umano senza la rigidità delle qualifiche formali. Non serve a tagliare personale né a controllare l'aderenza al mansionario."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Che cos'è l'analisi del lavoro",
+      "q": "Oltre al valore strategico, quale altro valore ha l'analisi del lavoro?",
+      "opts": [
+        "È un'occasione di autoconsapevolezza per i lavoratori",
+        "È uno strumento per sanzionare chi lavora male",
+        "Serve a ridurre i costi della formazione",
+        "Permette di eliminare le relazioni tra gruppi"
+      ],
+      "why": "Se l'analisi è partecipata, riflettere sul come e sul perché si fanno le cose è già un'occasione di autoconsapevolezza e crea potenzialità di cambiamento. Non è uno strumento sanzionatorio."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Dalla job alla work analysis",
+      "q": "Perché oggi si passa dalla job analysis alla work analysis?",
+      "opts": [
+        "L'analisi tradizionale di un job stabile non basta più",
+        "La job analysis è stata vietata dalla legge",
+        "La work analysis è più veloce e meno costosa",
+        "La job analysis riguarda solo i lavori manuali"
+      ],
+      "why": "L'analisi tradizionale, fatta da un osservatore esterno su un job circoscritto e stabile, non basta più. Serve una work analysis più ampia, che colga logica e significato delle attività concrete e la variabilità di compiti e competenze. Non è una questione di legge o di costi."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Dalla job alla work analysis",
+      "q": "Di quali due cose ha bisogno la work analysis?",
+      "opts": [
+        "Uno schema dinamico e il coinvolgimento dei lavoratori",
+        "Un questionario standard e un osservatore esterno esperto",
+        "Il mansionario formale e il parere del direttore del personale",
+        "Un software di monitoraggio e un registro presenze"
+      ],
+      "why": "La work analysis richiede uno schema concettuale dinamico che dia una visione d'insieme (obiettivi, condizioni, tempi, organizzazione, ambiente, rapporti, attività, esiti) e il coinvolgimento dei lavoratori reali, che sanno come si lavora davvero. Osservatore esterno e mansionario sono i limiti dell'analisi tradizionale."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Task analysis",
+      "q": "«Studio dettagliato dei compiti di un lavoratore, espresso in azioni finalizzate a uno scopo». Di cosa si tratta?",
+      "opts": [
+        "Task analysis",
+        "Job analysis",
+        "Job specification",
+        "Competency modeling"
+      ],
+      "why": "È la definizione di task analysis, il prototipo dell'analisi work-oriented, usata quando serve una descrizione minuziosa di compiti complessi. La job analysis è il processo più generale, la job specification il documento con le KSAO, il competency modeling un'estensione dell'approccio worker-oriented."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Task analysis",
+      "q": "Come funziona la Hierarchical Task Analysis (HTA)?",
+      "opts": [
+        "Scompone il compito in sotto-obiettivi con «come» e «perché»",
+        "Misura con il cronometro i tempi di ogni singolo movimento",
+        "Confronta tra loro le KSAO di posizioni lavorative diverse",
+        "Valuta ogni aspetto del compito su cinque scale da 0 a 5"
+      ],
+      "why": "Nella HTA si parte da una descrizione a grana grossa e, chiedendo come e perché, si scompone il compito in sotto-obiettivi collegati gerarchicamente; è il lavoratore a guidare l'analisi. Le cinque scale da 0 a 5 sono del PAQ, il cronometro richiama Taylor."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Task analysis",
+      "q": "Quali domande prevede l'intervista sul singolo compito di Moore et al. (1999)?",
+      "opts": [
+        "Chi, quali azioni, con quali strumenti, istruzioni e risultati",
+        "Quanto guadagna, quante ore lavora, quanti giorni di ferie",
+        "Quali tratti, quali valori, quali motivazioni ha",
+        "Chi è il capo, chi sono i colleghi, chi i clienti"
+      ],
+      "why": "L'intervista chiede chi fa il compito, quali azioni esegue, con quali strumenti e materiali, seguendo quali istruzioni e per ottenere quale risultato. Le risposte producono un task statement, una descrizione sintetica del compito."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Cognitive task analysis",
+      "q": "Che cosa studia la Cognitive Task Analysis (CTA)?",
+      "opts": [
+        "I processi mentali che sostengono le azioni",
+        "I comportamenti osservabili del lavoratore",
+        "Le condizioni fisiche dell'ambiente di lavoro",
+        "Le relazioni gerarchiche nell'organizzazione"
+      ],
+      "why": "La CTA è un'evoluzione della task analysis: quando i lavori diventano più cognitivi osservare i comportamenti non basta, e si studiano i processi mentali, cioè come il lavoratore raccoglie, rappresenta e usa le informazioni."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Cognitive task analysis",
+      "q": "Quali tipi di conoscenza esplora la Cognitive Task Analysis?",
+      "opts": [
+        "Dichiarativa, procedurale e strategica",
+        "Fattuale, emotiva e relazionale",
+        "Teorica, pratica e tacita",
+        "Esplicita, implicita e collettiva"
+      ],
+      "why": "La CTA esplora la conoscenza dichiarativa (fatti, concetti, regole), quella procedurale (come si esegue un lavoro, inclusa la conoscenza tacita) e quella strategica (problem solving, piani alternativi). La conoscenza tacita è parte della procedurale, non un tipo a sé."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Work-oriented e worker-oriented",
+      "q": "Su che cosa si concentra l'approccio work-oriented?",
+      "opts": [
+        "Sui compiti, indipendentemente da chi li svolge",
+        "Sulle caratteristiche personali del lavoratore",
+        "Sulle competenze comuni a una famiglia di professioni",
+        "Sulle motivazioni e gli atteggiamenti del lavoratore"
+      ],
+      "why": "L'approccio work-oriented (task-oriented) si concentra sui compiti indipendentemente da chi li svolge, è più oggettivo e coinvolge poco il lavoratore. Le caratteristiche personali sono il fuoco del worker-oriented, e le competenze di una famiglia di professioni del competency modeling."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Work-oriented e worker-oriented",
+      "q": "Che cosa caratterizza l'approccio worker-oriented?",
+      "opts": [
+        "Le caratteristiche personali per svolgere bene le attività",
+        "I compiti descritti senza riferimento alla persona",
+        "La misurazione oggettiva dei tempi di lavoro",
+        "L'osservazione esterna senza coinvolgere il lavoratore"
+      ],
+      "why": "L'approccio worker-oriented guarda alle attività e alle caratteristiche cognitive, affettive e comportamentali che servono a realizzarle al meglio. È più influenzato dal lavoratore e dalla sua esperienza. Le altre opzioni descrivono l'approccio work-oriented."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Work-oriented e worker-oriented",
+      "q": "Che cos'è il competency modeling?",
+      "opts": [
+        "Un'estensione del worker-oriented sulle competenze comuni",
+        "Una variante della task analysis basata sul cronometro",
+        "Un questionario strutturato con 194 item da valutare",
+        "Un documento che descrive i doveri e le responsabilità"
+      ],
+      "why": "Il competency modeling estende l'approccio worker-oriented focalizzandosi su competenze, motivazioni e atteggiamenti. È orientato al futuro e cerca le competenze disponibili o acquisibili comuni a una famiglia di professioni. Il questionario da 194 item è il PAQ, il documento di doveri e responsabilità è la job description."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il PAQ",
+      "q": "Quali sono i limiti del Position Analysis Questionnaire (PAQ)?",
+      "opts": [
+        "È lungo, difficile e astratto",
+        "È breve, facile ma poco preciso",
+        "È gratuito ma disponibile solo in inglese",
+        "Richiede di osservare ogni lavoratore per un anno"
+      ],
+      "why": "Il PAQ ha 194 item (lungo), richiede una preparazione universitaria (difficile) e descrive caratteristiche generali e standardizzate (astratto). Le altre opzioni non corrispondono ai limiti indicati."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Il PAQ",
+      "q": "Su quante scale si valuta ogni item del PAQ?",
+      "opts": [
+        "Cinque, da 0 a 5",
+        "Tre, da 1 a 3",
+        "Sette, da 1 a 7",
+        "Due, presente o assente"
+      ],
+      "why": "Ogni item del PAQ si valuta su cinque scale da 0 a 5: grado di utilizzo, importanza, quantità di tempo, probabilità che accada e applicabilità."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Job description e job specification",
+      "q": "Che cos'è la job description?",
+      "opts": [
+        "Un documento su obiettivi, doveri e responsabilità del ruolo",
+        "Un elenco delle caratteristiche richieste alla persona in quel ruolo",
+        "Un questionario standardizzato per misurare la personalità",
+        "Un contratto di lavoro firmato dal dipendente e dal datore"
+      ],
+      "why": "La job description descrive obiettivi, doveri e responsabilità della mansione: denominazione, scopo, condizioni, compiti di routine e straordinari, risultati attesi. Le caratteristiche richieste alla persona sono invece l'oggetto della job specification."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Job description e job specification",
+      "q": "Che cos'è la job (o person) specification?",
+      "opts": [
+        "Le caratteristiche che la persona deve avere per il ruolo",
+        "L'elenco dei compiti di routine, occasionali e straordinari",
+        "La descrizione dell'ambiente fisico e sociale di lavoro",
+        "Lo scopo per cui quel ruolo esiste all'interno dell'azienda"
+      ],
+      "why": "La job specification descrive le caratteristiche che la persona deve avere per svolgere bene la mansione, inferite dall'analisi delle attività ed espresse come KSAO. Compiti, ambiente e scopo del ruolo fanno parte della job description."
+    },
+    {
+      "lvl": 1,
+      "argomento": "KSAO",
+      "q": "Da quale prodotto dell'analisi derivano le KSAO?",
+      "opts": [
+        "Dalla job specification",
+        "Dalla job description",
+        "Dalla task analysis",
+        "Dal mansionario formale"
+      ],
+      "why": "È una trappola ricorrente nei quiz: le KSAO non sono il frutto della job description ma della job (o person) specification. La job description riguarda la mansione, la specification la persona."
+    },
+    {
+      "lvl": 1,
+      "argomento": "KSAO",
+      "q": "Che cosa indica la A nell'acronimo KSAO?",
+      "opts": [
+        "Abilities: attitudini generali, come quelle numeriche",
+        "Attitudes: atteggiamenti verso il lavoro e l'azienda",
+        "Abilità operative: gesti e sequenze di azioni nel compito",
+        "Achievement: orientamento al risultato e al successo"
+      ],
+      "why": "La A sta per Abilities, cioè capacità: attitudini generali (numeriche, spaziali, induttive, di analisi), inferibili dalle condotte e relativamente stabili. Le abilità operative sono le Skills, mentre atteggiamenti e orientamento al risultato rientrano nelle Other characteristics."
+    },
+    {
+      "lvl": 1,
+      "argomento": "KSAO",
+      "q": "Che cosa indica la S nell'acronimo KSAO?",
+      "opts": [
+        "Skills: abilità operative, il saper fare",
+        "Standards: livelli minimi di prestazione",
+        "Self-efficacy: fiducia nelle proprie capacità",
+        "Social skills: capacità di relazione"
+      ],
+      "why": "La S sta per Skills, le abilità operative: il livello di abilità richiesto in gesti, sequenze di azioni e interazioni. Sono il saper fare, direttamente osservabili e modificabili con l'apprendimento."
+    },
+    {
+      "lvl": 1,
+      "argomento": "KSAO",
+      "q": "Che cosa indica la K nell'acronimo KSAO?",
+      "opts": [
+        "Knowledge: informazioni fattuali e procedurali",
+        "Know-how: esperienza pratica sul campo",
+        "Key skills: competenze chiave del ruolo",
+        "Kindness: gentilezza verso i clienti"
+      ],
+      "why": "La K sta per Knowledge, le conoscenze: informazioni sia fattuali sia procedurali necessarie per un'attività. Sono il sapere, direttamente osservabili e modificabili con l'apprendimento."
+    },
+    {
+      "lvl": 2,
+      "argomento": "KSAO",
+      "q": "Quale affermazione sulle KSAO è scorretta?",
+      "opts": [
+        "Sono il frutto della job description",
+        "La S sta per abilità operative",
+        "La conoscenza riguarda fatti e procedure",
+        "Indicano le caratteristiche desiderabili per una posizione"
+      ],
+      "why": "È la domanda Wooclap: l'affermazione scorretta è che le KSAO siano il frutto della job description, perché derivano dalla job specification. È vero che la S sta per abilità operative, che la conoscenza è fattuale e procedurale e che le KSAO descrivono le caratteristiche desiderabili."
+    },
+    {
+      "lvl": 2,
+      "argomento": "KSAO",
+      "q": "Quali componenti delle KSAO sono inferibili solo dalle condotte e relativamente stabili?",
+      "opts": [
+        "Abilities e Other characteristics",
+        "Knowledge e Skills",
+        "Skills e Abilities",
+        "Knowledge e Other characteristics"
+      ],
+      "why": "Abilities e Other characteristics sono il saper essere: si inferiscono dalle condotte, da self-report o simulazioni, e sono relativamente stabili. Knowledge e Skills sono direttamente osservabili e si modificano con l'apprendimento."
+    },
+    {
+      "lvl": 2,
+      "argomento": "KSAO",
+      "q": "Che differenza c'è tra Skills e Abilities nelle KSAO?",
+      "opts": [
+        "Le Skills si apprendono, le Abilities sono più stabili",
+        "Le Skills sono stabili, le Abilities si apprendono",
+        "Sono sinonimi con nomi diversi",
+        "Le Skills riguardano la personalità, le Abilities i fatti"
+      ],
+      "why": "Le Skills sono abilità operative, il saper fare, osservabili e modificabili con l'apprendimento. Le Abilities sono attitudini generali, il saper essere, inferibili dalle condotte e relativamente stabili. La seconda opzione inverte le caratteristiche."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Work-oriented e worker-oriented",
+      "q": "Quale strumento è tipico dell'approccio worker-oriented?",
+      "opts": [
+        "La tecnica dell'incidente critico",
+        "L'osservazione videoregistrata",
+        "Lo shadowing",
+        "Il registro automatico delle attività"
+      ],
+      "why": "Strumenti worker-oriented sono interviste faccia a faccia, tecnica dell'incidente critico di Flanagan, focus group, questionari aperti e inventari di personalità. Osservazione videoregistrata, shadowing e registri automatici sono strumenti work-oriented."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Work-oriented e worker-oriented",
+      "q": "Quale strumento è tipico dell'approccio work-oriented?",
+      "opts": [
+        "Il questionario strutturato PAQ",
+        "Il focus group",
+        "L'intervista faccia a faccia",
+        "L'inventario di personalità"
+      ],
+      "why": "Il PAQ, insieme a osservazione diretta, shadowing, diari e task analysis, è uno strumento work-oriented. Focus group, interviste e inventari di personalità sono tipici del worker-oriented."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Work-oriented e worker-oriented",
+      "q": "Che cos'è l'approccio work-oriented rispetto al worker-oriented?",
+      "opts": [
+        "Più oggettivo e utile per progettare o correggere il lavoro",
+        "Più soggettivo e utile per inferire i requisiti personali",
+        "Più orientato al futuro e alle famiglie di professioni",
+        "Più basato sulle interviste e sui focus group"
+      ],
+      "why": "Il work-oriented è più oggettivo, senza grande coinvolgimento del lavoratore, e serve a descrivere aspetti specifici e progettare o correggere il lavoro. Il worker-oriented serve a capire il lavoro in contesti variabili e inferire i requisiti. L'orientamento al futuro è del competency modeling."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Task analysis",
+      "q": "Che cosa permette di fare la task analysis?",
+      "opts": [
+        "Individuare costi, punti critici e percorsi formativi",
+        "Stabilire lo stipendio adeguato per ogni ruolo",
+        "Misurare la personalità di chi svolge il compito",
+        "Prevedere il turnover dei dipendenti"
+      ],
+      "why": "La task analysis permette di identificare i costi fisici e mentali, evidenziare i punti critici a rischio di errore, automatizzare alcune procedure e identificare competenze e percorsi formativi. Stipendio, personalità e turnover non sono suoi obiettivi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Task analysis",
+      "q": "Nella task analysis, perché si mostra la bozza al lavoratore?",
+      "opts": [
+        "Perché è lui a conoscere davvero il compito",
+        "Perché deve firmarla come parte del contratto",
+        "Perché la legge lo impone per la privacy",
+        "Perché deve approvare il proprio stipendio"
+      ],
+      "why": "Il percorso prevede di raccogliere informazioni, rappresentarle in modo preciso e mostrare la bozza al lavoratore per le correzioni, perché è lui a possedere la conoscenza concreta. Non c'entrano contratti, privacy o stipendio."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Cognitive task analysis",
+      "q": "In quale tipo di conoscenza rientra la conoscenza tacita, difficile da formalizzare?",
+      "opts": [
+        "Procedurale",
+        "Dichiarativa",
+        "Strategica",
+        "Fattuale"
+      ],
+      "why": "La conoscenza procedurale riguarda come si esegue un lavoro; con l'esperienza si automatizza e include la conoscenza tacita. La dichiarativa riguarda fatti e concetti, spesso rappresentati in mappe concettuali, la strategica problem solving e piani alternativi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Cognitive task analysis",
+      "q": "Quando serve la Cognitive Task Analysis invece della task analysis classica?",
+      "opts": [
+        "Quando il lavoro è cognitivo e gli errori sono gravi",
+        "Quando il lavoro è manuale e ripetitivo",
+        "Quando serve misurare i tempi dei movimenti",
+        "Quando i lavoratori sono pochi e non esperti"
+      ],
+      "why": "Quando i lavori diventano più cognitivi, con valutazioni, monitoraggio, diagnosi e decisioni, e gli errori più gravi, osservare i comportamenti non basta: serve la CTA. Per lavori manuali e ripetitivi la task analysis classica è sufficiente."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Che cos'è l'analisi del lavoro",
+      "q": "Per quali aree serve l'analisi del lavoro?",
+      "opts": [
+        "Personale, job design, sicurezza, formazione e altre ancora",
+        "Solo per la selezione e la valutazione delle prestazioni",
+        "Solo per la sicurezza e la prevenzione dello stress lavorativo",
+        "Solo per stipendi, contributi e premi di produzione"
+      ],
+      "why": "L'analisi del lavoro serve a politiche del personale, job design, sicurezza, formazione, orientamento e counselling di carriera, e classificazioni e profili professionali. Limitarla a una sola area è riduttivo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Che cos'è l'analisi del lavoro",
+      "q": "Perché l'analisi del lavoro serve all'orientamento e al counselling di carriera?",
+      "opts": [
+        "Informa sul lavoro effettivo, non su quello formale",
+        "Permette di scegliere il lavoro con lo stipendio più alto",
+        "Dice con certezza quali lavori spariranno nei prossimi anni",
+        "Indica quali test di personalità somministrare ai clienti"
+      ],
+      "why": "Nell'orientamento e nel counselling di carriera l'analisi fornisce informazioni sul lavoro effettivo, non su quello formale. È lo scarto tra lavoro prescritto e reale visto nel capitolo 1."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il PAQ",
+      "q": "Che cosa produce il software del PAQ?",
+      "opts": [
+        "Un report per dimensioni, la job specification e test suggeriti",
+        "Una graduatoria dei candidati per la selezione",
+        "Un piano di formazione personalizzato per ogni dipendente",
+        "Una valutazione dello stress lavoro-correlato"
+      ],
+      "why": "Il software genera un report per dimensioni, produce la job specification, suggerisce test utili per la selezione e permette confronti tra mansioni. Non stila graduatorie di candidati né piani formativi individuali."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Il PAQ",
+      "q": "Quali sono le sei aree indagate dal PAQ?",
+      "opts": [
+        "Input, processi mentali, output, relazioni, contesto, altro",
+        "Conoscenze, abilità, capacità, personalità, valori, interessi",
+        "Obiettivi, tempi, strumenti, gerarchia, ambiente, esiti",
+        "Compiti, doveri, responsabilità, risultati, scopo, nome"
+      ],
+      "why": "Il PAQ indaga input informativi, processi mentali, work output, relazioni con altre persone, contesto lavorativo e altre caratteristiche essenziali. La terza opzione richiama lo schema concettuale della work analysis, l'ultima la job description."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Task analysis",
+      "q": "Per «servire cibi e bevande» si elenca: controllare l'ordine, porzioni, temperatura, trasporto, cortesia. Che analisi è?",
+      "opts": [
+        "Task analysis",
+        "Job description",
+        "Job specification",
+        "Competency modeling"
+      ],
+      "why": "Scomporre un'attività generale in azioni dettagliate finalizzate a uno scopo è task analysis: è l'esempio del barista nelle slide, che mostra la diversa grana rispetto alla job analysis, che dice solo servire cibi e bevande."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Task analysis",
+      "q": "Al Johns Hopkins una checklist di 5 passaggi per i cateteri porta le infezioni dall'11% a 0. Da cosa nasce?",
+      "opts": [
+        "Da una task analysis",
+        "Da un test di personalità",
+        "Da un competency modeling",
+        "Da un'analisi del clima"
+      ],
+      "why": "La checklist (lavaggio mani, clorexidina, teli sterili, abbigliamento sterile, medicazione sterile) è il prodotto di una task analysis, che individua i punti critici a rischio di errore. Ha risparmiato 43 infezioni, 2 decessi e 2 milioni di dollari."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Work-oriented e worker-oriented",
+      "q": "Due camerieri hanno gli stessi compiti, ma uno monitora la sala e ricorda i clienti abituali. Che approccio coglie la differenza?",
+      "opts": [
+        "Il competency modeling",
+        "L'approccio work-oriented",
+        "La task analysis classica",
+        "Il mansionario formale"
+      ],
+      "why": "La differenza sta nelle competenze, non nei compiti formali, ed è proprio ciò che un'analisi solo work-oriented non vedrebbe. Il competency modeling, estensione del worker-oriented, si concentra su competenze, motivazioni e atteggiamenti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Work-oriented e worker-oriented",
+      "q": "Un analista segue un operaio per tutto il turno, come un'ombra, annotando ciò che fa. Che strumento usa?",
+      "opts": [
+        "Lo shadowing, tipico del work-oriented",
+        "Il focus group, tipico del worker-oriented",
+        "L'incidente critico, tipico del worker-oriented",
+        "Il PAQ, tipico del worker-oriented"
+      ],
+      "why": "Seguire il lavoratore annotando cosa fa è lo shadowing, uno strumento work-oriented insieme all'osservazione e alla task analysis. Il PAQ è anch'esso work-oriented, quindi l'ultima opzione è sbagliata per l'attribuzione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Work-oriented e worker-oriented",
+      "q": "Si chiede a infermieri esperti di raccontare episodi in cui hanno gestito molto bene o molto male un paziente. Che tecnica è?",
+      "opts": [
+        "La tecnica dell'incidente critico",
+        "La Hierarchical Task Analysis",
+        "Il Position Analysis Questionnaire",
+        "L'osservazione videoregistrata"
+      ],
+      "why": "Raccogliere episodi concreti di comportamenti particolarmente efficaci o inefficaci è la tecnica dell'incidente critico di Flanagan (1954), uno strumento worker-oriented. HTA, PAQ e osservazione sono work-oriented."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Cognitive task analysis",
+      "q": "Si chiede a un medico di pronto soccorso come decide quando mancano informazioni sul paziente. Che conoscenza si indaga?",
+      "opts": [
+        "Strategica",
+        "Dichiarativa",
+        "Procedurale",
+        "Fattuale"
+      ],
+      "why": "Cosa fare quando mancano informazioni, problem solving e alternative in caso di insuccesso sono conoscenza strategica. La dichiarativa riguarda fatti e regole, la procedurale i passi per eseguire il lavoro."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Cognitive task analysis",
+      "q": "Si chiede a un tecnico di elencare i passaggi, con le alternative, per riavviare un impianto. Che conoscenza si indaga?",
+      "opts": [
+        "Procedurale",
+        "Dichiarativa",
+        "Strategica",
+        "Tacita esterna"
+      ],
+      "why": "Come si esegue un lavoro, quali passi e quali alternative, è conoscenza procedurale. Sarebbe strategica se riguardasse piani d'azione in caso di insuccesso o informazioni mancanti, dichiarativa se riguardasse fatti e concetti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Cognitive task analysis",
+      "q": "Si chiede a un pilota di disegnare una mappa dei concetti e delle regole del sistema di volo. Che conoscenza si indaga?",
+      "opts": [
+        "Dichiarativa",
+        "Procedurale",
+        "Strategica",
+        "Operativa"
+      ],
+      "why": "Fatti, concetti, regole e le loro relazioni sono la conoscenza dichiarativa, spesso rappresentata proprio con mappe concettuali. La procedurale riguarda i passaggi di esecuzione, la strategica il problem solving."
+    },
+    {
+      "lvl": 3,
+      "argomento": "KSAO",
+      "q": "Al barista serve «ascoltare attivamente e porre domande di chiarimento». Quale lettera delle KSAO?",
+      "opts": [
+        "S, abilità operative",
+        "K, conoscenze",
+        "A, capacità",
+        "O, altre caratteristiche"
+      ],
+      "why": "Nell'esempio delle slide, parlare per comunicare, ascoltare attivamente, orientamento al servizio, gestire il tempo e coordinarsi sono le skills del barista, cioè abilità operative osservabili e apprendibili."
+    },
+    {
+      "lvl": 3,
+      "argomento": "KSAO",
+      "q": "Per l'addetto allo smistamento postale serve «memorizzare parole, numeri e procedure». Quale lettera delle KSAO?",
+      "opts": [
+        "A, capacità",
+        "S, abilità operative",
+        "K, conoscenze",
+        "O, altre caratteristiche"
+      ],
+      "why": "Nell'esempio dell'ufficio postale memorizzare informazioni è una A, una capacità generale. La S per entrambe le posizioni è comunicare informazioni in modo efficace, la K i principi dei servizi al cliente."
+    },
+    {
+      "lvl": 3,
+      "argomento": "KSAO",
+      "q": "Per l'addetto agli sportelli serve essere «cooperativo, socievole, dotato di tatto». Quale lettera delle KSAO?",
+      "opts": [
+        "O, altre caratteristiche",
+        "A, capacità",
+        "S, abilità operative",
+        "K, conoscenze"
+      ],
+      "why": "Caratteristiche personali come cooperatività, socievolezza e tatto sono Other characteristics: personalità e atteggiamenti, inferibili da self-report o simulazioni. Sono proprio l'oggetto del capitolo 5."
+    },
+    {
+      "lvl": 3,
+      "argomento": "KSAO",
+      "q": "Per un ruolo servono «principi e procedure dei servizi al cliente». Quale lettera delle KSAO?",
+      "opts": [
+        "K, conoscenze",
+        "S, abilità operative",
+        "A, capacità",
+        "O, altre caratteristiche"
+      ],
+      "why": "Principi e procedure sono informazioni fattuali e procedurali, cioè conoscenze: la K. Nell'esempio dell'ufficio postale è la stessa per entrambe le posizioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Job description e job specification",
+      "q": "Un documento indica: missione «inserire le persone necessarie», responsabilità «definire le esigenze, selezionare». Che cos'è?",
+      "opts": [
+        "Una job description",
+        "Una job specification",
+        "Una task analysis",
+        "Un PAQ"
+      ],
+      "why": "Missione e responsabilità della posizione del selezionatore sono contenuti della job description, che descrive obiettivi, doveri e responsabilità della mansione. La job specification descriverebbe invece le caratteristiche richieste alla persona."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Job description e job specification",
+      "q": "Un annuncio chiede: «ottime capacità di analisi, persona precisa e orientata al risultato». Da quale documento deriva?",
+      "opts": [
+        "Dalla job specification",
+        "Dalla job description",
+        "Dalla task analysis",
+        "Dal competency modeling"
+      ],
+      "why": "Le caratteristiche che la persona deve avere, come capacità di analisi e orientamento al risultato, sono KSAO e derivano dalla job specification. La job description riguarda compiti e responsabilità della posizione."
+    }
+  ]
+}

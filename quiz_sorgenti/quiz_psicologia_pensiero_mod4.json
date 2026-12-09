@@ -1,0 +1,547 @@
+{
+  "materia": "Psicologia del pensiero",
+  "modulo": 4,
+  "titolo_modulo": "Vedere e credere, ragionamento controfattuale",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Vedere e credere",
+      "q": "Cosa dimostra l'illusione di Titchener-Ebbinghaus citata nel corso?",
+      "opts": [
+        "Che anche la percezione visiva può ingannare",
+        "Che le immagini rendono più convincenti gli argomenti",
+        "Che la vista è il senso meno affidabile",
+        "Che i cerchi grandi sono percepiti più vicini"
+      ],
+      "why": "Nell'illusione due cerchi identici sembrano di grandezza diversa a seconda dei cerchi che li circondano. Serve a mostrare che la vista, pur dominante, non è perfetta. L'effetto delle immagini sugli argomenti è invece la domanda dello studio successivo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Vedere e credere",
+      "q": "Quale era la domanda di ricerca dello studio sulle immagini del cervello?",
+      "opts": [
+        "Se un'immagine influenza la valutazione di un argomento scientifico",
+        "Se le immagini cerebrali migliorano la memoria dei lettori",
+        "Se i grafici a barre sono più chiari delle immagini cerebrali",
+        "Se gli studenti riconoscono le aree cerebrali raffigurate"
+      ],
+      "why": "Lo studio voleva capire se, a parità di testo, la presenza di un'immagine influenzi il giudizio su un argomento scientifico, cioè il ragionamento e non solo la percezione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Vedere e credere",
+      "q": "Quali erano le tre condizioni sperimentali dello studio sulle immagini del cervello?",
+      "opts": [
+        "Nessuna immagine, grafico a barre, immagine del cervello",
+        "Testo breve, testo lungo, testo con immagine",
+        "Immagine a colori, in bianco e nero, nessuna immagine",
+        "Articolo vero, articolo falso, articolo con errori"
+      ],
+      "why": "La variabile indipendente era la presenza e il tipo di immagine: nessuna, un grafico a barre o un'immagine del cervello. Gli articoli vero o fittizio compaiono solo nelle repliche."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Vedere e credere",
+      "q": "Che errore conteneva l'articolo 'Watching TV is related to math ability'?",
+      "opts": [
+        "Un'inferenza causale indebita da una co-attivazione cerebrale",
+        "Un dato numerico falso sulle abilità matematiche",
+        "Una fallacia della negazione dell'antecedente",
+        "Un'immagine del cervello che non corrispondeva al testo"
+      ],
+      "why": "Poiché sia guardare la TV sia fare calcoli attivano il lobo temporale, l'articolo concludeva che la TV aumenta le abilità matematiche. Da una co-attivazione si ricava indebitamente un rapporto causale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Vedere e credere",
+      "q": "Qual è stato il risultato principale dello studio sulle immagini del cervello?",
+      "opts": [
+        "Con l'immagine cerebrale gli articoli sono giudicati più convincenti",
+        "Con il grafico a barre gli articoli sono giudicati più convincenti",
+        "Le immagini non hanno alcun effetto sul giudizio",
+        "Le immagini rendono gli errori più facili da individuare"
+      ],
+      "why": "Gli articoli con l'immagine del cervello sono stati giudicati scritti meglio e più convincenti, pur avendo lo stesso testo e lo stesso errore. L'immagine era ridondante, ma ha influenzato il ragionamento."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Vedere e credere",
+      "q": "Cosa mostra la replica con mappe topografiche complesse al posto dei grafici a barre?",
+      "opts": [
+        "Che l'effetto non dipende dalla complessità visiva dell'immagine",
+        "Che le mappe topografiche convincono più del cervello",
+        "Che l'effetto dipende dalla presenza di un errore",
+        "Che i grafici a barre sono troppo semplici da capire"
+      ],
+      "why": "Usando mappe complesse quanto le immagini cerebrali si esclude che sia la complessità a fare la differenza: è proprio l'immagine del cervello a essere persuasiva."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Vedere e credere",
+      "q": "Cosa mostra la replica con articoli veri, privi di errori di ragionamento?",
+      "opts": [
+        "Che l'effetto non richiede un errore da mascherare",
+        "Che l'effetto scompare quando l'argomento è corretto",
+        "Che gli articoli veri sono giudicati sempre meno convincenti",
+        "Che l'immagine aiuta solo a capire gli articoli veri"
+      ],
+      "why": "L'effetto persuasivo delle immagini cerebrali compare anche con articoli corretti, quindi non dipende dalla presenza di un errore da camuffare."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Vedere e credere",
+      "q": "Quali spiegazioni sono state proposte per la persuasività delle immagini del cervello?",
+      "opts": [
+        "Un riduzionismo intuitivo o un fraintendimento del loro significato",
+        "La maggiore complessità visiva delle immagini cerebrali",
+        "La maggiore familiarità dei lettori con la neurologia",
+        "La presenza di errori più evidenti negli altri articoli"
+      ],
+      "why": "Le ragioni non sono del tutto chiare. Si ipotizza un approccio riduzionista intuitivo, per cui la spiegazione cerebrale sembra più fondamentale, oppure un fraintendimento di ciò che l'immagine può spiegare. La complessità è stata esclusa dalle repliche."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Vedere e credere",
+      "q": "Quale conclusione generale si trae dallo studio sulle immagini del cervello?",
+      "opts": [
+        "Le inferenze dipendono anche da elementi irrilevanti al contenuto logico",
+        "Le persone valutano gli argomenti solo in base alla loro logica",
+        "Le immagini aiutano sempre a ragionare in modo più corretto",
+        "Gli studenti universitari non sanno leggere i grafici"
+      ],
+      "why": "Le nostre inferenze sono influenzate anche da elementi che non c'entrano con la logica dell'argomento, come un'immagine ridondante del cervello."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Simulazione mentale",
+      "q": "Che cosa distingue il pensiero controfattuale dal pensiero prospettico?",
+      "opts": [
+        "Il controfattuale modifica il passato, il prospettico immagina il futuro",
+        "Il controfattuale immagina il futuro, il prospettico modifica il passato",
+        "Il controfattuale è emotivo, il prospettico è razionale",
+        "Il controfattuale è volontario, il prospettico è automatico"
+      ],
+      "why": "Entrambi sono forme di simulazione mentale. Il pensiero prospettico immagina esperienze future, quello controfattuale modifica mentalmente esperienze passate."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Controfattuali",
+      "q": "Come viene definito il pensiero controfattuale?",
+      "opts": [
+        "Simulazione mentale di come un evento passato sarebbe potuto essere diverso",
+        "Previsione di come un evento futuro potrebbe verificarsi",
+        "Ricordo accurato di un evento passato e delle sue cause",
+        "Valutazione della probabilità che un evento si ripeta"
+      ],
+      "why": "Il pensiero controfattuale simula come il passato sarebbe potuto andare diversamente, tipicamente con pensieri del tipo se solo. È importante per decisioni, attribuzione di responsabilità e regolazione emotiva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Controfattuali",
+      "q": "In un controfattuale, che cosa indica l'antecedente?",
+      "opts": [
+        "Un evento diverso da quello realmente accaduto",
+        "Un esito diverso da quello realmente esperito",
+        "L'evento realmente accaduto nel passato",
+        "L'emozione provata dopo l'evento"
+      ],
+      "why": "Un controfattuale è una proposizione condizionale: l'antecedente indica un evento diverso da quello accaduto, il conseguente un esito diverso da quello esperito."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Direzione dei controfattuali",
+      "q": "Che cosa caratterizza un controfattuale upward?",
+      "opts": [
+        "Il conseguente immaginato è migliore di quello reale",
+        "Il conseguente immaginato è peggiore di quello reale",
+        "L'antecedente aggiunge un elemento al passato",
+        "L'antecedente elimina un elemento dal passato"
+      ],
+      "why": "La direzione riguarda il conseguente: upward se l'alternativa è migliore, downward se è peggiore. Aggiungere o togliere elementi riguarda invece la struttura dell'antecedente."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Direzione dei controfattuali",
+      "q": "Quale stato emotivo accompagna i controfattuali upward rispetto ai downward?",
+      "opts": [
+        "Upward: resta negativo; downward: meno negativo, di sollievo",
+        "Upward: di sollievo; downward: resta negativo",
+        "Upward e downward producono lo stesso stato emotivo",
+        "Upward: positivo; downward: di indifferenza"
+      ],
+      "why": "I controfattuali upward, più frequenti, evidenziano il divario dal meglio possibile e lasciano uno stato negativo. I downward, meno frequenti, mostrano che poteva andare peggio e danno sollievo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Direzione dei controfattuali",
+      "q": "Quali controfattuali sono più frequenti?",
+      "opts": [
+        "Gli upward, con esito migliore",
+        "I downward, con esito peggiore",
+        "Gli additivi, che aggiungono",
+        "Quelli su elementi incontrollabili"
+      ],
+      "why": "I controfattuali upward, con un'alternativa migliore della realtà, sono i più frequenti. Si tende inoltre a mutare elementi controllabili, non incontrollabili."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Struttura dei controfattuali",
+      "q": "Che cosa caratterizza un controfattuale sottrattivo?",
+      "opts": [
+        "Modifica il passato eliminando un fattore che c'era",
+        "Modifica il passato aggiungendo un fattore che non c'era",
+        "Immagina un esito peggiore di quello reale",
+        "Immagina un esito migliore di quello reale"
+      ],
+      "why": "La struttura riguarda l'antecedente: sottrattivo se elimina un elemento presente, additivo se ne aggiunge uno assente. Esiti migliori o peggiori riguardano la direzione."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Struttura dei controfattuali",
+      "q": "'Se solo non avessi bevuto quel caffè, avrei dormito meglio.' Direzione e struttura?",
+      "opts": [
+        "Upward e sottrattivo",
+        "Downward e sottrattivo",
+        "Upward e additivo",
+        "Downward e additivo"
+      ],
+      "why": "L'esito immaginato, dormire meglio, è migliore del reale: upward. L'antecedente elimina un fattore che c'era, il caffè: sottrattivo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Struttura dei controfattuali",
+      "q": "'Se solo avessi studiato di più, avrei superato l'esame.' Direzione e struttura?",
+      "opts": [
+        "Upward e additivo",
+        "Upward e sottrattivo",
+        "Downward e additivo",
+        "Downward e sottrattivo"
+      ],
+      "why": "Superare l'esame è un esito migliore di quello reale: upward. L'antecedente aggiunge un fattore che non c'era, più studio: additivo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Direzione dei controfattuali",
+      "q": "'Meno male che ho tirato il freno a mano, se no l'auto sarebbe scivolata.' Che controfattuale è?",
+      "opts": [
+        "Downward",
+        "Upward",
+        "Prospettico",
+        "Neutro"
+      ],
+      "why": "L'esito immaginato, l'auto che scivola, è peggiore della realtà: è un controfattuale downward, che produce sollievo. Non è prospettico perché riguarda un evento passato."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Produzione dei controfattuali",
+      "q": "Quali condizioni favoriscono soprattutto i controfattuali upward?",
+      "opts": [
+        "Esperienza negativa e vicinanza all'outcome",
+        "Esperienza sorprendentemente positiva",
+        "Esperienza neutra e lontananza dall'outcome",
+        "Esperienza routinaria e prevedibile"
+      ],
+      "why": "I controfattuali upward nascono soprattutto da esperienze negative vicine a un esito migliore, per tempo, spazio o numeri. Le esperienze sorprendentemente positive favoriscono invece quelli downward."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Produzione dei controfattuali",
+      "q": "Perdi un aereo per 2 minuti oppure per 2 ore. In quale caso è più probabile un controfattuale?",
+      "opts": [
+        "2 minuti, per la vicinanza all'outcome",
+        "2 ore, perché la perdita è più grave",
+        "Allo stesso modo, l'esito è identico",
+        "2 ore, perché c'è più tempo per pensarci"
+      ],
+      "why": "La vicinanza all'esito, qui temporale, rende più disponibile l'alternativa 'ce l'avrei fatta', quindi si producono più controfattuali upward quando l'aereo si perde per poco."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Produzione dei controfattuali",
+      "q": "Quale esperienza favorisce soprattutto i controfattuali downward?",
+      "opts": [
+        "Un'esperienza sorprendentemente positiva",
+        "Un'esperienza negativa vicina all'outcome",
+        "Un'esperienza negativa lontana dall'outcome",
+        "Un'esperienza routinaria e attesa"
+      ],
+      "why": "Dopo un esito sorprendentemente positivo si pensa a come sarebbe potuta andare peggio. Le esperienze negative vicine all'esito favoriscono invece i controfattuali upward."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Contenuto dei controfattuali",
+      "q": "Secondo Kahneman e Tversky (1982), la costruzione dei mondi controfattuali è libera?",
+      "opts": [
+        "No, alcune alternative sono sistematicamente più plausibili",
+        "Sì, tutte le alternative sono immaginate con la stessa facilità",
+        "Sì, ma solo per eventi molto lontani nel tempo",
+        "No, si immaginano solo alternative fisicamente impossibili"
+      ],
+      "why": "Le alternative sono in teoria infinite e tutte false, ma raramente immaginiamo alternative fantastiche. Alcune mutazioni risultano sistematicamente più plausibili di altre."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Contenuto dei controfattuali",
+      "q": "Quali elementi tendiamo a mutare mentalmente nei controfattuali?",
+      "opts": [
+        "Controllabili, eccezionali e azioni",
+        "Incontrollabili, normali e omissioni",
+        "Controllabili, normali e omissioni",
+        "Incontrollabili, eccezionali e azioni"
+      ],
+      "why": "Tendiamo a modificare elementi controllabili più che incontrollabili, eccezionali più che routinari, e azioni più che inazioni."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Contenuto dei controfattuali",
+      "q": "Luca prende una strada insolita e ha un incidente. Su cosa si concentrerà il suo controfattuale?",
+      "opts": [
+        "Sulla scelta della strada insolita",
+        "Sul meteo di quel giorno",
+        "Sull'orario abituale di partenza",
+        "Sul traffico normale di quella zona"
+      ],
+      "why": "Si tende a mutare gli elementi eccezionali e controllabili, come la scelta insolita della strada, più che quelli normali o incontrollabili come il meteo o il traffico abituale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Girotto et al. (2007)",
+      "q": "Cosa hanno trovato Girotto e colleghi (2007) confrontando attori e lettori?",
+      "opts": [
+        "Gli attori mutano più elementi non controllabili dei lettori",
+        "Gli attori mutano più elementi controllabili dei lettori",
+        "Attori e lettori mutano gli stessi elementi",
+        "I lettori non producono alcun controfattuale"
+      ],
+      "why": "I lettori, che osservano soltanto, si concentrano su elementi controllabili. Gli attori, che hanno vissuto l'evento in prima persona e ne conoscono meglio le circostanze, si concentrano di più su elementi non controllabili."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Counterfactual Potency",
+      "q": "Da cosa dipende la forza di un controfattuale secondo la Counterfactual Potency (Petrocelli et al., 2011)?",
+      "opts": [
+        "Dalla probabilità dell'antecedente e del conseguente dato l'antecedente",
+        "Dalla direzione upward o downward del controfattuale",
+        "Dal numero di elementi mutati nell'antecedente",
+        "Dall'intensità dell'emozione provata dopo l'evento"
+      ],
+      "why": "La potenza di un controfattuale dipende dalla probabilità a priori che l'antecedente si sarebbe potuto verificare e dalla probabilità che, in quel caso, si sarebbe verificato il conseguente."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Funzioni dei controfattuali",
+      "q": "Quali sono le tre funzioni principali del pensiero controfattuale?",
+      "opts": [
+        "Preparare al futuro, spiegare il passato, modulare le emozioni",
+        "Ricordare il passato, prevedere il futuro, decidere",
+        "Valutare probabilità, confermare ipotesi, decidere",
+        "Spiegare il passato, attribuire colpe, punire"
+      ],
+      "why": "I controfattuali preparano al futuro formando intenzioni, spiegano o giustificano il passato e modulano gli stati emotivi."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Funzioni dei controfattuali",
+      "q": "Quali controfattuali hanno più valore preparatorio per il futuro?",
+      "opts": [
+        "Upward e centrati su aspetti controllabili",
+        "Downward e centrati su aspetti controllabili",
+        "Upward e centrati su aspetti incontrollabili",
+        "Downward e centrati su aspetti incontrollabili"
+      ],
+      "why": "Dopo un fallimento si producono controfattuali upward su ciò che si poteva controllare, che formano intenzioni per il futuro. Rimpiangere fattori incontrollabili, come il meteo, ha poco valore preparatorio."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Funzioni dei controfattuali",
+      "q": "Abu Ghraib: 'con Saddam i prigionieri avrebbero subito torture peggiori.' Che effetto ha?",
+      "opts": [
+        "Aumenta la tolleranza verso la violazione dei diritti umani",
+        "Aumenta l'indignazione verso la violazione dei diritti",
+        "Non ha effetti sul giudizio morale",
+        "Spinge a prepararsi a evitare eventi futuri"
+      ],
+      "why": "È un controfattuale downward che spiega e giustifica il passato: confrontare la realtà con un'alternativa peggiore la rende più accettabile e aumenta la tolleranza verso la violazione (Markman et al., 2008)."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Funzioni dei controfattuali",
+      "q": "Dopo lo tsunami del 2004, che funzione avevano i pensieri 'poteva andare molto peggio'?",
+      "opts": [
+        "Far sentire i sopravvissuti fortunati invece che vittime",
+        "Preparare i sopravvissuti a un nuovo tsunami",
+        "Spiegare le cause scientifiche dello tsunami",
+        "Aumentare il senso di colpa dei sopravvissuti"
+      ],
+      "why": "Questi controfattuali downward modulavano le emozioni: i sopravvissuti si percepivano fortunati anziché vittime sfortunate (Teigen e Jensen, 2011)."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Funzioni dei controfattuali",
+      "q": "Perché chi vince il bronzo è spesso più soddisfatto di chi vince l'argento?",
+      "opts": [
+        "Il bronzo pensa downward, l'argento pensa upward",
+        "Il bronzo pensa upward, l'argento pensa downward",
+        "Il bronzo si aspettava di perdere, l'argento no",
+        "Il bronzo produce meno controfattuali in generale"
+      ],
+      "why": "L'argento tende a pensare che avrebbe potuto vincere l'oro, un controfattuale upward con emozioni negative. Il bronzo pensa che avrebbe potuto non vincere nulla, un controfattuale downward che dà sollievo."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Byrne (2016)",
+      "q": "Come calcola i controfattuali la mente secondo Byrne (2016)?",
+      "opts": [
+        "Mutando aspetti della rappresentazione della realtà e confrontandola con quella reale",
+        "Applicando regole logiche astratte al ricordo dell'evento",
+        "Calcolando la probabilità di tutte le alternative possibili",
+        "Recuperando dalla memoria eventi simili già accaduti"
+      ],
+      "why": "Secondo Byrne la mente modifica aspetti specifici della rappresentazione mentale della realtà e confronta la versione alterata con quella reale."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Byrne (2016)",
+      "q": "Quale funzione aggiuntiva dei controfattuali sottolinea Byrne (2016)?",
+      "opts": [
+        "Il sostegno ai giudizi morali e all'attribuzione di colpa",
+        "Il miglioramento della memoria autobiografica",
+        "La previsione accurata di eventi futuri",
+        "La riduzione dei bias di conferma"
+      ],
+      "why": "Oltre a spiegare il passato, preparare il futuro e modulare le emozioni, i controfattuali sostengono i giudizi morali: la colpa dipende da quanto facilmente si immagina un'alternativa senza l'esito negativo."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Byrne (2016)",
+      "q": "A cosa sembra collegata, secondo Byrne, la capacità di generare controfattuali nei bambini?",
+      "opts": [
+        "Al ragionamento sulle false credenze altrui",
+        "All'acquisizione del linguaggio scritto",
+        "Alla capacità di calcolo numerico",
+        "Al riconoscimento delle emozioni facciali"
+      ],
+      "why": "La capacità controfattuale si sviluppa durante l'infanzia e sembra legata al ragionamento sulle false credenze, cioè alla teoria della mente. Un danno alla corteccia prefrontale può comprometterla."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Byrne (2016)",
+      "q": "Da cosa dipende la plausibilità di un controfattuale secondo Byrne?",
+      "opts": [
+        "Anche da conoscenze semantiche e pragmatiche pregresse",
+        "Solo dalla sua struttura logica condizionale",
+        "Solo dalla direzione upward o downward",
+        "Solo dalla probabilità a priori dell'antecedente"
+      ],
+      "why": "La plausibilità non dipende solo dalla forma logica ma è modulata da conoscenze semantiche e pragmatiche, coerentemente con l'idea che la costruzione dei controfattuali non sia libera."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Piano B",
+      "q": "Qual è la domanda dello studio di Tenney, Cleary e Spellman (2009)?",
+      "opts": [
+        "Se introdurre sospetti alternativi riduce i verdetti di colpevolezza",
+        "Se le immagini del cervello convincono di più i giurati",
+        "Se i giurati comprendono la soglia del ragionevole dubbio",
+        "Se le prove del DNA aumentano i verdetti di colpevolezza"
+      ],
+      "why": "Lo studio chiedeva se un sospetto alternativo, il Piano B, riduca le condanne, e se introdurne più di uno aiuti ancora di più la difesa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Piano B",
+      "q": "Che cosa sostiene lo Story Model (Pennington e Hastie, 1992)?",
+      "opts": [
+        "I giurati scelgono la storia più coerente e con maggiore copertura delle prove",
+        "I giurati calcolano la probabilità di colpevolezza con il teorema di Bayes",
+        "I giurati scompongono la categoria non colpevole nelle sue componenti",
+        "I giurati decidono in base alla prima prova presentata"
+      ],
+      "why": "Secondo lo Story Model i giurati costruiscono più storie possibili dalle prove e scelgono la più coerente e completa, poi il verdetto che meglio vi si adatta. Scomporre una categoria è l'idea della Support Theory."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Piano B",
+      "q": "Che cos'è l'effetto unpacking della Support Theory (Tversky e Koehler, 1994)?",
+      "opts": [
+        "La probabilità percepita di una categoria cresce se viene scomposta",
+        "La probabilità percepita di una categoria cala se viene scomposta",
+        "La prima ipotesi presentata è percepita come più probabile",
+        "Le storie più coerenti sono percepite come più probabili"
+      ],
+      "why": "Scomporre esplicitamente una categoria nelle sue sottocomponenti ne aumenta la probabilità percepita. Nominare un sospetto alternativo scompone la categoria non colpevole. Il vantaggio della prima ipotesi è l'effetto primacy."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Piano B",
+      "q": "Qual è stato l'effetto di un solo sospetto alternativo nello studio sul Piano B?",
+      "opts": [
+        "I verdetti di colpevolezza sono scesi dal 73% al 35%",
+        "I verdetti di colpevolezza sono scesi dal 73% al 60%",
+        "I verdetti di colpevolezza non sono cambiati",
+        "I verdetti di colpevolezza sono aumentati"
+      ],
+      "why": "Basta un sospetto alternativo per far crollare le condanne dal 73% al 35%: l'idea che qualcun altro possa aver commesso il delitto genera un dubbio ragionevole."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Piano B",
+      "q": "Cosa succede aggiungendo un secondo o terzo sospetto alternativo?",
+      "opts": [
+        "Nessun beneficio ulteriore significativo per la difesa",
+        "Le condanne scendono ulteriormente quasi a zero",
+        "Le condanne tornano ai livelli senza sospetti",
+        "La storia dell'accusa diventa più convincente"
+      ],
+      "why": "Più sospetti non portano vantaggi significativi e possono ridurre la credibilità della difesa, per la presenza di alternative deboli. Aumenta l'incertezza percepita più che la fiducia nella non colpevolezza."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Piano B",
+      "q": "Come spiega la Support Theory l'effetto del sospetto alternativo?",
+      "opts": [
+        "Nominare un sospetto scompone e rende più probabile 'non colpevole'",
+        "Il sospetto rende più coerente la storia dell'accusa",
+        "Il sospetto riduce la copertura delle prove della difesa",
+        "Il sospetto aumenta il peso della prova contro l'imputato"
+      ],
+      "why": "Senza alternative, non colpevole resta una categoria generica. Descrivere un sospetto la scompone e la fa sembrare più ampia e probabile: è l'effetto unpacking, che riduce le condanne."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Piano B",
+      "q": "Un venditore dice 'serve a cucinare, pulire e disinfestare' invece di 'è multiuso'. Che effetto sfrutta?",
+      "opts": [
+        "L'effetto unpacking della Support Theory",
+        "L'effetto primacy sull'ordine",
+        "Il belief bias sulla conclusione",
+        "L'euristica della disponibilità"
+      ],
+      "why": "Elencare esplicitamente gli usi scompone la categoria utile e ne aumenta la probabilità percepita rispetto a un'etichetta generica: è l'effetto unpacking."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Piano B",
+      "q": "Quale limite metodologico è stato sollevato sullo studio del Piano B?",
+      "opts": [
+        "Il numero di sospetti è confuso con lo screditamento dei testimoni",
+        "Il campione era composto da giurati professionisti",
+        "Le versioni del processo erano solo due",
+        "Il verdetto era misurato su una scala troppo fine"
+      ],
+      "why": "Con più sospetti aumentavano anche i testimoni screditati, quindi i due fattori sono confusi. Altri limiti: verdetto dicotomico, confronto relativo tra storie, possibile effetto primacy. Il campione era di 252 studenti."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Piano B",
+      "q": "Il primo sospetto presentato viene percepito come il più probabile. Come si chiama questo effetto?",
+      "opts": [
+        "Effetto primacy",
+        "Effetto unpacking",
+        "Bias di contrasto",
+        "Bias di conferma"
+      ],
+      "why": "Se l'ordine dei sospetti non viene randomizzato, il primo presentato può sembrare più probabile: è l'effetto primacy, uno dei limiti sollevati sullo studio."
+    }
+  ]
+}

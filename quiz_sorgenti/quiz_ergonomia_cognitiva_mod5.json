@@ -1,0 +1,511 @@
+{
+  "materia": "Ergonomia cognitiva",
+  "modulo": 5,
+  "titolo_modulo": "Speed-accuracy tradeoff e legge di Fitts",
+  "domande": [
+    {
+      "lvl": 1,
+      "argomento": "Definizione",
+      "q": "Cosa si intende per speed-accuracy tradeoff?",
+      "opts": [
+        "Più si cerca di essere veloci, più si sbaglia, e viceversa",
+        "Più alternative ci sono, più lenta è la risposta",
+        "Più lo stimolo è atteso, più veloce è la risposta",
+        "Più il target è grande, più veloce è il movimento"
+      ],
+      "why": "Lo speed-accuracy tradeoff è la reciprocità tra velocità e accuratezza: quando si risponde contro il tempo si fanno più errori quanto più si cerca di essere rapidi, e si è più lenti quanto più si cerca di essere accurati (Fitts, 1966; Pachella, 1974). Le altre opzioni descrivono Hick-Hyman, l'aspettativa e la legge di Fitts."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Definizione",
+      "q": "Cosa significa tradeoff?",
+      "opts": [
+        "Uno scambio in cui all'aumentare di una variabile l'altra cala",
+        "Una relazione in cui due variabili crescono insieme",
+        "Un errore sistematico nella misura dei tempi",
+        "Una soglia oltre cui la prestazione crolla"
+      ],
+      "why": "Tradeoff significa scambio, reciprocità, compensazione tra due variabili: all'aumentare dei valori dell'una diminuiscono quelli dell'altra. Nel caso dello speed-accuracy tradeoff, più velocità comporta meno accuratezza e viceversa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Modello ad accumulatore",
+      "q": "Come spiega il modello ad accumulatore lo speed-accuracy tradeoff?",
+      "opts": [
+        "Rispondere con meno evidenza accumulata è più rapido ma meno accurato",
+        "Rispondere con più alternative richiede più evidenza",
+        "L'evidenza si accumula solo dopo la risposta",
+        "L'evidenza è uguale per tutte le risposte"
+      ],
+      "why": "Per ogni risposta c'è un accumulatore di evidenza, cioè di informazione a suo favore, e la risposta viene selezionata quando l'evidenza supera una soglia. Con una soglia più bassa si risponde con meno informazione: più in fretta ma con meno accuratezza."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Curve SATO",
+      "q": "Cosa rappresenta una curva SATO?",
+      "opts": [
+        "L'accuratezza in funzione del tempo di risposta",
+        "Il tempo di reazione in funzione delle alternative",
+        "Il tempo di movimento in funzione della distanza",
+        "Il numero di errori in funzione della pratica"
+      ],
+      "why": "La curva SATO (speed-accuracy tradeoff) mette in relazione l'accuratezza, in percentuale di risposte corrette, con il tempo di risposta: passando da risposte veloci a lente l'accuratezza cresce. Il TR in funzione delle alternative è la funzione di Hick-Hyman; il tempo in funzione di distanza e ampiezza è Fitts."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Curve SATO",
+      "q": "Cosa produce uno spostamento lungo una stessa curva SATO?",
+      "opts": [
+        "Un cambio della soglia di evidenza (assetto)",
+        "Un cambio dell'efficienza di accumulo",
+        "Un cambio del dispositivo che si usa",
+        "Un cambio del numero di alternative"
+      ],
+      "why": "Variare la soglia, cioè il livello minimo di evidenza richiesto per rispondere, sposta il punto lungo la stessa curva: è il cambiamento di assetto speed-accuracy, più veloce o più accurato. Variazioni dell'efficienza con cui si accumula l'evidenza producono invece curve diverse."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Curve SATO",
+      "q": "Cosa produce curve SATO diverse?",
+      "opts": [
+        "Variazioni dell'efficienza con cui si accumula l'evidenza",
+        "Variazioni della soglia scelta dall'operatore",
+        "Variazioni delle sole istruzioni ricevute",
+        "Variazioni della scala dell'asse dei tempi"
+      ],
+      "why": "Curve SATO diverse riflettono una diversa efficienza nell'accumulo di evidenza, per esempio con un dispositivo migliore o un operatore più esperto. Cambiare la soglia, ad esempio tramite istruzioni, sposta invece lungo la stessa curva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Assetto ottimale",
+      "q": "Per una data curva SATO, quale assetto rende l'interazione più efficiente?",
+      "opts": [
+        "Un assetto intermedio tra velocità e accuratezza",
+        "L'assetto più veloce possibile",
+        "L'assetto più accurato possibile",
+        "Un assetto che cambia a ogni risposta"
+      ],
+      "why": "L'efficienza è ottimale con assetti intermedi: se si è troppo veloci si commettono troppi errori, vicino al caso; se si è troppo accurati si rallenta molto senza un reale miglioramento, perché la parte destra della curva è quasi piatta."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Assetto ottimale",
+      "q": "Cosa mostrano gli studi sui dattilografi di Howell e Kreidler (1964)?",
+      "opts": [
+        "Lasciati liberi, scelgono da soli un assetto intermedio efficiente",
+        "Lasciati liberi, puntano sempre alla massima velocità",
+        "Lasciati liberi, puntano sempre a zero errori",
+        "Lasciati liberi, cambiano assetto in modo casuale"
+      ],
+      "why": "Gli operatori lasciati soli con i loro strumenti selezionano autonomamente livelli intermedi di speed-accuracy, che producono la massima efficienza. Non puntano agli estremi della curva."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Fattori che influenzano l'assetto",
+      "q": "Quale di questi è un fattore che influenza assetto o curva SATO, secondo le slide?",
+      "opts": [
+        "Le istruzioni date all'operatore",
+        "Il numero di livelli di un menu",
+        "Il numero di righe di un paragrafo",
+        "Il colore dello sfondo del display"
+      ],
+      "why": "Tra i fattori elencati ci sono istruzioni, ricompense e punizioni, tempo disponibile (deadline), caratteristiche dello stimolo, del dispositivo, del contesto e dell'operatore. I livelli dei menu riguardano Hick-Hyman, la compatibilità numeri-lati riguarda lo SNARC."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Legge di Fitts",
+      "q": "Da cosa dipende il tempo di movimento verso un target fisso, secondo la legge di Fitts?",
+      "opts": [
+        "Dalla distanza da percorrere e dalla grandezza del target",
+        "Dal numero di alternative e dalla loro probabilità",
+        "Dalla compatibilità tra stimolo e risposta",
+        "Dall'intervallo tra segnale di allerta e azione"
+      ],
+      "why": "Per la legge di Fitts il tempo di movimento verso un target in posizione fissa è proporzionale alla distanza da percorrere e alla precisione richiesta, cioè inversamente legato alla grandezza del target: più piccolo è il target, più precisione serve. Le altre opzioni riguardano Hick-Hyman, compatibilità e aspettativa."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Legge di Fitts",
+      "q": "Qual è la formula della legge di Fitts presentata a lezione?",
+      "opts": [
+        "T = a + b · log2(2D/W)",
+        "T = a + b · log2(N)",
+        "T = a + b · (D · W)",
+        "T = a · log2(W/D) + b"
+      ],
+      "why": "La legge di Fitts è T = a + b · I, con indice di difficoltà I = log2(2D/W), dove D è la distanza e W la grandezza del target. Nelle slide compare anche la variante I = log2(D/W + 1). La formula con log2(N) è Hick-Hyman."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Legge di Fitts",
+      "q": "Nella legge di Fitts, cosa sono D e W?",
+      "opts": [
+        "D è la distanza del movimento, W la grandezza del target",
+        "D è la durata del movimento, W il peso del mouse",
+        "D è la difficoltà del compito, W il tempo di attesa",
+        "D è il numero di decisioni, W il numero di alternative"
+      ],
+      "why": "D è la distanza, cioè l'ampiezza del movimento, e W (width) è la grandezza del target. L'indice di difficoltà cresce con D e diminuisce con W. Decisioni e alternative riguardano Hick-Hyman."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Legge di Fitts",
+      "q": "Cosa sono a e b nella legge di Fitts?",
+      "opts": [
+        "Costanti empiriche di dispositivo e operatore",
+        "Distanza e ampiezza del target da colpire",
+        "Numero di bit e numero di alternative",
+        "Tempo di reazione semplice e di scelta"
+      ],
+      "why": "a e b sono costanti empiriche che dipendono dalle caratteristiche del dispositivo e dell'operatore. La pendenza b indica quanto tempo costa ogni unità di indice di difficoltà. Distanza e ampiezza entrano nell'indice I, non nelle costanti."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Bordi e angoli",
+      "q": "Cosa dice la regola dei bordi infiniti?",
+      "opts": [
+        "I target sui bordi sono virtualmente infiniti in una dimensione",
+        "I target sui bordi sono più difficili da raggiungere",
+        "I bordi dello schermo vanno lasciati vuoti",
+        "I bordi servono solo per i messaggi di errore"
+      ],
+      "why": "Il puntatore si ferma sempre sul bordo dello schermo, qualunque sia l'ampiezza del movimento: un elemento sul bordo è come se si estendesse all'infinito lungo l'asse di movimento. Si può muovere il mouse alla massima velocità e arrivare comunque sul target, perché serve meno precisione."
+    },
+    {
+      "lvl": 1,
+      "argomento": "Bordi e angoli",
+      "q": "Perché gli angoli dello schermo sono detti angoli magici?",
+      "opts": [
+        "Lì due bordi formano un target infinito in due sensi",
+        "Lì il puntatore si muove più lentamente",
+        "Lì gli utenti guardano sempre per primi",
+        "Lì il touch screen è più sensibile al tocco"
+      ],
+      "why": "Negli angoli si incontrano due bordi, quindi un target posizionato lì è virtualmente infinito in entrambe le direzioni e richiede ancora meno precisione. Per questo macOS mette il menu Apple in alto a sinistra e Windows metteva Start in basso a sinistra (prima di Windows 11)."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Fitts come speed-accuracy tradeoff",
+      "q": "Perché la legge di Fitts è considerata uno speed-accuracy tradeoff?",
+      "opts": [
+        "Più precisione richiesta comporta un movimento più lento",
+        "Più alternative comportano una risposta più lenta",
+        "Più pratica comporta una risposta più accurata",
+        "Più distanza comporta più errori ma meno tempo"
+      ],
+      "why": "La legge di Fitts formalizza lo speed-accuracy tradeoff per i movimenti di puntamento rapidi: il tempo di movimento è maggiore, cioè la velocità minore, quanto maggiore è la precisione richiesta, cioè quanto più piccolo è il target. Più alternative è Hick-Hyman."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Indice di difficoltà",
+      "q": "Quando l'indice di difficoltà I aumenta di una unità?",
+      "opts": [
+        "Quando D raddoppia o W si dimezza",
+        "Quando D si dimezza o W raddoppia",
+        "Quando D e W raddoppiano insieme",
+        "Quando si aggiunge un'alternativa"
+      ],
+      "why": "Poiché I = log2(2D/W), raddoppiare la distanza o dimezzare la grandezza del target aumenta il rapporto di 2 e quindi I di una unità. Se D e W raddoppiano insieme, il rapporto resta uguale e I non cambia."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Indice di difficoltà",
+      "q": "Se devi raddoppiare la distanza di un pulsante, come mantieni costante il tempo di movimento?",
+      "opts": [
+        "Raddoppiando anche la grandezza del pulsante",
+        "Dimezzando la grandezza del pulsante",
+        "Raddoppiando il numero di pulsanti",
+        "Lasciando tutto invariato"
+      ],
+      "why": "Se D raddoppia e anche W raddoppia, il rapporto 2D/W resta lo stesso, quindi I e T restano costanti. In altre parole, la velocità si mantiene se, aumentando la distanza, si riduce in proporzione la precisione richiesta."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Istruzioni",
+      "q": "Perché le istruzioni non dovrebbero chiedere una prestazione perfetta con zero errori?",
+      "opts": [
+        "Spingono nella zona piatta della curva, con TR troppo lunghi",
+        "Spingono nella zona ripida della curva, con troppi errori",
+        "Riducono l'efficienza di accumulo dell'evidenza",
+        "Aumentano il numero di alternative di risposta"
+      ],
+      "why": "Forzare zero errori costringe l'operatore a lavorare nella parte quasi piatta della curva SATO, dove piccolissimi miglioramenti di accuratezza costano tempi di risposta intollerabilmente lunghi. In genere è ragionevole tollerare una piccola percentuale di errori."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Caratteristiche dello stimolo",
+      "q": "Che effetto ha presentare la stessa informazione in più modalità sensoriali?",
+      "opts": [
+        "Più accuratezza al costo di un rallentamento",
+        "Più velocità e più accuratezza insieme",
+        "Più velocità al costo di più errori",
+        "Nessun effetto su velocità e accuratezza"
+      ],
+      "why": "Presentare informazioni ridondanti, come parola scritta e pronunciata insieme, può aumentare l'accuratezza ma con un rallentamento. Alcuni studi indicano che l'informazione uditiva rallenta la risposta a quella visiva, mentre quella visiva velocizza la risposta a quella uditiva."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Caratteristiche dello stimolo",
+      "q": "Che effetto ha mostrare informazioni più ricche o più precise su un display visivo?",
+      "opts": [
+        "Prestazioni più accurate ma più lente",
+        "Prestazioni più rapide ma meno accurate",
+        "Prestazioni più rapide e più accurate",
+        "Nessun effetto se l'operatore è esperto"
+      ],
+      "why": "Più informazioni, o informazioni più precise, portano spesso a prestazioni più accurate, se l'operatore le usa, ma con un maggior costo in termini di tempo. È un esempio di come le caratteristiche dello stimolo influenzano il tradeoff."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Caratteristiche dell'operatore",
+      "q": "Come tendono a comportarsi le persone anziane secondo Strayer et al. (1989)?",
+      "opts": [
+        "Più lente, con assetto più orientato all'accuratezza",
+        "Più veloci, ma commettono più errori",
+        "Più lente e commettono anche più errori",
+        "Uguali ai giovani in velocità e accuratezza"
+      ],
+      "why": "Le persone più anziane tendono a rispondere più lentamente ma anche a operare nella parte più conservativa delle curve SATO, con maggiore enfasi sull'accuratezza. Analogamente, in aviazione si è visto che i decisori esperti possono essere più lenti nella diagnosi ma più accurati."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Caratteristiche dell'operatore",
+      "q": "Cosa hanno mostrato Rundell e Williams (1979) sull'alcol?",
+      "opts": [
+        "Peggiora l'efficienza di accumulo: stessa velocità, più errori",
+        "Migliora la velocità senza costi di accuratezza",
+        "Sposta solo la soglia verso l'accuratezza",
+        "Non ha effetti sulle curve SATO"
+      ],
+      "why": "L'alcol ha un marcato effetto sull'efficienza con cui si accumula l'informazione, cioè cambia la curva SATO. Lasciate libere, le persone che avevano bevuto rispondevano con la stessa rapidità delle altre, ma con un tasso di errori più alto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Valutazione dei dispositivi",
+      "q": "Perché confrontare due dispositivi su un solo livello di velocità può portare a conclusioni sbagliate?",
+      "opts": [
+        "Non si sa quanto tradeoff c'è tra velocità e accuratezza",
+        "Perché la velocità non dipende dal dispositivo",
+        "Perché l'accuratezza è sempre uguale tra dispositivi",
+        "Perché serve conoscere il numero di alternative"
+      ],
+      "why": "Se si confronta un solo punto della funzione SATO per dispositivo, uno può sembrare migliore solo perché gli operatori hanno adottato un assetto più veloce, per istruzioni o caratteristiche del dispositivo. Anche guardando velocità e accuratezza insieme, non si sa quanto tradeoff ci sia: l'unico modo è calcolare le curve SATO."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Valutazione dei dispositivi",
+      "q": "Se non si possono calcolare le curve SATO, come si confrontano due sistemi?",
+      "opts": [
+        "Tenendo uguale la velocità oppure il tasso di errore",
+        "Misurando solo la velocità media",
+        "Misurando solo il numero di errori",
+        "Chiedendo agli utenti quale preferiscono"
+      ],
+      "why": "Se le curve non si possono calcolare, bisogna mantenere allo stesso livello la latenza oppure il tasso di errore dei due sistemi, e confrontare l'altra variabile. Il livello scelto dovrebbe essere quello richiesto nelle condizioni reali d'uso."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Valutazione con Fitts",
+      "q": "Come si misura con la legge di Fitts l'efficienza dei movimenti richiesti da un'interfaccia?",
+      "opts": [
+        "Con la pendenza b: maggiore è b, minore è l'efficienza",
+        "Con l'intercetta a: maggiore è a, maggiore l'efficienza",
+        "Con la pendenza b: maggiore è b, maggiore l'efficienza",
+        "Con il numero di target presenti sullo schermo"
+      ],
+      "why": "L'efficienza si misura con la pendenza b della funzione che lega il tempo di movimento T all'indice di difficoltà I: più b è grande, più tempo costa ogni unità di difficoltà, quindi l'efficienza è minore. Come in Hick-Hyman, una pendenza minore indica un sistema più efficiente."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Menu e Fitts",
+      "q": "Perché i pie menu sono più veloci dei menu lineari, secondo Fitts?",
+      "opts": [
+        "Le voci sono equidistanti dal centro",
+        "Le voci sono in ordine alfabetico",
+        "Le voci sono meno numerose",
+        "Le voci sono su più livelli"
+      ],
+      "why": "Nei pie menu tutte le voci sono equidistanti dall'handle al centro, quindi la distanza da percorrere è breve e uguale per tutte. Il problema è che sono meno familiari: Ahlström et al. (2010) hanno visto che sono più difficili da imparare, ma con la familiarità mostrano il vantaggio previsto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Menu e Fitts",
+      "q": "Perché i menu pop-up sono operati più velocemente dei pull-down?",
+      "opts": [
+        "Si aprono dove si trova il puntatore ed evitano ampi movimenti",
+        "Contengono meno voci dei menu pull-down",
+        "Sono sempre posizionati negli angoli dello schermo",
+        "Usano voci più grandi e colorate"
+      ],
+      "why": "I menu pop-up si aprono nel punto in cui si trova l'utente, con opzioni vicine all'handle, ed evitano ampi movimenti del puntatore. Con i pull-down bisogna prima raggiungere e cliccare l'handle e poi scorrere giù nella lista, con un percorso più lungo e non diritto."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Menu e Fitts",
+      "q": "Quali sono le due componenti del tempo di selezione in un menu espandibile?",
+      "opts": [
+        "Decisione e ricerca visiva, poi spostamento del cursore",
+        "Caricamento della pagina e lettura delle voci",
+        "Memorizzazione delle voci e loro ripetizione",
+        "Scelta del menu e attesa del feedback"
+      ],
+      "why": "Il tempo di selezione ha due componenti: (a) decidere cosa scegliere e trovare la voce con la ricerca visiva; (b) spostare il cursore o il dito sulla voce individuata. La familiarità con il tipo di menu modula entrambe le componenti."
+    },
+    {
+      "lvl": 2,
+      "argomento": "Disposizione dei widget",
+      "q": "Perché bisogna fare attenzione a disporre i widget solo in base alla frequenza d'uso?",
+      "opts": [
+        "Può rallentare rispetto a un ordine per significato",
+        "Perché la frequenza d'uso non si può misurare",
+        "Perché i widget frequenti vanno messi lontani",
+        "Perché la legge di Fitts non vale per i widget"
+      ],
+      "why": "Per i designer è più facile usare la distanza che la grandezza per favorire le operazioni frequenti. Ma disposizioni basate solo sulla frequenza possono rallentare l'operatore rispetto a disposizioni basate su una logica, per esempio widget di operazioni semanticamente simili vicini tra loro."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Calcolo con Fitts",
+      "q": "Con D = 8 e W = 4, quanto vale l'indice di difficoltà I = log2(2D/W)?",
+      "opts": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "why": "2D/W = 16/4 = 4, e log2(4) = 2. È l'esempio delle slide. Con D = 16 e W = 4 si otterrebbe 3, così come con D = 8 e W = 2."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Calcolo con Fitts",
+      "q": "Con a = 100 ms, b = 100 ms, D = 16 e W = 2, quanto vale il tempo di movimento?",
+      "opts": [
+        "500 ms",
+        "400 ms",
+        "1700 ms",
+        "300 ms"
+      ],
+      "why": "I = log2(2 · 16 / 2) = log2(16) = 4. Quindi T = 100 + 100 · 4 = 500 ms. 400 ms è il solo contributo di b · I, senza l'intercetta; 1700 ms si ottiene usando 16 al posto del logaritmo."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Calcolo con Fitts",
+      "q": "Quale di queste combinazioni ha lo stesso indice di difficoltà di D = 8, W = 8?",
+      "opts": [
+        "D = 4, W = 4",
+        "D = 8, W = 4",
+        "D = 16, W = 8",
+        "D = 4, W = 8"
+      ],
+      "why": "Con D = 8 e W = 8 il rapporto D/W è 1. Lo stesso rapporto si ha con D = 4 e W = 4, quindi l'indice di difficoltà è uguale. Le altre combinazioni hanno rapporti diversi (2, 2 e 0,5) e quindi indici diversi."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Istruzioni",
+      "q": "Un'azienda chiede agli addetti al data-entry di non sbagliare mai, a qualunque costo. Cosa prevedi?",
+      "opts": [
+        "Tempi molto lunghi con un guadagno di accuratezza minimo",
+        "Tempi più brevi e nessun errore",
+        "Più errori per l'ansia, tempi invariati",
+        "Nessun effetto sull'assetto speed-accuracy"
+      ],
+      "why": "Istruzioni con estrema enfasi sull'accuratezza spingono l'operatore nella parte piatta della curva SATO: si rallenta molto per ottenere miglioramenti minimi. È meglio tollerare una piccola percentuale di errori per ottenere una prestazione efficiente."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fattori di contesto",
+      "q": "In una centrale nucleare, dopo un errore si deve attendere un certo tempo prima di agire. Che effetto ha sull'assetto?",
+      "opts": [
+        "Lo sposta verso l'accuratezza",
+        "Lo sposta verso la velocità",
+        "Peggiora l'efficienza di accumulo",
+        "Non ha effetti sull'assetto"
+      ],
+      "why": "È l'esempio delle slide: il regolamento che impone di fermarsi dopo un errore è una sorta di punizione e incoraggia un assetto più orientato all'accuratezza. Non cambia l'efficienza della curva, ma la posizione su di essa."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Fattori di contesto",
+      "q": "Durante un'emergenza un operatore sotto stress prende decisioni in fretta. Cosa prevede lo speed-accuracy tradeoff?",
+      "opts": [
+        "Decisioni rapide al costo di più errori",
+        "Decisioni lente ma più accurate",
+        "Decisioni rapide e più accurate",
+        "Nessun cambiamento nella prestazione"
+      ],
+      "why": "Tra le caratteristiche del contesto, lo stress indotto da condizioni di emergenza può portare gli operatori a decisioni rapide al costo di commettere errori: l'assetto si sposta verso la velocità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Caratteristiche del dispositivo",
+      "q": "Rispetto a un mouse, che tipo di tradeoff è associato al touchscreen nelle slide?",
+      "opts": [
+        "Più velocità ma meno accuratezza",
+        "Più accuratezza ma meno velocità",
+        "Più velocità e più accuratezza",
+        "Nessuna differenza"
+      ],
+      "why": "Nelle slide il touchscreen è indicato come esempio di dispositivo con più velocità e meno accuratezza. Le caratteristiche del dispositivo influenzano quindi il tradeoff, così come un buono o cattivo design, ad esempio alta o bassa compatibilità S-R."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Valutazione dei dispositivi",
+      "q": "Il dispositivo B risulta più veloce di A, ma gli utenti di A avevano istruzioni che enfatizzavano l'accuratezza. Cosa concludi?",
+      "opts": [
+        "Senza curve SATO non si può stabilire",
+        "B è sicuramente il dispositivo migliore",
+        "A è sicuramente il dispositivo migliore",
+        "I due dispositivi sono equivalenti"
+      ],
+      "why": "Gli utenti di A potrebbero semplicemente lavorare su un punto più lento della stessa curva, per via delle istruzioni. Per un confronto corretto bisogna calcolare le curve SATO dei due dispositivi, oppure tenere costante velocità o accuratezza."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Bordi e angoli",
+      "q": "Devi posizionare il pulsante del menu principale di un software desktop. Quale posizione sfrutta meglio Fitts?",
+      "opts": [
+        "Un angolo dello schermo",
+        "Il centro dello schermo",
+        "Un punto a metà tra centro e bordo",
+        "Una finestra mobile che segue il cursore"
+      ],
+      "why": "Negli angoli il puntatore si ferma su due bordi, quindi il target è virtualmente infinito in due dimensioni e si raggiunge con movimenti rapidi e poco precisi. Per questo i sistemi operativi hanno usato gli angoli per menu principali e pulsante Start."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Widget e Fitts",
+      "q": "Un'etichetta cliccabile è piccola e gli utenti la mancano spesso. Cosa suggeriscono le slide?",
+      "opts": [
+        "Ampliare la zona cliccabile, anche con un'icona",
+        "Spostare l'etichetta più lontano dal cursore",
+        "Ridurre la dimensione del testo dell'etichetta",
+        "Aggiungere altre etichette vicine a quella"
+      ],
+      "why": "Target piccoli sono difficili da raggiungere. Se non si può ingrandire il controllo senza danneggiare la coerenza dell'interfaccia, si può ampliare la zona cliccabile: per esempio, rendere cliccabile anche un'icona accanto all'etichetta, e viceversa."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Applicazioni di Fitts",
+      "q": "In una simulazione di chirurgia VR i tempi di movimento calano con l'allenamento. A cosa serve misurarli con Fitts?",
+      "opts": [
+        "A misurare l'apprendimento e la competenza acquisita",
+        "A calcolare il numero di alternative di risposta",
+        "A misurare la compatibilità spaziale",
+        "A stimare l'intervallo di allerta ottimale"
+      ],
+      "why": "Tra le applicazioni della legge di Fitts c'è misurare apprendimento e prestazione: nella chirurgia VR i tempi di movimento sono un indicatore della competenza acquisita e aiutano a migliorare le simulazioni. Altre applicazioni sono ottimizzare layout, confrontare modalità di interazione e garantire accessibilità."
+    },
+    {
+      "lvl": 3,
+      "argomento": "Curve SATO",
+      "q": "Con un dispositivo nuovo, piccoli aumenti del tempo danno grandi aumenti di accuratezza. Che curva SATO ha?",
+      "opts": [
+        "Una curva a crescita veloce, più efficiente",
+        "Una curva a crescita lenta, meno efficiente",
+        "Una curva piatta, senza tradeoff",
+        "Una curva decrescente"
+      ],
+      "why": "Nelle curve a crescita veloce piccoli incrementi del tempo di risposta producono grandi incrementi di accuratezza: indicano un accumulo di evidenza efficiente. Nelle curve a crescita lenta servono grandi aumenti di tempo per piccoli guadagni. Per questo nelle funzioni SATO una pendenza maggiore indica più efficienza."
+    }
+  ]
+}
